@@ -1,0 +1,56 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "formatVersion",
+    "importerVersion",
+    "files"
+  ],
+  "properties": {
+    "formatVersion": {
+      "type": "integer",
+      "const": 1
+    },
+    "importerVersion": {
+      "type": "string",
+      "minLength": 1
+    },
+    "files": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "xml",
+          "yaml",
+          "xmlSha256",
+          "yamlSha256"
+        ],
+        "properties": {
+          "xml": {
+            "type": "string",
+            "pattern": "^(?![A-Za-z]:)[^/\\\\\\u0000]*\\.xml(?![\\s\\S])"
+          },
+          "yaml": {
+            "type": "string",
+            "pattern": "^(?![A-Za-z]:)[^/\\\\\\u0000]*\\.yaml(?![\\s\\S])"
+          },
+          "xmlSha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$",
+            "minLength": 64,
+            "maxLength": 64
+          },
+          "yamlSha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$",
+            "minLength": 64,
+            "maxLength": 64
+          }
+        }
+      }
+    }
+  }
+}

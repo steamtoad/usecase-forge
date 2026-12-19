@@ -1,8 +1,0 @@
-kind: "Association"
-id: "A_ownedType_package"
-name: "A_ownedType_package"
-package: "UML::Packages"
-source: "ptc-18-01-01.xml"
-memberEnds:
-  - "Package-ownedType"
-  - "Type-package"

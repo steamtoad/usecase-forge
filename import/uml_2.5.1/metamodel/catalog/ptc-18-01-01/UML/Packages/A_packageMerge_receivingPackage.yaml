@@ -1,8 +1,0 @@
-kind: "Association"
-id: "A_packageMerge_receivingPackage"
-name: "A_packageMerge_receivingPackage"
-package: "UML::Packages"
-source: "ptc-18-01-01.xml"
-memberEnds:
-  - "Package-packageMerge"
-  - "PackageMerge-receivingPackage"

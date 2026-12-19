@@ -1,9 +1,0 @@
-kind: "Class"
-id: "Device"
-name: "Device"
-package: "UML::Deployments"
-source: "ptc-18-01-01.xml"
-comments:
-  - "A device is a physical computational resource with processing capability upon which artifacts may be deployed for execution. Devices may be complex (i.e., they may consist of other devices)."
-generalizations:
-  - "Node"

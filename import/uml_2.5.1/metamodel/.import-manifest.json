@@ -1,0 +1,30 @@
+{
+  "formatVersion": 1,
+  "importerVersion": "1.0.0",
+  "files": [
+    {
+      "xml": "ptc-18-01-01.xml",
+      "yaml": "ptc-18-01-01.yaml",
+      "xmlSha256": "e8166c91f51b8a0c015a90101b83d2249d03252e9f9a500a6511654347804f21",
+      "yamlSha256": "be2fd5f51043e33ae2cd79b98fd4fd1db6d289c05920e9da4e46b02b5a36d392"
+    },
+    {
+      "xml": "ptc-18-01-02.xml",
+      "yaml": "ptc-18-01-02.yaml",
+      "xmlSha256": "62d12217fcd26037fc917709e2a896600af574efd6412c110e2a711395a69849",
+      "yamlSha256": "4f99c87b1e252316b4bb732398be7afffa23720bb9bf05fc19aa865f766bc450"
+    },
+    {
+      "xml": "ptc-18-01-03.xml",
+      "yaml": "ptc-18-01-03.yaml",
+      "xmlSha256": "b505ebdee791f857da838b5be3394ebd9a857fd044a89625cb71f56badb867bc",
+      "yamlSha256": "a82c73d9e80444a21ae16a1f452e73f06a39c05b26fb4457f5a4a921be4eaf55"
+    },
+    {
+      "xml": "ptc-18-01-04.xml",
+      "yaml": "ptc-18-01-04.yaml",
+      "xmlSha256": "5ac8d9414ccfdbca156fc33aeb45b5a36502c33fea391a0fa8bf7b8b1529124c",
+      "yamlSha256": "620391f6978ce71160e55169649548463787969c1796af7c9799db996cb14b34"
+    }
+  ]
+}

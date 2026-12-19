@@ -1,8 +1,0 @@
-kind: "Association"
-id: "A_packageImport_importingNamespace"
-name: "A_packageImport_importingNamespace"
-package: "UML::CommonStructure"
-source: "ptc-18-01-01.xml"
-memberEnds:
-  - "Namespace-packageImport"
-  - "PackageImport-importingNamespace"

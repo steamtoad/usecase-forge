@@ -1,8 +1,0 @@
-kind: "Association"
-id: "A_region_state"
-name: "A_region_state"
-package: "UML::StateMachines"
-source: "ptc-18-01-01.xml"
-memberEnds:
-  - "State-region"
-  - "Region-state"

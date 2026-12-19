@@ -1,8 +1,0 @@
-kind: "Association"
-id: "A_inputElement_regionAsInput"
-name: "A_inputElement_regionAsInput"
-package: "UML::Actions"
-source: "ptc-18-01-01.xml"
-memberEnds:
-  - "ExpansionRegion-inputElement"
-  - "ExpansionNode-regionAsInput"

@@ -1,8 +1,0 @@
-kind: "Association"
-id: "A_operation_templateParameter_parameteredElement"
-name: "A_operation_templateParameter_parameteredElement"
-package: "UML::Classification"
-source: "ptc-18-01-01.xml"
-memberEnds:
-  - "Operation-templateParameter"
-  - "OperationTemplateParameter-parameteredElement"

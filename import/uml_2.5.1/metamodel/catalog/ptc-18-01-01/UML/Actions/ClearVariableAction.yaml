@@ -1,9 +1,0 @@
-kind: "Class"
-id: "ClearVariableAction"
-name: "ClearVariableAction"
-package: "UML::Actions"
-source: "ptc-18-01-01.xml"
-comments:
-  - "A ClearVariableAction is a VariableAction that removes all values of a Variable."
-generalizations:
-  - "VariableAction"

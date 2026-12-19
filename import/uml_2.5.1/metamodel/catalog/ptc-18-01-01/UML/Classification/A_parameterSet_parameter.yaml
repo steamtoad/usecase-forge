@@ -1,8 +1,0 @@
-kind: "Association"
-id: "A_parameterSet_parameter"
-name: "A_parameterSet_parameter"
-package: "UML::Classification"
-source: "ptc-18-01-01.xml"
-memberEnds:
-  - "Parameter-parameterSet"
-  - "ParameterSet-parameter"

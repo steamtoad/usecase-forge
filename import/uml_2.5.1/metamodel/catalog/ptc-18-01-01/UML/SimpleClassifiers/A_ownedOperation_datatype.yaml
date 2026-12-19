@@ -1,8 +1,0 @@
-kind: "Association"
-id: "A_ownedOperation_datatype"
-name: "A_ownedOperation_datatype"
-package: "UML::SimpleClassifiers"
-source: "ptc-18-01-01.xml"
-memberEnds:
-  - "DataType-ownedOperation"
-  - "Operation-datatype"

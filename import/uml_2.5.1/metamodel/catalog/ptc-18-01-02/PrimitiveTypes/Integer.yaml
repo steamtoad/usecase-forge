@@ -1,7 +1,0 @@
-kind: "PrimitiveType"
-id: "Integer"
-name: "Integer"
-package: "PrimitiveTypes"
-source: "ptc-18-01-02.xml"
-comments:
-  - "Integer is a primitive type representing integer values."

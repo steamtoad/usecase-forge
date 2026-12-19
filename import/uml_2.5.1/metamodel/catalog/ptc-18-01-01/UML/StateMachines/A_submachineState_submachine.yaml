@@ -1,8 +1,0 @@
-kind: "Association"
-id: "A_submachineState_submachine"
-name: "A_submachineState_submachine"
-package: "UML::StateMachines"
-source: "ptc-18-01-01.xml"
-memberEnds:
-  - "StateMachine-submachineState"
-  - "State-submachine"

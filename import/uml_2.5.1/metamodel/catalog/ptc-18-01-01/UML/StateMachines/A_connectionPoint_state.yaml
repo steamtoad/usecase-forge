@@ -1,8 +1,0 @@
-kind: "Association"
-id: "A_connectionPoint_state"
-name: "A_connectionPoint_state"
-package: "UML::StateMachines"
-source: "ptc-18-01-01.xml"
-memberEnds:
-  - "State-connectionPoint"
-  - "Pseudostate-state"

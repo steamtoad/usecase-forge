@@ -1,7 +1,0 @@
-kind: "PrimitiveType"
-id: "Real"
-name: "Real"
-package: "PrimitiveTypes"
-source: "ptc-18-01-02.xml"
-comments:
-  - "Real is a primitive type representing the mathematical concept of real."

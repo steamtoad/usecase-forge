@@ -1,9 +1,0 @@
-kind: "Class"
-id: "FlowFinalNode"
-name: "FlowFinalNode"
-package: "UML::Activities"
-source: "ptc-18-01-01.xml"
-comments:
-  - "A FlowFinalNode is a FinalNode that terminates a flow by consuming the tokens offered to it."
-generalizations:
-  - "FinalNode"

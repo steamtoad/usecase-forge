@@ -1,8 +1,0 @@
-kind: "Association"
-id: "A_transition_container"
-name: "A_transition_container"
-package: "UML::StateMachines"
-source: "ptc-18-01-01.xml"
-memberEnds:
-  - "Region-transition"
-  - "Transition-container"

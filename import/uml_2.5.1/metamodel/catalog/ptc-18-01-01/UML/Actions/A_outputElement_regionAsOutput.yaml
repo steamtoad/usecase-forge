@@ -1,8 +1,0 @@
-kind: "Association"
-id: "A_outputElement_regionAsOutput"
-name: "A_outputElement_regionAsOutput"
-package: "UML::Actions"
-source: "ptc-18-01-01.xml"
-memberEnds:
-  - "ExpansionRegion-outputElement"
-  - "ExpansionNode-regionAsOutput"

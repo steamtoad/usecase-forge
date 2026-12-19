@@ -1,0 +1,3130 @@
+element: "xmi:XMI"
+attributes:
+  "xmlns:xmi": "http://www.omg.org/spec/XMI/20131001"
+  "xmlns:uml": "http://www.omg.org/spec/UML/20131001"
+  "xmlns:mofext": "http://www.omg.org/spec/MOF/20131001"
+children:
+  - element: "uml:Package"
+    attributes:
+      "xmi:type": "uml:Package"
+      "xmi:id": "_0"
+      "name": "UMLDI"
+      "URI": "http://www.omg.org/spec/UML/20161101/UMLDI"
+    children:
+      - element: "packageImport"
+        attributes:
+          "xmi:type": "uml:PackageImport"
+          "xmi:id": "_packageImport.0"
+        children:
+          - element: "importedPackage"
+            attributes:
+              "href": "http://www.omg.org/spec/DD/20131001/DI.xmi#_0"
+      - element: "packageImport"
+        attributes:
+          "xmi:type": "uml:PackageImport"
+          "xmi:id": "_packageImport.1"
+        children:
+          - element: "importedPackage"
+            attributes:
+              "href": "http://www.omg.org/spec/UML/20161101/UML.xmi#_0"
+      - element: "packagedElement"
+        attributes:
+          "xmi:type": "uml:Class"
+          "xmi:id": "UMLAssociationEndLabel"
+          "name": "UMLAssociationEndLabel"
+        children:
+          - element: "ownedComment"
+            attributes:
+              "xmi:type": "uml:Comment"
+              "xmi:id": "UMLAssociationEndLabel-_ownedComment.0"
+              "annotatedElement": "UMLAssociationEndLabel"
+            children:
+              - element: "body"
+                text: "Shows text about Properties that are Association ends."
+          - element: "ownedRule"
+            attributes:
+              "xmi:type": "uml:Constraint"
+              "xmi:id": "UMLAssociationEndLabel-modelElement_type"
+              "name": "modelElement_type"
+              "constrainedElement": "UMLAssociationEndLabel"
+            children:
+              - element: "ownedComment"
+                attributes:
+                  "xmi:type": "uml:Comment"
+                  "xmi:id": "UMLAssociationEndLabel-modelElement_type-_ownedComment.0"
+                  "annotatedElement": "UMLAssociationEndLabel-modelElement_type"
+                children:
+                  - element: "body"
+                    text: "modelElement must be an Association end."
+              - element: "specification"
+                attributes:
+                  "xmi:type": "uml:OpaqueExpression"
+                  "xmi:id": "UMLAssociationEndLabel-modelElement_type-_specification"
+                children:
+                  - element: "language"
+                    text: "OCL"
+                  - element: "body"
+                    text: "not modelElement->forAll(association->isEmpty())"
+          - element: "generalization"
+            attributes:
+              "xmi:type": "uml:Generalization"
+              "xmi:id": "UMLAssociationEndLabel-_generalization.0"
+              "general": "UMLLabel"
+          - element: "ownedAttribute"
+            attributes:
+              "xmi:type": "uml:Property"
+              "xmi:id": "UMLAssociationEndLabel-modelElement"
+              "name": "modelElement"
+              "redefinedProperty": "UMLDiagramElement-modelElement"
+              "association": "A_UMLAssociationEndLabel_modelElement_umlDiagramElement"
+            children:
+              - element: "ownedComment"
+                attributes:
+                  "xmi:type": "uml:Comment"
+                  "xmi:id": "UMLAssociationEndLabel-modelElement-_ownedComment.0"
+                  "annotatedElement": "UMLAssociationEndLabel-modelElement"
+                children:
+                  - element: "body"
+                    text: "Restricts UMLAssociationEndLabels to show only Properties (that are AssociationEnds, see constraint)."
+              - element: "type"
+                attributes:
+                  "xmi:type": "uml:Class"
+                  "href": "http://www.omg.org/spec/UML/20161101/UML.xmi#Property"
+      - element: "packagedElement"
+        attributes:
+          "xmi:type": "uml:Class"
+          "xmi:id": "UMLAssociationOrConnectorOrLinkShape"
+          "name": "UMLAssociationOrConnectorOrLinkShape"
+        children:
+          - element: "ownedComment"
+            attributes:
+              "xmi:type": "uml:Comment"
+              "xmi:id": "UMLAssociationOrConnectorOrLinkShape-_ownedComment.0"
+              "annotatedElement": "UMLAssociationOrConnectorOrLinkShape"
+            children:
+              - element: "body"
+                text: "Shows shapes for binary relationships."
+          - element: "ownedRule"
+            attributes:
+              "xmi:type": "uml:Constraint"
+              "xmi:id": "UMLAssociationOrConnectorOrLinkShape-modelElement_mult"
+              "name": "modelElement_mult"
+              "constrainedElement": "UMLAssociationOrConnectorOrLinkShape"
+            children:
+              - element: "ownedComment"
+                attributes:
+                  "xmi:type": "uml:Comment"
+                  "xmi:id": "UMLAssociationOrConnectorOrLinkShape-modelElement_mult-_ownedComment.0"
+                  "annotatedElement": "UMLAssociationOrConnectorOrLinkShape-modelElement_mult"
+                children:
+                  - element: "body"
+                    text: "UMLAssociationOrConnectorOrLinkShapes must have exactly one modelElement."
+              - element: "specification"
+                attributes:
+                  "xmi:type": "uml:OpaqueExpression"
+                  "xmi:id": "UMLAssociationOrConnectorOrLinkShape-modelElement_mult-_specification"
+                children:
+                  - element: "language"
+                    text: "OCL"
+                  - element: "body"
+                    text: "modelElement->size()=1"
+          - element: "ownedRule"
+            attributes:
+              "xmi:type": "uml:Constraint"
+              "xmi:id": "UMLAssociationOrConnectorOrLinkShape-modelElement_type"
+              "name": "modelElement_type"
+              "constrainedElement": "UMLAssociationOrConnectorOrLinkShape"
+            children:
+              - element: "ownedComment"
+                attributes:
+                  "xmi:type": "uml:Comment"
+                  "xmi:id": "UMLAssociationOrConnectorOrLinkShape-modelElement_type-_ownedComment.0"
+                  "annotatedElement": "UMLAssociationOrConnectorOrLinkShape-modelElement_type"
+                children:
+                  - element: "body"
+                    text: "modelElement must be an Association, Connector, or InstanceSpecification with an Association classifier."
+              - element: "specification"
+                attributes:
+                  "xmi:type": "uml:OpaqueExpression"
+                  "xmi:id": "UMLAssociationOrConnectorOrLinkShape-modelElement_type-_specification"
+                children:
+                  - element: "language"
+                    text: "OCL"
+                  - element: "body"
+                    text: "modelElement->asSequence()->first().oclIsKindOf(Association) or modelElement->asSequence()->first().oclIsKindOf(Connector)\r\nor (       modelElement->asSequence()->first().oclIsKindOf(InstanceSpecification)\r\n      and (modelElement->asSequence()->first().oclAsType(InstanceSpecification).classifier->select(oclIsKindOf(Association))->size() > 0))"
+          - element: "ownedRule"
+            attributes:
+              "xmi:type": "uml:Constraint"
+              "xmi:id": "UMLAssociationOrConnectorOrLinkShape-edge_association"
+              "name": "edge_association"
+              "constrainedElement": "UMLAssociationOrConnectorOrLinkShape"
+            children:
+              - element: "ownedComment"
+                attributes:
+                  "xmi:type": "uml:Comment"
+                  "xmi:id": "UMLAssociationOrConnectorOrLinkShape-edge_association-_ownedComment.0"
+                  "annotatedElement": "UMLAssociationOrConnectorOrLinkShape-edge_association"
+                children:
+                  - element: "body"
+                    text: "For diamond kind and an Association modelElement, the Association has exactly two memberEnds, and exactly two of the UMLEdges linked to the shape have those memberEnds as modelElements."
+              - element: "specification"
+                attributes:
+                  "xmi:type": "uml:OpaqueExpression"
+                  "xmi:id": "UMLAssociationOrConnectorOrLinkShape-edge_association-_specification"
+                children:
+                  - element: "language"
+                    text: "OCL"
+                  - element: "body"
+                    text: "(kind=UMLAssociationOrConnectorOrLinkShapeKind::diamond and modelElement->forAll(oclIsKindOf(Association))) implies\r\nlet association : Association = modelElement->any(true).oclAsType(Association) in\r\n   ((association.memberEnd->size() = 2) and\r\n      (sourceEdge.modelElement->union(targetEdge.modelElement)->select(em |  association.memberEnd->includes(em))->size()=2))"
+          - element: "ownedRule"
+            attributes:
+              "xmi:type": "uml:Constraint"
+              "xmi:id": "UMLAssociationOrConnectorOrLinkShape-edge_instancespec"
+              "name": "edge_instancespec"
+              "constrainedElement": "UMLAssociationOrConnectorOrLinkShape"
+            children:
+              - element: "ownedComment"
+                attributes:
+                  "xmi:type": "uml:Comment"
+                  "xmi:id": "UMLAssociationOrConnectorOrLinkShape-edge_instancespec-_ownedComment.0"
+                  "annotatedElement": "UMLAssociationOrConnectorOrLinkShape-edge_instancespec"
+                children:
+                  - element: "body"
+                    text: "For diamond kind and an InstanceSpecification modelElement, exactly one Association classifier of the InstanceSpecification has exactly two memberEnds and exactly two of the UMLEdges linked to the shape have those memberEnds as modelElements."
+              - element: "specification"
+                attributes:
+                  "xmi:type": "uml:OpaqueExpression"
+                  "xmi:id": "UMLAssociationOrConnectorOrLinkShape-edge_instancespec-_specification"
+                children:
+                  - element: "language"
+                    text: "OCL"
+                  - element: "body"
+                    text: "(kind=UMLAssociationOrConnectorOrLinkShapeKind::diamond and modelElement->forAll(oclIsKindOf(InstanceSpecification))) implies\r\nlet instanceSpecification : InstanceSpecification = modelElement->any(true).oclAsType(InstanceSpecification) in\r\n  (instanceSpecification.classifier->select(a | a.oclIsKindOf(Association) and \r\n                                                            (a.oclAsType(Association).memberEnd->size() = 2) and\r\n                                                             (sourceEdge.modelElement->union(targetEdge.modelElement)\r\n                                                              ->select(e |  a.oclAsType(Association).memberEnd->includes(e.modelElement))\r\n                                                                ->size()=2))\r\n                                                      ->size()=1)\r\n\r\n"
+          - element: "ownedRule"
+            attributes:
+              "xmi:type": "uml:Constraint"
+              "xmi:id": "UMLAssociationOrConnectorOrLinkShape-edge_connector"
+              "name": "edge_connector"
+              "constrainedElement": "UMLAssociationOrConnectorOrLinkShape"
+            children:
+              - element: "ownedComment"
+                attributes:
+                  "xmi:type": "uml:Comment"
+                  "xmi:id": "UMLAssociationOrConnectorOrLinkShape-edge_connector-_ownedComment.0"
+                  "annotatedElement": "UMLAssociationOrConnectorOrLinkShape-edge_connector"
+                children:
+                  - element: "body"
+                    text: "For diamond kind and a Connector modelElement, the Connector has exactly two ends, and exactly two of the UMLEdges linked to the shape have definingEnds of those ends as modelElements."
+              - element: "specification"
+                attributes:
+                  "xmi:type": "uml:OpaqueExpression"
+                  "xmi:id": "UMLAssociationOrConnectorOrLinkShape-edge_connector-_specification"
+                children:
+                  - element: "language"
+                    text: "OCL"
+                  - element: "body"
+                    text: "(kind=UMLAssociationOrConnectorOrLinkShapeKind::diamond and modelElement->forAll(oclIsKindOf(Connector))) implies\r\nlet connector : Connector = modelElement->any(true).oclAsType(Connector) in\r\n   ((connector.end->size() = 2) and\r\n      (sourceEdge.modelElement->union(targetEdge.modelElement)->select(em |  connector.end.definingEnd->includes(em))->size()=2))\r\n"
+          - element: "generalization"
+            attributes:
+              "xmi:type": "uml:Generalization"
+              "xmi:id": "UMLAssociationOrConnectorOrLinkShape-_generalization.0"
+              "general": "UMLShape"
+          - element: "ownedAttribute"
+            attributes:
+              "xmi:type": "uml:Property"
+              "xmi:id": "UMLAssociationOrConnectorOrLinkShape-kind"
+              "name": "kind"
+              "visibility": "private"
+              "type": "UMLAssociationOrConnectorOrLinkShapeKind"
+      - element: "packagedElement"
+        attributes:
+          "xmi:type": "uml:Class"
+          "xmi:id": "UMLClassDiagram"
+          "name": "UMLClassDiagram"
+        children:
+          - element: "ownedComment"
+            attributes:
+              "xmi:type": "uml:Comment"
+              "xmi:id": "UMLClassDiagram-_ownedComment.0"
+              "annotatedElement": "UMLClassDiagram"
+            children:
+              - element: "body"
+                text: "See Annex A."
+          - element: "ownedRule"
+            attributes:
+              "xmi:type": "uml:Constraint"
+              "xmi:id": "UMLClassDiagram-no_modelElement"
+              "name": "no_modelElement"
+              "constrainedElement": "UMLClassDiagram"
+            children:
+              - element: "ownedComment"
+                attributes:
+                  "xmi:type": "uml:Comment"
+                  "xmi:id": "UMLClassDiagram-no_modelElement-_ownedComment.0"
+                  "annotatedElement": "UMLClassDiagram-no_modelElement"
+                children:
+                  - element: "body"
+                    text: "UMLClassDiagrams must have no modelElements."
+              - element: "specification"
+                attributes:
+                  "xmi:type": "uml:OpaqueExpression"
+                  "xmi:id": "UMLClassDiagram-no_modelElement-_specification"
+                children:
+                  - element: "language"
+                    text: "OCL"
+                  - element: "body"
+                    text: "modelElement->isEmpty()"
+          - element: "generalization"
+            attributes:
+              "xmi:type": "uml:Generalization"
+              "xmi:id": "UMLClassDiagram-_generalization.0"
+              "general": "UMLStructureDiagram"
+      - element: "packagedElement"
+        attributes:
+          "xmi:type": "uml:Class"
+          "xmi:id": "UMLClassifierShape"
+          "name": "UMLClassifierShape"
+        children:
+          - element: "ownedComment"
+            attributes:
+              "xmi:type": "uml:Comment"
+              "xmi:id": "UMLClassifierShape-_ownedComment.0"
+              "annotatedElement": "UMLClassifierShape"
+            children:
+              - element: "body"
+                text: "Shows Classifiers with shapes that may have compartments."
+          - element: "ownedRule"
+            attributes:
+              "xmi:type": "uml:Constraint"
+              "xmi:id": "UMLClassifierShape-doubleSided_isActive"
+              "name": "doubleSided_isActive"
+              "constrainedElement": "UMLClassifierShape"
+            children:
+              - element: "ownedComment"
+                attributes:
+                  "xmi:type": "uml:Comment"
+                  "xmi:id": "UMLClassifierShape-doubleSided_isActive-_ownedComment.0"
+                  "annotatedElement": "UMLClassifierShape-doubleSided_isActive"
+                children:
+                  - element: "body"
+                    text: "isDoubleSided may be true only when modelElement is an active Class."
+              - element: "specification"
+                attributes:
+                  "xmi:type": "uml:OpaqueExpression"
+                  "xmi:id": "UMLClassifierShape-doubleSided_isActive-_specification"
+                children:
+                  - element: "language"
+                    text: "OCL"
+                  - element: "body"
+                    text: "isDoubleSided implies (modelElement->forAll(oclIsKindOf(Class)) and modelElement.oclAsType(Class)->forAll(isActive))"
+          - element: "generalization"
+            attributes:
+              "xmi:type": "uml:Generalization"
+              "xmi:id": "UMLClassifierShape-_generalization.0"
+              "general": "UMLCompartmentableShape"
+          - element: "ownedAttribute"
+            attributes:
+              "xmi:type": "uml:Property"
+              "xmi:id": "UMLClassifierShape-modelElement"
+              "name": "modelElement"
+              "redefinedProperty": "UMLDiagramElement-modelElement"
+              "association": "A_UMLClassifierShape_modelElement_umlDiagramElement"
+            children:
+              - element: "ownedComment"
+                attributes:
+                  "xmi:type": "uml:Comment"
+                  "xmi:id": "UMLClassifierShape-modelElement-_ownedComment.0"
+                  "annotatedElement": "UMLClassifierShape-modelElement"
+                children:
+                  - element: "body"
+                    text: "Restricts UMLClassifierShapes to showing exactly one Classifier."
+              - element: "type"
+                attributes:
+                  "xmi:type": "uml:Class"
+                  "href": "http://www.omg.org/spec/UML/20161101/UML.xmi#Classifier"
+          - element: "ownedAttribute"
+            attributes:
+              "xmi:type": "uml:Property"
+              "xmi:id": "UMLClassifierShape-isIndentForVisibility"
+              "name": "isIndentForVisibility"
+            children:
+              - element: "ownedComment"
+                attributes:
+                  "xmi:type": "uml:Comment"
+                  "xmi:id": "UMLClassifierShape-isIndentForVisibility-_ownedComment.0"
+                  "annotatedElement": "UMLClassifierShape-isIndentForVisibility"
+                children:
+                  - element: "body"
+                    text: "For modelElements that are shown with feature compartments, indicates whether features are shown indented under visibility headings."
+              - element: "type"
+                attributes:
+                  "xmi:type": "uml:PrimitiveType"
+                  "href": "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Boolean"
+              - element: "defaultValue"
+                attributes:
+                  "xmi:type": "uml:LiteralBoolean"
+                  "xmi:id": "UMLClassifierShape-isIndentForVisibility-_defaultValue"
+                children:
+                  - element: "type"
+                    attributes:
+                      "xmi:type": "uml:PrimitiveType"
+                      "href": "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Boolean"
+          - element: "ownedAttribute"
+            attributes:
+              "xmi:type": "uml:Property"
+              "xmi:id": "UMLClassifierShape-isDoubleSided"
+              "name": "isDoubleSided"
+            children:
+              - element: "ownedComment"
+                attributes:
+                  "xmi:type": "uml:Comment"
+                  "xmi:id": "UMLClassifierShape-isDoubleSided-_ownedComment.0"
+                  "annotatedElement": "UMLClassifierShape-isDoubleSided"
+                children:
+                  - element: "body"
+                    text: "For modelElements that are Classes with true as a value for isActive that are shown as rectangles, indicates whether the vertical sides shall be rendered as double lines."
+              - element: "type"
+                attributes:
+                  "xmi:type": "uml:PrimitiveType"
+                  "href": "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Boolean"
+              - element: "defaultValue"
+                attributes:
+                  "xmi:type": "uml:LiteralBoolean"
+                  "xmi:id": "UMLClassifierShape-isDoubleSided-_defaultValue"
+                children:
+                  - element: "type"
+                    attributes:
+                      "xmi:type": "uml:PrimitiveType"
+                      "href": "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Boolean"
+      - element: "packagedElement"
+        attributes:
+          "xmi:type": "uml:Class"
+          "xmi:id": "UMLDiagramWithAssociations"
+          "name": "UMLDiagramWithAssociations"
+          "isAbstract": "true"
+        children:
+          - element: "ownedComment"
+            attributes:
+              "xmi:type": "uml:Comment"
+              "xmi:id": "UMLDiagramWithAssociations-_ownedComment.0"
+              "annotatedElement": "UMLDiagramWithAssociations"
+            children:
+              - element: "body"
+                text: "Specifies the common aspects of diagrams that show associations."
+          - element: "generalization"
+            attributes:
+              "xmi:type": "uml:Generalization"
+              "xmi:id": "UMLDiagramWithAssociations-_generalization.0"
+              "general": "UMLDiagram"
+          - element: "ownedAttribute"
+            attributes:
+              "xmi:type": "uml:Property"
+              "xmi:id": "UMLDiagramWithAssociations-isAssociationDotShown"
+              "name": "isAssociationDotShown"
+            children:
+              - element: "ownedComment"
+                attributes:
+                  "xmi:type": "uml:Comment"
+                  "xmi:id": "UMLDiagramWithAssociations-isAssociationDotShown-_ownedComment.0"
+                  "annotatedElement": "UMLDiagramWithAssociations-isAssociationDotShown"
+                children:
+                  - element: "body"
+                    text: "Indicates whether dot notation for associations shall be used."
+              - element: "type"
+                attributes:
+                  "xmi:type": "uml:PrimitiveType"
+                  "href": "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Boolean"
+              - element: "defaultValue"
+                attributes:
+                  "xmi:type": "uml:LiteralBoolean"
+                  "xmi:id": "UMLDiagramWithAssociations-isAssociationDotShown-_defaultValue"
+                children:
+                  - element: "type"
+                    attributes:
+                      "xmi:type": "uml:PrimitiveType"
+                      "href": "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Boolean"
+          - element: "ownedAttribute"
+            attributes:
+              "xmi:type": "uml:Property"
+              "xmi:id": "UMLDiagramWithAssociations-navigabilityNotation"
+              "name": "navigabilityNotation"
+              "type": "UMLNavigabilityNotationKind"
+            children:
+              - element: "ownedComment"
+                attributes:
+                  "xmi:type": "uml:Comment"
+                  "xmi:id": "UMLDiagramWithAssociations-navigabilityNotation-_ownedComment.0"
+                  "annotatedElement": "UMLDiagramWithAssociations-navigabilityNotation"
+                children:
+                  - element: "body"
+                    text: "Indicates when to show navigability of associations or connectors typed by associations."
+              - element: "defaultValue"
+                attributes:
+                  "xmi:type": "uml:InstanceValue"
+                  "xmi:id": "UMLDiagramWithAssociations-navigabilityNotation-oneWay"
+                  "name": "oneWay"
+                  "type": "UMLNavigabilityNotationKind"
+                  "instance": "UMLNavigabilityNotationKind-oneWay"
+          - element: "ownedAttribute"
+            attributes:
+              "xmi:type": "uml:Property"
+              "xmi:id": "UMLDiagramWithAssociations-nonNavigabilityNotation"
+              "name": "nonNavigabilityNotation"
+              "type": "UMLNavigabilityNotationKind"
+            children:
+              - element: "ownedComment"
+                attributes:
+                  "xmi:type": "uml:Comment"
+                  "xmi:id": "UMLDiagramWithAssociations-nonNavigabilityNotation-_ownedComment.0"
+                  "annotatedElement": "UMLDiagramWithAssociations-nonNavigabilityNotation"
+                children:
+                  - element: "body"
+                    text: "Indicates when to show non-navigability of associations or connectors typed by associations."
+              - element: "defaultValue"
+                attributes:
+                  "xmi:type": "uml:InstanceValue"
+                  "xmi:id": "UMLDiagramWithAssociations-nonNavigabilityNotation-never"
+                  "name": "never"
+                  "type": "UMLNavigabilityNotationKind"
+                  "instance": "UMLNavigabilityNotationKind-never"
+      - element: "packagedElement"
+        attributes:
+          "xmi:type": "uml:Class"
+          "xmi:id": "UMLComponentDiagram"
+          "name": "UMLComponentDiagram"
+        children:
+          - element: "ownedComment"
+            attributes:
+              "xmi:type": "uml:Comment"
+              "xmi:id": "UMLComponentDiagram-_ownedComment.0"
+              "annotatedElement": "UMLComponentDiagram"
+            children:
+              - element: "body"
+                text: "See Annex A."
+          - element: "ownedRule"
+            attributes:
+              "xmi:type": "uml:Constraint"
+              "xmi:id": "UMLComponentDiagram-no_modelElement"
+              "name": "no_modelElement"
+              "constrainedElement": "UMLComponentDiagram"
+            children:
+              - element: "specification"
+                attributes:
+                  "xmi:type": "uml:OpaqueExpression"
+                  "xmi:id": "UMLComponentDiagram-no_modelElement-_specification"
+                children:
+                  - element: "language"
+                    text: "OCL"
+                  - element: "body"
+                    text: "modelElement->isEmpty()"
+          - element: "generalization"
+            attributes:
+              "xmi:type": "uml:Generalization"
+              "xmi:id": "UMLComponentDiagram-_generalization.0"
+              "general": "UMLStructureDiagram"
+      - element: "packagedElement"
+        attributes:
+          "xmi:type": "uml:Class"
+          "xmi:id": "UMLCompositeStructureDiagram"
+          "name": "UMLCompositeStructureDiagram"
+        children:
+          - element: "ownedComment"
+            attributes:
+              "xmi:type": "uml:Comment"
+              "xmi:id": "UMLCompositeStructureDiagram-_ownedComment.0"
+              "annotatedElement": "UMLCompositeStructureDiagram"
+            children:
+              - element: "body"
+                text: "Shows the internal structure of a StructuredClassifier.  Also see Annex A."
+          - element: "ownedRule"
+            attributes:
+              "xmi:type": "uml:Constraint"
+              "xmi:id": "UMLCompositeStructureDiagram-modelElement_mult"
+              "name": "modelElement_mult"
+              "constrainedElement": "UMLCompositeStructureDiagram"
+            children:
+              - element: "ownedComment"
+                attributes:
+                  "xmi:type": "uml:Comment"
+                  "xmi:id": "UMLCompositeStructureDiagram-modelElement_mult-_ownedComment.0"
+                  "annotatedElement": "UMLCompositeStructureDiagram-modelElement_mult"
+                children:
+                  - element: "body"
+                    text: "UMLCompositeStructureDiagrams must have exactly one modelElement."
+              - element: "specification"
+                attributes:
+                  "xmi:type": "uml:OpaqueExpression"
+                  "xmi:id": "UMLCompositeStructureDiagram-modelElement_mult-_specification"
+                children:
+                  - element: "language"
+                    text: "OCL"
+                  - element: "body"
+                    text: "modelElement->size() = 1"
+          - element: "ownedRule"
+            attributes:
+              "xmi:type": "uml:Constraint"
+              "xmi:id": "UMLCompositeStructureDiagram-modelElement_type"
+              "name": "modelElement_type"
+              "constrainedElement": "UMLCompositeStructureDiagram"
+            children:
+              - element: "ownedComment"
+                attributes:
+                  "xmi:type": "uml:Comment"
+                  "xmi:id": "UMLCompositeStructureDiagram-modelElement_type-_ownedComment.0"
+                  "annotatedElement": "UMLCompositeStructureDiagram-modelElement_type"
+                children:
+                  - element: "body"
+                    text: "modelElement must be a StructuredClassifier or an InstanceSpecification with a classifier that is a StructuredClassifier."
+              - element: "specification"
+                attributes:
+                  "xmi:type": "uml:OpaqueExpression"
+                  "xmi:id": "UMLCompositeStructureDiagram-modelElement_type-_specification"
+                children:
+                  - element: "language"
+                    text: "OCL"
+                  - element: "body"
+                    text: "modelElement->asSequence()->first().oclIsKindOf(StructuredClassifier)\r\nor (       modelElement->asSequence()->first().oclIsKindOf(InstanceSpecification)\r\n      and (modelElement->asSequence()->first().oclAsType(InstanceSpecification).classifier->select(c | c.oclIsKindOf(StructuredClassifier))->size() > 0))"
+          - element: "generalization"
+            attributes:
+              "xmi:type": "uml:Generalization"
+              "xmi:id": "UMLCompositeStructureDiagram-_generalization.0"
+              "general": "UMLStructureDiagram"
+      - element: "packagedElement"
+        attributes:
+          "xmi:type": "uml:Class"
+          "xmi:id": "UMLDeploymentDiagram"
+          "name": "UMLDeploymentDiagram"
+        children:
+          - element: "ownedComment"
+            attributes:
+              "xmi:type": "uml:Comment"
+              "xmi:id": "UMLDeploymentDiagram-_ownedComment.0"
+              "annotatedElement": "UMLDeploymentDiagram"
+            children:
+              - element: "body"
+                text: "See Annex A."
+          - element: "ownedRule"
+            attributes:
+              "xmi:type": "uml:Constraint"
+              "xmi:id": "UMLDeploymentDiagram-no_modelElement"
+              "name": "no_modelElement"
+              "constrainedElement": "UMLDeploymentDiagram"
+            children:
+              - element: "ownedComment"
+                attributes:
+                  "xmi:type": "uml:Comment"
+                  "xmi:id": "UMLDeploymentDiagram-no_modelElement-_ownedComment.0"
+                  "annotatedElement": "UMLDeploymentDiagram-no_modelElement"
+                children:
+                  - element: "body"
+                    text: "UMLDeploymentDiagrams must have no modelElement."
+              - element: "specification"
+                attributes:
+                  "xmi:type": "uml:OpaqueExpression"
+                  "xmi:id": "UMLDeploymentDiagram-no_modelElement-_specification"
+                children:
+                  - element: "language"
+                  - element: "body"
+                    text: "modelElement->isEmpty()"
+          - element: "generalization"
+            attributes:
+              "xmi:type": "uml:Generalization"
+              "xmi:id": "UMLDeploymentDiagram-_generalization.0"
+              "general": "UMLStructureDiagram"
+      - element: "packagedElement"
+        attributes:
+          "xmi:type": "uml:Class"
+          "xmi:id": "UMLMultiplicityLabel"
+          "name": "UMLMultiplicityLabel"
+        children:
+          - element: "ownedComment"
+            attributes:
+              "xmi:type": "uml:Comment"
+              "xmi:id": "UMLMultiplicityLabel-_ownedComment.0"
+              "annotatedElement": "UMLMultiplicityLabel"
+            children:
+              - element: "body"
+                text: "Shows text about MultiplicityElements."
+          - element: "generalization"
+            attributes:
+              "xmi:type": "uml:Generalization"
+              "xmi:id": "UMLMultiplicityLabel-_generalization.0"
+              "general": "UMLLabel"
+          - element: "ownedAttribute"
+            attributes:
+              "xmi:type": "uml:Property"
+              "xmi:id": "UMLMultiplicityLabel-modelElement"
+              "name": "modelElement"
+              "redefinedProperty": "UMLDiagramElement-modelElement"
+              "association": "A_UMLMultiplicityElement_modelElement_umlDiagramElement"
+            children:
+              - element: "ownedComment"
+                attributes:
+                  "xmi:type": "uml:Comment"
+                  "xmi:id": "UMLMultiplicityLabel-modelElement-_ownedComment.0"
+                  "annotatedElement": "UMLMultiplicityLabel-modelElement"
+                children:
+                  - element: "body"
+                    text: "Restricts UMLMultiplicityLabels to show only MultiplicityElements."
+              - element: "type"
+                attributes:
+                  "xmi:type": "uml:Class"
+                  "href": "http://www.omg.org/spec/UML/20161101/UML.xmi#MultiplicityElement"
+      - element: "packagedElement"
+        attributes:
+          "xmi:type": "uml:Class"
+          "xmi:id": "UMLObjectDiagram"
+          "name": "UMLObjectDiagram"
+        children:
+          - element: "ownedComment"
+            attributes:
+              "xmi:type": "uml:Comment"
+              "xmi:id": "UMLObjectDiagram-_ownedComment.0"
+              "annotatedElement": "UMLObjectDiagram"
+            children:
+              - element: "body"
+                text: "See Annex A."
+          - element: "ownedRule"
+            attributes:
+              "xmi:type": "uml:Constraint"
+              "xmi:id": "UMLObjectDiagram-no_modelElement"
+              "name": "no_modelElement"
+              "constrainedElement": "UMLObjectDiagram"
+            children:
+              - element: "ownedComment"
+                attributes:
+                  "xmi:type": "uml:Comment"
+                  "xmi:id": "UMLObjectDiagram-no_modelElement-_ownedComment.0"
+                  "annotatedElement": "UMLObjectDiagram-no_modelElement"
+                children:
+                  - element: "body"
+                    text: "UMLObjectDiagrams must have no modelElement."
+              - element: "specification"
+                attributes:
+                  "xmi:type": "uml:OpaqueExpression"
+                  "xmi:id": "UMLObjectDiagram-no_modelElement-_specification"
+                children:
+                  - element: "language"
+                    text: "OCL"
+                  - element: "body"
+                    text: "modelElement->isEmpty()"
+          - element: "generalization"
+            attributes:
+              "xmi:type": "uml:Generalization"
+              "xmi:id": "UMLObjectDiagram-_generalization.0"
+              "general": "UMLStructureDiagram"
+      - element: "packagedElement"
+        attributes:
+          "xmi:type": "uml:Class"
+          "xmi:id": "UMLPackageDiagram"
+          "name": "UMLPackageDiagram"
+        children:
+          - element: "ownedComment"
+            attributes:
+              "xmi:type": "uml:Comment"
+              "xmi:id": "UMLPackageDiagram-_ownedComment.0"
+              "annotatedElement": "UMLPackageDiagram"
+            children:
+              - element: "body"
+                text: "See Annex A."
+          - element: "ownedRule"
+            attributes:
+              "xmi:type": "uml:Constraint"
+              "xmi:id": "UMLPackageDiagram-no_modelElement"
+              "name": "no_modelElement"
+              "constrainedElement": "UMLPackageDiagram"
+            children:
+              - element: "ownedComment"
+                attributes:
+                  "xmi:type": "uml:Comment"
+                  "xmi:id": "UMLPackageDiagram-no_modelElement-_ownedComment.0"
+                  "annotatedElement": "UMLPackageDiagram-no_modelElement"
+                children:
+                  - element: "body"
+                    text: "UMLPackageDiagrams must have no modelElement."
+              - element: "specification"
+                attributes:
+                  "xmi:type": "uml:OpaqueExpression"
+                  "xmi:id": "UMLPackageDiagram-no_modelElement-_specification"
+                children:
+                  - element: "language"
+                    text: "OCL"
+                  - element: "body"
+                    text: "modelElement->isEmpty()"
+          - element: "generalization"
+            attributes:
+              "xmi:type": "uml:Generalization"
+              "xmi:id": "UMLPackageDiagram-_generalization.0"
+              "general": "UMLStructureDiagram"
+      - element: "packagedElement"
+        attributes:
+          "xmi:type": "uml:Class"
+          "xmi:id": "UMLProfileDiagram"
+          "name": "UMLProfileDiagram"
+        children:
+          - element: "ownedComment"
+            attributes:
+              "xmi:type": "uml:Comment"
+              "xmi:id": "UMLProfileDiagram-_ownedComment.0"
+              "annotatedElement": "UMLProfileDiagram"
+            children:
+              - element: "body"
+                text: "See Annex A."
+          - element: "ownedRule"
+            attributes:
+              "xmi:type": "uml:Constraint"
+              "xmi:id": "UMLProfileDiagram-no_modelElement"
+              "name": "no_modelElement"
+              "constrainedElement": "UMLProfileDiagram"
+            children:
+              - element: "ownedComment"
+                attributes:
+                  "xmi:type": "uml:Comment"
+                  "xmi:id": "UMLProfileDiagram-no_modelElement-_ownedComment.0"
+                  "annotatedElement": "UMLProfileDiagram-no_modelElement"
+                children:
+                  - element: "body"
+                    text: "UMLProfileDiagrams must have no modelElement."
+              - element: "specification"
+                attributes:
+                  "xmi:type": "uml:OpaqueExpression"
+                  "xmi:id": "UMLProfileDiagram-no_modelElement-_specification"
+                children:
+                  - element: "language"
+                    text: "OCL"
+                  - element: "body"
+                    text: "modelElement->isEmpty()"
+          - element: "generalization"
+            attributes:
+              "xmi:type": "uml:Generalization"
+              "xmi:id": "UMLProfileDiagram-_generalization.0"
+              "general": "UMLStructureDiagram"
+      - element: "packagedElement"
+        attributes:
+          "xmi:type": "uml:Class"
+          "xmi:id": "UMLStructureDiagram"
+          "name": "UMLStructureDiagram"
+          "isAbstract": "true"
+        children:
+          - element: "ownedComment"
+            attributes:
+              "xmi:type": "uml:Comment"
+              "xmi:id": "UMLStructureDiagram-_ownedComment.0"
+              "annotatedElement": "UMLStructureDiagram"
+            children:
+              - element: "body"
+                text: "The most general class for UMLDiagrams depicting structural elements."
+          - element: "generalization"
+            attributes:
+              "xmi:type": "uml:Generalization"
+              "xmi:id": "UMLStructureDiagram-_generalization.0"
+              "general": "UMLDiagramWithAssociations"
+      - element: "packagedElement"
+        attributes:
+          "xmi:type": "uml:Enumeration"
+          "xmi:id": "UMLAssociationOrConnectorOrLinkShapeKind"
+          "name": "UMLAssociationOrConnectorOrLinkShapeKind"
+        children:
+          - element: "ownedLiteral"
+            attributes:
+              "xmi:type": "uml:EnumerationLiteral"
+              "xmi:id": "UMLAssociationOrConnectorOrLinkShapeKind-diamond"
+              "name": "diamond"
+          - element: "ownedLiteral"
+            attributes:
+              "xmi:type": "uml:EnumerationLiteral"
+              "xmi:id": "UMLAssociationOrConnectorOrLinkShapeKind-triangle"
+              "name": "triangle"
+      - element: "packagedElement"
+        attributes:
+          "xmi:type": "uml:Enumeration"
+          "xmi:id": "UMLNavigabilityNotationKind"
+          "name": "UMLNavigabilityNotationKind"
+        children:
+          - element: "ownedComment"
+            attributes:
+              "xmi:type": "uml:Comment"
+              "xmi:id": "UMLNavigabilityNotationKind-_ownedComment.0"
+              "annotatedElement": "UMLNavigabilityNotationKind"
+            children:
+              - element: "body"
+                text: "Alternatives for showing navigability or non-navigability of associations and connectors typed associations."
+          - element: "ownedLiteral"
+            attributes:
+              "xmi:type": "uml:EnumerationLiteral"
+              "xmi:id": "UMLNavigabilityNotationKind-always"
+              "name": "always"
+            children:
+              - element: "ownedComment"
+                attributes:
+                  "xmi:type": "uml:Comment"
+                  "xmi:id": "UMLNavigabilityNotationKind-always-_ownedComment.0"
+                  "annotatedElement": "UMLNavigabilityNotationKind-always"
+                children:
+                  - element: "body"
+                    text: "Always show navigability or non-navigability."
+          - element: "ownedLiteral"
+            attributes:
+              "xmi:type": "uml:EnumerationLiteral"
+              "xmi:id": "UMLNavigabilityNotationKind-oneWay"
+              "name": "oneWay"
+            children:
+              - element: "ownedComment"
+                attributes:
+                  "xmi:type": "uml:Comment"
+                  "xmi:id": "UMLNavigabilityNotationKind-oneWay-_ownedComment.0"
+                  "annotatedElement": "UMLNavigabilityNotationKind-oneWay"
+                children:
+                  - element: "body"
+                    text: "Show navigability or non-navigability only for unidirectional associations and connectors typed by unidirectional associations."
+          - element: "ownedLiteral"
+            attributes:
+              "xmi:type": "uml:EnumerationLiteral"
+              "xmi:id": "UMLNavigabilityNotationKind-never"
+              "name": "never"
+            children:
+              - element: "ownedComment"
+                attributes:
+                  "xmi:type": "uml:Comment"
+                  "xmi:id": "UMLNavigabilityNotationKind-never-_ownedComment.0"
+                  "annotatedElement": "UMLNavigabilityNotationKind-never"
+                children:
+                  - element: "body"
+                    text: "Never show navigability or non-navigability."
+      - element: "packagedElement"
+        attributes:
+          "xmi:type": "uml:Class"
+          "xmi:id": "UMLCompartment"
+          "name": "UMLCompartment"
+        children:
+          - element: "ownedComment"
+            attributes:
+              "xmi:type": "uml:Comment"
+              "xmi:id": "UMLCompartment-_ownedComment.0"
+              "annotatedElement": "UMLCompartment"
+            children:
+              - element: "body"
+                text: "A separated portion of a UMLCompartmentableShape."
+          - element: "ownedRule"
+            attributes:
+              "xmi:type": "uml:Constraint"
+              "xmi:id": "UMLCompartment-no_modelElement"
+              "name": "no_modelElement"
+              "constrainedElement": "UMLCompartment"
+            children:
+              - element: "ownedComment"
+                attributes:
+                  "xmi:type": "uml:Comment"
+                  "xmi:id": "UMLCompartment-no_modelElement-_ownedComment.0"
+                  "annotatedElement": "UMLCompartment-no_modelElement"
+                children:
+                  - element: "body"
+                    text: "UMLCompartments have no modelElements."
+              - element: "specification"
+                attributes:
+                  "xmi:type": "uml:OpaqueExpression"
+                  "xmi:id": "UMLCompartment-no_modelElement-_specification"
+                children:
+                  - element: "language"
+                    text: "OCL"
+                  - element: "body"
+                    text: "modelElement->isEmpty()"
+          - element: "generalization"
+            attributes:
+              "xmi:type": "uml:Generalization"
+              "xmi:id": "UMLCompartment-_generalization.0"
+              "general": "UMLDiagramElement"
+          - element: "ownedAttribute"
+            attributes:
+              "xmi:type": "uml:Property"
+              "xmi:id": "UMLCompartment-elementInCompartment"
+              "name": "elementInCompartment"
+              "type": "UMLDiagramElement"
+              "isOrdered": "true"
+              "aggregation": "composite"
+              "association": "A_UMLCompartment_elementInCompartment_owningCompartment"
+            children:
+              - element: "ownedComment"
+                attributes:
+                  "xmi:type": "uml:Comment"
+                  "xmi:id": "UMLCompartment-elementInCompartment-_ownedComment.0"
+                  "annotatedElement": "UMLCompartment-elementInCompartment"
+                children:
+                  - element: "body"
+                    text: "Contents of the compartment."
+              - element: "upperValue"
+                attributes:
+                  "xmi:type": "uml:LiteralUnlimitedNatural"
+                  "xmi:id": "UMLCompartment-elementInCompartment-_upperValue"
+                  "value": "*"
+              - element: "lowerValue"
+                attributes:
+                  "xmi:type": "uml:LiteralInteger"
+                  "xmi:id": "UMLCompartment-elementInCompartment-_lowerValue"
+              - element: "subsettedProperty"
+                attributes:
+                  "href": "http://www.omg.org/spec/DD/20131001/DI.xmi#DiagramElement-ownedElement"
+      - element: "packagedElement"
+        attributes:
+          "xmi:type": "uml:Class"
+          "xmi:id": "UMLCompartmentableShape"
+          "name": "UMLCompartmentableShape"
+        children:
+          - element: "ownedComment"
+            attributes:
+              "xmi:type": "uml:Comment"
+              "xmi:id": "UMLCompartmentableShape-_ownedComment.0"
+              "annotatedElement": "UMLCompartmentableShape"
+            children:
+              - element: "body"
+                text: "The most general class for UML elements that may have contents shown in separated portions inside the shape."
+          - element: "generalization"
+            attributes:
+              "xmi:type": "uml:Generalization"
+              "xmi:id": "UMLCompartmentableShape-_generalization.0"
+              "general": "UMLShape"
+          - element: "ownedAttribute"
+            attributes:
+              "xmi:type": "uml:Property"
+              "xmi:id": "UMLCompartmentableShape-compartment"
+              "name": "compartment"
+              "type": "UMLCompartment"
+              "isOrdered": "true"
+              "aggregation": "composite"
+              "association": "A_UMLCompartmentableShape_compartmentedShape_shape"
+            children:
+              - element: "ownedComment"
+                attributes:
+                  "xmi:type": "uml:Comment"
+                  "xmi:id": "UMLCompartmentableShape-compartment-_ownedComment.0"
+                  "annotatedElement": "UMLCompartmentableShape-compartment"
+                children:
+                  - element: "body"
+                    text: "Separated portions of the shape."
+              - element: "upperValue"
+                attributes:
+                  "xmi:type": "uml:LiteralUnlimitedNatural"
+                  "xmi:id": "UMLCompartmentableShape-compartment-_upperValue"
+                  "value": "*"
+              - element: "lowerValue"
+                attributes:
+                  "xmi:type": "uml:LiteralInteger"
+                  "xmi:id": "UMLCompartmentableShape-compartment-_lowerValue"
+              - element: "subsettedProperty"
+                attributes:
+                  "href": "http://www.omg.org/spec/DD/20131001/DI.xmi#DiagramElement-ownedElement"
+      - element: "packagedElement"
+        attributes:
+          "xmi:type": "uml:Class"
+          "xmi:id": "UMLDiagram"
+          "name": "UMLDiagram"
+          "isAbstract": "true"
+        children:
+          - element: "ownedComment"
+            attributes:
+              "xmi:type": "uml:Comment"
+              "xmi:id": "UMLDiagram-_ownedComment.0"
+              "annotatedElement": "UMLDiagram"
+            children:
+              - element: "body"
+                text: "The most general class for UML diagrams."
+          - element: "ownedRule"
+            attributes:
+              "xmi:type": "uml:Constraint"
+              "xmi:id": "UMLDiagram-no-frame-no-heading"
+              "name": "no-frame-no-heading"
+            children:
+              - element: "ownedComment"
+                attributes:
+                  "xmi:type": "uml:Comment"
+                  "xmi:id": "UMLDiagram-no-frame-no-heading-_ownedComment.0"
+                  "annotatedElement": "UMLDiagram-no-frame-no-heading"
+                children:
+                  - element: "body"
+                    text: "UMLDiagrams cannot have headings without frames, or vice-versa."
+              - element: "specification"
+                attributes:
+                  "xmi:type": "uml:OpaqueExpression"
+                  "xmi:id": "UMLDiagram-no-frame-no-heading-_specification"
+                children:
+                  - element: "language"
+                    text: "OCL"
+                  - element: "body"
+                    text: "(isFrame = false) = (heading->isEmpty())"
+          - element: "ownedRule"
+            attributes:
+              "xmi:type": "uml:Constraint"
+              "xmi:id": "UMLDiagram-heading_modelElement"
+              "name": "heading_modelElement"
+              "constrainedElement": "UMLDiagram"
+            children:
+              - element: "ownedComment"
+                attributes:
+                  "xmi:type": "uml:Comment"
+                  "xmi:id": "UMLDiagram-heading_modelElement-_ownedComment.0"
+                  "annotatedElement": "UMLDiagram-heading_modelElement"
+                children:
+                  - element: "body"
+                    text: "The modelElement of the heading is the same as the modelElement of the diagram it heads."
+              - element: "specification"
+                attributes:
+                  "xmi:type": "uml:OpaqueExpression"
+                  "xmi:id": "UMLDiagram-heading_modelElement-_specification"
+                children:
+                  - element: "language"
+                    text: "OCL"
+                  - element: "body"
+                    text: "(heading->isEmpty()) or (heading.modelElement = modelElement)"
+          - element: "generalization"
+            attributes:
+              "xmi:type": "uml:Generalization"
+              "xmi:id": "UMLDiagram-_generalization.0"
+            children:
+              - element: "general"
+                attributes:
+                  "xmi:type": "uml:Class"
+                  "href": "http://www.omg.org/spec/DD/20131001/DI.xmi#Diagram"
+          - element: "generalization"
+            attributes:
+              "xmi:type": "uml:Generalization"
+              "xmi:id": "UMLDiagram-_generalization.1"
+            children:
+              - element: "general"
+                attributes:
+                  "xmi:type": "uml:Class"
+                  "href": "http://www.omg.org/spec/UML/20161101/UML.xmi#PackageableElement"
+          - element: "generalization"
+            attributes:
+              "xmi:type": "uml:Generalization"
+              "xmi:id": "UMLDiagram-_generalization.2"
+              "general": "UMLDiagramElement"
+          - element: "ownedAttribute"
+            attributes:
+              "xmi:type": "uml:Property"
+              "xmi:id": "UMLDiagram-isFrame"
+              "name": "isFrame"
+            children:
+              - element: "ownedComment"
+                attributes:
+                  "xmi:type": "uml:Comment"
+                  "xmi:id": "UMLDiagram-isFrame-_ownedComment.0"
+                  "annotatedElement": "UMLDiagram-isFrame"
+                children:
+                  - element: "body"
+                    text: "Indicates when diagram frames shall be shown."
+              - element: "type"
+                attributes:
+                  "xmi:type": "uml:PrimitiveType"
+                  "href": "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Boolean"
+              - element: "defaultValue"
+                attributes:
+                  "xmi:type": "uml:LiteralBoolean"
+                  "xmi:id": "UMLDiagram-isFrame-_defaultValue"
+                  "value": "true"
+                children:
+                  - element: "type"
+                    attributes:
+                      "xmi:type": "uml:PrimitiveType"
+                      "href": "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Boolean"
+          - element: "ownedAttribute"
+            attributes:
+              "xmi:type": "uml:Property"
+              "xmi:id": "UMLDiagram-isIso"
+              "name": "isIso"
+            children:
+              - element: "ownedComment"
+                attributes:
+                  "xmi:type": "uml:Comment"
+                  "xmi:id": "UMLDiagram-isIso-_ownedComment.0"
+                  "annotatedElement": "UMLDiagram-isIso"
+                children:
+                  - element: "body"
+                    text: "Indicate when ISO notation rules shall be followed."
+              - element: "type"
+                attributes:
+                  "xmi:type": "uml:PrimitiveType"
+                  "href": "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Boolean"
+              - element: "defaultValue"
+                attributes:
+                  "xmi:type": "uml:LiteralBoolean"
+                  "xmi:id": "UMLDiagram-isIso-_defaultValue"
+                  "value": "true"
+                children:
+                  - element: "type"
+                    attributes:
+                      "xmi:type": "uml:PrimitiveType"
+                      "href": "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Boolean"
+          - element: "ownedAttribute"
+            attributes:
+              "xmi:type": "uml:Property"
+              "xmi:id": "UMLDiagram-heading"
+              "name": "heading"
+              "type": "UMLLabel"
+              "association": "A_UMLDiagram_heading_headedDiagram"
+            children:
+              - element: "lowerValue"
+                attributes:
+                  "xmi:type": "uml:LiteralInteger"
+                  "xmi:id": "UMLDiagram-heading-_lowerValue"
+          - element: "ownedAttribute"
+            attributes:
+              "xmi:type": "uml:Property"
+              "xmi:id": "UMLDiagram-isInheritedLighter"
+              "name": "isInheritedLighter"
+            children:
+              - element: "type"
+                attributes:
+                  "xmi:type": "uml:PrimitiveType"
+                  "href": "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Boolean"
+              - element: "defaultValue"
+                attributes:
+                  "xmi:type": "uml:LiteralBoolean"
+                  "xmi:id": "UMLDiagram-isInheritedLighter-_defaultValue"
+                children:
+                  - element: "type"
+                    attributes:
+                      "xmi:type": "uml:PrimitiveType"
+                      "href": "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Boolean"
+      - element: "packagedElement"
+        attributes:
+          "xmi:type": "uml:Class"
+          "xmi:id": "UMLDiagramElement"
+          "name": "UMLDiagramElement"
+          "isAbstract": "true"
+        children:
+          - element: "ownedComment"
+            attributes:
+              "xmi:type": "uml:Comment"
+              "xmi:id": "UMLDiagramElement-_ownedComment.0"
+              "annotatedElement": "UMLDiagramElement"
+            children:
+              - element: "body"
+                text: "The most general class for UML diagram interchange."
+          - element: "generalization"
+            attributes:
+              "xmi:type": "uml:Generalization"
+              "xmi:id": "UMLDiagramElement-_generalization.0"
+            children:
+              - element: "general"
+                attributes:
+                  "xmi:type": "uml:Class"
+                  "href": "http://www.omg.org/spec/DD/20131001/DI.xmi#DiagramElement"
+          - element: "ownedAttribute"
+            attributes:
+              "xmi:type": "uml:Property"
+              "xmi:id": "UMLDiagramElement-modelElement"
+              "name": "modelElement"
+              "association": "A_UMLDiagramElement_modelElement_umlDiagramElement"
+            children:
+              - element: "ownedComment"
+                attributes:
+                  "xmi:type": "uml:Comment"
+                  "xmi:id": "UMLDiagramElement-modelElement-_ownedComment.0"
+                  "annotatedElement": "UMLDiagramElement-modelElement"
+                children:
+                  - element: "body"
+                    text: "Restricts UMLDiagramElements to show UML Elements, rather than other language elements. "
+              - element: "type"
+                attributes:
+                  "xmi:type": "uml:Class"
+                  "href": "http://www.omg.org/spec/UML/20161101/UML.xmi#Element"
+              - element: "upperValue"
+                attributes:
+                  "xmi:type": "uml:LiteralUnlimitedNatural"
+                  "xmi:id": "UMLDiagramElement-modelElement-_upperValue"
+                  "value": "*"
+              - element: "lowerValue"
+                attributes:
+                  "xmi:type": "uml:LiteralInteger"
+                  "xmi:id": "UMLDiagramElement-modelElement-_lowerValue"
+              - element: "redefinedProperty"
+                attributes:
+                  "href": "http://www.omg.org/spec/DD/20131001/DI.xmi#DiagramElement-modelElement"
+          - element: "ownedAttribute"
+            attributes:
+              "xmi:type": "uml:Property"
+              "xmi:id": "UMLDiagramElement-sharedStyle"
+              "name": "sharedStyle"
+              "type": "UMLStyle"
+              "association": "A_UMLDiagramElement_sharedStyle_styledElement"
+            children:
+              - element: "ownedComment"
+                attributes:
+                  "xmi:type": "uml:Comment"
+                  "xmi:id": "UMLDiagramElement-sharedStyle-_ownedComment.0"
+                  "annotatedElement": "UMLDiagramElement-sharedStyle"
+                children:
+                  - element: "body"
+                    text: "Restricts shared styles to UMLStyles."
+              - element: "lowerValue"
+                attributes:
+                  "xmi:type": "uml:LiteralInteger"
+                  "xmi:id": "UMLDiagramElement-sharedStyle-_lowerValue"
+              - element: "redefinedProperty"
+                attributes:
+                  "href": "http://www.omg.org/spec/DD/20131001/DI.xmi#DiagramElement-sharedStyle"
+          - element: "ownedAttribute"
+            attributes:
+              "xmi:type": "uml:Property"
+              "xmi:id": "UMLDiagramElement-localStyle"
+              "name": "localStyle"
+              "type": "UMLStyle"
+              "aggregation": "composite"
+              "association": "A_UMLDiagramElement_localStyle_styledElement"
+            children:
+              - element: "ownedComment"
+                attributes:
+                  "xmi:type": "uml:Comment"
+                  "xmi:id": "UMLDiagramElement-localStyle-_ownedComment.0"
+                  "annotatedElement": "UMLDiagramElement-localStyle"
+                children:
+                  - element: "body"
+                    text: "Restricts owned styles to UMLStyles."
+              - element: "lowerValue"
+                attributes:
+                  "xmi:type": "uml:LiteralInteger"
+                  "xmi:id": "UMLDiagramElement-localStyle-_lowerValue"
+              - element: "redefinedProperty"
+                attributes:
+                  "href": "http://www.omg.org/spec/DD/20131001/DI.xmi#DiagramElement-localStyle"
+          - element: "ownedAttribute"
+            attributes:
+              "xmi:type": "uml:Property"
+              "xmi:id": "UMLDiagramElement-owningElement"
+              "name": "owningElement"
+              "type": "UMLDiagramElement"
+              "association": "A_UMLDiagramElement_ownedElement_owningElement"
+            children:
+              - element: "ownedComment"
+                attributes:
+                  "xmi:type": "uml:Comment"
+                  "xmi:id": "UMLDiagramElement-owningElement-_ownedComment.0"
+                  "annotatedElement": "UMLDiagramElement-owningElement"
+                children:
+                  - element: "body"
+                    text: "Restricts UMLDiagramElements to be owned by only UMLDiagramElements."
+              - element: "lowerValue"
+                attributes:
+                  "xmi:type": "uml:LiteralInteger"
+                  "xmi:id": "UMLDiagramElement-owningElement-_lowerValue"
+              - element: "redefinedProperty"
+                attributes:
+                  "href": "http://www.omg.org/spec/DD/20131001/DI.xmi#DiagramElement-owningElement"
+          - element: "ownedAttribute"
+            attributes:
+              "xmi:type": "uml:Property"
+              "xmi:id": "UMLDiagramElement-isIcon"
+              "name": "isIcon"
+            children:
+              - element: "ownedComment"
+                attributes:
+                  "xmi:type": "uml:Comment"
+                  "xmi:id": "UMLDiagramElement-isIcon-_ownedComment.0"
+                  "annotatedElement": "UMLDiagramElement-isIcon"
+                children:
+                  - element: "body"
+                    text: "For modelElements that have an option to be shown with shapes other than rectangles, such as Actors, or with other identifying shapes inside them, such as arrows distinguishing InputPins and OutputPins, or edges that have an option to be shown with lines other than solid with open arrow heads, such as Realization.  A value of true for isIcon indicates the alternative notation shall be shown."
+              - element: "type"
+                attributes:
+                  "xmi:type": "uml:PrimitiveType"
+                  "href": "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Boolean"
+              - element: "defaultValue"
+                attributes:
+                  "xmi:type": "uml:LiteralBoolean"
+                  "xmi:id": "UMLDiagramElement-isIcon-_defaultValue"
+                children:
+                  - element: "type"
+                    attributes:
+                      "xmi:type": "uml:PrimitiveType"
+                      "href": "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Boolean"
+          - element: "ownedAttribute"
+            attributes:
+              "xmi:type": "uml:Property"
+              "xmi:id": "UMLDiagramElement-ownedElement"
+              "name": "ownedElement"
+              "type": "UMLDiagramElement"
+              "isOrdered": "true"
+              "aggregation": "composite"
+              "association": "A_UMLDiagramElement_ownedElement_owningElement"
+            children:
+              - element: "ownedComment"
+                attributes:
+                  "xmi:type": "uml:Comment"
+                  "xmi:id": "UMLDiagramElement-ownedElement-_ownedComment.0"
+                  "annotatedElement": "UMLDiagramElement-ownedElement"
+                children:
+                  - element: "body"
+                    text: "Restricts UMLDiagramElements to own only UMLDiagramElements."
+              - element: "upperValue"
+                attributes:
+                  "xmi:type": "uml:LiteralUnlimitedNatural"
+                  "xmi:id": "UMLDiagramElement-ownedElement-_upperValue"
+                  "value": "*"
+              - element: "lowerValue"
+                attributes:
+                  "xmi:type": "uml:LiteralInteger"
+                  "xmi:id": "UMLDiagramElement-ownedElement-_lowerValue"
+              - element: "redefinedProperty"
+                attributes:
+                  "href": "http://www.omg.org/spec/DD/20131001/DI.xmi#DiagramElement-ownedElement"
+      - element: "packagedElement"
+        attributes:
+          "xmi:type": "uml:Class"
+          "xmi:id": "UMLEdge"
+          "name": "UMLEdge"
+        children:
+          - element: "ownedComment"
+            attributes:
+              "xmi:type": "uml:Comment"
+              "xmi:id": "UMLEdge-_ownedComment.0"
+              "annotatedElement": "UMLEdge"
+            children:
+              - element: "body"
+                text: "The most general class for UML diagram elements that are rendered as lines."
+          - element: "generalization"
+            attributes:
+              "xmi:type": "uml:Generalization"
+              "xmi:id": "UMLEdge-_generalization.0"
+            children:
+              - element: "general"
+                attributes:
+                  "xmi:type": "uml:Class"
+                  "href": "http://www.omg.org/spec/DD/20131001/DI.xmi#Edge"
+          - element: "generalization"
+            attributes:
+              "xmi:type": "uml:Generalization"
+              "xmi:id": "UMLEdge-_generalization.1"
+              "general": "UMLDiagramElement"
+          - element: "ownedAttribute"
+            attributes:
+              "xmi:type": "uml:Property"
+              "xmi:id": "UMLEdge-source"
+              "name": "source"
+              "type": "UMLDiagramElement"
+              "association": "A_UMLEdge_source_sourceEdge"
+            children:
+              - element: "ownedComment"
+                attributes:
+                  "xmi:type": "uml:Comment"
+                  "xmi:id": "UMLEdge-source-_ownedComment.0"
+                  "annotatedElement": "UMLEdge-source"
+                children:
+                  - element: "body"
+                    text: "Restricts the sources of UMLEdges to UMLDiagramElements."
+              - element: "redefinedProperty"
+                attributes:
+                  "href": "http://www.omg.org/spec/DD/20131001/DI.xmi#Edge-source"
+          - element: "ownedAttribute"
+            attributes:
+              "xmi:type": "uml:Property"
+              "xmi:id": "UMLEdge-target"
+              "name": "target"
+              "type": "UMLDiagramElement"
+              "association": "A_UMLEdge_target_targetEdge"
+            children:
+              - element: "ownedComment"
+                attributes:
+                  "xmi:type": "uml:Comment"
+                  "xmi:id": "UMLEdge-target-_ownedComment.0"
+                  "annotatedElement": "UMLEdge-target"
+                children:
+                  - element: "body"
+                    text: "Restricts the targets of UMLEdges to UMLDiagramElements."
+              - element: "redefinedProperty"
+                attributes:
+                  "href": "http://www.omg.org/spec/DD/20131001/DI.xmi#Edge-target"
+      - element: "packagedElement"
+        attributes:
+          "xmi:type": "uml:Class"
+          "xmi:id": "UMLKeywordLabel"
+          "name": "UMLKeywordLabel"
+        children:
+          - element: "ownedComment"
+            attributes:
+              "xmi:type": "uml:Comment"
+              "xmi:id": "UMLKeywordLabel-_ownedComment.0"
+              "annotatedElement": "UMLKeywordLabel"
+            children:
+              - element: "body"
+                text: "For showing the keywords of the modelElement."
+          - element: "ownedRule"
+            attributes:
+              "xmi:type": "uml:Constraint"
+              "xmi:id": "UMLKeywordLabel-modeElement_mult"
+              "name": "modeElement_mult"
+              "constrainedElement": "UMLKeywordLabel"
+            children:
+              - element: "ownedComment"
+                attributes:
+                  "xmi:type": "uml:Comment"
+                  "xmi:id": "UMLKeywordLabel-modeElement_mult-_ownedComment.0"
+                  "annotatedElement": "UMLKeywordLabel-modeElement_mult"
+                children:
+                  - element: "body"
+                    text: "UMLKeywords must have exactly one modelElement."
+              - element: "specification"
+                attributes:
+                  "xmi:type": "uml:OpaqueExpression"
+                  "xmi:id": "UMLKeywordLabel-modeElement_mult-_specification"
+                children:
+                  - element: "language"
+                    text: "OCL"
+                  - element: "body"
+                    text: "modelElement->size() = 1"
+          - element: "generalization"
+            attributes:
+              "xmi:type": "uml:Generalization"
+              "xmi:id": "UMLKeywordLabel-_generalization.0"
+              "general": "UMLLabel"
+      - element: "packagedElement"
+        attributes:
+          "xmi:type": "uml:Class"
+          "xmi:id": "UMLLabel"
+          "name": "UMLLabel"
+        children:
+          - element: "ownedComment"
+            attributes:
+              "xmi:type": "uml:Comment"
+              "xmi:id": "UMLLabel-_ownedComment.0"
+              "annotatedElement": "UMLLabel"
+            children:
+              - element: "body"
+                text: "The most general class for UML shapes that are rendered only as text."
+          - element: "ownedRule"
+            attributes:
+              "xmi:type": "uml:Constraint"
+              "xmi:id": "UMLLabel-modelElement_mult"
+              "name": "modelElement_mult"
+              "constrainedElement": "UMLLabel"
+            children:
+              - element: "ownedComment"
+                attributes:
+                  "xmi:type": "uml:Comment"
+                  "xmi:id": "UMLLabel-modelElement_mult-_ownedComment.0"
+                  "annotatedElement": "UMLLabel-modelElement_mult"
+                children:
+                  - element: "body"
+                    text: "UMLLabels must have no more than one modelElement."
+              - element: "specification"
+                attributes:
+                  "xmi:type": "uml:OpaqueExpression"
+                  "xmi:id": "UMLLabel-modelElement_mult-_specification"
+                children:
+                  - element: "language"
+                    text: "OCL"
+                  - element: "body"
+                    text: "modelElement->size() <= 1"
+          - element: "ownedRule"
+            attributes:
+              "xmi:type": "uml:Constraint"
+              "xmi:id": "UMLLabel-no_icon"
+              "name": "no_icon"
+              "constrainedElement": "UMLLabel"
+            children:
+              - element: "ownedComment"
+                attributes:
+                  "xmi:type": "uml:Comment"
+                  "xmi:id": "UMLLabel-no_icon-_ownedComment.0"
+                  "annotatedElement": "UMLLabel-no_icon"
+                children:
+                  - element: "body"
+                    text: "UMLLabels must have the value of false for isIcon."
+              - element: "specification"
+                attributes:
+                  "xmi:type": "uml:OpaqueExpression"
+                  "xmi:id": "UMLLabel-no_icon-_specification"
+                children:
+                  - element: "language"
+                    text: "OCL"
+                  - element: "body"
+                    text: "isIcon=false"
+          - element: "generalization"
+            attributes:
+              "xmi:type": "uml:Generalization"
+              "xmi:id": "UMLLabel-_generalization.0"
+              "general": "UMLShape"
+          - element: "ownedAttribute"
+            attributes:
+              "xmi:type": "uml:Property"
+              "xmi:id": "UMLLabel-text"
+              "name": "text"
+            children:
+              - element: "ownedComment"
+                attributes:
+                  "xmi:type": "uml:Comment"
+                  "xmi:id": "UMLLabel-text-_ownedComment.0"
+                  "annotatedElement": "UMLLabel-text"
+                children:
+                  - element: "body"
+                    text: "String to be rendered."
+              - element: "type"
+                attributes:
+                  "xmi:type": "uml:PrimitiveType"
+                  "href": "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#String"
+      - element: "packagedElement"
+        attributes:
+          "xmi:type": "uml:Class"
+          "xmi:id": "UMLNameLabel"
+          "name": "UMLNameLabel"
+        children:
+          - element: "ownedComment"
+            attributes:
+              "xmi:type": "uml:Comment"
+              "xmi:id": "UMLNameLabel-_ownedComment.0"
+              "annotatedElement": "UMLNameLabel"
+            children:
+              - element: "body"
+                text: "For showing text about NamedElements."
+          - element: "generalization"
+            attributes:
+              "xmi:type": "uml:Generalization"
+              "xmi:id": "UMLNameLabel-_generalization.0"
+              "general": "UMLLabel"
+          - element: "ownedAttribute"
+            attributes:
+              "xmi:type": "uml:Property"
+              "xmi:id": "UMLNameLabel-modeElement"
+              "name": "modeElement"
+              "redefinedProperty": "UMLDiagramElement-modelElement"
+              "association": "A_UMLNameLabel_modelElement_umlDiagramElement"
+            children:
+              - element: "ownedComment"
+                attributes:
+                  "xmi:type": "uml:Comment"
+                  "xmi:id": "UMLNameLabel-modeElement-_ownedComment.0"
+                  "annotatedElement": "UMLNameLabel-modeElement"
+                children:
+                  - element: "body"
+                    text: "Restricts UMLNameLabels to be notation for NamedElements."
+              - element: "type"
+                attributes:
+                  "xmi:type": "uml:Class"
+                  "href": "http://www.omg.org/spec/UML/20161101/UML.xmi#NamedElement"
+      - element: "packagedElement"
+        attributes:
+          "xmi:type": "uml:Class"
+          "xmi:id": "UMLRedefinesLabel"
+          "name": "UMLRedefinesLabel"
+        children:
+          - element: "ownedComment"
+            attributes:
+              "xmi:type": "uml:Comment"
+              "xmi:id": "UMLRedefinesLabel-_ownedComment.0"
+              "annotatedElement": "UMLRedefinesLabel"
+            children:
+              - element: "body"
+                text: "For showing redefinition."
+          - element: "generalization"
+            attributes:
+              "xmi:type": "uml:Generalization"
+              "xmi:id": "UMLRedefinesLabel-_generalization.0"
+              "general": "UMLLabel"
+          - element: "ownedAttribute"
+            attributes:
+              "xmi:type": "uml:Property"
+              "xmi:id": "UMLRedefinesLabel-modelElement"
+              "name": "modelElement"
+              "redefinedProperty": "UMLDiagramElement-modelElement"
+              "association": "A_UMLRedefines_modelElement_umlDiagramElement"
+            children:
+              - element: "ownedComment"
+                attributes:
+                  "xmi:type": "uml:Comment"
+                  "xmi:id": "UMLRedefinesLabel-modelElement-_ownedComment.0"
+                  "annotatedElement": "UMLRedefinesLabel-modelElement"
+                children:
+                  - element: "body"
+                    text: "Restricts UMLRedefinesLabels to be notation for RedefinableElements."
+              - element: "type"
+                attributes:
+                  "xmi:type": "uml:Class"
+                  "href": "http://www.omg.org/spec/UML/20161101/UML.xmi#RedefinableElement"
+      - element: "packagedElement"
+        attributes:
+          "xmi:type": "uml:Class"
+          "xmi:id": "UMLShape"
+          "name": "UMLShape"
+        children:
+          - element: "ownedComment"
+            attributes:
+              "xmi:type": "uml:Comment"
+              "xmi:id": "UMLShape-_ownedComment.0"
+              "annotatedElement": "UMLShape"
+            children:
+              - element: "body"
+                text: "The most general class for UML diagram elements that are not rendered as lines."
+          - element: "generalization"
+            attributes:
+              "xmi:type": "uml:Generalization"
+              "xmi:id": "UMLShape-_generalization.0"
+            children:
+              - element: "general"
+                attributes:
+                  "xmi:type": "uml:Class"
+                  "href": "http://www.omg.org/spec/DD/20131001/DI.xmi#Shape"
+          - element: "generalization"
+            attributes:
+              "xmi:type": "uml:Generalization"
+              "xmi:id": "UMLShape-_generalization.1"
+              "general": "UMLDiagramElement"
+      - element: "packagedElement"
+        attributes:
+          "xmi:type": "uml:Class"
+          "xmi:id": "UMLStereotypePropertyValueLabel"
+          "name": "UMLStereotypePropertyValueLabel"
+        children:
+          - element: "ownedComment"
+            attributes:
+              "xmi:type": "uml:Comment"
+              "xmi:id": "UMLStereotypePropertyValueLabel-_ownedComment.0"
+              "annotatedElement": "UMLStereotypePropertyValueLabel"
+            children:
+              - element: "body"
+                text: "For showing Property values of Stereotypes applied to UML abstract syntax elements."
+          - element: "ownedRule"
+            attributes:
+              "xmi:type": "uml:Constraint"
+              "xmi:id": "UMLStereotypePropertyValueLabel-prop_on_stereotype"
+              "name": "prop_on_stereotype"
+              "constrainedElement": "UMLStereotypePropertyValueLabel"
+            children:
+              - element: "ownedComment"
+                attributes:
+                  "xmi:type": "uml:Comment"
+                  "xmi:id": "UMLStereotypePropertyValueLabel-prop_on_stereotype-_ownedComment.0"
+                  "annotatedElement": "UMLStereotypePropertyValueLabel-prop_on_stereotype"
+                children:
+                  - element: "body"
+                    text: "modelElement is a Property of a Stereotype."
+              - element: "specification"
+                attributes:
+                  "xmi:type": "uml:OpaqueExpression"
+                  "xmi:id": "UMLStereotypePropertyValueLabel-prop_on_stereotype-_specification"
+                children:
+                  - element: "language"
+                    text: "OCL"
+                  - element: "body"
+                    text: "modelElement->forAll(classifier.oclIsKindOf(Stereotype))"
+          - element: "ownedRule"
+            attributes:
+              "xmi:type": "uml:Constraint"
+              "xmi:id": "UMLStereotypePropertyValueLabel-stereotypedElement"
+              "name": "stereotypedElement"
+              "constrainedElement": "UMLStereotypePropertyValueLabel"
+            children:
+              - element: "ownedComment"
+                attributes:
+                  "xmi:type": "uml:Comment"
+                  "xmi:id": "UMLStereotypePropertyValueLabel-stereotypedElement-_ownedComment.0"
+                  "annotatedElement": "UMLStereotypePropertyValueLabel-stereotypedElement"
+                children:
+                  - element: "body"
+                    text: "Property must be on Stereotype applied to stereotypedElement."
+              - element: "specification"
+                attributes:
+                  "xmi:type": "uml:OpaqueExpression"
+                  "xmi:id": "UMLStereotypePropertyValueLabel-stereotypedElement-_specification"
+                  "language": ""
+                children:
+                  - element: "body"
+          - element: "generalization"
+            attributes:
+              "xmi:type": "uml:Generalization"
+              "xmi:id": "UMLStereotypePropertyValueLabel-_generalization.0"
+              "general": "UMLLabel"
+          - element: "ownedAttribute"
+            attributes:
+              "xmi:type": "uml:Property"
+              "xmi:id": "UMLStereotypePropertyValueLabel-modelElement"
+              "name": "modelElement"
+              "redefinedProperty": "UMLDiagramElement-modelElement"
+              "association": "A_UMLStereotypePropertyValueLabel_modelElement_umlDiagramElement"
+            children:
+              - element: "ownedComment"
+                attributes:
+                  "xmi:type": "uml:Comment"
+                  "xmi:id": "UMLStereotypePropertyValueLabel-modelElement-_ownedComment.0"
+                  "annotatedElement": "UMLStereotypePropertyValueLabel-modelElement"
+                children:
+                  - element: "body"
+                    text: "A Property of a Stereotype applied to the stereotypedElement."
+              - element: "type"
+                attributes:
+                  "xmi:type": "uml:Class"
+                  "href": "http://www.omg.org/spec/UML/20161101/UML.xmi#Property"
+          - element: "ownedAttribute"
+            attributes:
+              "xmi:type": "uml:Property"
+              "xmi:id": "UMLStereotypePropertyValueLabel-stereotypedElement.1"
+              "name": "stereotypedElement"
+              "association": "A_UMLStereotypePropertyValueLabel_stereotypedElement_labelShowingStereotypeValue"
+            children:
+              - element: "ownedComment"
+                attributes:
+                  "xmi:type": "uml:Comment"
+                  "xmi:id": "UMLStereotypePropertyValueLabel-stereotypedElement.1-_ownedComment.0"
+                  "annotatedElement": "UMLStereotypePropertyValueLabel-stereotypedElement.1"
+                children:
+                  - element: "body"
+                    text: "Element to which a Stereotype having the modelElement (Property) is applied."
+              - element: "type"
+                attributes:
+                  "xmi:type": "uml:Class"
+                  "href": "http://www.omg.org/spec/UML/20161101/UML.xmi#Element"
+      - element: "packagedElement"
+        attributes:
+          "xmi:type": "uml:Class"
+          "xmi:id": "UMLStyle"
+          "name": "UMLStyle"
+        children:
+          - element: "ownedComment"
+            attributes:
+              "xmi:type": "uml:Comment"
+              "xmi:id": "UMLStyle-_ownedComment.0"
+              "annotatedElement": "UMLStyle"
+            children:
+              - element: "body"
+                text: "The most general class for Styles in UML."
+          - element: "ownedRule"
+            attributes:
+              "xmi:type": "uml:Constraint"
+              "xmi:id": "UMLStyle-fontsize_positive"
+              "name": "fontsize_positive"
+              "constrainedElement": "UMLStyle"
+            children:
+              - element: "ownedComment"
+                attributes:
+                  "xmi:type": "uml:Comment"
+                  "xmi:id": "UMLStyle-fontsize_positive-_ownedComment.0"
+                  "annotatedElement": "UMLStyle-fontsize_positive"
+                children:
+                  - element: "body"
+                    text: "fontSize must be greater than zero."
+              - element: "specification"
+                attributes:
+                  "xmi:type": "uml:OpaqueExpression"
+                  "xmi:id": "UMLStyle-fontsize_positive-_specification"
+                children:
+                  - element: "language"
+                    text: "OCL"
+                  - element: "body"
+                    text: "fontSize > 0"
+          - element: "generalization"
+            attributes:
+              "xmi:type": "uml:Generalization"
+              "xmi:id": "UMLStyle-_generalization.0"
+            children:
+              - element: "general"
+                attributes:
+                  "xmi:type": "uml:Class"
+                  "href": "http://www.omg.org/spec/DD/20131001/DI.xmi#Style"
+          - element: "generalization"
+            attributes:
+              "xmi:type": "uml:Generalization"
+              "xmi:id": "UMLStyle-_generalization.1"
+            children:
+              - element: "general"
+                attributes:
+                  "xmi:type": "uml:Class"
+                  "href": "http://www.omg.org/spec/UML/20161101/UML.xmi#PackageableElement"
+          - element: "ownedAttribute"
+            attributes:
+              "xmi:type": "uml:Property"
+              "xmi:id": "UMLStyle-fontName"
+              "name": "fontName"
+            children:
+              - element: "ownedComment"
+                attributes:
+                  "xmi:type": "uml:Comment"
+                  "xmi:id": "UMLStyle-fontName-_ownedComment.0"
+                  "annotatedElement": "UMLStyle-fontName"
+                children:
+                  - element: "body"
+                    text: "Name of a font used to render strings."
+              - element: "type"
+                attributes:
+                  "xmi:type": "uml:PrimitiveType"
+                  "href": "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#String"
+              - element: "lowerValue"
+                attributes:
+                  "xmi:type": "uml:LiteralInteger"
+                  "xmi:id": "UMLStyle-fontName-_lowerValue"
+          - element: "ownedAttribute"
+            attributes:
+              "xmi:type": "uml:Property"
+              "xmi:id": "UMLStyle-fontSize"
+              "name": "fontSize"
+            children:
+              - element: "ownedComment"
+                attributes:
+                  "xmi:type": "uml:Comment"
+                  "xmi:id": "UMLStyle-fontSize-_ownedComment.0"
+                  "annotatedElement": "UMLStyle-fontSize"
+                children:
+                  - element: "body"
+                    text: "Size of a font for rendering strings, given in typographical points."
+              - element: "type"
+                attributes:
+                  "xmi:type": "uml:PrimitiveType"
+                  "href": "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Real"
+              - element: "lowerValue"
+                attributes:
+                  "xmi:type": "uml:LiteralInteger"
+                  "xmi:id": "UMLStyle-fontSize-_lowerValue"
+      - element: "packagedElement"
+        attributes:
+          "xmi:type": "uml:Class"
+          "xmi:id": "UMLTypedElementLabel"
+          "name": "UMLTypedElementLabel"
+        children:
+          - element: "ownedComment"
+            attributes:
+              "xmi:type": "uml:Comment"
+              "xmi:id": "UMLTypedElementLabel-_ownedComment.0"
+              "annotatedElement": "UMLTypedElementLabel"
+            children:
+              - element: "body"
+                text: "For showing text about Slots, InstanceSpecifications, InstanceValues, or elements with a type, such as TypedElements or Connectors."
+          - element: "ownedRule"
+            attributes:
+              "xmi:type": "uml:Constraint"
+              "xmi:id": "UMLTypedElementLabel-modelElement_mult"
+              "name": "modelElement_mult"
+              "constrainedElement": "UMLTypedElementLabel"
+            children:
+              - element: "ownedComment"
+                attributes:
+                  "xmi:type": "uml:Comment"
+                  "xmi:id": "UMLTypedElementLabel-modelElement_mult-_ownedComment.0"
+                  "annotatedElement": "UMLTypedElementLabel-modelElement_mult"
+                children:
+                  - element: "body"
+                    text: "UMLTypedElementLabels must have exactly one modelElement."
+              - element: "specification"
+                attributes:
+                  "xmi:type": "uml:OpaqueExpression"
+                  "xmi:id": "UMLTypedElementLabel-modelElement_mult-_specification"
+                children:
+                  - element: "language"
+                    text: "OCL"
+                  - element: "body"
+                    text: "modelElement->size() = 1"
+          - element: "ownedRule"
+            attributes:
+              "xmi:type": "uml:Constraint"
+              "xmi:id": "UMLTypedElementLabel-modelElement_type"
+              "name": "modelElement_type"
+              "constrainedElement": "UMLTypedElementLabel"
+            children:
+              - element: "ownedComment"
+                attributes:
+                  "xmi:type": "uml:Comment"
+                  "xmi:id": "UMLTypedElementLabel-modelElement_type-_ownedComment.0"
+                  "annotatedElement": "UMLTypedElementLabel-modelElement_type"
+                children:
+                  - element: "body"
+                    text: "modelElement must be a Slot, InstanceSpecification, InstanceValue, or an element with a type, such as a TypedElement or Connector."
+              - element: "specification"
+                attributes:
+                  "xmi:type": "uml:OpaqueExpression"
+                  "xmi:id": "UMLTypedElementLabel-modelElement_type-_specification"
+          - element: "generalization"
+            attributes:
+              "xmi:type": "uml:Generalization"
+              "xmi:id": "UMLTypedElementLabel-_generalization.0"
+              "general": "UMLLabel"
+      - element: "packagedElement"
+        attributes:
+          "xmi:type": "uml:Class"
+          "xmi:id": "UMLActivityDiagram"
+          "name": "UMLActivityDiagram"
+        children:
+          - element: "ownedComment"
+            attributes:
+              "xmi:type": "uml:Comment"
+              "xmi:id": "UMLActivityDiagram-_ownedComment.0"
+              "annotatedElement": "UMLActivityDiagram"
+            children:
+              - element: "body"
+                text: "Shows an Activity and its elements.  Also see Annex A."
+          - element: "ownedRule"
+            attributes:
+              "xmi:type": "uml:Constraint"
+              "xmi:id": "UMLActivityDiagram-frame"
+              "name": "frame"
+              "constrainedElement": "UMLActivityDiagram"
+            children:
+              - element: "ownedComment"
+                attributes:
+                  "xmi:type": "uml:Comment"
+                  "xmi:id": "UMLActivityDiagram-frame-_ownedComment.0"
+                  "annotatedElement": "UMLActivityDiagram-frame"
+                children:
+                  - element: "body"
+                    text: "isFrame and isActivityFrame must not be true at the same time."
+              - element: "specification"
+                attributes:
+                  "xmi:type": "uml:OpaqueExpression"
+                  "xmi:id": "UMLActivityDiagram-frame-_specification"
+                children:
+                  - element: "language"
+                    text: "OCL"
+                  - element: "body"
+                    text: "not (isActivityFrame and isFrame)"
+          - element: "generalization"
+            attributes:
+              "xmi:type": "uml:Generalization"
+              "xmi:id": "UMLActivityDiagram-_generalization.0"
+              "general": "UMLBehaviorDiagram"
+          - element: "ownedAttribute"
+            attributes:
+              "xmi:type": "uml:Property"
+              "xmi:id": "UMLActivityDiagram-modelElement"
+              "name": "modelElement"
+              "redefinedProperty": "UMLBehaviorDiagram-modelElement"
+              "association": "A_UMLActivityDiagram_modelElement_umlDiagramElement"
+            children:
+              - element: "ownedComment"
+                attributes:
+                  "xmi:type": "uml:Comment"
+                  "xmi:id": "UMLActivityDiagram-modelElement-_ownedComment.0"
+                  "annotatedElement": "UMLActivityDiagram-modelElement"
+                children:
+                  - element: "body"
+                    text: "Restricts UMLActivityDiagrams to show Activities."
+              - element: "type"
+                attributes:
+                  "xmi:type": "uml:Class"
+                  "href": "http://www.omg.org/spec/UML/20161101/UML.xmi#Activity"
+          - element: "ownedAttribute"
+            attributes:
+              "xmi:type": "uml:Property"
+              "xmi:id": "UMLActivityDiagram-isActivityFrame"
+              "name": "isActivityFrame"
+            children:
+              - element: "ownedComment"
+                attributes:
+                  "xmi:type": "uml:Comment"
+                  "xmi:id": "UMLActivityDiagram-isActivityFrame-_ownedComment.0"
+                  "annotatedElement": "UMLActivityDiagram-isActivityFrame"
+                children:
+                  - element: "body"
+                    text: "Indicates whether the UMLActivityDiagram shall be shown with a frame that is a round-cornered rectangle without a pentagonal header."
+              - element: "type"
+                attributes:
+                  "xmi:type": "uml:PrimitiveType"
+                  "href": "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Boolean"
+              - element: "defaultValue"
+                attributes:
+                  "xmi:type": "uml:LiteralBoolean"
+                  "xmi:id": "UMLActivityDiagram-isActivityFrame-_defaultValue"
+                children:
+                  - element: "type"
+                    attributes:
+                      "xmi:type": "uml:PrimitiveType"
+                      "href": "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Boolean"
+      - element: "packagedElement"
+        attributes:
+          "xmi:type": "uml:Class"
+          "xmi:id": "UMLBehaviorDiagram"
+          "name": "UMLBehaviorDiagram"
+          "isAbstract": "true"
+        children:
+          - element: "ownedComment"
+            attributes:
+              "xmi:type": "uml:Comment"
+              "xmi:id": "UMLBehaviorDiagram-_ownedComment.0"
+              "annotatedElement": "UMLBehaviorDiagram"
+            children:
+              - element: "body"
+                text: "The most general class for UMLDiagrams depicting behavioral elements."
+          - element: "generalization"
+            attributes:
+              "xmi:type": "uml:Generalization"
+              "xmi:id": "UMLBehaviorDiagram-_generalization.0"
+              "general": "UMLDiagram"
+          - element: "ownedAttribute"
+            attributes:
+              "xmi:type": "uml:Property"
+              "xmi:id": "UMLBehaviorDiagram-modelElement"
+              "name": "modelElement"
+              "redefinedProperty": "UMLDiagramElement-modelElement"
+              "association": "A_UMLBehaviorDiagram_modelElement_umlDiagramElement"
+            children:
+              - element: "ownedComment"
+                attributes:
+                  "xmi:type": "uml:Comment"
+                  "xmi:id": "UMLBehaviorDiagram-modelElement-_ownedComment.0"
+                  "annotatedElement": "UMLBehaviorDiagram-modelElement"
+                children:
+                  - element: "body"
+                    text: "Restricts UMLBehaviorDiagrams to showing Behaviors."
+              - element: "type"
+                attributes:
+                  "xmi:type": "uml:Class"
+                  "href": "http://www.omg.org/spec/UML/20161101/UML.xmi#Behavior"
+              - element: "lowerValue"
+                attributes:
+                  "xmi:type": "uml:LiteralInteger"
+                  "xmi:id": "UMLBehaviorDiagram-modelElement-_lowerValue"
+      - element: "packagedElement"
+        attributes:
+          "xmi:type": "uml:Class"
+          "xmi:id": "UMLInteractionDiagram"
+          "name": "UMLInteractionDiagram"
+        children:
+          - element: "ownedComment"
+            attributes:
+              "xmi:type": "uml:Comment"
+              "xmi:id": "UMLInteractionDiagram-_ownedComment.0"
+              "annotatedElement": "UMLInteractionDiagram"
+            children:
+              - element: "body"
+                text: "Shows an Interaction and its elements.  Also see Annex A."
+          - element: "generalization"
+            attributes:
+              "xmi:type": "uml:Generalization"
+              "xmi:id": "UMLInteractionDiagram-_generalization.0"
+              "general": "UMLBehaviorDiagram"
+          - element: "ownedAttribute"
+            attributes:
+              "xmi:type": "uml:Property"
+              "xmi:id": "UMLInteractionDiagram-modelElement"
+              "name": "modelElement"
+              "redefinedProperty": "UMLBehaviorDiagram-modelElement"
+              "association": "A_UMLInteractionDiagram_modelElement_umlDiagramElement"
+            children:
+              - element: "ownedComment"
+                attributes:
+                  "xmi:type": "uml:Comment"
+                  "xmi:id": "UMLInteractionDiagram-modelElement-_ownedComment.0"
+                  "annotatedElement": "UMLInteractionDiagram-modelElement"
+                children:
+                  - element: "body"
+                    text: "Restricts UMLInteractionDiagrams to showing Interactions."
+              - element: "type"
+                attributes:
+                  "xmi:type": "uml:Class"
+                  "href": "http://www.omg.org/spec/UML/20161101/UML.xmi#Interaction"
+          - element: "ownedAttribute"
+            attributes:
+              "xmi:type": "uml:Property"
+              "xmi:id": "UMLInteractionDiagram-kind"
+              "name": "kind"
+              "type": "UMLInteractionDiagramKind"
+            children:
+              - element: "ownedComment"
+                attributes:
+                  "xmi:type": "uml:Comment"
+                  "xmi:id": "UMLInteractionDiagram-kind-_ownedComment.0"
+                  "annotatedElement": "UMLInteractionDiagram-kind"
+                children:
+                  - element: "body"
+                    text: "Indicates how an Interaction shall be shown."
+              - element: "defaultValue"
+                attributes:
+                  "xmi:type": "uml:InstanceValue"
+                  "xmi:id": "UMLInteractionDiagram-kind-sequence"
+                  "name": "sequence"
+                  "type": "UMLInteractionDiagramKind"
+                  "instance": "UMLInteractionDiagramKind-sequence"
+          - element: "ownedAttribute"
+            attributes:
+              "xmi:type": "uml:Property"
+              "xmi:id": "UMLInteractionDiagram-isLifelineDashed"
+              "name": "isLifelineDashed"
+            children:
+              - element: "ownedComment"
+                attributes:
+                  "xmi:type": "uml:Comment"
+                  "xmi:id": "UMLInteractionDiagram-isLifelineDashed-_ownedComment.0"
+                  "annotatedElement": "UMLInteractionDiagram-isLifelineDashed"
+                children:
+                  - element: "body"
+                    text: "Indicates whether lifelines on the diagram shall be rendered as dashed."
+              - element: "type"
+                attributes:
+                  "xmi:type": "uml:PrimitiveType"
+                  "href": "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Boolean"
+              - element: "defaultValue"
+                attributes:
+                  "xmi:type": "uml:LiteralBoolean"
+                  "xmi:id": "UMLInteractionDiagram-isLifelineDashed-_defaultValue"
+                children:
+                  - element: "type"
+                    attributes:
+                      "xmi:type": "uml:PrimitiveType"
+                      "href": "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Boolean"
+      - element: "packagedElement"
+        attributes:
+          "xmi:type": "uml:Class"
+          "xmi:id": "UMLInteractionTableLabel"
+          "name": "UMLInteractionTableLabel"
+        children:
+          - element: "generalization"
+            attributes:
+              "xmi:type": "uml:Generalization"
+              "xmi:id": "UMLInteractionTableLabel-_generalization.0"
+              "general": "UMLLabel"
+          - element: "ownedAttribute"
+            attributes:
+              "xmi:type": "uml:Property"
+              "xmi:id": "UMLInteractionTableLabel-kind"
+              "name": "kind"
+              "type": "UMLInteractionTableLabelKind"
+      - element: "packagedElement"
+        attributes:
+          "xmi:type": "uml:Class"
+          "xmi:id": "UMLStateMachineDiagram"
+          "name": "UMLStateMachineDiagram"
+        children:
+          - element: "ownedComment"
+            attributes:
+              "xmi:type": "uml:Comment"
+              "xmi:id": "UMLStateMachineDiagram-_ownedComment.0"
+              "annotatedElement": "UMLStateMachineDiagram"
+            children:
+              - element: "body"
+                text: "Shows a StateMachine and its elements.  Also see Annex A."
+          - element: "ownedRule"
+            attributes:
+              "xmi:type": "uml:Constraint"
+              "xmi:id": "UMLStateMachineDiagram-isd_isl_xor"
+              "name": "isd_isl_xor"
+              "constrainedElement": "UMLStateMachineDiagram"
+            children:
+              - element: "ownedComment"
+                attributes:
+                  "xmi:type": "uml:Comment"
+                  "xmi:id": "UMLStateMachineDiagram-isd_isl_xor-_ownedComment.0"
+                  "annotatedElement": "UMLStateMachineDiagram-isd_isl_xor"
+                children:
+                  - element: "body"
+                    text: "isInheritedDashed and isInheritedLighter cannot both have a value of true."
+              - element: "specification"
+                attributes:
+                  "xmi:type": "uml:OpaqueExpression"
+                  "xmi:id": "UMLStateMachineDiagram-isd_isl_xor-_specification"
+                children:
+                  - element: "language"
+                    text: "OCL"
+                  - element: "body"
+                    text: "not (isInheritedDashed and isInheritedLighter)"
+          - element: "ownedRule"
+            attributes:
+              "xmi:type": "uml:Constraint"
+              "xmi:id": "UMLStateMachineDiagram-isd_isl_req"
+              "name": "isd_isl_req"
+              "constrainedElement": "UMLStateMachineDiagram"
+            children:
+              - element: "ownedComment"
+                attributes:
+                  "xmi:type": "uml:Comment"
+                  "xmi:id": "UMLStateMachineDiagram-isd_isl_req-_ownedComment.0"
+                  "annotatedElement": "UMLStateMachineDiagram-isd_isl_req"
+                children:
+                  - element: "body"
+                    text: "Either isInheritedDashed or isInheritedLighter must have a value of true if the diagram shows any inherited states."
+              - element: "specification"
+                attributes:
+                  "xmi:type": "uml:OpaqueExpression"
+                  "xmi:id": "UMLStateMachineDiagram-isd_isl_req-_specification"
+                children:
+                  - element: "language"
+                  - element: "body"
+          - element: "generalization"
+            attributes:
+              "xmi:type": "uml:Generalization"
+              "xmi:id": "UMLStateMachineDiagram-_generalization.0"
+              "general": "UMLBehaviorDiagram"
+          - element: "ownedAttribute"
+            attributes:
+              "xmi:type": "uml:Property"
+              "xmi:id": "UMLStateMachineDiagram-modelElement"
+              "name": "modelElement"
+              "redefinedProperty": "UMLBehaviorDiagram-modelElement"
+              "association": "A_UMLStateMachine_modelElement_umlDiagramElement"
+            children:
+              - element: "type"
+                attributes:
+                  "xmi:type": "uml:Class"
+                  "href": "http://www.omg.org/spec/UML/20161101/UML.xmi#StateMachine"
+          - element: "ownedAttribute"
+            attributes:
+              "xmi:type": "uml:Property"
+              "xmi:id": "UMLStateMachineDiagram-isCollapseStateIcon"
+              "name": "isCollapseStateIcon"
+            children:
+              - element: "ownedComment"
+                attributes:
+                  "xmi:type": "uml:Comment"
+                  "xmi:id": "UMLStateMachineDiagram-isCollapseStateIcon-_ownedComment.0"
+                  "annotatedElement": "UMLStateMachineDiagram-isCollapseStateIcon"
+                children:
+                  - element: "body"
+                    text: "Indicates whether UMLShapes for composite States shall contain a small icon distinguishing them from non-composite States."
+              - element: "type"
+                attributes:
+                  "xmi:type": "uml:PrimitiveType"
+                  "href": "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Boolean"
+              - element: "defaultValue"
+                attributes:
+                  "xmi:type": "uml:LiteralBoolean"
+                  "xmi:id": "UMLStateMachineDiagram-isCollapseStateIcon-_defaultValue"
+                  "value": "true"
+                children:
+                  - element: "type"
+                    attributes:
+                      "xmi:type": "uml:PrimitiveType"
+                      "href": "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Boolean"
+          - element: "ownedAttribute"
+            attributes:
+              "xmi:type": "uml:Property"
+              "xmi:id": "UMLStateMachineDiagram-isInheritedDashed"
+              "name": "isInheritedDashed"
+            children:
+              - element: "ownedComment"
+                attributes:
+                  "xmi:type": "uml:Comment"
+                  "xmi:id": "UMLStateMachineDiagram-isInheritedDashed-_ownedComment.0"
+                  "annotatedElement": "UMLStateMachineDiagram-isInheritedDashed"
+                children:
+                  - element: "body"
+                    text: "Indicates how borders shall be rendered on UMLShapes that have an inherited State as modelElement."
+              - element: "type"
+                attributes:
+                  "xmi:type": "uml:PrimitiveType"
+                  "href": "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Boolean"
+              - element: "defaultValue"
+                attributes:
+                  "xmi:type": "uml:LiteralBoolean"
+                  "xmi:id": "UMLStateMachineDiagram-isInheritedDashed-_defaultValue"
+                children:
+                  - element: "type"
+                    attributes:
+                      "xmi:type": "uml:PrimitiveType"
+                      "href": "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Boolean"
+          - element: "ownedAttribute"
+            attributes:
+              "xmi:type": "uml:Property"
+              "xmi:id": "UMLStateMachineDiagram-isTransitionOriented"
+              "name": "isTransitionOriented"
+            children:
+              - element: "ownedComment"
+                attributes:
+                  "xmi:type": "uml:Comment"
+                  "xmi:id": "UMLStateMachineDiagram-isTransitionOriented-_ownedComment.0"
+                  "annotatedElement": "UMLStateMachineDiagram-isTransitionOriented"
+                children:
+                  - element: "body"
+                    text: "Indicates whether properties of Transitions shall be shown graphically."
+              - element: "type"
+                attributes:
+                  "xmi:type": "uml:PrimitiveType"
+                  "href": "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Boolean"
+              - element: "defaultValue"
+                attributes:
+                  "xmi:type": "uml:LiteralBoolean"
+                  "xmi:id": "UMLStateMachineDiagram-isTransitionOriented-_defaultValue"
+                children:
+                  - element: "type"
+                    attributes:
+                      "xmi:type": "uml:PrimitiveType"
+                      "href": "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Boolean"
+      - element: "packagedElement"
+        attributes:
+          "xmi:type": "uml:Class"
+          "xmi:id": "UMLStateShape"
+          "name": "UMLStateShape"
+        children:
+          - element: "ownedRule"
+            attributes:
+              "xmi:type": "uml:Constraint"
+              "xmi:id": "UMLStateShape-state_list"
+              "name": "state_list"
+            children:
+              - element: "ownedComment"
+                attributes:
+                  "xmi:type": "uml:Comment"
+                  "xmi:id": "UMLStateShape-state_list-_ownedComment.0"
+                  "annotatedElement": "UMLStateShape-state_list"
+                children:
+                  - element: "body"
+                    text: "UMLStateShapes may have multiple modelElements only when their outgoing Transitions have no triggers or effects, and target the same junction State that has one outgoing Transition."
+              - element: "specification"
+                attributes:
+                  "xmi:type": "uml:OpaqueExpression"
+                  "xmi:id": "UMLStateShape-state_list-_specification"
+                children:
+                  - element: "language"
+                    text: "OCL"
+                  - element: "body"
+                    text: "(modelElement->size() > 1) implies\r\n(         modelElement->forAll(outgoing->forAll(trigger->isEmpty() and\r\n                                                                         effect->isEmpty() and\r\n                                                                         target.oclIsKindOf(Pseudostate) and\r\n                                                                         target.oclAsType(Pseudostate).kind = PseudostateKind::junction and\r\n                                                                         target.outgoing->size() = 1))\r\n  and  modelElement.outgoing.target->asSet()->size()=1)"
+          - element: "generalization"
+            attributes:
+              "xmi:type": "uml:Generalization"
+              "xmi:id": "UMLStateShape-_generalization.0"
+              "general": "UMLCompartmentableShape"
+          - element: "ownedAttribute"
+            attributes:
+              "xmi:type": "uml:Property"
+              "xmi:id": "UMLStateShape-isTabbed"
+              "name": "isTabbed"
+            children:
+              - element: "type"
+                attributes:
+                  "xmi:type": "uml:PrimitiveType"
+                  "href": "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Boolean"
+              - element: "defaultValue"
+                attributes:
+                  "xmi:type": "uml:LiteralBoolean"
+                  "xmi:id": "UMLStateShape-isTabbed-_defaultValue"
+                children:
+                  - element: "type"
+                    attributes:
+                      "xmi:type": "uml:PrimitiveType"
+                      "href": "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Boolean"
+          - element: "ownedAttribute"
+            attributes:
+              "xmi:type": "uml:Property"
+              "xmi:id": "UMLStateShape-modelElement"
+              "name": "modelElement"
+              "redefinedProperty": "UMLDiagramElement-modelElement"
+              "association": "A_UMLStateShape_modelElement_umlDiagramElement"
+            children:
+              - element: "type"
+                attributes:
+                  "xmi:type": "uml:Class"
+                  "href": "http://www.omg.org/spec/UML/20161101/UML.xmi#State"
+              - element: "upperValue"
+                attributes:
+                  "xmi:type": "uml:LiteralUnlimitedNatural"
+                  "xmi:id": "UMLStateShape-modelElement-_upperValue"
+                  "value": "*"
+      - element: "packagedElement"
+        attributes:
+          "xmi:type": "uml:Class"
+          "xmi:id": "UMLUseCaseDiagram"
+          "name": "UMLUseCaseDiagram"
+        children:
+          - element: "ownedComment"
+            attributes:
+              "xmi:type": "uml:Comment"
+              "xmi:id": "UMLUseCaseDiagram-_ownedComment.0"
+              "annotatedElement": "UMLUseCaseDiagram"
+            children:
+              - element: "body"
+                text: "See Annex A."
+          - element: "ownedRule"
+            attributes:
+              "xmi:type": "uml:Constraint"
+              "xmi:id": "UMLUseCaseDiagram-no_modelElement"
+              "name": "no_modelElement"
+              "constrainedElement": "UMLUseCaseDiagram"
+            children:
+              - element: "ownedComment"
+                attributes:
+                  "xmi:type": "uml:Comment"
+                  "xmi:id": "UMLUseCaseDiagram-no_modelElement-_ownedComment.0"
+                  "annotatedElement": "UMLUseCaseDiagram-no_modelElement"
+                children:
+                  - element: "body"
+                    text: "UMLUseCaseDiagrams must have no modelElements."
+              - element: "specification"
+                attributes:
+                  "xmi:type": "uml:OpaqueExpression"
+                  "xmi:id": "UMLUseCaseDiagram-no_modelElement-_specification"
+                children:
+                  - element: "language"
+                    text: "OCL"
+                  - element: "body"
+                    text: "modelElement->isEmpty()"
+          - element: "generalization"
+            attributes:
+              "xmi:type": "uml:Generalization"
+              "xmi:id": "UMLUseCaseDiagram-_generalization.0"
+              "general": "UMLBehaviorDiagram"
+          - element: "generalization"
+            attributes:
+              "xmi:type": "uml:Generalization"
+              "xmi:id": "UMLUseCaseDiagram-_generalization.1"
+              "general": "UMLDiagramWithAssociations"
+      - element: "packagedElement"
+        attributes:
+          "xmi:type": "uml:Enumeration"
+          "xmi:id": "UMLInteractionDiagramKind"
+          "name": "UMLInteractionDiagramKind"
+        children:
+          - element: "ownedComment"
+            attributes:
+              "xmi:type": "uml:Comment"
+              "xmi:id": "UMLInteractionDiagramKind-_ownedComment.0"
+              "annotatedElement": "UMLInteractionDiagramKind"
+            children:
+              - element: "body"
+                text: "Alternatives for diagramming Interactions."
+          - element: "ownedLiteral"
+            attributes:
+              "xmi:type": "uml:EnumerationLiteral"
+              "xmi:id": "UMLInteractionDiagramKind-sequence"
+              "name": "sequence"
+            children:
+              - element: "ownedComment"
+                attributes:
+                  "xmi:type": "uml:Comment"
+                  "xmi:id": "UMLInteractionDiagramKind-sequence-_ownedComment.0"
+                  "annotatedElement": "UMLInteractionDiagramKind-sequence"
+                children:
+                  - element: "body"
+                    text: "See Subclause 17.8."
+          - element: "ownedLiteral"
+            attributes:
+              "xmi:type": "uml:EnumerationLiteral"
+              "xmi:id": "UMLInteractionDiagramKind-communication"
+              "name": "communication"
+            children:
+              - element: "ownedComment"
+                attributes:
+                  "xmi:type": "uml:Comment"
+                  "xmi:id": "UMLInteractionDiagramKind-communication-_ownedComment.0"
+                  "annotatedElement": "UMLInteractionDiagramKind-communication"
+                children:
+                  - element: "body"
+                    text: "See Subclause 17.9."
+          - element: "ownedLiteral"
+            attributes:
+              "xmi:type": "uml:EnumerationLiteral"
+              "xmi:id": "UMLInteractionDiagramKind-overview"
+              "name": "overview"
+            children:
+              - element: "ownedComment"
+                attributes:
+                  "xmi:type": "uml:Comment"
+                  "xmi:id": "UMLInteractionDiagramKind-overview-_ownedComment.0"
+                  "annotatedElement": "UMLInteractionDiagramKind-overview"
+                children:
+                  - element: "body"
+                    text: "See Subclause 17.10."
+          - element: "ownedLiteral"
+            attributes:
+              "xmi:type": "uml:EnumerationLiteral"
+              "xmi:id": "UMLInteractionDiagramKind-timing"
+              "name": "timing"
+            children:
+              - element: "ownedComment"
+                attributes:
+                  "xmi:type": "uml:Comment"
+                  "xmi:id": "UMLInteractionDiagramKind-timing-_ownedComment.0"
+                  "annotatedElement": "UMLInteractionDiagramKind-timing"
+                children:
+                  - element: "body"
+                    text: "See Subclause 17.11."
+          - element: "ownedLiteral"
+            attributes:
+              "xmi:type": "uml:EnumerationLiteral"
+              "xmi:id": "UMLInteractionDiagramKind-table"
+              "name": "table"
+            children:
+              - element: "ownedComment"
+                attributes:
+                  "xmi:type": "uml:Comment"
+                  "xmi:id": "UMLInteractionDiagramKind-table-_ownedComment.0"
+                  "annotatedElement": "UMLInteractionDiagramKind-table"
+                children:
+                  - element: "body"
+                    text: "See Annex D."
+      - element: "packagedElement"
+        attributes:
+          "xmi:type": "uml:Enumeration"
+          "xmi:id": "UMLInteractionTableLabelKind"
+          "name": "UMLInteractionTableLabelKind"
+        children:
+          - element: "ownedLiteral"
+            attributes:
+              "xmi:type": "uml:EnumerationLiteral"
+              "xmi:id": "UMLInteractionTableLabelKind-lifelineClass"
+              "name": "lifelineClass"
+          - element: "ownedLiteral"
+            attributes:
+              "xmi:type": "uml:EnumerationLiteral"
+              "xmi:id": "UMLInteractionTableLabelKind-lifelineInstance"
+              "name": "lifelineInstance"
+          - element: "ownedLiteral"
+            attributes:
+              "xmi:type": "uml:EnumerationLiteral"
+              "xmi:id": "UMLInteractionTableLabelKind-constraint"
+              "name": "constraint"
+          - element: "ownedLiteral"
+            attributes:
+              "xmi:type": "uml:EnumerationLiteral"
+              "xmi:id": "UMLInteractionTableLabelKind-messageSendingClass"
+              "name": "messageSendingClass"
+          - element: "ownedLiteral"
+            attributes:
+              "xmi:type": "uml:EnumerationLiteral"
+              "xmi:id": "UMLInteractionTableLabelKind-messageSendingInstance"
+              "name": "messageSendingInstance"
+          - element: "ownedLiteral"
+            attributes:
+              "xmi:type": "uml:EnumerationLiteral"
+              "xmi:id": "UMLInteractionTableLabelKind-diagramIdentifier"
+              "name": "diagramIdentifier"
+          - element: "ownedLiteral"
+            attributes:
+              "xmi:type": "uml:EnumerationLiteral"
+              "xmi:id": "UMLInteractionTableLabelKind-generatedInstanceName"
+              "name": "generatedInstanceName"
+          - element: "ownedLiteral"
+            attributes:
+              "xmi:type": "uml:EnumerationLiteral"
+              "xmi:id": "UMLInteractionTableLabelKind-sequenceNumber"
+              "name": "sequenceNumber"
+          - element: "ownedLiteral"
+            attributes:
+              "xmi:type": "uml:EnumerationLiteral"
+              "xmi:id": "UMLInteractionTableLabelKind-weakOrder"
+              "name": "weakOrder"
+          - element: "ownedLiteral"
+            attributes:
+              "xmi:type": "uml:EnumerationLiteral"
+              "xmi:id": "UMLInteractionTableLabelKind-messageName"
+              "name": "messageName"
+          - element: "ownedLiteral"
+            attributes:
+              "xmi:type": "uml:EnumerationLiteral"
+              "xmi:id": "UMLInteractionTableLabelKind-parameter"
+              "name": "parameter"
+          - element: "ownedLiteral"
+            attributes:
+              "xmi:type": "uml:EnumerationLiteral"
+              "xmi:id": "UMLInteractionTableLabelKind-returnValue"
+              "name": "returnValue"
+          - element: "ownedLiteral"
+            attributes:
+              "xmi:type": "uml:EnumerationLiteral"
+              "xmi:id": "UMLInteractionTableLabelKind-messageReceivingClass"
+              "name": "messageReceivingClass"
+          - element: "ownedLiteral"
+            attributes:
+              "xmi:type": "uml:EnumerationLiteral"
+              "xmi:id": "UMLInteractionTableLabelKind-messageReceivingInstance"
+              "name": "messageReceivingInstance"
+          - element: "ownedLiteral"
+            attributes:
+              "xmi:type": "uml:EnumerationLiteral"
+              "xmi:id": "UMLInteractionTableLabelKind-otherEnd"
+              "name": "otherEnd"
+      - element: "packagedElement"
+        attributes:
+          "xmi:type": "uml:Association"
+          "xmi:id": "A_UMLStateShape_modelElement_umlDiagramElement"
+          "name": "A_UMLStateShape_modelElement_umlDiagramElement"
+          "memberEnd": "UMLStateShape-modelElement A_UMLStateShape_modelElement_umlDiagramElement-umlDiagramElement"
+        children:
+          - element: "ownedEnd"
+            attributes:
+              "xmi:type": "uml:Property"
+              "xmi:id": "A_UMLStateShape_modelElement_umlDiagramElement-umlDiagramElement"
+              "name": "umlDiagramElement"
+              "type": "UMLStateShape"
+              "redefinedProperty": "A_UMLDiagramElement_modelElement_umlDiagramElement-umlDiagramElement"
+              "association": "A_UMLStateShape_modelElement_umlDiagramElement"
+            children:
+              - element: "upperValue"
+                attributes:
+                  "xmi:type": "uml:LiteralUnlimitedNatural"
+                  "xmi:id": "A_UMLStateShape_modelElement_umlDiagramElement-umlDiagramElement-_upperValue"
+                  "value": "*"
+              - element: "lowerValue"
+                attributes:
+                  "xmi:type": "uml:LiteralInteger"
+                  "xmi:id": "A_UMLStateShape_modelElement_umlDiagramElement-umlDiagramElement-_lowerValue"
+      - element: "packagedElement"
+        attributes:
+          "xmi:type": "uml:Association"
+          "xmi:id": "A_UMLStateMachine_modelElement_umlDiagramElement"
+          "name": "A_UMLStateMachine_modelElement_umlDiagramElement"
+          "memberEnd": "UMLStateMachineDiagram-modelElement A_UMLStateMachine_modelElement_umlDiagramElement-umlDiagramElement"
+        children:
+          - element: "ownedEnd"
+            attributes:
+              "xmi:type": "uml:Property"
+              "xmi:id": "A_UMLStateMachine_modelElement_umlDiagramElement-umlDiagramElement"
+              "name": "umlDiagramElement"
+              "type": "UMLStateMachineDiagram"
+              "redefinedProperty": "A_UMLBehaviorDiagram_modelElement_umlDiagramElement-umlDiagramElement"
+              "association": "A_UMLStateMachine_modelElement_umlDiagramElement"
+            children:
+              - element: "upperValue"
+                attributes:
+                  "xmi:type": "uml:LiteralUnlimitedNatural"
+                  "xmi:id": "A_UMLStateMachine_modelElement_umlDiagramElement-umlDiagramElement-_upperValue"
+                  "value": "*"
+              - element: "lowerValue"
+                attributes:
+                  "xmi:type": "uml:LiteralInteger"
+                  "xmi:id": "A_UMLStateMachine_modelElement_umlDiagramElement-umlDiagramElement-_lowerValue"
+      - element: "packagedElement"
+        attributes:
+          "xmi:type": "uml:Association"
+          "xmi:id": "A_UMLInteractionDiagram_modelElement_umlDiagramElement"
+          "name": "A_UMLInteractionDiagram_modelElement_umlDiagramElement"
+          "memberEnd": "UMLInteractionDiagram-modelElement A_UMLInteractionDiagram_modelElement_umlDiagramElement-umlDiagramElement"
+        children:
+          - element: "ownedEnd"
+            attributes:
+              "xmi:type": "uml:Property"
+              "xmi:id": "A_UMLInteractionDiagram_modelElement_umlDiagramElement-umlDiagramElement"
+              "name": "umlDiagramElement"
+              "type": "UMLInteractionDiagram"
+              "redefinedProperty": "A_UMLBehaviorDiagram_modelElement_umlDiagramElement-umlDiagramElement"
+              "association": "A_UMLInteractionDiagram_modelElement_umlDiagramElement"
+            children:
+              - element: "upperValue"
+                attributes:
+                  "xmi:type": "uml:LiteralUnlimitedNatural"
+                  "xmi:id": "A_UMLInteractionDiagram_modelElement_umlDiagramElement-umlDiagramElement-_upperValue"
+                  "value": "*"
+              - element: "lowerValue"
+                attributes:
+                  "xmi:type": "uml:LiteralInteger"
+                  "xmi:id": "A_UMLInteractionDiagram_modelElement_umlDiagramElement-umlDiagramElement-_lowerValue"
+      - element: "packagedElement"
+        attributes:
+          "xmi:type": "uml:Association"
+          "xmi:id": "A_UMLBehaviorDiagram_modelElement_umlDiagramElement"
+          "name": "A_UMLBehaviorDiagram_modelElement_umlDiagramElement"
+          "memberEnd": "UMLBehaviorDiagram-modelElement A_UMLBehaviorDiagram_modelElement_umlDiagramElement-umlDiagramElement"
+        children:
+          - element: "ownedEnd"
+            attributes:
+              "xmi:type": "uml:Property"
+              "xmi:id": "A_UMLBehaviorDiagram_modelElement_umlDiagramElement-umlDiagramElement"
+              "name": "umlDiagramElement"
+              "type": "UMLBehaviorDiagram"
+              "redefinedProperty": "A_UMLDiagramElement_modelElement_umlDiagramElement-umlDiagramElement"
+              "association": "A_UMLBehaviorDiagram_modelElement_umlDiagramElement"
+            children:
+              - element: "upperValue"
+                attributes:
+                  "xmi:type": "uml:LiteralUnlimitedNatural"
+                  "xmi:id": "A_UMLBehaviorDiagram_modelElement_umlDiagramElement-umlDiagramElement-_upperValue"
+                  "value": "*"
+              - element: "lowerValue"
+                attributes:
+                  "xmi:type": "uml:LiteralInteger"
+                  "xmi:id": "A_UMLBehaviorDiagram_modelElement_umlDiagramElement-umlDiagramElement-_lowerValue"
+      - element: "packagedElement"
+        attributes:
+          "xmi:type": "uml:Association"
+          "xmi:id": "A_UMLActivityDiagram_modelElement_umlDiagramElement"
+          "name": "A_UMLActivityDiagram_modelElement_umlDiagramElement"
+          "memberEnd": "UMLActivityDiagram-modelElement A_UMLActivityDiagram_modelElement_umlDiagramElement-umlDiagramElement"
+        children:
+          - element: "ownedEnd"
+            attributes:
+              "xmi:type": "uml:Property"
+              "xmi:id": "A_UMLActivityDiagram_modelElement_umlDiagramElement-umlDiagramElement"
+              "name": "umlDiagramElement"
+              "type": "UMLActivityDiagram"
+              "redefinedProperty": "A_UMLBehaviorDiagram_modelElement_umlDiagramElement-umlDiagramElement"
+              "association": "A_UMLActivityDiagram_modelElement_umlDiagramElement"
+            children:
+              - element: "upperValue"
+                attributes:
+                  "xmi:type": "uml:LiteralUnlimitedNatural"
+                  "xmi:id": "A_UMLActivityDiagram_modelElement_umlDiagramElement-umlDiagramElement-_upperValue"
+                  "value": "*"
+              - element: "lowerValue"
+                attributes:
+                  "xmi:type": "uml:LiteralInteger"
+                  "xmi:id": "A_UMLActivityDiagram_modelElement_umlDiagramElement-umlDiagramElement-_lowerValue"
+      - element: "packagedElement"
+        attributes:
+          "xmi:type": "uml:Association"
+          "xmi:id": "A_UMLStereotypePropertyValueLabel_stereotypedElement_labelShowingStereotypeValue"
+          "name": "A_UMLStereotypePropertyValueLabel_stereotypedElement_labelShowingStereotypeValue"
+          "memberEnd": "UMLStereotypePropertyValueLabel-stereotypedElement.1 A_UMLStereotypePropertyValueLabel_stereotypedElement_labelShowingStereotypeValue-labelShowingStereotypeValue"
+        children:
+          - element: "ownedEnd"
+            attributes:
+              "xmi:type": "uml:Property"
+              "xmi:id": "A_UMLStereotypePropertyValueLabel_stereotypedElement_labelShowingStereotypeValue-labelShowingStereotypeValue"
+              "name": "labelShowingStereotypeValue"
+              "type": "UMLStereotypePropertyValueLabel"
+              "association": "A_UMLStereotypePropertyValueLabel_stereotypedElement_labelShowingStereotypeValue"
+            children:
+              - element: "upperValue"
+                attributes:
+                  "xmi:type": "uml:LiteralUnlimitedNatural"
+                  "xmi:id": "A_UMLStereotypePropertyValueLabel_stereotypedElement_labelShowingStereotypeValue-labelShowingStereotypeValue-_upperValue"
+                  "value": "*"
+              - element: "lowerValue"
+                attributes:
+                  "xmi:type": "uml:LiteralInteger"
+                  "xmi:id": "A_UMLStereotypePropertyValueLabel_stereotypedElement_labelShowingStereotypeValue-labelShowingStereotypeValue-_lowerValue"
+      - element: "packagedElement"
+        attributes:
+          "xmi:type": "uml:Association"
+          "xmi:id": "A_UMLStereotypePropertyValueLabel_modelElement_umlDiagramElement"
+          "name": "A_UMLStereotypePropertyValueLabel_modelElement_umlDiagramElement"
+          "memberEnd": "UMLStereotypePropertyValueLabel-modelElement A_UMLStereotypePropertyValueLabel_modelElement_umlDiagramElement-umlDiagramElement"
+        children:
+          - element: "ownedEnd"
+            attributes:
+              "xmi:type": "uml:Property"
+              "xmi:id": "A_UMLStereotypePropertyValueLabel_modelElement_umlDiagramElement-umlDiagramElement"
+              "name": "umlDiagramElement"
+              "type": "UMLStereotypePropertyValueLabel"
+              "redefinedProperty": "A_UMLDiagramElement_modelElement_umlDiagramElement-umlDiagramElement"
+              "association": "A_UMLStereotypePropertyValueLabel_modelElement_umlDiagramElement"
+            children:
+              - element: "upperValue"
+                attributes:
+                  "xmi:type": "uml:LiteralUnlimitedNatural"
+                  "xmi:id": "A_UMLStereotypePropertyValueLabel_modelElement_umlDiagramElement-umlDiagramElement-_upperValue"
+                  "value": "*"
+              - element: "lowerValue"
+                attributes:
+                  "xmi:type": "uml:LiteralInteger"
+                  "xmi:id": "A_UMLStereotypePropertyValueLabel_modelElement_umlDiagramElement-umlDiagramElement-_lowerValue"
+      - element: "packagedElement"
+        attributes:
+          "xmi:type": "uml:Association"
+          "xmi:id": "A_UMLRedefines_modelElement_umlDiagramElement"
+          "name": "A_UMLRedefines_modelElement_umlDiagramElement"
+          "memberEnd": "UMLRedefinesLabel-modelElement A_UMLRedefines_modelElement_umlDiagramElement-umlDiagramElement"
+        children:
+          - element: "ownedEnd"
+            attributes:
+              "xmi:type": "uml:Property"
+              "xmi:id": "A_UMLRedefines_modelElement_umlDiagramElement-umlDiagramElement"
+              "name": "umlDiagramElement"
+              "type": "UMLRedefinesLabel"
+              "redefinedProperty": "A_UMLDiagramElement_modelElement_umlDiagramElement-umlDiagramElement"
+              "association": "A_UMLRedefines_modelElement_umlDiagramElement"
+            children:
+              - element: "upperValue"
+                attributes:
+                  "xmi:type": "uml:LiteralUnlimitedNatural"
+                  "xmi:id": "A_UMLRedefines_modelElement_umlDiagramElement-umlDiagramElement-_upperValue"
+                  "value": "*"
+              - element: "lowerValue"
+                attributes:
+                  "xmi:type": "uml:LiteralInteger"
+                  "xmi:id": "A_UMLRedefines_modelElement_umlDiagramElement-umlDiagramElement-_lowerValue"
+      - element: "packagedElement"
+        attributes:
+          "xmi:type": "uml:Association"
+          "xmi:id": "A_UMLNameLabel_modelElement_umlDiagramElement"
+          "name": "A_UMLNameLabel_modelElement_umlDiagramElement"
+          "memberEnd": "UMLNameLabel-modeElement A_UMLNameLabel_modelElement_umlDiagramElement-umlDiagramElement"
+        children:
+          - element: "ownedEnd"
+            attributes:
+              "xmi:type": "uml:Property"
+              "xmi:id": "A_UMLNameLabel_modelElement_umlDiagramElement-umlDiagramElement"
+              "name": "umlDiagramElement"
+              "type": "UMLNameLabel"
+              "redefinedProperty": "A_UMLDiagramElement_modelElement_umlDiagramElement-umlDiagramElement"
+              "association": "A_UMLNameLabel_modelElement_umlDiagramElement"
+            children:
+              - element: "upperValue"
+                attributes:
+                  "xmi:type": "uml:LiteralUnlimitedNatural"
+                  "xmi:id": "A_UMLNameLabel_modelElement_umlDiagramElement-umlDiagramElement-_upperValue"
+                  "value": "*"
+              - element: "lowerValue"
+                attributes:
+                  "xmi:type": "uml:LiteralInteger"
+                  "xmi:id": "A_UMLNameLabel_modelElement_umlDiagramElement-umlDiagramElement-_lowerValue"
+      - element: "packagedElement"
+        attributes:
+          "xmi:type": "uml:Association"
+          "xmi:id": "A_UMLEdge_source_sourceEdge"
+          "name": "A_UMLEdge_source_sourceEdge"
+          "memberEnd": "UMLEdge-source A_UMLEdge_source_sourceEdge-sourceEdge"
+        children:
+          - element: "ownedEnd"
+            attributes:
+              "xmi:type": "uml:Property"
+              "xmi:id": "A_UMLEdge_source_sourceEdge-sourceEdge"
+              "name": "sourceEdge"
+              "type": "UMLEdge"
+              "association": "A_UMLEdge_source_sourceEdge"
+            children:
+              - element: "upperValue"
+                attributes:
+                  "xmi:type": "uml:LiteralUnlimitedNatural"
+                  "xmi:id": "A_UMLEdge_source_sourceEdge-sourceEdge-_upperValue"
+                  "value": "*"
+              - element: "lowerValue"
+                attributes:
+                  "xmi:type": "uml:LiteralInteger"
+                  "xmi:id": "A_UMLEdge_source_sourceEdge-sourceEdge-_lowerValue"
+              - element: "redefinedProperty"
+                attributes:
+                  "href": "http://www.omg.org/spec/DD/20131001/DI.xmi#A_source_sourceEdge-sourceEdge"
+      - element: "packagedElement"
+        attributes:
+          "xmi:type": "uml:Association"
+          "xmi:id": "A_UMLEdge_target_targetEdge"
+          "name": "A_UMLEdge_target_targetEdge"
+          "memberEnd": "UMLEdge-target A_UMLEdge_target_targetEdge-targetEdge"
+        children:
+          - element: "ownedEnd"
+            attributes:
+              "xmi:type": "uml:Property"
+              "xmi:id": "A_UMLEdge_target_targetEdge-targetEdge"
+              "name": "targetEdge"
+              "type": "UMLEdge"
+              "association": "A_UMLEdge_target_targetEdge"
+            children:
+              - element: "upperValue"
+                attributes:
+                  "xmi:type": "uml:LiteralUnlimitedNatural"
+                  "xmi:id": "A_UMLEdge_target_targetEdge-targetEdge-_upperValue"
+                  "value": "*"
+              - element: "lowerValue"
+                attributes:
+                  "xmi:type": "uml:LiteralInteger"
+                  "xmi:id": "A_UMLEdge_target_targetEdge-targetEdge-_lowerValue"
+              - element: "redefinedProperty"
+                attributes:
+                  "href": "http://www.omg.org/spec/DD/20131001/DI.xmi#A_target_targetEdge-targetEdge"
+      - element: "packagedElement"
+        attributes:
+          "xmi:type": "uml:Association"
+          "xmi:id": "A_UMLDiagramElement_modelElement_umlDiagramElement"
+          "name": "A_UMLDiagramElement_modelElement_umlDiagramElement"
+          "memberEnd": "UMLDiagramElement-modelElement A_UMLDiagramElement_modelElement_umlDiagramElement-umlDiagramElement"
+        children:
+          - element: "ownedEnd"
+            attributes:
+              "xmi:type": "uml:Property"
+              "xmi:id": "A_UMLDiagramElement_modelElement_umlDiagramElement-umlDiagramElement"
+              "name": "umlDiagramElement"
+              "type": "UMLDiagramElement"
+              "association": "A_UMLDiagramElement_modelElement_umlDiagramElement"
+            children:
+              - element: "upperValue"
+                attributes:
+                  "xmi:type": "uml:LiteralUnlimitedNatural"
+                  "xmi:id": "A_UMLDiagramElement_modelElement_umlDiagramElement-umlDiagramElement-_upperValue"
+                  "value": "*"
+              - element: "lowerValue"
+                attributes:
+                  "xmi:type": "uml:LiteralInteger"
+                  "xmi:id": "A_UMLDiagramElement_modelElement_umlDiagramElement-umlDiagramElement-_lowerValue"
+              - element: "subsettedProperty"
+                attributes:
+                  "href": "http://www.omg.org/spec/DD/20131001/DI.xmi#A_modelElement_diagramElement-diagramElement"
+      - element: "packagedElement"
+        attributes:
+          "xmi:type": "uml:Association"
+          "xmi:id": "A_UMLDiagramElement_localStyle_styledElement"
+          "name": "A_UMLDiagramElement_localStyle_styledElement"
+          "memberEnd": "UMLDiagramElement-localStyle A_UMLDiagramElement_localStyle_styledElement-styledElement"
+        children:
+          - element: "ownedEnd"
+            attributes:
+              "xmi:type": "uml:Property"
+              "xmi:id": "A_UMLDiagramElement_localStyle_styledElement-styledElement"
+              "name": "styledElement"
+              "type": "UMLDiagramElement"
+              "association": "A_UMLDiagramElement_localStyle_styledElement"
+            children:
+              - element: "lowerValue"
+                attributes:
+                  "xmi:type": "uml:LiteralInteger"
+                  "xmi:id": "A_UMLDiagramElement_localStyle_styledElement-styledElement-_lowerValue"
+              - element: "redefinedProperty"
+                attributes:
+                  "href": "http://www.omg.org/spec/DD/20131001/DI.xmi#A_sharedStyle_styledElement-styledElement"
+      - element: "packagedElement"
+        attributes:
+          "xmi:type": "uml:Association"
+          "xmi:id": "A_UMLDiagramElement_sharedStyle_styledElement"
+          "name": "A_UMLDiagramElement_sharedStyle_styledElement"
+          "memberEnd": "UMLDiagramElement-sharedStyle A_UMLDiagramElement_sharedStyle_styledElement-styledElement"
+        children:
+          - element: "ownedEnd"
+            attributes:
+              "xmi:type": "uml:Property"
+              "xmi:id": "A_UMLDiagramElement_sharedStyle_styledElement-styledElement"
+              "name": "styledElement"
+              "type": "UMLDiagramElement"
+              "association": "A_UMLDiagramElement_sharedStyle_styledElement"
+            children:
+              - element: "upperValue"
+                attributes:
+                  "xmi:type": "uml:LiteralUnlimitedNatural"
+                  "xmi:id": "A_UMLDiagramElement_sharedStyle_styledElement-styledElement-_upperValue"
+                  "value": "*"
+              - element: "lowerValue"
+                attributes:
+                  "xmi:type": "uml:LiteralInteger"
+                  "xmi:id": "A_UMLDiagramElement_sharedStyle_styledElement-styledElement-_lowerValue"
+              - element: "redefinedProperty"
+                attributes:
+                  "href": "http://www.omg.org/spec/DD/20131001/DI.xmi#A_sharedStyle_styledElement-styledElement"
+      - element: "packagedElement"
+        attributes:
+          "xmi:type": "uml:Association"
+          "xmi:id": "A_UMLDiagramElement_ownedElement_owningElement"
+          "name": "A_UMLDiagramElement_ownedElement_owningElement"
+          "memberEnd": "UMLDiagramElement-ownedElement UMLDiagramElement-owningElement"
+      - element: "packagedElement"
+        attributes:
+          "xmi:type": "uml:Association"
+          "xmi:id": "A_UMLCompartmentableShape_compartmentedShape_shape"
+          "name": "A_UMLCompartmentableShape_compartmentedShape_shape"
+          "memberEnd": "UMLCompartmentableShape-compartment A_UMLCompartmentableShape_compartmentedShape_shape-compartmentedShape"
+        children:
+          - element: "ownedComment"
+            attributes:
+              "xmi:type": "uml:Comment"
+              "xmi:id": "A_UMLCompartmentableShape_compartmentedShape_shape-_ownedComment.0"
+              "annotatedElement": "A_UMLCompartmentableShape_compartmentedShape_shape"
+            children:
+              - element: "body"
+                text: "Contents of compartments in the same shape are of different types.&nbsp; See constraint on compartment contents."
+          - element: "ownedEnd"
+            attributes:
+              "xmi:type": "uml:Property"
+              "xmi:id": "A_UMLCompartmentableShape_compartmentedShape_shape-compartmentedShape"
+              "name": "compartmentedShape"
+              "type": "UMLCompartmentableShape"
+              "association": "A_UMLCompartmentableShape_compartmentedShape_shape"
+            children:
+              - element: "subsettedProperty"
+                attributes:
+                  "href": "http://www.omg.org/spec/DD/20131001/DI.xmi#DiagramElement-owningElement"
+      - element: "packagedElement"
+        attributes:
+          "xmi:type": "uml:Association"
+          "xmi:id": "A_UMLCompartment_elementInCompartment_owningCompartment"
+          "name": "A_UMLCompartment_elementInCompartment_owningCompartment"
+          "memberEnd": "UMLCompartment-elementInCompartment A_UMLCompartment_elementInCompartment_owningCompartment-owningCompartment"
+        children:
+          - element: "ownedEnd"
+            attributes:
+              "xmi:type": "uml:Property"
+              "xmi:id": "A_UMLCompartment_elementInCompartment_owningCompartment-owningCompartment"
+              "name": "owningCompartment"
+              "type": "UMLCompartment"
+              "association": "A_UMLCompartment_elementInCompartment_owningCompartment"
+            children:
+              - element: "lowerValue"
+                attributes:
+                  "xmi:type": "uml:LiteralInteger"
+                  "xmi:id": "A_UMLCompartment_elementInCompartment_owningCompartment-owningCompartment-_lowerValue"
+              - element: "subsettedProperty"
+                attributes:
+                  "href": "http://www.omg.org/spec/DD/20131001/DI.xmi#DiagramElement-owningElement"
+      - element: "packagedElement"
+        attributes:
+          "xmi:type": "uml:Association"
+          "xmi:id": "A_UMLMultiplicityElement_modelElement_umlDiagramElement"
+          "name": "A_UMLMultiplicityElement_modelElement_umlDiagramElement"
+          "memberEnd": "UMLMultiplicityLabel-modelElement A_UMLMultiplicityElement_modelElement_umlDiagramElement-umlDiagramElement"
+        children:
+          - element: "ownedEnd"
+            attributes:
+              "xmi:type": "uml:Property"
+              "xmi:id": "A_UMLMultiplicityElement_modelElement_umlDiagramElement-umlDiagramElement"
+              "name": "umlDiagramElement"
+              "type": "UMLMultiplicityLabel"
+              "redefinedProperty": "A_UMLDiagramElement_modelElement_umlDiagramElement-umlDiagramElement"
+              "association": "A_UMLMultiplicityElement_modelElement_umlDiagramElement"
+            children:
+              - element: "upperValue"
+                attributes:
+                  "xmi:type": "uml:LiteralUnlimitedNatural"
+                  "xmi:id": "A_UMLMultiplicityElement_modelElement_umlDiagramElement-umlDiagramElement-_upperValue"
+                  "value": "*"
+              - element: "lowerValue"
+                attributes:
+                  "xmi:type": "uml:LiteralInteger"
+                  "xmi:id": "A_UMLMultiplicityElement_modelElement_umlDiagramElement-umlDiagramElement-_lowerValue"
+      - element: "packagedElement"
+        attributes:
+          "xmi:type": "uml:Association"
+          "xmi:id": "A_UMLClassifierShape_modelElement_umlDiagramElement"
+          "name": "A_UMLClassifierShape_modelElement_umlDiagramElement"
+          "memberEnd": "UMLClassifierShape-modelElement A_UMLClassifierShape_modelElement_umlDiagramElement-umlDiagramElement"
+        children:
+          - element: "ownedEnd"
+            attributes:
+              "xmi:type": "uml:Property"
+              "xmi:id": "A_UMLClassifierShape_modelElement_umlDiagramElement-umlDiagramElement"
+              "name": "umlDiagramElement"
+              "type": "UMLClassifierShape"
+              "redefinedProperty": "A_UMLDiagramElement_modelElement_umlDiagramElement-umlDiagramElement"
+              "association": "A_UMLClassifierShape_modelElement_umlDiagramElement"
+            children:
+              - element: "upperValue"
+                attributes:
+                  "xmi:type": "uml:LiteralUnlimitedNatural"
+                  "xmi:id": "A_UMLClassifierShape_modelElement_umlDiagramElement-umlDiagramElement-_upperValue"
+                  "value": "*"
+              - element: "lowerValue"
+                attributes:
+                  "xmi:type": "uml:LiteralInteger"
+                  "xmi:id": "A_UMLClassifierShape_modelElement_umlDiagramElement-umlDiagramElement-_lowerValue"
+      - element: "packagedElement"
+        attributes:
+          "xmi:type": "uml:Association"
+          "xmi:id": "A_UMLAssociationEndLabel_modelElement_umlDiagramElement"
+          "name": "A_UMLAssociationEndLabel_modelElement_umlDiagramElement"
+          "memberEnd": "UMLAssociationEndLabel-modelElement A_UMLAssociationEndLabel_modelElement_umlDiagramElement-umlDiagramElement"
+        children:
+          - element: "ownedEnd"
+            attributes:
+              "xmi:type": "uml:Property"
+              "xmi:id": "A_UMLAssociationEndLabel_modelElement_umlDiagramElement-umlDiagramElement"
+              "name": "umlDiagramElement"
+              "type": "UMLAssociationEndLabel"
+              "redefinedProperty": "A_UMLDiagramElement_modelElement_umlDiagramElement-umlDiagramElement"
+              "association": "A_UMLAssociationEndLabel_modelElement_umlDiagramElement"
+            children:
+              - element: "upperValue"
+                attributes:
+                  "xmi:type": "uml:LiteralUnlimitedNatural"
+                  "xmi:id": "A_UMLAssociationEndLabel_modelElement_umlDiagramElement-umlDiagramElement-_upperValue"
+                  "value": "*"
+              - element: "lowerValue"
+                attributes:
+                  "xmi:type": "uml:LiteralInteger"
+                  "xmi:id": "A_UMLAssociationEndLabel_modelElement_umlDiagramElement-umlDiagramElement-_lowerValue"
+      - element: "packagedElement"
+        attributes:
+          "xmi:type": "uml:Association"
+          "xmi:id": "A_UMLDiagram_heading_headedDiagram"
+          "name": "A_UMLDiagram_heading_headedDiagram"
+          "memberEnd": "UMLDiagram-heading A_UMLDiagram_heading_headedDiagram-headedDiagram"
+        children:
+          - element: "ownedEnd"
+            attributes:
+              "xmi:type": "uml:Property"
+              "xmi:id": "A_UMLDiagram_heading_headedDiagram-headedDiagram"
+              "name": "headedDiagram"
+              "type": "UMLDiagram"
+              "association": "A_UMLDiagram_heading_headedDiagram"
+            children:
+              - element: "upperValue"
+                attributes:
+                  "xmi:type": "uml:LiteralUnlimitedNatural"
+                  "xmi:id": "A_UMLDiagram_heading_headedDiagram-headedDiagram-_upperValue"
+                  "value": "*"
+              - element: "lowerValue"
+                attributes:
+                  "xmi:type": "uml:LiteralInteger"
+                  "xmi:id": "A_UMLDiagram_heading_headedDiagram-headedDiagram-_lowerValue"
+  - element: "mofext:Tag"
+    attributes:
+      "xmi:type": "mofext:Tag"
+      "xmi:id": "_12"
+      "name": "org.omg.xmi.nsPrefix"
+      "value": "umldi"
+      "element": "_0"

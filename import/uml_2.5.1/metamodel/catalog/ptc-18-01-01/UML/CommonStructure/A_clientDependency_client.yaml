@@ -1,8 +1,0 @@
-kind: "Association"
-id: "A_clientDependency_client"
-name: "A_clientDependency_client"
-package: "UML::CommonStructure"
-source: "ptc-18-01-01.xml"
-memberEnds:
-  - "NamedElement-clientDependency"
-  - "Dependency-client"

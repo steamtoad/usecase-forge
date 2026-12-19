@@ -1,8 +1,0 @@
-kind: "Association"
-id: "A_generalizationSet_generalization"
-name: "A_generalizationSet_generalization"
-package: "UML::Classification"
-source: "ptc-18-01-01.xml"
-memberEnds:
-  - "Generalization-generalizationSet"
-  - "GeneralizationSet-generalization"

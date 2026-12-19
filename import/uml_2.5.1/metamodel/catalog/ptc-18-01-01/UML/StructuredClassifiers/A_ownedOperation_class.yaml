@@ -1,8 +1,0 @@
-kind: "Association"
-id: "A_ownedOperation_class"
-name: "A_ownedOperation_class"
-package: "UML::StructuredClassifiers"
-source: "ptc-18-01-01.xml"
-memberEnds:
-  - "Class-ownedOperation"
-  - "Operation-class"

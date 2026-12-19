@@ -1,8 +1,0 @@
-kind: "Association"
-id: "A_ownedParameter_operation"
-name: "A_ownedParameter_operation"
-package: "UML::Classification"
-source: "ptc-18-01-01.xml"
-memberEnds:
-  - "Operation-ownedParameter"
-  - "Parameter-operation"

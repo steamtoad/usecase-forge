@@ -15118,7 +15118,7 @@ children:
               - element: "ownedOperation"
                 attributes:
                   "xmi:type": "uml:Operation"
-                  "xmi:id": "State-isConsistentWith"
+                  "xmi:id": "State-isConsistentWith"  # Дубль xmi:id (1 из 2)
                   "name": "isConsistentWith"
                   "isQuery": "true"
                   "bodyCondition": "State-isConsistentWith-spec"
@@ -15132,7 +15132,7 @@ children:
                   - element: "ownedComment"
                     attributes:
                       "xmi:type": "uml:Comment"
-                      "xmi:id": "State-isConsistentWith-_ownedComment.0"
+                      "xmi:id": "State-isConsistentWith-_ownedComment.0"  # Дубль xmi:id (1 из 2)
                       "body": "The query isConsistentWith specifies that a non-final State can only be redefined by a non-final State (this is overridden by FinalState to allow a FinalState to be redefined by a FinalState) and, if the redefined State is a submachine State, then the redefining State must be a submachine state whose submachine is a redefinition of the submachine of the redefined State. Note that consistency requirements for the redefinition of Regions and connectionPoint Pseudostates within a composite State and connection ConnectionPoints of a submachine State are specified by the isConsistentWith and isRedefinitionContextValid operations for Region and Vertex (and its subclasses, Pseudostate and ConnectionPointReference)."
                     children:
                       - element: "annotatedElement"
@@ -15141,7 +15141,7 @@ children:
                   - element: "ownedRule"
                     attributes:
                       "xmi:type": "uml:Constraint"
-                      "xmi:id": "State-isConsistentWith-spec"
+                      "xmi:id": "State-isConsistentWith-spec"  # Дубль xmi:id (1 из 2)
                       "name": "spec"
                     children:
                       - element: "constrainedElement"
@@ -15150,7 +15150,7 @@ children:
                       - element: "specification"
                         attributes:
                           "xmi:type": "uml:OpaqueExpression"
-                          "xmi:id": "State-isConsistentWith-spec-_specification"
+                          "xmi:id": "State-isConsistentWith-spec-_specification"  # Дубль xmi:id (1 из 2)
                         children:
                           - element: "body"
                             text: "result = (redefiningElement.oclIsTypeOf(State) and \n  let redefiningState : State = redefiningElement.oclAsType(State) in\n    submachine <> null implies (redefiningState.submachine <> null and\n      redefiningState.submachine.extendedStateMachine->includes(submachine)))"
@@ -15159,7 +15159,7 @@ children:
                   - element: "ownedRule"
                     attributes:
                       "xmi:type": "uml:Constraint"
-                      "xmi:id": "State-isConsistentWith-pre"
+                      "xmi:id": "State-isConsistentWith-pre"  # Дубль xmi:id (1 из 2)
                       "name": "pre"
                     children:
                       - element: "constrainedElement"
@@ -15168,7 +15168,7 @@ children:
                       - element: "specification"
                         attributes:
                           "xmi:type": "uml:OpaqueExpression"
-                          "xmi:id": "State-isConsistentWith-pre-_specification"
+                          "xmi:id": "State-isConsistentWith-pre-_specification"  # Дубль xmi:id (1 из 2)
                         children:
                           - element: "body"
                             text: "redefiningElement.isRedefinitionContextValid(self)"
@@ -15177,7 +15177,7 @@ children:
                   - element: "ownedParameter"
                     attributes:
                       "xmi:type": "uml:Parameter"
-                      "xmi:id": "State-isConsistentWith-result"
+                      "xmi:id": "State-isConsistentWith-result"  # Дубль xmi:id (1 из 2)
                       "name": "result"
                       "direction": "return"
                     children:
@@ -15187,7 +15187,7 @@ children:
                   - element: "ownedParameter"
                     attributes:
                       "xmi:type": "uml:Parameter"
-                      "xmi:id": "State-isConsistentWith-redefiningElement"
+                      "xmi:id": "State-isConsistentWith-redefiningElement"  # Дубль xmi:id (1 из 2)
                       "name": "redefiningElement"
                       "type": "RedefinableElement"
               - element: "ownedOperation"
@@ -16959,7 +16959,7 @@ children:
               - element: "ownedOperation"
                 attributes:
                   "xmi:type": "uml:Operation"
-                  "xmi:id": "State-isConsistentWith"
+                  "xmi:id": "State-isConsistentWith"  # Дубль xmi:id (2 из 2)
                   "name": "isConsistentWith"
                   "isQuery": "true"
                   "bodyCondition": "State-isConsistentWith-spec"
@@ -16973,7 +16973,7 @@ children:
                   - element: "ownedComment"
                     attributes:
                       "xmi:type": "uml:Comment"
-                      "xmi:id": "State-isConsistentWith-_ownedComment.0"
+                      "xmi:id": "State-isConsistentWith-_ownedComment.0"  # Дубль xmi:id (2 из 2)
                       "body": "The query isRedefinitionContextValid specifies that the redefinition context of a redefining Vertex is properly related to the redefinition context of the redefined Vertex if the owner of the redefining Vertex is a redefinition of the owner of the redefined Vertex. Note that the owner of a Vertex may be a Region, a StateMachine (for a connectionPoint Pseudostate), or a State (for a connectionPoint Pseudostate or a connection ConnectionPointReference), all of which are RedefinableElements."
                     children:
                       - element: "annotatedElement"
@@ -16982,7 +16982,7 @@ children:
                   - element: "ownedRule"
                     attributes:
                       "xmi:type": "uml:Constraint"
-                      "xmi:id": "State-isConsistentWith-pre"
+                      "xmi:id": "State-isConsistentWith-pre"  # Дубль xmi:id (2 из 2)
                       "name": "pre"
                     children:
                       - element: "constrainedElement"
@@ -16991,7 +16991,7 @@ children:
                       - element: "specification"
                         attributes:
                           "xmi:type": "uml:OpaqueExpression"
-                          "xmi:id": "State-isConsistentWith-pre-_specification"
+                          "xmi:id": "State-isConsistentWith-pre-_specification"  # Дубль xmi:id (2 из 2)
                         children:
                           - element: "body"
                             text: "redefiningElement.isRedefinitionContextValid(self)"
@@ -17000,7 +17000,7 @@ children:
                   - element: "ownedRule"
                     attributes:
                       "xmi:type": "uml:Constraint"
-                      "xmi:id": "State-isConsistentWith-spec"
+                      "xmi:id": "State-isConsistentWith-spec"  # Дубль xmi:id (2 из 2)
                       "name": "spec"
                     children:
                       - element: "constrainedElement"
@@ -17009,7 +17009,7 @@ children:
                       - element: "specification"
                         attributes:
                           "xmi:type": "uml:OpaqueExpression"
-                          "xmi:id": "State-isConsistentWith-spec-_specification"
+                          "xmi:id": "State-isConsistentWith-spec-_specification"  # Дубль xmi:id (2 из 2)
                         children:
                           - element: "body"
                             text: "result = (redefinedElement.oclIsKindOf(Vertex) and\n  owner.oclAsType(RedefinableElement).redefinedElement->includes(redefinedElement.owner))"
@@ -17018,7 +17018,7 @@ children:
                   - element: "ownedParameter"
                     attributes:
                       "xmi:type": "uml:Parameter"
-                      "xmi:id": "State-isConsistentWith-result"
+                      "xmi:id": "State-isConsistentWith-result"  # Дубль xmi:id (2 из 2)
                       "name": "result"
                       "direction": "return"
                     children:
@@ -17028,7 +17028,7 @@ children:
                   - element: "ownedParameter"
                     attributes:
                       "xmi:type": "uml:Parameter"
-                      "xmi:id": "State-isConsistentWith-redefiningElement"
+                      "xmi:id": "State-isConsistentWith-redefiningElement"  # Дубль xmi:id (2 из 2)
                       "name": "redefiningElement"
                       "type": "RedefinableElement"
           - element: "packagedElement"

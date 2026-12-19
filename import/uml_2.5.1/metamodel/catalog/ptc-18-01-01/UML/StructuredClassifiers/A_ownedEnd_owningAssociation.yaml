@@ -1,8 +1,0 @@
-kind: "Association"
-id: "A_ownedEnd_owningAssociation"
-name: "A_ownedEnd_owningAssociation"
-package: "UML::StructuredClassifiers"
-source: "ptc-18-01-01.xml"
-memberEnds:
-  - "Association-ownedEnd"
-  - "Property-owningAssociation"

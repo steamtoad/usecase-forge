@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "importerVersion": "1.0.0",
+  "files": [
+    {
+      "xml": "DC.xml",
+      "yaml": "DC.yaml",
+      "xmlSha256": "e6fc3b4aed32e8a9b07a4188c14f693fa3e52b01e25619d7741d3fcda7459066",
+      "yamlSha256": "047c033a1e42bc07d1177fb2206f54e999e0d5b804d950d520e923ea44f1f5f6"
+    },
+    {
+      "xml": "DG.xml",
+      "yaml": "DG.yaml",
+      "xmlSha256": "4468bb4e733dd2d184cffbf9dc88b1779535291492abb447d6f1b6c1bc547551",
+      "yamlSha256": "1764fb698399fa04596770bda2ad0e5cb449d19fb0847507d8dfd53e6083e0b6"
+    },
+    {
+      "xml": "DI.xml",
+      "yaml": "DI.yaml",
+      "xmlSha256": "f421d673d13fcde22781b2f12a8887af98cf5970b9b910aca13d8b20f27812d4",
+      "yamlSha256": "19e764bd7d6fa224912d1e734e6674f249cac9e99a58fc91e8cfa4fb0e5ac3cb"
+    }
+  ]
+}

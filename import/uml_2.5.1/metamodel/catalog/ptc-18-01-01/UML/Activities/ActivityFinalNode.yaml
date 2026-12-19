@@ -1,9 +1,0 @@
-kind: "Class"
-id: "ActivityFinalNode"
-name: "ActivityFinalNode"
-package: "UML::Activities"
-source: "ptc-18-01-01.xml"
-comments:
-  - "An ActivityFinalNode is a FinalNode that terminates the execution of its owning Activity or StructuredActivityNode."
-generalizations:
-  - "FinalNode"

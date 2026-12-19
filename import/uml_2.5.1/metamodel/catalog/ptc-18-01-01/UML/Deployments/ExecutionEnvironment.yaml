@@ -1,9 +1,0 @@
-kind: "Class"
-id: "ExecutionEnvironment"
-name: "ExecutionEnvironment"
-package: "UML::Deployments"
-source: "ptc-18-01-01.xml"
-comments:
-  - "An execution environment is a node that offers an execution environment for specific types of components that are deployed on it in the form of executable artifacts."
-generalizations:
-  - "Node"

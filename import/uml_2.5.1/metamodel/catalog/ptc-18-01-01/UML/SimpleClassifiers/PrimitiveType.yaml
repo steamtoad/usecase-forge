@@ -1,9 +1,0 @@
-kind: "Class"
-id: "PrimitiveType"
-name: "PrimitiveType"
-package: "UML::SimpleClassifiers"
-source: "ptc-18-01-01.xml"
-comments:
-  - "A PrimitiveType defines a predefined DataType, without any substructure. A PrimitiveType may have an algebra and operations defined outside of UML, for example, mathematically."
-generalizations:
-  - "DataType"

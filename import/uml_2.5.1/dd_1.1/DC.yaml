@@ -1,0 +1,690 @@
+element: "xmi:XMI"
+attributes:
+  "xmlns:xmi": "http://www.omg.org/spec/XMI/20131001"
+  "xmlns:uml": "http://www.omg.org/spec/UML/20131001"
+  "xmlns:mofext": "http://www.omg.org/spec/MOF/20131001"
+children:
+  - element: "uml:Package"
+    attributes:
+      "xmi:type": "uml:Package"
+      "xmi:id": "_0"
+      "name": "DC"
+      "URI": "http://www.omg.org/spec/DD/20131001/DC"
+    children:
+      - element: "ownedComment"
+        attributes:
+          "xmi:type": "uml:Comment"
+          "xmi:id": "_ownedComment.0"
+          "annotatedElement": "_0"
+        children:
+          - element: "body"
+            text: "The Diagram Common (DC) package contains abstractions shared by the Diagram Interchange and the Diagram Graphics packages."
+      - element: "packageImport"
+        attributes:
+          "xmi:type": "uml:PackageImport"
+          "xmi:id": "_packageImport.0"
+        children:
+          - element: "importedPackage"
+            attributes:
+              "href": "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#_0"
+      - element: "packagedElement"
+        attributes:
+          "xmi:type": "uml:DataType"
+          "xmi:id": "Color"
+          "name": "Color"
+        children:
+          - element: "ownedComment"
+            attributes:
+              "xmi:type": "uml:Comment"
+              "xmi:id": "Color-_ownedComment.0"
+              "annotatedElement": "Color"
+            children:
+              - element: "body"
+                text: "Color is a data type that represents a color value in the RGB format."
+          - element: "ownedRule"
+            attributes:
+              "xmi:type": "uml:Constraint"
+              "xmi:id": "Color-valid_rgb"
+              "name": "valid_rgb"
+              "constrainedElement": "Color"
+            children:
+              - element: "ownedComment"
+                attributes:
+                  "xmi:type": "uml:Comment"
+                  "xmi:id": "Color-valid_rgb-_ownedComment.0"
+                  "annotatedElement": "Color-valid_rgb"
+                children:
+                  - element: "body"
+                    text: "the red, green and blue components of the color must be in the range (0...255)."
+              - element: "specification"
+                attributes:
+                  "xmi:type": "uml:OpaqueExpression"
+                  "xmi:id": "Color-valid_rgb-_specification"
+                children:
+                  - element: "language"
+                    text: "OCL"
+                  - element: "body"
+                    text: "red >= 0 and red <=255 and green >= 0 and green <=255 and blue >= 0 and blue <=255"
+          - element: "ownedAttribute"
+            attributes:
+              "xmi:type": "uml:Property"
+              "xmi:id": "Color-red"
+              "name": "red"
+            children:
+              - element: "ownedComment"
+                attributes:
+                  "xmi:type": "uml:Comment"
+                  "xmi:id": "Color-red-_ownedComment.0"
+                  "annotatedElement": "Color-red"
+                children:
+                  - element: "body"
+                    text: "the red component of the color in the range (0..255)."
+              - element: "type"
+                attributes:
+                  "xmi:type": "uml:PrimitiveType"
+                  "href": "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Integer"
+          - element: "ownedAttribute"
+            attributes:
+              "xmi:type": "uml:Property"
+              "xmi:id": "Color-green"
+              "name": "green"
+            children:
+              - element: "ownedComment"
+                attributes:
+                  "xmi:type": "uml:Comment"
+                  "xmi:id": "Color-green-_ownedComment.0"
+                  "annotatedElement": "Color-green"
+                children:
+                  - element: "body"
+                    text: "the red component of the color in the range (0..255)."
+              - element: "type"
+                attributes:
+                  "xmi:type": "uml:PrimitiveType"
+                  "href": "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Integer"
+          - element: "ownedAttribute"
+            attributes:
+              "xmi:type": "uml:Property"
+              "xmi:id": "Color-blue"
+              "name": "blue"
+            children:
+              - element: "ownedComment"
+                attributes:
+                  "xmi:type": "uml:Comment"
+                  "xmi:id": "Color-blue-_ownedComment.0"
+                  "annotatedElement": "Color-blue"
+                children:
+                  - element: "body"
+                    text: "the red component of the color in the range (0..255)."
+              - element: "type"
+                attributes:
+                  "xmi:type": "uml:PrimitiveType"
+                  "href": "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Integer"
+      - element: "packagedElement"
+        attributes:
+          "xmi:type": "uml:DataType"
+          "xmi:id": "Point"
+          "name": "Point"
+        children:
+          - element: "ownedComment"
+            attributes:
+              "xmi:type": "uml:Comment"
+              "xmi:id": "Point-_ownedComment.0"
+              "annotatedElement": "Point"
+            children:
+              - element: "body"
+                text: "A Point specifies an location in some x-y coordinate system."
+          - element: "ownedAttribute"
+            attributes:
+              "xmi:type": "uml:Property"
+              "xmi:id": "Point-x"
+              "name": "x"
+            children:
+              - element: "ownedComment"
+                attributes:
+                  "xmi:type": "uml:Comment"
+                  "xmi:id": "Point-x-_ownedComment.0"
+                  "annotatedElement": "Point-x"
+                children:
+                  - element: "body"
+                    text: "a real number (<= 0 or >= 0) that represents the x-coordinate of the point."
+              - element: "type"
+                attributes:
+                  "xmi:type": "uml:PrimitiveType"
+                  "href": "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Real"
+              - element: "defaultValue"
+                attributes:
+                  "xmi:type": "uml:LiteralReal"
+                  "xmi:id": "Point-x-_defaultValue"
+                  "value": "0"
+          - element: "ownedAttribute"
+            attributes:
+              "xmi:type": "uml:Property"
+              "xmi:id": "Point-y"
+              "name": "y"
+            children:
+              - element: "ownedComment"
+                attributes:
+                  "xmi:type": "uml:Comment"
+                  "xmi:id": "Point-y-_ownedComment.0"
+                  "annotatedElement": "Point-y"
+                children:
+                  - element: "body"
+                    text: "a real number (<= 0 or >= 0)  that represents the y-coordinate of the point."
+              - element: "type"
+                attributes:
+                  "xmi:type": "uml:PrimitiveType"
+                  "href": "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Real"
+              - element: "defaultValue"
+                attributes:
+                  "xmi:type": "uml:LiteralReal"
+                  "xmi:id": "Point-y-_defaultValue"
+                  "value": "0"
+      - element: "packagedElement"
+        attributes:
+          "xmi:type": "uml:DataType"
+          "xmi:id": "Dimension"
+          "name": "Dimension"
+        children:
+          - element: "ownedComment"
+            attributes:
+              "xmi:type": "uml:Comment"
+              "xmi:id": "Dimension-_ownedComment.0"
+              "annotatedElement": "Dimension"
+            children:
+              - element: "body"
+                text: "Dimension specifies two lengths (width and height) along the x and y axes in some x-y coordinate system."
+          - element: "ownedRule"
+            attributes:
+              "xmi:type": "uml:Constraint"
+              "xmi:id": "Dimension-non_negative_dimension"
+              "name": "non_negative_dimension"
+              "constrainedElement": "Bounds"
+            children:
+              - element: "ownedComment"
+                attributes:
+                  "xmi:type": "uml:Comment"
+                  "xmi:id": "Dimension-non_negative_dimension-_ownedComment.0"
+                  "annotatedElement": "Dimension-non_negative_dimension"
+                children:
+                  - element: "body"
+                    text: "the width and height of a dimension cannot be negative"
+              - element: "specification"
+                attributes:
+                  "xmi:type": "uml:OpaqueExpression"
+                  "xmi:id": "Dimension-non_negative_dimension-_specification"
+                children:
+                  - element: "language"
+                    text: "OCL"
+                  - element: "body"
+                    text: "width >= 0 and height >=0"
+          - element: "ownedAttribute"
+            attributes:
+              "xmi:type": "uml:Property"
+              "xmi:id": "Dimension-width"
+              "name": "width"
+            children:
+              - element: "ownedComment"
+                attributes:
+                  "xmi:type": "uml:Comment"
+                  "xmi:id": "Dimension-width-_ownedComment.0"
+                  "annotatedElement": "Dimension-width"
+                children:
+                  - element: "body"
+                    text: "a real number (>=0) that represents a length along the x-axis."
+              - element: "type"
+                attributes:
+                  "xmi:type": "uml:PrimitiveType"
+                  "href": "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Real"
+          - element: "ownedAttribute"
+            attributes:
+              "xmi:type": "uml:Property"
+              "xmi:id": "Dimension-height"
+              "name": "height"
+            children:
+              - element: "ownedComment"
+                attributes:
+                  "xmi:type": "uml:Comment"
+                  "xmi:id": "Dimension-height-_ownedComment.0"
+                  "annotatedElement": "Dimension-height"
+                children:
+                  - element: "body"
+                    text: "a real number (>=0) that represents a length along the y-axis."
+              - element: "type"
+                attributes:
+                  "xmi:type": "uml:PrimitiveType"
+                  "href": "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Real"
+      - element: "packagedElement"
+        attributes:
+          "xmi:type": "uml:DataType"
+          "xmi:id": "Bounds"
+          "name": "Bounds"
+        children:
+          - element: "ownedComment"
+            attributes:
+              "xmi:type": "uml:Comment"
+              "xmi:id": "Bounds-_ownedComment.0"
+              "annotatedElement": "Bounds"
+            children:
+              - element: "body"
+                text: "Bounds specifies a rectangular area in some x-y coordinate system that is defined by a location (x and y) and a size (width and height)."
+          - element: "ownedRule"
+            attributes:
+              "xmi:type": "uml:Constraint"
+              "xmi:id": "Bounds-non_negative_size"
+              "name": "non_negative_size"
+              "constrainedElement": "Bounds"
+            children:
+              - element: "ownedComment"
+                attributes:
+                  "xmi:type": "uml:Comment"
+                  "xmi:id": "Bounds-non_negative_size-_ownedComment.0"
+                  "annotatedElement": "Bounds-non_negative_size"
+                children:
+                  - element: "body"
+                    text: "the width and height of bounds cannot be negative"
+              - element: "specification"
+                attributes:
+                  "xmi:type": "uml:OpaqueExpression"
+                  "xmi:id": "Bounds-non_negative_size-_specification"
+                children:
+                  - element: "language"
+                    text: "OCL"
+                  - element: "body"
+                    text: "width >= 0 and height >=0"
+          - element: "ownedAttribute"
+            attributes:
+              "xmi:type": "uml:Property"
+              "xmi:id": "Bounds-x"
+              "name": "x"
+            children:
+              - element: "ownedComment"
+                attributes:
+                  "xmi:type": "uml:Comment"
+                  "xmi:id": "Bounds-x-_ownedComment.0"
+                  "annotatedElement": "Bounds-x"
+                children:
+                  - element: "body"
+                    text: "a real number (>=0 or <=0) that represents the x-coordinate of the bounds"
+              - element: "type"
+                attributes:
+                  "xmi:type": "uml:PrimitiveType"
+                  "href": "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Real"
+              - element: "defaultValue"
+                attributes:
+                  "xmi:type": "uml:LiteralReal"
+                  "xmi:id": "Bounds-x-_defaultValue"
+                  "value": "0"
+          - element: "ownedAttribute"
+            attributes:
+              "xmi:type": "uml:Property"
+              "xmi:id": "Bounds-y"
+              "name": "y"
+            children:
+              - element: "ownedComment"
+                attributes:
+                  "xmi:type": "uml:Comment"
+                  "xmi:id": "Bounds-y-_ownedComment.0"
+                  "annotatedElement": "Bounds-y"
+                children:
+                  - element: "body"
+                    text: "a real number (>=0 or <=0) that represents the y-coordinate of the bounds"
+              - element: "type"
+                attributes:
+                  "xmi:type": "uml:PrimitiveType"
+                  "href": "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Real"
+              - element: "defaultValue"
+                attributes:
+                  "xmi:type": "uml:LiteralReal"
+                  "xmi:id": "Bounds-y-_defaultValue"
+                  "value": "0"
+          - element: "ownedAttribute"
+            attributes:
+              "xmi:type": "uml:Property"
+              "xmi:id": "Bounds-width"
+              "name": "width"
+            children:
+              - element: "ownedComment"
+                attributes:
+                  "xmi:type": "uml:Comment"
+                  "xmi:id": "Bounds-width-_ownedComment.0"
+                  "annotatedElement": "Bounds-width"
+                children:
+                  - element: "body"
+                    text: "a real number (>=0) that represents the width of the bounds"
+              - element: "type"
+                attributes:
+                  "xmi:type": "uml:PrimitiveType"
+                  "href": "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Real"
+          - element: "ownedAttribute"
+            attributes:
+              "xmi:type": "uml:Property"
+              "xmi:id": "Bounds-height"
+              "name": "height"
+            children:
+              - element: "ownedComment"
+                attributes:
+                  "xmi:type": "uml:Comment"
+                  "xmi:id": "Bounds-height-_ownedComment.0"
+                  "annotatedElement": "Bounds-height"
+                children:
+                  - element: "body"
+                    text: "a real number (>=0) that represents the height of the bounds"
+              - element: "type"
+                attributes:
+                  "xmi:type": "uml:PrimitiveType"
+                  "href": "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Real"
+      - element: "packagedElement"
+        attributes:
+          "xmi:type": "uml:Enumeration"
+          "xmi:id": "AlignmentKind"
+          "name": "AlignmentKind"
+        children:
+          - element: "ownedComment"
+            attributes:
+              "xmi:type": "uml:Comment"
+              "xmi:id": "AlignmentKind-_ownedComment.0"
+              "annotatedElement": "AlignmentKind"
+            children:
+              - element: "body"
+                text: "AlignmentKind enumerates the possible options for alignment for layout purposes."
+          - element: "ownedLiteral"
+            attributes:
+              "xmi:type": "uml:EnumerationLiteral"
+              "xmi:id": "AlignmentKind-start"
+              "name": "start"
+            children:
+              - element: "ownedComment"
+                attributes:
+                  "xmi:type": "uml:Comment"
+                  "xmi:id": "AlignmentKind-start-_ownedComment.0"
+                  "annotatedElement": "AlignmentKind-start"
+                children:
+                  - element: "body"
+                    text: "an alignment to the start of a given length."
+          - element: "ownedLiteral"
+            attributes:
+              "xmi:type": "uml:EnumerationLiteral"
+              "xmi:id": "AlignmentKind-end"
+              "name": "end"
+            children:
+              - element: "ownedComment"
+                attributes:
+                  "xmi:type": "uml:Comment"
+                  "xmi:id": "AlignmentKind-end-_ownedComment.0"
+                  "annotatedElement": "AlignmentKind-end"
+                children:
+                  - element: "body"
+                    text: "an alignment to the end of a given length"
+          - element: "ownedLiteral"
+            attributes:
+              "xmi:type": "uml:EnumerationLiteral"
+              "xmi:id": "AlignmentKind-center"
+              "name": "center"
+            children:
+              - element: "ownedComment"
+                attributes:
+                  "xmi:type": "uml:Comment"
+                  "xmi:id": "AlignmentKind-center-_ownedComment.0"
+                  "annotatedElement": "AlignmentKind-center"
+                children:
+                  - element: "body"
+                    text: "an alignment to the center of a given length"
+      - element: "packagedElement"
+        attributes:
+          "xmi:type": "uml:Enumeration"
+          "xmi:id": "KnownColor"
+          "name": "KnownColor"
+        children:
+          - element: "ownedComment"
+            attributes:
+              "xmi:type": "uml:Comment"
+              "xmi:id": "KnownColor-_ownedComment.0"
+              "annotatedElement": "KnownColor"
+            children:
+              - element: "body"
+                text: "KnownColor is an enumeration of 17 known colors."
+          - element: "ownedLiteral"
+            attributes:
+              "xmi:type": "uml:EnumerationLiteral"
+              "xmi:id": "KnownColor-maroon"
+              "name": "maroon"
+            children:
+              - element: "ownedComment"
+                attributes:
+                  "xmi:type": "uml:Comment"
+                  "xmi:id": "KnownColor-maroon-_ownedComment.0"
+                  "annotatedElement": "KnownColor-maroon"
+                children:
+                  - element: "body"
+                    text: "a color with a value of #800000"
+          - element: "ownedLiteral"
+            attributes:
+              "xmi:type": "uml:EnumerationLiteral"
+              "xmi:id": "KnownColor-red"
+              "name": "red"
+            children:
+              - element: "ownedComment"
+                attributes:
+                  "xmi:type": "uml:Comment"
+                  "xmi:id": "KnownColor-red-_ownedComment.0"
+                  "annotatedElement": "KnownColor-red"
+                children:
+                  - element: "body"
+                    text: "a color with a value of #FF0000"
+          - element: "ownedLiteral"
+            attributes:
+              "xmi:type": "uml:EnumerationLiteral"
+              "xmi:id": "KnownColor-orange"
+              "name": "orange"
+            children:
+              - element: "ownedComment"
+                attributes:
+                  "xmi:type": "uml:Comment"
+                  "xmi:id": "KnownColor-orange-_ownedComment.0"
+                  "annotatedElement": "KnownColor-orange"
+                children:
+                  - element: "body"
+                    text: "a color with a value of #FFA500"
+          - element: "ownedLiteral"
+            attributes:
+              "xmi:type": "uml:EnumerationLiteral"
+              "xmi:id": "KnownColor-yellow"
+              "name": "yellow"
+            children:
+              - element: "ownedComment"
+                attributes:
+                  "xmi:type": "uml:Comment"
+                  "xmi:id": "KnownColor-yellow-_ownedComment.0"
+                  "annotatedElement": "KnownColor-yellow"
+                children:
+                  - element: "body"
+                    text: "a color with a value of #FFFF00"
+          - element: "ownedLiteral"
+            attributes:
+              "xmi:type": "uml:EnumerationLiteral"
+              "xmi:id": "KnownColor-olive"
+              "name": "olive"
+            children:
+              - element: "ownedComment"
+                attributes:
+                  "xmi:type": "uml:Comment"
+                  "xmi:id": "KnownColor-olive-_ownedComment.0"
+                  "annotatedElement": "KnownColor-olive"
+                children:
+                  - element: "body"
+                    text: "a color with a value of #808000"
+          - element: "ownedLiteral"
+            attributes:
+              "xmi:type": "uml:EnumerationLiteral"
+              "xmi:id": "KnownColor-purple"
+              "name": "purple"
+            children:
+              - element: "ownedComment"
+                attributes:
+                  "xmi:type": "uml:Comment"
+                  "xmi:id": "KnownColor-purple-_ownedComment.0"
+                  "annotatedElement": "KnownColor-purple"
+                children:
+                  - element: "body"
+                    text: "a color with a value of #800080"
+          - element: "ownedLiteral"
+            attributes:
+              "xmi:type": "uml:EnumerationLiteral"
+              "xmi:id": "KnownColor-fuchsia"
+              "name": "fuchsia"
+            children:
+              - element: "ownedComment"
+                attributes:
+                  "xmi:type": "uml:Comment"
+                  "xmi:id": "KnownColor-fuchsia-_ownedComment.0"
+                  "annotatedElement": "KnownColor-fuchsia"
+                children:
+                  - element: "body"
+                    text: "a color with a value of #FF00FF"
+          - element: "ownedLiteral"
+            attributes:
+              "xmi:type": "uml:EnumerationLiteral"
+              "xmi:id": "KnownColor-white"
+              "name": "white"
+            children:
+              - element: "ownedComment"
+                attributes:
+                  "xmi:type": "uml:Comment"
+                  "xmi:id": "KnownColor-white-_ownedComment.0"
+                  "annotatedElement": "KnownColor-white"
+                children:
+                  - element: "body"
+                    text: "a color with a value of #FFFFFF"
+          - element: "ownedLiteral"
+            attributes:
+              "xmi:type": "uml:EnumerationLiteral"
+              "xmi:id": "KnownColor-lime"
+              "name": "lime"
+            children:
+              - element: "ownedComment"
+                attributes:
+                  "xmi:type": "uml:Comment"
+                  "xmi:id": "KnownColor-lime-_ownedComment.0"
+                  "annotatedElement": "KnownColor-lime"
+                children:
+                  - element: "body"
+                    text: "a color with a value of #00FF00"
+          - element: "ownedLiteral"
+            attributes:
+              "xmi:type": "uml:EnumerationLiteral"
+              "xmi:id": "KnownColor-green"
+              "name": "green"
+            children:
+              - element: "ownedComment"
+                attributes:
+                  "xmi:type": "uml:Comment"
+                  "xmi:id": "KnownColor-green-_ownedComment.0"
+                  "annotatedElement": "KnownColor-green"
+                children:
+                  - element: "body"
+                    text: "a color with a value of #008000"
+          - element: "ownedLiteral"
+            attributes:
+              "xmi:type": "uml:EnumerationLiteral"
+              "xmi:id": "KnownColor-navy"
+              "name": "navy"
+            children:
+              - element: "ownedComment"
+                attributes:
+                  "xmi:type": "uml:Comment"
+                  "xmi:id": "KnownColor-navy-_ownedComment.0"
+                  "annotatedElement": "KnownColor-navy"
+                children:
+                  - element: "body"
+                    text: "a color with a value of #000080"
+          - element: "ownedLiteral"
+            attributes:
+              "xmi:type": "uml:EnumerationLiteral"
+              "xmi:id": "KnownColor-blue"
+              "name": "blue"
+            children:
+              - element: "ownedComment"
+                attributes:
+                  "xmi:type": "uml:Comment"
+                  "xmi:id": "KnownColor-blue-_ownedComment.0"
+                  "annotatedElement": "KnownColor-blue"
+                children:
+                  - element: "body"
+                    text: "a color with a value of #0000FF"
+          - element: "ownedLiteral"
+            attributes:
+              "xmi:type": "uml:EnumerationLiteral"
+              "xmi:id": "KnownColor-aqua"
+              "name": "aqua"
+            children:
+              - element: "ownedComment"
+                attributes:
+                  "xmi:type": "uml:Comment"
+                  "xmi:id": "KnownColor-aqua-_ownedComment.0"
+                  "annotatedElement": "KnownColor-aqua"
+                children:
+                  - element: "body"
+                    text: "a color with a value of #00FFFF"
+          - element: "ownedLiteral"
+            attributes:
+              "xmi:type": "uml:EnumerationLiteral"
+              "xmi:id": "KnownColor-teal"
+              "name": "teal"
+            children:
+              - element: "ownedComment"
+                attributes:
+                  "xmi:type": "uml:Comment"
+                  "xmi:id": "KnownColor-teal-_ownedComment.0"
+                  "annotatedElement": "KnownColor-teal"
+                children:
+                  - element: "body"
+                    text: "a color with a value of #008080"
+          - element: "ownedLiteral"
+            attributes:
+              "xmi:type": "uml:EnumerationLiteral"
+              "xmi:id": "KnownColor-black"
+              "name": "black"
+            children:
+              - element: "ownedComment"
+                attributes:
+                  "xmi:type": "uml:Comment"
+                  "xmi:id": "KnownColor-black-_ownedComment.0"
+                  "annotatedElement": "KnownColor-black"
+                children:
+                  - element: "body"
+                    text: "a color with a value of #000000"
+          - element: "ownedLiteral"
+            attributes:
+              "xmi:type": "uml:EnumerationLiteral"
+              "xmi:id": "KnownColor-silver"
+              "name": "silver"
+            children:
+              - element: "ownedComment"
+                attributes:
+                  "xmi:type": "uml:Comment"
+                  "xmi:id": "KnownColor-silver-_ownedComment.0"
+                  "annotatedElement": "KnownColor-silver"
+                children:
+                  - element: "body"
+                    text: "a color with a value of #C0C0C0"
+          - element: "ownedLiteral"
+            attributes:
+              "xmi:type": "uml:EnumerationLiteral"
+              "xmi:id": "KnownColor-gray"
+              "name": "gray"
+            children:
+              - element: "ownedComment"
+                attributes:
+                  "xmi:type": "uml:Comment"
+                  "xmi:id": "KnownColor-gray-_ownedComment.0"
+                  "annotatedElement": "KnownColor-gray"
+                children:
+                  - element: "body"
+                    text: "a color with a value of #808080"
+  - element: "mofext:Tag"
+    attributes:
+      "xmi:type": "mofext:Tag"
+      "xmi:id": "_13"
+      "name": "org.omg.xmi.nsPrefix"
+      "value": "dc"
+      "element": "_0"

@@ -1,9 +1,0 @@
-kind: "Association"
-id: "A_ownedElement_owner"
-name: "A_ownedElement_owner"
-package: "UML::CommonStructure"
-source: "ptc-18-01-01.xml"
-isDerived: true
-memberEnds:
-  - "Element-ownedElement"
-  - "Element-owner"

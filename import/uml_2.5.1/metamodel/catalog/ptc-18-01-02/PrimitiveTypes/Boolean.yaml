@@ -1,7 +1,0 @@
-kind: "PrimitiveType"
-id: "Boolean"
-name: "Boolean"
-package: "PrimitiveTypes"
-source: "ptc-18-01-02.xml"
-comments:
-  - "Boolean is used for logical expressions, consisting of the predefined values true and false."

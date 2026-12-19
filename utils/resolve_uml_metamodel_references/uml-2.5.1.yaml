@@ -1,0 +1,44 @@
+formatVersion: 1
+profile: uml-dd-v1
+sets:
+  uml:
+    xmlDir: ../../external/uml_2.5.1/metamodel
+    yamlDir: ../../import/uml_2.5.1/metamodel
+  dd:
+    xmlDir: ../../external/uml_2.5.1/dd_1.1
+    yamlDir: ../../import/uml_2.5.1/dd_1.1
+bindings:
+  - uri: http://www.omg.org/spec/UML/20161101/UML.xmi
+    document: uml/ptc-18-01-01.yaml
+    packageUri: http://www.omg.org/spec/UML/20161101
+    typeMappings:
+      - ruleId: profile-class-to-uml
+        from: "{http://www.omg.org/spec/UML/20161101}Class"
+        to: "{http://www.omg.org/spec/UML/20131001}Class"
+  - uri: http://www.omg.org/spec/UML/20131001/UML.xmi
+    document: uml/ptc-18-01-01.yaml
+    packageUri: http://www.omg.org/spec/UML/20161101
+    onlyIds: [_0, Element]
+  - uri: http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi
+    document: uml/ptc-18-01-02.yaml
+    packageUri: http://www.omg.org/spec/PrimitiveTypes/20161101
+    onlyIds: [_0, Boolean, Integer, Real, String, UnlimitedNatural]
+    typeMappings:
+      - ruleId: primitive-type-to-local
+        from: "{http://www.omg.org/spec/UML/20131001}PrimitiveType"
+        to: "{http://www.omg.org/spec/UML/20161101}PrimitiveType"
+  - uri: http://www.omg.org/spec/DD/20131001/DC.xmi
+    document: dd/DC.yaml
+    packageUri: http://www.omg.org/spec/DD/20131001/DC
+  - uri: http://www.omg.org/spec/DD/20131001/DI.xmi
+    document: dd/DI.yaml
+    packageUri: http://www.omg.org/spec/DD/20131001/DI
+exceptions:
+  - ruleId: uml-root-nsprefix
+    document: uml/ptc-18-01-01.yaml
+    sourceId: UML_mofTag0
+    sourceName: org.omg.xmi.nsPrefix
+    raw: UML
+    targetId: _0
+    targetName: UML
+    reason: "В теге префикса корневой пакет указан по имени. В этой поставке ID пакета равен _0."

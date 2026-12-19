@@ -1,7 +1,0 @@
-kind: "PrimitiveType"
-id: "String"
-name: "String"
-package: "PrimitiveTypes"
-source: "ptc-18-01-02.xml"
-comments:
-  - "String is a sequence of characters in some suitable character set used to display information about the model. Character sets may include non-Roman alphabets and characters."

@@ -1,8 +1,0 @@
-kind: "Association"
-id: "A_profileApplication_applyingPackage"
-name: "A_profileApplication_applyingPackage"
-package: "UML::Packages"
-source: "ptc-18-01-01.xml"
-memberEnds:
-  - "Package-profileApplication"
-  - "ProfileApplication-applyingPackage"

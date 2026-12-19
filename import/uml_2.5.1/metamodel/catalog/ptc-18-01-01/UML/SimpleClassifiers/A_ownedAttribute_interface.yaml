@@ -1,8 +1,0 @@
-kind: "Association"
-id: "A_ownedAttribute_interface"
-name: "A_ownedAttribute_interface"
-package: "UML::SimpleClassifiers"
-source: "ptc-18-01-01.xml"
-memberEnds:
-  - "Interface-ownedAttribute"
-  - "Property-interface"

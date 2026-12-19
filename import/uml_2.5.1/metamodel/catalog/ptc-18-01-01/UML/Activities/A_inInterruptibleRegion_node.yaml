@@ -1,8 +1,0 @@
-kind: "Association"
-id: "A_inInterruptibleRegion_node"
-name: "A_inInterruptibleRegion_node"
-package: "UML::Activities"
-source: "ptc-18-01-01.xml"
-memberEnds:
-  - "ActivityNode-inInterruptibleRegion"
-  - "InterruptibleActivityRegion-node"

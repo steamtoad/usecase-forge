@@ -1,8 +1,0 @@
-kind: "Association"
-id: "A_end_role"
-name: "A_end_role"
-package: "UML::StructuredClassifiers"
-source: "ptc-18-01-01.xml"
-memberEnds:
-  - "ConnectableElement-end"
-  - "ConnectorEnd-role"

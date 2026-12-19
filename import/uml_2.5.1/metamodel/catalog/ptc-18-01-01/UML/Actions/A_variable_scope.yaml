@@ -1,8 +1,0 @@
-kind: "Association"
-id: "A_variable_scope"
-name: "A_variable_scope"
-package: "UML::Actions"
-source: "ptc-18-01-01.xml"
-memberEnds:
-  - "StructuredActivityNode-variable"
-  - "Variable-scope"
