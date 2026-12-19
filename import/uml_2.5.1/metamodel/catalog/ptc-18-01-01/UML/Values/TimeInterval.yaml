@@ -1,0 +1,34 @@
+kind: "Class"
+id: "TimeInterval"
+name: "TimeInterval"
+package: "UML::Values"
+source: "ptc-18-01-01.xml"
+comments:
+  - "A TimeInterval defines the range between two TimeExpressions."
+generalizations:
+  - "Interval"
+properties:
+  - id: "TimeInterval-max"
+    name: "max"
+    type: "TimeExpression"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_max_timeInterval"
+    redefinedProperty:
+      - "Interval-max"
+    comments:
+      - "Refers to the TimeExpression denoting the maximum value of the range."
+  - id: "TimeInterval-min"
+    name: "min"
+    type: "TimeExpression"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_min_timeInterval"
+    redefinedProperty:
+      - "Interval-min"
+    comments:
+      - "Refers to the TimeExpression denoting the minimum value of the range."

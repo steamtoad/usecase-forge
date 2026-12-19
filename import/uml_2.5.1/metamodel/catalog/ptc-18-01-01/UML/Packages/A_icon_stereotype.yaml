@@ -1,0 +1,19 @@
+kind: "Association"
+id: "A_icon_stereotype"
+name: "A_icon_stereotype"
+package: "UML::Packages"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "Stereotype-icon"
+  - "A_icon_stereotype-stereotype"
+ownedEnds:
+  - id: "A_icon_stereotype-stereotype"
+    name: "stereotype"
+    type: "Stereotype"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_icon_stereotype"
+    subsettedProperty:
+      - "Element-owner"

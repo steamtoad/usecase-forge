@@ -1,0 +1,29 @@
+kind: "Class"
+id: "Comment"
+name: "Comment"
+package: "UML::CommonStructure"
+source: "ptc-18-01-01.xml"
+comments:
+  - "A Comment is a textual annotation that can be attached to a set of Elements."
+generalizations:
+  - "Element"
+properties:
+  - id: "Comment-annotatedElement"
+    name: "annotatedElement"
+    type: "Element"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    association: "A_annotatedElement_comment"
+    comments:
+      - "References the Element(s) being commented."
+  - id: "Comment-body"
+    name: "body"
+    type: "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#String"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    comments:
+      - "Specifies a string that is the comment."

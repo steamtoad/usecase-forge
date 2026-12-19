@@ -1,0 +1,108 @@
+kind: "Class"
+id: "CallOperationAction"
+name: "CallOperationAction"
+package: "UML::Actions"
+source: "ptc-18-01-01.xml"
+comments:
+  - "A CallOperationAction is a CallAction that transmits an Operation call request to the target object, where it may cause the invocation of associated Behavior. The argument values of the CallOperationAction are passed on the input Parameters of the Operation. If call is synchronous, the execution of the CallOperationAction waits until the execution of the invoked Operation completes and the values of output Parameters of the Operation are placed on the result OutputPins. If the call is asynchronous, the CallOperationAction completes immediately and no results values can be provided."
+generalizations:
+  - "CallAction"
+properties:
+  - id: "CallOperationAction-operation"
+    name: "operation"
+    type: "Operation"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_operation_callOperationAction"
+    comments:
+      - "The Operation being invoked."
+  - id: "CallOperationAction-target"
+    name: "target"
+    type: "InputPin"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    aggregation: "composite"
+    association: "A_target_callOperationAction"
+    subsettedProperty:
+      - "Action-input"
+    comments:
+      - "The InputPin that provides the target object to which the Operation call request is sent."
+operations:
+  - id: "CallOperationAction-outputParameters"
+    name: "outputParameters"
+    isQuery: true
+    parameters:
+      - id: "CallOperationAction-outputParameters-result"
+        name: "result"
+        type: "Parameter"
+        lower: 0
+        upper: "*"
+        isOrdered: true
+        isUnique: true
+        direction: "return"
+    constraints:
+      - id: "CallOperationAction-outputParameters-spec"
+        name: "spec"
+        constrainedElement:
+          - "CallOperationAction-outputParameters"
+        specification:
+          id: "CallOperationAction-outputParameters-spec-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "result = (operation.outputParameters())"
+    bodyCondition:
+      - "CallOperationAction-outputParameters-spec"
+    redefinedOperation:
+      - "CallAction-outputParameters"
+    comments:
+      - "Return the inout, out and return ownedParameters of the Operation being called."
+  - id: "CallOperationAction-inputParameters"
+    name: "inputParameters"
+    isQuery: true
+    parameters:
+      - id: "CallOperationAction-inputParameters-result"
+        name: "result"
+        type: "Parameter"
+        lower: 0
+        upper: "*"
+        isOrdered: true
+        isUnique: true
+        direction: "return"
+    constraints:
+      - id: "CallOperationAction-inputParameters-spec"
+        name: "spec"
+        constrainedElement:
+          - "CallOperationAction-inputParameters"
+        specification:
+          id: "CallOperationAction-inputParameters-spec-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "result = (operation.inputParameters())"
+    bodyCondition:
+      - "CallOperationAction-inputParameters-spec"
+    redefinedOperation:
+      - "CallAction-inputParameters"
+    comments:
+      - "Return the in and inout ownedParameters of the Operation being called."
+constraints:
+  - id: "CallOperationAction-type_target_pin"
+    name: "type_target_pin"
+    constrainedElement:
+      - "CallOperationAction"
+    comments:
+      - "If onPort has no value, the operation must be an owned or inherited feature of the type of the target InputPin, otherwise the Port given by onPort must be an owned or inherited feature of the type of the target InputPin, and the Port must have a required or provided Interface with the operation as an owned or inherited feature."
+    specification:
+      id: "CallOperationAction-type_target_pin-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "if onPort=null then  target.type.oclAsType(Classifier).allFeatures()->includes(operation)\nelse target.type.oclAsType(Classifier).allFeatures()->includes(onPort) and onPort.provided->union(onPort.required).allFeatures()->includes(operation)\nendif"

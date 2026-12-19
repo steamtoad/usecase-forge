@@ -1,0 +1,10 @@
+kind: "Association"
+id: "A_covered_coveredBy"
+name: "A_covered_coveredBy"
+package: "UML::Interactions"
+source: "ptc-18-01-01.xml"
+comments:
+  - "This association shows the lifelines that make up an interaction. A lifeline may be part of more than one interaction use."
+memberEnds:
+  - "InteractionFragment-covered"
+  - "Lifeline-coveredBy"

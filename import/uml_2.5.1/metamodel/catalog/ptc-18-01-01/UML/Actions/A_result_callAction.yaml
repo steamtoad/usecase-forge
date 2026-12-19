@@ -1,0 +1,19 @@
+kind: "Association"
+id: "A_result_callAction"
+name: "A_result_callAction"
+package: "UML::Actions"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "CallAction-result"
+  - "A_result_callAction-callAction"
+ownedEnds:
+  - id: "A_result_callAction-callAction"
+    name: "callAction"
+    type: "CallAction"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_result_callAction"
+    subsettedProperty:
+      - "A_output_action-action"

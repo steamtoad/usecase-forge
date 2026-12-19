@@ -1,0 +1,8 @@
+kind: "Association"
+id: "A_fragment_enclosingInteraction"
+name: "A_fragment_enclosingInteraction"
+package: "UML::Interactions"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "Interaction-fragment"
+  - "InteractionFragment-enclosingInteraction"

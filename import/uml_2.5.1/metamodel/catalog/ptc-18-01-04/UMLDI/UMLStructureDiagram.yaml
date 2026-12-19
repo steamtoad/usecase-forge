@@ -1,0 +1,10 @@
+kind: "Class"
+id: "UMLStructureDiagram"
+name: "UMLStructureDiagram"
+package: "UMLDI"
+source: "ptc-18-01-04.xml"
+isAbstract: true
+comments:
+  - "The most general class for UMLDiagrams depicting structural elements."
+generalizations:
+  - "UMLDiagramWithAssociations"

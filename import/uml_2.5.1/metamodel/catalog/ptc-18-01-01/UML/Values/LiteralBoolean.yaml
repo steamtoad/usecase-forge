@@ -1,0 +1,85 @@
+kind: "Class"
+id: "LiteralBoolean"
+name: "LiteralBoolean"
+package: "UML::Values"
+source: "ptc-18-01-01.xml"
+comments:
+  - "A LiteralBoolean is a specification of a Boolean value."
+generalizations:
+  - "LiteralSpecification"
+properties:
+  - id: "LiteralBoolean-value"
+    name: "value"
+    type: "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Boolean"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    defaultValue:
+      element: "defaultValue"
+      attributes:
+        "xmi:type": "uml:LiteralBoolean"
+        "xmi:id": "LiteralBoolean-value-_defaultValue"
+    comments:
+      - "The specified Boolean value."
+operations:
+  - id: "LiteralBoolean-booleanValue"
+    name: "booleanValue"
+    isQuery: true
+    parameters:
+      - id: "LiteralBoolean-booleanValue-result"
+        name: "result"
+        type: "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Boolean"
+        lower: 1
+        upper: 1
+        isOrdered: false
+        isUnique: true
+        direction: "return"
+    constraints:
+      - id: "LiteralBoolean-booleanValue-spec"
+        name: "spec"
+        constrainedElement:
+          - "LiteralBoolean-booleanValue"
+        specification:
+          id: "LiteralBoolean-booleanValue-spec-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "result = (value)"
+    bodyCondition:
+      - "LiteralBoolean-booleanValue-spec"
+    redefinedOperation:
+      - "ValueSpecification-booleanValue"
+    comments:
+      - "The query booleanValue() gives the value."
+  - id: "LiteralBoolean-isComputable"
+    name: "isComputable"
+    isQuery: true
+    parameters:
+      - id: "LiteralBoolean-isComputable-result"
+        name: "result"
+        type: "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Boolean"
+        lower: 1
+        upper: 1
+        isOrdered: false
+        isUnique: true
+        direction: "return"
+    constraints:
+      - id: "LiteralBoolean-isComputable-spec"
+        name: "spec"
+        constrainedElement:
+          - "LiteralBoolean-isComputable"
+        specification:
+          id: "LiteralBoolean-isComputable-spec-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "result = (true)"
+    bodyCondition:
+      - "LiteralBoolean-isComputable-spec"
+    redefinedOperation:
+      - "ValueSpecification-isComputable"
+    comments:
+      - "The query isComputable() is redefined to be true."

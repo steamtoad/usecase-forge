@@ -1,0 +1,32 @@
+kind: "Class"
+id: "UMLTypedElementLabel"
+name: "UMLTypedElementLabel"
+package: "UMLDI"
+source: "ptc-18-01-04.xml"
+comments:
+  - "For showing text about Slots, InstanceSpecifications, InstanceValues, or elements with a type, such as TypedElements or Connectors."
+generalizations:
+  - "UMLLabel"
+constraints:
+  - id: "UMLTypedElementLabel-modelElement_mult"
+    name: "modelElement_mult"
+    constrainedElement:
+      - "UMLTypedElementLabel"
+    comments:
+      - "UMLTypedElementLabels must have exactly one modelElement."
+    specification:
+      id: "UMLTypedElementLabel-modelElement_mult-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "modelElement->size() = 1"
+  - id: "UMLTypedElementLabel-modelElement_type"
+    name: "modelElement_type"
+    constrainedElement:
+      - "UMLTypedElementLabel"
+    comments:
+      - "modelElement must be a Slot, InstanceSpecification, InstanceValue, or an element with a type, such as a TypedElement or Connector."
+    specification:
+      id: "UMLTypedElementLabel-modelElement_type-_specification"
+      kind: "OpaqueExpression"

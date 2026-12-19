@@ -1,0 +1,8 @@
+kind: "Association"
+id: "A_incoming_target_vertex"
+name: "A_incoming_target_vertex"
+package: "UML::StateMachines"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "Vertex-incoming"
+  - "Transition-target"

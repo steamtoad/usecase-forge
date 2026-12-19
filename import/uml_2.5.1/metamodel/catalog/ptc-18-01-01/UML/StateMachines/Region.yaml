@@ -1,0 +1,313 @@
+kind: "Class"
+id: "Region"
+name: "Region"
+package: "UML::StateMachines"
+source: "ptc-18-01-01.xml"
+comments:
+  - "A Region is a top-level part of a StateMachine or a composite State, that serves as a container for the Vertices and Transitions of the StateMachine. A StateMachine or composite State may contain multiple Regions representing behaviors that may occur in parallel."
+generalizations:
+  - "Namespace"
+  - "RedefinableElement"
+properties:
+  - id: "Region-extendedRegion"
+    name: "extendedRegion"
+    type: "Region"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_extendedRegion_region"
+    subsettedProperty:
+      - "RedefinableElement-redefinedElement"
+    comments:
+      - "The region of which this region is an extension."
+  - id: "Region-redefinitionContext"
+    name: "redefinitionContext"
+    type: "Classifier"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    isReadOnly: true
+    isDerived: true
+    association: "A_redefinitionContext_region"
+    redefinedProperty:
+      - "RedefinableElement-redefinitionContext"
+    comments:
+      - "References the Classifier in which context this element may be redefined."
+  - id: "Region-state"
+    name: "state"
+    type: "State"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_region_state"
+    subsettedProperty:
+      - "NamedElement-namespace"
+    comments:
+      - "The State that owns the Region. If a Region is owned by a State, then it cannot also be owned by a StateMachine."
+  - id: "Region-stateMachine"
+    name: "stateMachine"
+    type: "StateMachine"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_region_stateMachine"
+    subsettedProperty:
+      - "NamedElement-namespace"
+    comments:
+      - "The StateMachine that owns the Region. If a Region is owned by a StateMachine, then it cannot also be owned by a State."
+  - id: "Region-subvertex"
+    name: "subvertex"
+    type: "Vertex"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    aggregation: "composite"
+    association: "A_subvertex_container"
+    subsettedProperty:
+      - "Namespace-ownedMember"
+    comments:
+      - "The set of Vertices that are owned by this Region."
+  - id: "Region-transition"
+    name: "transition"
+    type: "Transition"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    aggregation: "composite"
+    association: "A_transition_container"
+    subsettedProperty:
+      - "Namespace-ownedMember"
+    comments:
+      - "The set of Transitions owned by the Region."
+operations:
+  - id: "Region-belongsToPSM"
+    name: "belongsToPSM"
+    isQuery: true
+    parameters:
+      - id: "Region-belongsToPSM-result"
+        name: "result"
+        type: "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Boolean"
+        lower: 1
+        upper: 1
+        isOrdered: false
+        isUnique: true
+        direction: "return"
+    constraints:
+      - id: "Region-belongsToPSM-spec"
+        name: "spec"
+        constrainedElement:
+          - "Region-belongsToPSM"
+        specification:
+          id: "Region-belongsToPSM-spec-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "result = (if  stateMachine <> null \nthen\n  stateMachine.oclIsKindOf(ProtocolStateMachine)\nelse \n  state <> null  implies  state.container.belongsToPSM()\nendif )"
+    bodyCondition:
+      - "Region-belongsToPSM-spec"
+    comments:
+      - "The operation belongsToPSM () checks if the Region belongs to a ProtocolStateMachine."
+  - id: "Region-containingStateMachine"
+    name: "containingStateMachine"
+    isQuery: true
+    parameters:
+      - id: "Region-containingStateMachine-result"
+        name: "result"
+        type: "StateMachine"
+        lower: 1
+        upper: 1
+        isOrdered: false
+        isUnique: true
+        direction: "return"
+    constraints:
+      - id: "Region-containingStateMachine-spec"
+        name: "spec"
+        constrainedElement:
+          - "Region-containingStateMachine"
+        specification:
+          id: "Region-containingStateMachine-spec-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "result = (if stateMachine = null \nthen\n  state.containingStateMachine()\nelse\n  stateMachine\nendif)"
+    bodyCondition:
+      - "Region-containingStateMachine-spec"
+    comments:
+      - "The operation containingStateMachine() returns the StateMachine in which this Region is defined."
+  - id: "Region-isConsistentWith"
+    name: "isConsistentWith"
+    isQuery: true
+    parameters:
+      - id: "Region-isConsistentWith-result"
+        name: "result"
+        type: "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Boolean"
+        lower: 1
+        upper: 1
+        isOrdered: false
+        isUnique: true
+        direction: "return"
+      - id: "Region-isConsistentWith-redefiningElement"
+        name: "redefiningElement"
+        type: "RedefinableElement"
+        lower: 1
+        upper: 1
+        isOrdered: false
+        isUnique: true
+    constraints:
+      - id: "Region-isConsistentWith-spec"
+        name: "spec"
+        constrainedElement:
+          - "Region-isConsistentWith"
+        specification:
+          id: "Region-isConsistentWith-spec-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "result = true"
+      - id: "Region-isConsistentWith-pre"
+        name: "pre"
+        constrainedElement:
+          - "Region-isConsistentWith"
+        specification:
+          id: "Region-isConsistentWith-pre-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "redefiningElement.isRedefinitionContextValid(self)"
+    bodyCondition:
+      - "Region-isConsistentWith-spec"
+    precondition:
+      - "Region-isConsistentWith-pre"
+    redefinedOperation:
+      - "RedefinableElement-isConsistentWith"
+    comments:
+      - "The query isConsistentWith specifies that a Region can be redefined by any Region for which the redefinition context is valid (see the isRedefinitionContextValid operation). Note that consistency requirements for the redefinition of Vertices and Transitions within a redefining Region are specified by the isConsistentWith and isRedefinitionContextValid operations for Vertex (and its subclasses) and Transition."
+  - id: "Region-isRedefinitionContextValid"
+    name: "isRedefinitionContextValid"
+    isQuery: true
+    parameters:
+      - id: "Region-isRedefinitionContextValid-result"
+        name: "result"
+        type: "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Boolean"
+        lower: 1
+        upper: 1
+        isOrdered: false
+        isUnique: true
+        direction: "return"
+      - id: "Region-isRedefinitionContextValid-redefinedElement"
+        name: "redefinedElement"
+        type: "RedefinableElement"
+        lower: 1
+        upper: 1
+        isOrdered: false
+        isUnique: true
+    constraints:
+      - id: "Region-isRedefinitionContextValid-spec"
+        name: "spec"
+        constrainedElement:
+          - "Region-isRedefinitionContextValid"
+        specification:
+          id: "Region-isRedefinitionContextValid-spec-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "result = (if redefinedElement.oclIsKindOf(Region) then\n  let redefinedRegion : Region = redefinedElement.oclAsType(Region) in\n    if stateMachine->isEmpty() then\n    -- the Region is owned by a State\n      (state.redefinedState->notEmpty() and state.redefinedState.region->includes(redefinedRegion))\n    else -- the region is owned by a StateMachine\n      (stateMachine.extendedStateMachine->notEmpty() and\n        stateMachine.extendedStateMachine->exists(sm : StateMachine |\n          sm.region->includes(redefinedRegion)))\n    endif\nelse\n  false\nendif)"
+    bodyCondition:
+      - "Region-isRedefinitionContextValid-spec"
+    redefinedOperation:
+      - "RedefinableElement-isRedefinitionContextValid"
+    comments:
+      - "The query isRedefinitionContextValid() specifies whether the redefinition contexts of a Region are properly related to the redefinition contexts of the specified Region to allow this element to redefine the other. The containing StateMachine or State of a redefining Region must Redefine the containing StateMachine or State of the redefined Region."
+  - id: "Region-redefinitionContext.1"
+    name: "redefinitionContext"
+    isQuery: true
+    parameters:
+      - id: "Region-redefinitionContext.1-result"
+        name: "result"
+        type: "Classifier"
+        lower: 1
+        upper: 1
+        isOrdered: false
+        isUnique: true
+        direction: "return"
+    constraints:
+      - id: "Region-redefinitionContext.1-spec"
+        name: "spec"
+        constrainedElement:
+          - "Region-redefinitionContext.1"
+          - "Region-redefinitionContext"
+        specification:
+          id: "Region-redefinitionContext.1-spec-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "result = containingStateMachine()"
+    bodyCondition:
+      - "Region-redefinitionContext.1-spec"
+    comments:
+      - "The redefinition context of a Region is the nearest containing StateMachine."
+constraints:
+  - id: "Region-deep_history_vertex"
+    name: "deep_history_vertex"
+    constrainedElement:
+      - "Region"
+    comments:
+      - "A Region can have at most one deep history Vertex."
+    specification:
+      id: "Region-deep_history_vertex-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "self.subvertex->select (oclIsKindOf(Pseudostate))->collect(oclAsType(Pseudostate))->\n   select(kind = PseudostateKind::deepHistory)->size() <= 1\n"
+  - id: "Region-shallow_history_vertex"
+    name: "shallow_history_vertex"
+    constrainedElement:
+      - "Region"
+    comments:
+      - "A Region can have at most one shallow history Vertex."
+    specification:
+      id: "Region-shallow_history_vertex-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "subvertex->select(oclIsKindOf(Pseudostate))->collect(oclAsType(Pseudostate))->\n  select(kind = PseudostateKind::shallowHistory)->size() <= 1\n"
+  - id: "Region-owned"
+    name: "owned"
+    constrainedElement:
+      - "Region"
+    comments:
+      - "If a Region is owned by a StateMachine, then it cannot also be owned by a State and vice versa."
+    specification:
+      id: "Region-owned-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "(stateMachine <> null implies state = null) and (state <> null implies stateMachine = null)"
+  - id: "Region-initial_vertex"
+    name: "initial_vertex"
+    constrainedElement:
+      - "Region"
+    comments:
+      - "A Region can have at most one initial Vertex."
+    specification:
+      id: "Region-initial_vertex-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "self.subvertex->select (oclIsKindOf(Pseudostate))->collect(oclAsType(Pseudostate))->\n  select(kind = PseudostateKind::initial)->size() <= 1\n"

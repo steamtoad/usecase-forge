@@ -1,0 +1,14 @@
+kind: "Stereotype"
+id: "Call"
+name: "Call"
+package: "StandardProfile"
+source: "ptc-18-01-03.xml"
+properties:
+  - id: "Call-base_Usage"
+    name: "base_Usage"
+    type: "http://www.omg.org/spec/UML/20161101/UML.xmi#Usage"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "Usage_Call"

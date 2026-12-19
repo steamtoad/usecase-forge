@@ -1,0 +1,49 @@
+kind: "Class"
+id: "ProfileApplication"
+name: "ProfileApplication"
+package: "UML::Packages"
+source: "ptc-18-01-01.xml"
+comments:
+  - "A profile application is used to show which profiles have been applied to a package."
+generalizations:
+  - "DirectedRelationship"
+properties:
+  - id: "ProfileApplication-appliedProfile"
+    name: "appliedProfile"
+    type: "Profile"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_appliedProfile_profileApplication"
+    subsettedProperty:
+      - "DirectedRelationship-target"
+    comments:
+      - "References the Profiles that are applied to a Package through this ProfileApplication."
+  - id: "ProfileApplication-applyingPackage"
+    name: "applyingPackage"
+    type: "Package"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_profileApplication_applyingPackage"
+    subsettedProperty:
+      - "DirectedRelationship-source"
+      - "Element-owner"
+    comments:
+      - "The package that owns the profile application."
+  - id: "ProfileApplication-isStrict"
+    name: "isStrict"
+    type: "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Boolean"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    defaultValue:
+      element: "defaultValue"
+      attributes:
+        "xmi:type": "uml:LiteralBoolean"
+        "xmi:id": "ProfileApplication-isStrict-_defaultValue"
+    comments:
+      - "Specifies that the Profile filtering rules for the metaclasses of the referenced metamodel shall be strictly applied."

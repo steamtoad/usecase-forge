@@ -1,0 +1,110 @@
+kind: "Class"
+id: "CallAction"
+name: "CallAction"
+package: "UML::Actions"
+source: "ptc-18-01-01.xml"
+isAbstract: true
+comments:
+  - "CallAction is an abstract class for Actions that invoke a Behavior with given argument values and (if the invocation is synchronous) receive reply values."
+generalizations:
+  - "InvocationAction"
+properties:
+  - id: "CallAction-isSynchronous"
+    name: "isSynchronous"
+    type: "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Boolean"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    defaultValue:
+      element: "defaultValue"
+      attributes:
+        "xmi:type": "uml:LiteralBoolean"
+        "xmi:id": "CallAction-isSynchronous-_defaultValue"
+        "value": "true"
+    comments:
+      - "If true, the call is synchronous and the caller waits for completion of the invoked Behavior. If false, the call is asynchronous and the caller proceeds immediately and cannot receive return values."
+  - id: "CallAction-result"
+    name: "result"
+    type: "OutputPin"
+    lower: 0
+    upper: "*"
+    isOrdered: true
+    isUnique: true
+    aggregation: "composite"
+    association: "A_result_callAction"
+    subsettedProperty:
+      - "Action-output"
+    comments:
+      - "The OutputPins on which the reply values from the invocation are placed (if the call is synchronous)."
+operations:
+  - id: "CallAction-inputParameters"
+    name: "inputParameters"
+    isQuery: true
+    isAbstract: true
+    parameters:
+      - id: "CallAction-inputParameters-result"
+        name: "result"
+        type: "Parameter"
+        lower: 0
+        upper: "*"
+        isOrdered: true
+        isUnique: true
+        direction: "return"
+    comments:
+      - "Return the in and inout ownedParameters of the Behavior or Operation being called. (This operation is abstract and should be overridden by subclasses of CallAction.)"
+  - id: "CallAction-outputParameters"
+    name: "outputParameters"
+    isQuery: true
+    isAbstract: true
+    parameters:
+      - id: "CallAction-outputParameters-result"
+        name: "result"
+        type: "Parameter"
+        lower: 0
+        upper: "*"
+        isOrdered: true
+        isUnique: true
+        direction: "return"
+    comments:
+      - "Return the inout, out and return ownedParameters of the Behavior or Operation being called. (This operation is abstract and should be overridden by subclasses of CallAction.)"
+constraints:
+  - id: "CallAction-argument_pins"
+    name: "argument_pins"
+    constrainedElement:
+      - "CallAction"
+    comments:
+      - "The number of argument InputPins must be the same as the number of input (in and inout) ownedParameters of the called Behavior or Operation. The type, ordering and multiplicity of each argument InputPin must be consistent with the corresponding input Parameter."
+    specification:
+      id: "CallAction-argument_pins-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "let parameter: OrderedSet(Parameter) = self.inputParameters() in\nargument->size() = parameter->size() and\nSequence{1..argument->size()}->forAll(i | \n\targument->at(i).type.conformsTo(parameter->at(i).type) and \n\targument->at(i).isOrdered = parameter->at(i).isOrdered and\n\targument->at(i).compatibleWith(parameter->at(i)))"
+  - id: "CallAction-result_pins"
+    name: "result_pins"
+    constrainedElement:
+      - "CallAction"
+    comments:
+      - "The number of result OutputPins must be the same as the number of output (inout, out and return) ownedParameters of the called Behavior or Operation. The type, ordering and multiplicity of each result OutputPin must be consistent with the corresponding input Parameter."
+    specification:
+      id: "CallAction-result_pins-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "let parameter: OrderedSet(Parameter) = self.outputParameters() in\nresult->size() = parameter->size() and\nSequence{1..result->size()}->forAll(i | \n\tparameter->at(i).type.conformsTo(result->at(i).type) and \n\tparameter->at(i).isOrdered = result->at(i).isOrdered and\n\tparameter->at(i).compatibleWith(result->at(i)))"
+  - id: "CallAction-synchronous_call"
+    name: "synchronous_call"
+    constrainedElement:
+      - "CallAction"
+    comments:
+      - "Only synchronous CallActions can have result OutputPins."
+    specification:
+      id: "CallAction-synchronous_call-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "result->notEmpty() implies isSynchronous"

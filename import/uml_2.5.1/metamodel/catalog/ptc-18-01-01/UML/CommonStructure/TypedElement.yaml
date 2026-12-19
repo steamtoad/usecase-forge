@@ -1,0 +1,21 @@
+kind: "Class"
+id: "TypedElement"
+name: "TypedElement"
+package: "UML::CommonStructure"
+source: "ptc-18-01-01.xml"
+isAbstract: true
+comments:
+  - "A TypedElement is a NamedElement that may have a Type specified for it."
+generalizations:
+  - "NamedElement"
+properties:
+  - id: "TypedElement-type"
+    name: "type"
+    type: "Type"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_type_typedElement"
+    comments:
+      - "The type of the TypedElement."

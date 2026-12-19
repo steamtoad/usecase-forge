@@ -1,0 +1,19 @@
+kind: "Association"
+id: "A_UMLBehaviorDiagram_modelElement_umlDiagramElement"
+name: "A_UMLBehaviorDiagram_modelElement_umlDiagramElement"
+package: "UMLDI"
+source: "ptc-18-01-04.xml"
+memberEnds:
+  - "UMLBehaviorDiagram-modelElement"
+  - "A_UMLBehaviorDiagram_modelElement_umlDiagramElement-umlDiagramElement"
+ownedEnds:
+  - id: "A_UMLBehaviorDiagram_modelElement_umlDiagramElement-umlDiagramElement"
+    name: "umlDiagramElement"
+    type: "UMLBehaviorDiagram"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    association: "A_UMLBehaviorDiagram_modelElement_umlDiagramElement"
+    redefinedProperty:
+      - "A_UMLDiagramElement_modelElement_umlDiagramElement-umlDiagramElement"

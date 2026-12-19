@@ -1,0 +1,19 @@
+kind: "Class"
+id: "Model"
+name: "Model"
+package: "UML::Packages"
+source: "ptc-18-01-01.xml"
+comments:
+  - "A model captures a view of a physical system. It is an abstraction of the physical system, with a certain purpose. This purpose determines what is to be included in the model and what is irrelevant. Thus the model completely describes those aspects of the physical system that are relevant to the purpose of the model, at the appropriate level of detail."
+generalizations:
+  - "Package"
+properties:
+  - id: "Model-viewpoint"
+    name: "viewpoint"
+    type: "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#String"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    comments:
+      - "The name of the viewpoint that is expressed by a model (this name may refer to a profile definition)."

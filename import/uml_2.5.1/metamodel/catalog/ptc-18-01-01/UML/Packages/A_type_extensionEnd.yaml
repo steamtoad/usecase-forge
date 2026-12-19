@@ -1,0 +1,19 @@
+kind: "Association"
+id: "A_type_extensionEnd"
+name: "A_type_extensionEnd"
+package: "UML::Packages"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "ExtensionEnd-type"
+  - "A_type_extensionEnd-extensionEnd"
+ownedEnds:
+  - id: "A_type_extensionEnd-extensionEnd"
+    name: "extensionEnd"
+    type: "ExtensionEnd"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    association: "A_type_extensionEnd"
+    subsettedProperty:
+      - "A_type_typedElement-typedElement"

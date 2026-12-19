@@ -1,0 +1,51 @@
+kind: "Class"
+id: "TimeEvent"
+name: "TimeEvent"
+package: "UML::CommonBehavior"
+source: "ptc-18-01-01.xml"
+comments:
+  - "A TimeEvent is an Event that occurs at a specific point in time."
+generalizations:
+  - "Event"
+properties:
+  - id: "TimeEvent-isRelative"
+    name: "isRelative"
+    type: "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Boolean"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    defaultValue:
+      element: "defaultValue"
+      attributes:
+        "xmi:type": "uml:LiteralBoolean"
+        "xmi:id": "TimeEvent-isRelative-_defaultValue"
+    comments:
+      - "Specifies whether the TimeEvent is specified as an absolute or relative time."
+  - id: "TimeEvent-when"
+    name: "when"
+    type: "TimeExpression"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    aggregation: "composite"
+    association: "A_when_timeEvent"
+    subsettedProperty:
+      - "Element-ownedElement"
+    comments:
+      - "Specifies the time of the TimeEvent."
+constraints:
+  - id: "TimeEvent-when_non_negative"
+    name: "when_non_negative"
+    constrainedElement:
+      - "TimeEvent"
+    comments:
+      - "The ValueSpecification when must return a non-negative Integer."
+    specification:
+      id: "TimeEvent-when_non_negative-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "when.integerValue() >= 0"

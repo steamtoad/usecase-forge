@@ -1,0 +1,17 @@
+kind: "Association"
+id: "A_operation_callEvent"
+name: "A_operation_callEvent"
+package: "UML::CommonBehavior"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "CallEvent-operation"
+  - "A_operation_callEvent-callEvent"
+ownedEnds:
+  - id: "A_operation_callEvent-callEvent"
+    name: "callEvent"
+    type: "CallEvent"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    association: "A_operation_callEvent"

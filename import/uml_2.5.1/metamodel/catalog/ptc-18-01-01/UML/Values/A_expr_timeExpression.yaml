@@ -1,0 +1,19 @@
+kind: "Association"
+id: "A_expr_timeExpression"
+name: "A_expr_timeExpression"
+package: "UML::Values"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "TimeExpression-expr"
+  - "A_expr_timeExpression-timeExpression"
+ownedEnds:
+  - id: "A_expr_timeExpression-timeExpression"
+    name: "timeExpression"
+    type: "TimeExpression"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_expr_timeExpression"
+    subsettedProperty:
+      - "Element-owner"

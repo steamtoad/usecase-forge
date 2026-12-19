@@ -1,0 +1,17 @@
+kind: "Association"
+id: "A_execution_executionOccurrenceSpecification"
+name: "A_execution_executionOccurrenceSpecification"
+package: "UML::Interactions"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "ExecutionOccurrenceSpecification-execution"
+  - "A_execution_executionOccurrenceSpecification-executionOccurrenceSpecification"
+ownedEnds:
+  - id: "A_execution_executionOccurrenceSpecification-executionOccurrenceSpecification"
+    name: "executionOccurrenceSpecification"
+    type: "ExecutionOccurrenceSpecification"
+    lower: 0
+    upper: 2
+    isOrdered: false
+    isUnique: true
+    association: "A_execution_executionOccurrenceSpecification"

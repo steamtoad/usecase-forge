@@ -1,0 +1,18 @@
+kind: "Association"
+id: "A_referred_protocolTransition"
+name: "A_referred_protocolTransition"
+package: "UML::StateMachines"
+source: "ptc-18-01-01.xml"
+isDerived: true
+memberEnds:
+  - "ProtocolTransition-referred"
+  - "A_referred_protocolTransition-protocolTransition"
+ownedEnds:
+  - id: "A_referred_protocolTransition-protocolTransition"
+    name: "protocolTransition"
+    type: "ProtocolTransition"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    association: "A_referred_protocolTransition"

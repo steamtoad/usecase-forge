@@ -1,0 +1,52 @@
+kind: "Class"
+id: "TimeConstraint"
+name: "TimeConstraint"
+package: "UML::Values"
+source: "ptc-18-01-01.xml"
+comments:
+  - "A TimeConstraint is a Constraint that refers to a TimeInterval."
+generalizations:
+  - "IntervalConstraint"
+properties:
+  - id: "TimeConstraint-firstEvent"
+    name: "firstEvent"
+    type: "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Boolean"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    defaultValue:
+      element: "defaultValue"
+      attributes:
+        "xmi:type": "uml:LiteralBoolean"
+        "xmi:id": "TimeConstraint-firstEvent-_defaultValue"
+        "value": "true"
+    comments:
+      - "The value of firstEvent is related to the constrainedElement. If firstEvent is true, then the corresponding observation event is the first time instant the execution enters the constrainedElement. If firstEvent is false, then the corresponding observation event is the last time instant the execution is within the constrainedElement."
+  - id: "TimeConstraint-specification"
+    name: "specification"
+    type: "TimeInterval"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    aggregation: "composite"
+    association: "A_specification_timeConstraint"
+    redefinedProperty:
+      - "IntervalConstraint-specification"
+    comments:
+      - "TheTimeInterval constraining the duration."
+constraints:
+  - id: "TimeConstraint-has_one_constrainedElement"
+    name: "has_one_constrainedElement"
+    constrainedElement:
+      - "TimeConstraint"
+    comments:
+      - "A TimeConstraint has one constrainedElement."
+    specification:
+      id: "TimeConstraint-has_one_constrainedElement-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "constrainedElement->size() = 1"

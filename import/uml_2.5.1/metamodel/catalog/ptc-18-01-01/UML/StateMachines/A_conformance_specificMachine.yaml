@@ -1,0 +1,8 @@
+kind: "Association"
+id: "A_conformance_specificMachine"
+name: "A_conformance_specificMachine"
+package: "UML::StateMachines"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "ProtocolStateMachine-conformance"
+  - "ProtocolConformance-specificMachine"

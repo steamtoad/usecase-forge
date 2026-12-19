@@ -1,0 +1,19 @@
+kind: "Association"
+id: "A_specification_owningConstraint"
+name: "A_specification_owningConstraint"
+package: "UML::CommonStructure"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "Constraint-specification"
+  - "A_specification_owningConstraint-owningConstraint"
+ownedEnds:
+  - id: "A_specification_owningConstraint-owningConstraint"
+    name: "owningConstraint"
+    type: "Constraint"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_specification_owningConstraint"
+    subsettedProperty:
+      - "Element-owner"

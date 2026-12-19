@@ -1,0 +1,17 @@
+kind: "Association"
+id: "A_end_linkEndData"
+name: "A_end_linkEndData"
+package: "UML::Actions"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "LinkEndData-end"
+  - "A_end_linkEndData-linkEndData"
+ownedEnds:
+  - id: "A_end_linkEndData-linkEndData"
+    name: "linkEndData"
+    type: "LinkEndData"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    association: "A_end_linkEndData"

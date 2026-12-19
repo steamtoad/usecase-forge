@@ -1,0 +1,14 @@
+kind: "Stereotype"
+id: "Realization"
+name: "Realization"
+package: "StandardProfile"
+source: "ptc-18-01-03.xml"
+properties:
+  - id: "Realization-base_Classifier"
+    name: "base_Classifier"
+    type: "http://www.omg.org/spec/UML/20161101/UML.xmi#Classifier"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "Classifier_Realization"

@@ -1,0 +1,17 @@
+kind: "Association"
+id: "A_value_qualifierValue"
+name: "A_value_qualifierValue"
+package: "UML::Actions"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "QualifierValue-value"
+  - "A_value_qualifierValue-qualifierValue"
+ownedEnds:
+  - id: "A_value_qualifierValue-qualifierValue"
+    name: "qualifierValue"
+    type: "QualifierValue"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_value_qualifierValue"

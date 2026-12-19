@@ -1,0 +1,17 @@
+kind: "Association"
+id: "A_partWithPort_connectorEnd"
+name: "A_partWithPort_connectorEnd"
+package: "UML::StructuredClassifiers"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "ConnectorEnd-partWithPort"
+  - "A_partWithPort_connectorEnd-connectorEnd"
+ownedEnds:
+  - id: "A_partWithPort_connectorEnd-connectorEnd"
+    name: "connectorEnd"
+    type: "ConnectorEnd"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    association: "A_partWithPort_connectorEnd"

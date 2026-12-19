@@ -1,0 +1,18 @@
+kind: "Extension"
+id: "Class_ImplementationClass"
+name: "Class_ImplementationClass"
+package: "StandardProfile"
+source: "ptc-18-01-03.xml"
+memberEnds:
+  - "Class_ImplementationClass-extension_ImplementationClass"
+  - "ImplementationClass-base_Class"
+ownedEnds:
+  - id: "Class_ImplementationClass-extension_ImplementationClass"
+    name: "extension_ImplementationClass"
+    type: "ImplementationClass"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    aggregation: "composite"
+    association: "Class_ImplementationClass"

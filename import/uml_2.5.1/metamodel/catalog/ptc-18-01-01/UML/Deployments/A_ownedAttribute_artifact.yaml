@@ -1,0 +1,20 @@
+kind: "Association"
+id: "A_ownedAttribute_artifact"
+name: "A_ownedAttribute_artifact"
+package: "UML::Deployments"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "Artifact-ownedAttribute"
+  - "A_ownedAttribute_artifact-artifact"
+ownedEnds:
+  - id: "A_ownedAttribute_artifact-artifact"
+    name: "artifact"
+    type: "Artifact"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_ownedAttribute_artifact"
+    subsettedProperty:
+      - "A_attribute_classifier-classifier"
+      - "NamedElement-namespace"

@@ -1,0 +1,20 @@
+kind: "Class"
+id: "BehaviorExecutionSpecification"
+name: "BehaviorExecutionSpecification"
+package: "UML::Interactions"
+source: "ptc-18-01-01.xml"
+comments:
+  - "A BehaviorExecutionSpecification is a kind of ExecutionSpecification representing the execution of a Behavior."
+generalizations:
+  - "ExecutionSpecification"
+properties:
+  - id: "BehaviorExecutionSpecification-behavior"
+    name: "behavior"
+    type: "Behavior"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_behavior_behaviorExecutionSpecification"
+    comments:
+      - "Behavior whose execution is occurring."

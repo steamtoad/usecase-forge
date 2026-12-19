@@ -1,0 +1,19 @@
+kind: "Association"
+id: "A_UMLDiagramElement_localStyle_styledElement"
+name: "A_UMLDiagramElement_localStyle_styledElement"
+package: "UMLDI"
+source: "ptc-18-01-04.xml"
+memberEnds:
+  - "UMLDiagramElement-localStyle"
+  - "A_UMLDiagramElement_localStyle_styledElement-styledElement"
+ownedEnds:
+  - id: "A_UMLDiagramElement_localStyle_styledElement-styledElement"
+    name: "styledElement"
+    type: "UMLDiagramElement"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_UMLDiagramElement_localStyle_styledElement"
+    redefinedProperty:
+      - "http://www.omg.org/spec/DD/20131001/DI.xmi#A_sharedStyle_styledElement-styledElement"

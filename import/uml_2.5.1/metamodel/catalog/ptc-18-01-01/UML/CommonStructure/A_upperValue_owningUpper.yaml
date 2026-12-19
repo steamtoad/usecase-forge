@@ -1,0 +1,19 @@
+kind: "Association"
+id: "A_upperValue_owningUpper"
+name: "A_upperValue_owningUpper"
+package: "UML::CommonStructure"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "MultiplicityElement-upperValue"
+  - "A_upperValue_owningUpper-owningUpper"
+ownedEnds:
+  - id: "A_upperValue_owningUpper-owningUpper"
+    name: "owningUpper"
+    type: "MultiplicityElement"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_upperValue_owningUpper"
+    subsettedProperty:
+      - "Element-owner"

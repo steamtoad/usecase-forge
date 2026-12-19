@@ -1,0 +1,432 @@
+kind: "Class"
+id: "State"
+name: "State"
+package: "UML::StateMachines"
+source: "ptc-18-01-01.xml"
+comments:
+  - "A State models a situation during which some (usually implicit) invariant condition holds."
+generalizations:
+  - "Namespace"
+  - "Vertex"
+properties:
+  - id: "State-connection"
+    name: "connection"
+    type: "ConnectionPointReference"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    aggregation: "composite"
+    association: "A_connection_state"
+    subsettedProperty:
+      - "Namespace-ownedMember"
+    comments:
+      - "The entry and exit connection points used in conjunction with this (submachine) State, i.e., as targets and sources, respectively, in the Region with the submachine State. A connection point reference references the corresponding definition of a connection point Pseudostate in the StateMachine referenced by the submachine State."
+  - id: "State-connectionPoint"
+    name: "connectionPoint"
+    type: "Pseudostate"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    aggregation: "composite"
+    association: "A_connectionPoint_state"
+    subsettedProperty:
+      - "Namespace-ownedMember"
+    comments:
+      - "The entry and exit Pseudostates of a composite State. These can only be entry or exit Pseudostates, and they must have different names. They can only be defined for composite States."
+  - id: "State-deferrableTrigger"
+    name: "deferrableTrigger"
+    type: "Trigger"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    aggregation: "composite"
+    association: "A_deferrableTrigger_state"
+    subsettedProperty:
+      - "Element-ownedElement"
+    comments:
+      - "A list of Triggers that are candidates to be retained by the StateMachine if they trigger no Transitions out of the State (not consumed). A deferred Trigger is retained until the StateMachine reaches a State configuration where it is no longer deferred."
+  - id: "State-doActivity"
+    name: "doActivity"
+    type: "Behavior"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    aggregation: "composite"
+    association: "A_doActivity_state"
+    subsettedProperty:
+      - "Element-ownedElement"
+    comments:
+      - "An optional Behavior that is executed while being in the State. The execution starts when this State is entered, and ceases either by itself when done, or when the State is exited, whichever comes first."
+  - id: "State-entry"
+    name: "entry"
+    type: "Behavior"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    aggregation: "composite"
+    association: "A_entry_state"
+    subsettedProperty:
+      - "Element-ownedElement"
+    comments:
+      - "An optional Behavior that is executed whenever this State is entered regardless of the Transition taken to reach the State. If defined, entry Behaviors are always executed to completion prior to any internal Behavior or Transitions performed within the State."
+  - id: "State-exit"
+    name: "exit"
+    type: "Behavior"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    aggregation: "composite"
+    association: "A_exit_state"
+    subsettedProperty:
+      - "Element-ownedElement"
+    comments:
+      - "An optional Behavior that is executed whenever this State is exited regardless of which Transition was taken out of the State. If defined, exit Behaviors are always executed to completion only after all internal and transition Behaviors have completed execution."
+  - id: "State-isComposite"
+    name: "isComposite"
+    type: "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Boolean"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    isReadOnly: true
+    isDerived: true
+    comments:
+      - "A state with isComposite=true is said to be a composite State. A composite State is a State that contains at least one Region."
+  - id: "State-isOrthogonal"
+    name: "isOrthogonal"
+    type: "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Boolean"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    isReadOnly: true
+    isDerived: true
+    comments:
+      - "A State with isOrthogonal=true is said to be an orthogonal composite State An orthogonal composite State contains two or more Regions."
+  - id: "State-isSimple"
+    name: "isSimple"
+    type: "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Boolean"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    isReadOnly: true
+    isDerived: true
+    comments:
+      - "A State with isSimple=true is said to be a simple State A simple State does not have any Regions and it does not refer to any submachine StateMachine."
+  - id: "State-isSubmachineState"
+    name: "isSubmachineState"
+    type: "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Boolean"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    isReadOnly: true
+    isDerived: true
+    comments:
+      - "A State with isSubmachineState=true is said to be a submachine State Such a State refers to another StateMachine(submachine)."
+  - id: "State-region"
+    name: "region"
+    type: "Region"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    aggregation: "composite"
+    association: "A_region_state"
+    subsettedProperty:
+      - "Namespace-ownedMember"
+    comments:
+      - "The Regions owned directly by the State."
+  - id: "State-stateInvariant"
+    name: "stateInvariant"
+    type: "Constraint"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    aggregation: "composite"
+    association: "A_stateInvariant_owningState"
+    subsettedProperty:
+      - "Namespace-ownedRule"
+    comments:
+      - "Specifies conditions that are always true when this State is the current State. In ProtocolStateMachines state invariants are additional conditions to the preconditions of the outgoing Transitions, and to the postcondition of the incoming Transitions."
+  - id: "State-submachine"
+    name: "submachine"
+    type: "StateMachine"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_submachineState_submachine"
+    comments:
+      - "The StateMachine that is to be inserted in place of the (submachine) State."
+operations:
+  - id: "State-containingStateMachine"
+    name: "containingStateMachine"
+    isQuery: true
+    parameters:
+      - id: "State-containingStateMachine-result"
+        name: "result"
+        type: "StateMachine"
+        lower: 1
+        upper: 1
+        isOrdered: false
+        isUnique: true
+        direction: "return"
+    constraints:
+      - id: "State-containingStateMachine-spec"
+        name: "spec"
+        constrainedElement:
+          - "State-containingStateMachine"
+        specification:
+          id: "State-containingStateMachine-spec-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "result = (container.containingStateMachine())"
+    bodyCondition:
+      - "State-containingStateMachine-spec"
+    redefinedOperation:
+      - "Vertex-containingStateMachine"
+    comments:
+      - "The query containingStateMachine() returns the StateMachine that contains the State either directly or transitively."
+  - id: "State-isComposite.1"
+    name: "isComposite"
+    isQuery: true
+    parameters:
+      - id: "State-isComposite.1-result"
+        name: "result"
+        type: "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Boolean"
+        lower: 1
+        upper: 1
+        isOrdered: false
+        isUnique: true
+        direction: "return"
+    constraints:
+      - id: "State-isComposite.1-spec"
+        name: "spec"
+        constrainedElement:
+          - "State-isComposite.1"
+          - "State-isComposite"
+        specification:
+          id: "State-isComposite.1-spec-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "result = (region->notEmpty())"
+    bodyCondition:
+      - "State-isComposite.1-spec"
+    comments:
+      - "A composite State is a State with at least one Region."
+  - id: "State-isConsistentWith"
+    name: "isConsistentWith"
+    isQuery: true
+    parameters:
+      - id: "State-isConsistentWith-result"
+        name: "result"
+        type: "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Boolean"
+        lower: 1
+        upper: 1
+        isOrdered: false
+        isUnique: true
+        direction: "return"
+      - id: "State-isConsistentWith-redefiningElement"
+        name: "redefiningElement"
+        type: "RedefinableElement"
+        lower: 1
+        upper: 1
+        isOrdered: false
+        isUnique: true
+    constraints:
+      - id: "State-isConsistentWith-spec"
+        name: "spec"
+        constrainedElement:
+          - "State-isConsistentWith"
+        specification:
+          id: "State-isConsistentWith-spec-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "result = (redefiningElement.oclIsTypeOf(State) and \n  let redefiningState : State = redefiningElement.oclAsType(State) in\n    submachine <> null implies (redefiningState.submachine <> null and\n      redefiningState.submachine.extendedStateMachine->includes(submachine)))"
+      - id: "State-isConsistentWith-pre"
+        name: "pre"
+        constrainedElement:
+          - "State-isConsistentWith"
+        specification:
+          id: "State-isConsistentWith-pre-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "redefiningElement.isRedefinitionContextValid(self)"
+    bodyCondition:
+      - "State-isConsistentWith-spec"
+    precondition:
+      - "State-isConsistentWith-pre"
+    redefinedOperation:
+      - "RedefinableElement-isConsistentWith"
+    comments:
+      - "The query isConsistentWith specifies that a non-final State can only be redefined by a non-final State (this is overridden by FinalState to allow a FinalState to be redefined by a FinalState) and, if the redefined State is a submachine State, then the redefining State must be a submachine state whose submachine is a redefinition of the submachine of the redefined State. Note that consistency requirements for the redefinition of Regions and connectionPoint Pseudostates within a composite State and connection ConnectionPoints of a submachine State are specified by the isConsistentWith and isRedefinitionContextValid operations for Region and Vertex (and its subclasses, Pseudostate and ConnectionPointReference)."
+  - id: "State-isOrthogonal.1"
+    name: "isOrthogonal"
+    isQuery: true
+    parameters:
+      - id: "State-isOrthogonal.1-result"
+        name: "result"
+        type: "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Boolean"
+        lower: 1
+        upper: 1
+        isOrdered: false
+        isUnique: true
+        direction: "return"
+    constraints:
+      - id: "State-isOrthogonal.1-spec"
+        name: "spec"
+        constrainedElement:
+          - "State-isOrthogonal.1"
+          - "State-isOrthogonal"
+        specification:
+          id: "State-isOrthogonal.1-spec-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "result = (region->size () > 1)"
+    bodyCondition:
+      - "State-isOrthogonal.1-spec"
+    comments:
+      - "An orthogonal State is a composite state with at least 2 regions."
+  - id: "State-isSimple.1"
+    name: "isSimple"
+    isQuery: true
+    parameters:
+      - id: "State-isSimple.1-result"
+        name: "result"
+        type: "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Boolean"
+        lower: 1
+        upper: 1
+        isOrdered: false
+        isUnique: true
+        direction: "return"
+    constraints:
+      - id: "State-isSimple.1-spec"
+        name: "spec"
+        constrainedElement:
+          - "State-isSimple.1"
+          - "State-isSimple"
+        specification:
+          id: "State-isSimple.1-spec-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "result = ((region->isEmpty()) and not isSubmachineState())"
+    bodyCondition:
+      - "State-isSimple.1-spec"
+    comments:
+      - "A simple State is a State without any regions."
+  - id: "State-isSubmachineState.1"
+    name: "isSubmachineState"
+    isQuery: true
+    parameters:
+      - id: "State-isSubmachineState.1-result"
+        name: "result"
+        type: "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Boolean"
+        lower: 1
+        upper: 1
+        isOrdered: false
+        isUnique: true
+        direction: "return"
+    constraints:
+      - id: "State-isSubmachineState.1-spec"
+        name: "spec"
+        constrainedElement:
+          - "State-isSubmachineState.1"
+          - "State-isSubmachineState"
+        specification:
+          id: "State-isSubmachineState.1-spec-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "result = (submachine <> null)"
+    bodyCondition:
+      - "State-isSubmachineState.1-spec"
+    comments:
+      - "Only submachine State references another StateMachine."
+constraints:
+  - id: "State-entry_or_exit"
+    name: "entry_or_exit"
+    constrainedElement:
+      - "State"
+    comments:
+      - "Only entry or exit Pseudostates can serve as connection points."
+    specification:
+      id: "State-entry_or_exit-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "connectionPoint->forAll(kind = PseudostateKind::entryPoint or kind = PseudostateKind::exitPoint)"
+  - id: "State-submachine_states"
+    name: "submachine_states"
+    constrainedElement:
+      - "State"
+    comments:
+      - "Only submachine States can have connection point references."
+    specification:
+      id: "State-submachine_states-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "isSubmachineState implies connection->notEmpty( )"
+  - id: "State-composite_states"
+    name: "composite_states"
+    constrainedElement:
+      - "State"
+    comments:
+      - "Only composite States can have entry or exit Pseudostates defined."
+    specification:
+      id: "State-composite_states-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "connectionPoint->notEmpty() implies isComposite"
+  - id: "State-destinations_or_sources_of_transitions"
+    name: "destinations_or_sources_of_transitions"
+    constrainedElement:
+      - "State"
+    comments:
+      - "The connection point references used as destinations/sources of Transitions associated with a submachine State must be defined as entry/exit points in the submachine StateMachine."
+    specification:
+      id: "State-destinations_or_sources_of_transitions-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "self.isSubmachineState implies (self.connection->forAll (cp |\n  cp.entry->forAll (ps | ps.stateMachine = self.submachine) and\n  cp.exit->forAll (ps | ps.stateMachine = self.submachine)))"
+  - id: "State-submachine_or_regions"
+    name: "submachine_or_regions"
+    constrainedElement:
+      - "State"
+    comments:
+      - "A State is not allowed to have both a submachine and Regions."
+    specification:
+      id: "State-submachine_or_regions-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "isComposite implies not isSubmachineState"

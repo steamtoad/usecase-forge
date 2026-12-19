@@ -1,0 +1,27 @@
+kind: "Class"
+id: "StructuralFeature"
+name: "StructuralFeature"
+package: "UML::Classification"
+source: "ptc-18-01-01.xml"
+isAbstract: true
+comments:
+  - "A StructuralFeature is a typed feature of a Classifier that specifies the structure of instances of the Classifier."
+generalizations:
+  - "MultiplicityElement"
+  - "TypedElement"
+  - "Feature"
+properties:
+  - id: "StructuralFeature-isReadOnly"
+    name: "isReadOnly"
+    type: "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Boolean"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    defaultValue:
+      element: "defaultValue"
+      attributes:
+        "xmi:type": "uml:LiteralBoolean"
+        "xmi:id": "StructuralFeature-isReadOnly-_defaultValue"
+    comments:
+      - "If isReadOnly is true, the StructuralFeature may not be written to after initialization."

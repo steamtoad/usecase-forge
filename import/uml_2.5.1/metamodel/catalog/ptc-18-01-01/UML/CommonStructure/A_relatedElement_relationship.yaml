@@ -1,0 +1,21 @@
+kind: "Association"
+id: "A_relatedElement_relationship"
+name: "A_relatedElement_relationship"
+package: "UML::CommonStructure"
+source: "ptc-18-01-01.xml"
+isDerived: true
+memberEnds:
+  - "Relationship-relatedElement"
+  - "A_relatedElement_relationship-relationship"
+ownedEnds:
+  - id: "A_relatedElement_relationship-relationship"
+    name: "relationship"
+    type: "Relationship"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    isReadOnly: true
+    isDerived: true
+    isDerivedUnion: true
+    association: "A_relatedElement_relationship"

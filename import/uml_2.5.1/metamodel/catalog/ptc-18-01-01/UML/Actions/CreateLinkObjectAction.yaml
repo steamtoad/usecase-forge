@@ -1,0 +1,63 @@
+kind: "Class"
+id: "CreateLinkObjectAction"
+name: "CreateLinkObjectAction"
+package: "UML::Actions"
+source: "ptc-18-01-01.xml"
+comments:
+  - "A CreateLinkObjectAction is a CreateLinkAction for creating link objects (AssociationClasse instances)."
+generalizations:
+  - "CreateLinkAction"
+properties:
+  - id: "CreateLinkObjectAction-result"
+    name: "result"
+    type: "OutputPin"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    aggregation: "composite"
+    association: "A_result_createLinkObjectAction"
+    subsettedProperty:
+      - "Action-output"
+    comments:
+      - "The output pin on which the newly created link object is placed."
+constraints:
+  - id: "CreateLinkObjectAction-multiplicity"
+    name: "multiplicity"
+    constrainedElement:
+      - "CreateLinkObjectAction"
+    comments:
+      - "The multiplicity of the OutputPin is 1..1."
+    specification:
+      id: "CreateLinkObjectAction-multiplicity-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "result.is(1,1)"
+  - id: "CreateLinkObjectAction-type_of_result"
+    name: "type_of_result"
+    constrainedElement:
+      - "CreateLinkObjectAction"
+    comments:
+      - "The type of the result OutputPin must be the same as the Association of the CreateLinkObjectAction."
+    specification:
+      id: "CreateLinkObjectAction-type_of_result-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "result.type = association()"
+  - id: "CreateLinkObjectAction-association_class"
+    name: "association_class"
+    constrainedElement:
+      - "CreateLinkObjectAction"
+    comments:
+      - "The Association must be an AssociationClass."
+    specification:
+      id: "CreateLinkObjectAction-association_class-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "self.association().oclIsKindOf(AssociationClass)"

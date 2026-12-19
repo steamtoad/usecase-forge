@@ -1,0 +1,19 @@
+kind: "Association"
+id: "A_localPrecondition_action"
+name: "A_localPrecondition_action"
+package: "UML::Actions"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "Action-localPrecondition"
+  - "A_localPrecondition_action-action"
+ownedEnds:
+  - id: "A_localPrecondition_action-action"
+    name: "action"
+    type: "Action"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_localPrecondition_action"
+    subsettedProperty:
+      - "Element-owner"

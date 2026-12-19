@@ -1,0 +1,34 @@
+kind: "Class"
+id: "ActionExecutionSpecification"
+name: "ActionExecutionSpecification"
+package: "UML::Interactions"
+source: "ptc-18-01-01.xml"
+comments:
+  - "An ActionExecutionSpecification is a kind of ExecutionSpecification representing the execution of an Action."
+generalizations:
+  - "ExecutionSpecification"
+properties:
+  - id: "ActionExecutionSpecification-action"
+    name: "action"
+    type: "Action"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_action_actionExecutionSpecification"
+    comments:
+      - "Action whose execution is occurring."
+constraints:
+  - id: "ActionExecutionSpecification-action_referenced"
+    name: "action_referenced"
+    constrainedElement:
+      - "ActionExecutionSpecification"
+    comments:
+      - "The Action referenced by the ActionExecutionSpecification must be owned by the Interaction owning that ActionExecutionSpecification."
+    specification:
+      id: "ActionExecutionSpecification-action_referenced-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "(enclosingInteraction->notEmpty() or enclosingOperand.combinedFragment->notEmpty()) and\nlet parentInteraction : Set(Interaction) = enclosingInteraction.oclAsType(Interaction)->asSet()->union(\nenclosingOperand.combinedFragment->closure(enclosingOperand.combinedFragment)->\ncollect(enclosingInteraction).oclAsType(Interaction)->asSet()) in\n(parentInteraction->size() = 1) and self.action.interaction->asSet() = parentInteraction"

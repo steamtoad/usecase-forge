@@ -1,0 +1,19 @@
+kind: "Association"
+id: "A_mergedPackage_packageMerge"
+name: "A_mergedPackage_packageMerge"
+package: "UML::Packages"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "PackageMerge-mergedPackage"
+  - "A_mergedPackage_packageMerge-packageMerge"
+ownedEnds:
+  - id: "A_mergedPackage_packageMerge-packageMerge"
+    name: "packageMerge"
+    type: "PackageMerge"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    association: "A_mergedPackage_packageMerge"
+    subsettedProperty:
+      - "A_target_directedRelationship-directedRelationship"

@@ -1,0 +1,9 @@
+kind: "Class"
+id: "CentralBufferNode"
+name: "CentralBufferNode"
+package: "UML::Activities"
+source: "ptc-18-01-01.xml"
+comments:
+  - "A CentralBufferNode is an ObjectNode for managing flows from multiple sources and targets."
+generalizations:
+  - "ObjectNode"

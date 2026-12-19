@@ -1,0 +1,20 @@
+kind: "Association"
+id: "A_context_behavior"
+name: "A_context_behavior"
+package: "UML::CommonBehavior"
+source: "ptc-18-01-01.xml"
+isDerived: true
+memberEnds:
+  - "Behavior-context"
+  - "A_context_behavior-behavior"
+ownedEnds:
+  - id: "A_context_behavior-behavior"
+    name: "behavior"
+    type: "Behavior"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    association: "A_context_behavior"
+    subsettedProperty:
+      - "A_redefinitionContext_redefinableElement-redefinableElement"

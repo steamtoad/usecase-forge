@@ -1,0 +1,38 @@
+kind: "Class"
+id: "Node"
+name: "Node"
+package: "UML::Deployments"
+source: "ptc-18-01-01.xml"
+comments:
+  - "A Node is computational resource upon which artifacts may be deployed for execution. Nodes can be interconnected through communication paths to define network structures."
+generalizations:
+  - "Class"
+  - "DeploymentTarget"
+properties:
+  - id: "Node-nestedNode"
+    name: "nestedNode"
+    type: "Node"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    aggregation: "composite"
+    association: "A_nestedNode_node"
+    subsettedProperty:
+      - "Namespace-ownedMember"
+    comments:
+      - "The Nodes that are defined (nested) within the Node."
+constraints:
+  - id: "Node-internal_structure"
+    name: "internal_structure"
+    constrainedElement:
+      - "Node"
+    comments:
+      - "The internal structure of a Node (if defined) consists solely of parts of type Node."
+    specification:
+      id: "Node-internal_structure-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "part->forAll(oclIsKindOf(Node))"

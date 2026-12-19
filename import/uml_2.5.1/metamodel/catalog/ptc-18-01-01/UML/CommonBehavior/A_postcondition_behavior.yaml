@@ -1,0 +1,19 @@
+kind: "Association"
+id: "A_postcondition_behavior"
+name: "A_postcondition_behavior"
+package: "UML::CommonBehavior"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "Behavior-postcondition"
+  - "A_postcondition_behavior-behavior"
+ownedEnds:
+  - id: "A_postcondition_behavior-behavior"
+    name: "behavior"
+    type: "Behavior"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_postcondition_behavior"
+    subsettedProperty:
+      - "Constraint-context"

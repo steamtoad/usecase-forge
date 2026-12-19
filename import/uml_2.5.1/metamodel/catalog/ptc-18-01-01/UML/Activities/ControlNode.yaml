@@ -1,0 +1,10 @@
+kind: "Class"
+id: "ControlNode"
+name: "ControlNode"
+package: "UML::Activities"
+source: "ptc-18-01-01.xml"
+isAbstract: true
+comments:
+  - "A ControlNode is an abstract ActivityNode that coordinates flows in an Activity."
+generalizations:
+  - "ActivityNode"

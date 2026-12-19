@@ -1,0 +1,17 @@
+kind: "Association"
+id: "A_raisedException_behavioralFeature"
+name: "A_raisedException_behavioralFeature"
+package: "UML::Classification"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "BehavioralFeature-raisedException"
+  - "A_raisedException_behavioralFeature-behavioralFeature"
+ownedEnds:
+  - id: "A_raisedException_behavioralFeature-behavioralFeature"
+    name: "behavioralFeature"
+    type: "BehavioralFeature"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    association: "A_raisedException_behavioralFeature"

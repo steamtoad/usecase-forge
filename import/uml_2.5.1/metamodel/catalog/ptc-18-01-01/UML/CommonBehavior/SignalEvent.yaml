@@ -1,0 +1,20 @@
+kind: "Class"
+id: "SignalEvent"
+name: "SignalEvent"
+package: "UML::CommonBehavior"
+source: "ptc-18-01-01.xml"
+comments:
+  - "A SignalEvent represents the receipt of an asynchronous Signal instance."
+generalizations:
+  - "MessageEvent"
+properties:
+  - id: "SignalEvent-signal"
+    name: "signal"
+    type: "Signal"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_signal_signalEvent"
+    comments:
+      - "The specific Signal that is associated with this SignalEvent."

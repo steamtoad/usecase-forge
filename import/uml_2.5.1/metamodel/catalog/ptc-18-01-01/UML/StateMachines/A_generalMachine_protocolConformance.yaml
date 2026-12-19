@@ -1,0 +1,19 @@
+kind: "Association"
+id: "A_generalMachine_protocolConformance"
+name: "A_generalMachine_protocolConformance"
+package: "UML::StateMachines"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "ProtocolConformance-generalMachine"
+  - "A_generalMachine_protocolConformance-protocolConformance"
+ownedEnds:
+  - id: "A_generalMachine_protocolConformance-protocolConformance"
+    name: "protocolConformance"
+    type: "ProtocolConformance"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    association: "A_generalMachine_protocolConformance"
+    subsettedProperty:
+      - "A_target_directedRelationship-directedRelationship"

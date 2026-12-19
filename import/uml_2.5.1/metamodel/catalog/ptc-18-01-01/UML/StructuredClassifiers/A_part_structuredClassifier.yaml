@@ -1,0 +1,18 @@
+kind: "Association"
+id: "A_part_structuredClassifier"
+name: "A_part_structuredClassifier"
+package: "UML::StructuredClassifiers"
+source: "ptc-18-01-01.xml"
+isDerived: true
+memberEnds:
+  - "StructuredClassifier-part"
+  - "A_part_structuredClassifier-structuredClassifier"
+ownedEnds:
+  - id: "A_part_structuredClassifier-structuredClassifier"
+    name: "structuredClassifier"
+    type: "StructuredClassifier"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_part_structuredClassifier"

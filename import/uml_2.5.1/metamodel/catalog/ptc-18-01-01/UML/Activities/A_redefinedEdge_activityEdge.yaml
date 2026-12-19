@@ -1,0 +1,19 @@
+kind: "Association"
+id: "A_redefinedEdge_activityEdge"
+name: "A_redefinedEdge_activityEdge"
+package: "UML::Activities"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "ActivityEdge-redefinedEdge"
+  - "A_redefinedEdge_activityEdge-activityEdge"
+ownedEnds:
+  - id: "A_redefinedEdge_activityEdge-activityEdge"
+    name: "activityEdge"
+    type: "ActivityEdge"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    association: "A_redefinedEdge_activityEdge"
+    subsettedProperty:
+      - "A_redefinedElement_redefinableElement-redefinableElement"

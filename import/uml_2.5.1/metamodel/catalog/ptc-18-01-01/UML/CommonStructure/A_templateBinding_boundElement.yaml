@@ -1,0 +1,8 @@
+kind: "Association"
+id: "A_templateBinding_boundElement"
+name: "A_templateBinding_boundElement"
+package: "UML::CommonStructure"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "TemplateableElement-templateBinding"
+  - "TemplateBinding-boundElement"

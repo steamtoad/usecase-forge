@@ -1,0 +1,23 @@
+kind: "Class"
+id: "SequenceNode"
+name: "SequenceNode"
+package: "UML::Actions"
+source: "ptc-18-01-01.xml"
+comments:
+  - "A SequenceNode is a StructuredActivityNode that executes a sequence of ExecutableNodes in order."
+generalizations:
+  - "StructuredActivityNode"
+properties:
+  - id: "SequenceNode-executableNode"
+    name: "executableNode"
+    type: "ExecutableNode"
+    lower: 0
+    upper: "*"
+    isOrdered: true
+    isUnique: true
+    aggregation: "composite"
+    association: "A_executableNode_sequenceNode"
+    redefinedProperty:
+      - "StructuredActivityNode-node"
+    comments:
+      - "The ordered set of ExecutableNodes to be sequenced."

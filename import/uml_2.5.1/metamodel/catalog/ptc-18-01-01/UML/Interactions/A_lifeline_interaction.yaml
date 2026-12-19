@@ -1,0 +1,8 @@
+kind: "Association"
+id: "A_lifeline_interaction"
+name: "A_lifeline_interaction"
+package: "UML::Interactions"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "Interaction-lifeline"
+  - "Lifeline-interaction"

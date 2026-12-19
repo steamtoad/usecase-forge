@@ -1,0 +1,19 @@
+kind: "Association"
+id: "A_result_clearStructuralFeatureAction"
+name: "A_result_clearStructuralFeatureAction"
+package: "UML::Actions"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "ClearStructuralFeatureAction-result"
+  - "A_result_clearStructuralFeatureAction-clearStructuralFeatureAction"
+ownedEnds:
+  - id: "A_result_clearStructuralFeatureAction-clearStructuralFeatureAction"
+    name: "clearStructuralFeatureAction"
+    type: "ClearStructuralFeatureAction"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_result_clearStructuralFeatureAction"
+    subsettedProperty:
+      - "A_output_action-action"

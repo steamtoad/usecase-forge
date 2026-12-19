@@ -1,0 +1,18 @@
+kind: "Association"
+id: "A_provided_port"
+name: "A_provided_port"
+package: "UML::StructuredClassifiers"
+source: "ptc-18-01-01.xml"
+isDerived: true
+memberEnds:
+  - "Port-provided"
+  - "A_provided_port-port"
+ownedEnds:
+  - id: "A_provided_port-port"
+    name: "port"
+    type: "Port"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    association: "A_provided_port"

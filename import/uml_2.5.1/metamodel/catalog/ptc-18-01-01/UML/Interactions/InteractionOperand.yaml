@@ -1,0 +1,56 @@
+kind: "Class"
+id: "InteractionOperand"
+name: "InteractionOperand"
+package: "UML::Interactions"
+source: "ptc-18-01-01.xml"
+comments:
+  - "An InteractionOperand is contained in a CombinedFragment. An InteractionOperand represents one operand of the expression given by the enclosing CombinedFragment."
+generalizations:
+  - "InteractionFragment"
+  - "Namespace"
+properties:
+  - id: "InteractionOperand-fragment"
+    name: "fragment"
+    type: "InteractionFragment"
+    lower: 0
+    upper: "*"
+    isOrdered: true
+    isUnique: true
+    aggregation: "composite"
+    association: "A_fragment_enclosingOperand"
+    subsettedProperty:
+      - "Namespace-ownedMember"
+    comments:
+      - "The fragments of the operand."
+  - id: "InteractionOperand-guard"
+    name: "guard"
+    type: "InteractionConstraint"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    aggregation: "composite"
+    association: "A_guard_interactionOperand"
+    subsettedProperty:
+      - "Element-ownedElement"
+    comments:
+      - "Constraint of the operand."
+constraints:
+  - id: "InteractionOperand-guard_contain_references"
+    name: "guard_contain_references"
+    constrainedElement:
+      - "InteractionOperand"
+    comments:
+      - "The guard must contain only references to values local to the Lifeline on which it resides, or values global to the whole Interaction."
+    specification:
+      id: "InteractionOperand-guard_contain_references-_specification"
+      kind: "OpaqueExpression"
+  - id: "InteractionOperand-guard_directly_prior"
+    name: "guard_directly_prior"
+    constrainedElement:
+      - "InteractionOperand"
+    comments:
+      - "The guard must be placed directly prior to (above) the OccurrenceSpecification that will become the first OccurrenceSpecification within this InteractionOperand."
+    specification:
+      id: "InteractionOperand-guard_directly_prior-_specification"
+      kind: "OpaqueExpression"

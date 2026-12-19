@@ -1,0 +1,17 @@
+kind: "Association"
+id: "A_variable_variableAction"
+name: "A_variable_variableAction"
+package: "UML::Actions"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "VariableAction-variable"
+  - "A_variable_variableAction-variableAction"
+ownedEnds:
+  - id: "A_variable_variableAction-variableAction"
+    name: "variableAction"
+    type: "VariableAction"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    association: "A_variable_variableAction"

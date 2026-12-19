@@ -1,0 +1,19 @@
+kind: "Association"
+id: "A_deployedArtifact_deploymentForArtifact"
+name: "A_deployedArtifact_deploymentForArtifact"
+package: "UML::Deployments"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "Deployment-deployedArtifact"
+  - "A_deployedArtifact_deploymentForArtifact-deploymentForArtifact"
+ownedEnds:
+  - id: "A_deployedArtifact_deploymentForArtifact-deploymentForArtifact"
+    name: "deploymentForArtifact"
+    type: "Deployment"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    association: "A_deployedArtifact_deploymentForArtifact"
+    subsettedProperty:
+      - "A_supplier_supplierDependency-supplierDependency"

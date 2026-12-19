@@ -1,0 +1,22 @@
+kind: "Class"
+id: "UMLMultiplicityLabel"
+name: "UMLMultiplicityLabel"
+package: "UMLDI"
+source: "ptc-18-01-04.xml"
+comments:
+  - "Shows text about MultiplicityElements."
+generalizations:
+  - "UMLLabel"
+properties:
+  - id: "UMLMultiplicityLabel-modelElement"
+    name: "modelElement"
+    type: "http://www.omg.org/spec/UML/20161101/UML.xmi#MultiplicityElement"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_UMLMultiplicityElement_modelElement_umlDiagramElement"
+    redefinedProperty:
+      - "UMLDiagramElement-modelElement"
+    comments:
+      - "Restricts UMLMultiplicityLabels to show only MultiplicityElements."

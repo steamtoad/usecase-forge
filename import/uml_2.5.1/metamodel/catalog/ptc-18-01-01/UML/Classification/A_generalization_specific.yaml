@@ -1,0 +1,8 @@
+kind: "Association"
+id: "A_generalization_specific"
+name: "A_generalization_specific"
+package: "UML::Classification"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "Classifier-generalization"
+  - "Generalization-specific"

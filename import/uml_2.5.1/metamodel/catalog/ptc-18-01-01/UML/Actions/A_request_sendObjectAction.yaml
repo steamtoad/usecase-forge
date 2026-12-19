@@ -1,0 +1,21 @@
+kind: "Association"
+id: "A_request_sendObjectAction"
+name: "A_request_sendObjectAction"
+package: "UML::Actions"
+source: "ptc-18-01-01.xml"
+generalizations:
+  - "A_argument_invocationAction"
+memberEnds:
+  - "SendObjectAction-request"
+  - "A_request_sendObjectAction-sendObjectAction"
+ownedEnds:
+  - id: "A_request_sendObjectAction-sendObjectAction"
+    name: "sendObjectAction"
+    type: "SendObjectAction"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_request_sendObjectAction"
+    redefinedProperty:
+      - "A_argument_invocationAction-invocationAction"

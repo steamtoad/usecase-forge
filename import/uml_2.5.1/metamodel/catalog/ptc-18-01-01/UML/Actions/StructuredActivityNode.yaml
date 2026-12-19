@@ -1,0 +1,294 @@
+kind: "Class"
+id: "StructuredActivityNode"
+name: "StructuredActivityNode"
+package: "UML::Actions"
+source: "ptc-18-01-01.xml"
+comments:
+  - "A StructuredActivityNode is an Action that is also an ActivityGroup and whose behavior is specified by the ActivityNodes and ActivityEdges it so contains. Unlike other kinds of ActivityGroup, a StructuredActivityNode owns the ActivityNodes and ActivityEdges it contains, and so a node or edge can only be directly contained in one StructuredActivityNode, though StructuredActivityNodes may be nested."
+generalizations:
+  - "Namespace"
+  - "ActivityGroup"
+  - "Action"
+properties:
+  - id: "StructuredActivityNode-activity"
+    name: "activity"
+    type: "Activity"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_structuredNode_activity"
+    redefinedProperty:
+      - "ActivityGroup-inActivity"
+      - "ActivityNode-activity"
+    comments:
+      - "The Activity immediately containing the StructuredActivityNode, if it is not contained in another StructuredActivityNode."
+  - id: "StructuredActivityNode-edge"
+    name: "edge"
+    type: "ActivityEdge"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    aggregation: "composite"
+    association: "A_edge_inStructuredNode"
+    subsettedProperty:
+      - "ActivityGroup-containedEdge"
+      - "Element-ownedElement"
+    comments:
+      - "The ActivityEdges immediately contained in the StructuredActivityNode."
+  - id: "StructuredActivityNode-mustIsolate"
+    name: "mustIsolate"
+    type: "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Boolean"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    defaultValue:
+      element: "defaultValue"
+      attributes:
+        "xmi:type": "uml:LiteralBoolean"
+        "xmi:id": "StructuredActivityNode-mustIsolate-_defaultValue"
+    comments:
+      - "If true, then any object used by an Action within the StructuredActivityNode cannot be accessed by any Action outside the node until the StructuredActivityNode as a whole completes. Any concurrent Actions that would result in accessing such objects are required to have their execution deferred until the completion of the StructuredActivityNode.\r\n"
+  - id: "StructuredActivityNode-node"
+    name: "node"
+    type: "ActivityNode"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    aggregation: "composite"
+    association: "A_node_inStructuredNode"
+    subsettedProperty:
+      - "ActivityGroup-containedNode"
+      - "Element-ownedElement"
+    comments:
+      - "The ActivityNodes immediately contained in the StructuredActivityNode."
+  - id: "StructuredActivityNode-structuredNodeInput"
+    name: "structuredNodeInput"
+    type: "InputPin"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    aggregation: "composite"
+    association: "A_structuredNodeInput_structuredActivityNode"
+    subsettedProperty:
+      - "Action-input"
+    comments:
+      - "The InputPins owned by the StructuredActivityNode."
+  - id: "StructuredActivityNode-structuredNodeOutput"
+    name: "structuredNodeOutput"
+    type: "OutputPin"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    aggregation: "composite"
+    association: "A_structuredNodeOutput_structuredActivityNode"
+    subsettedProperty:
+      - "Action-output"
+    comments:
+      - "The OutputPins owned by the StructuredActivityNode."
+  - id: "StructuredActivityNode-variable"
+    name: "variable"
+    type: "Variable"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    aggregation: "composite"
+    association: "A_variable_scope"
+    subsettedProperty:
+      - "Namespace-ownedMember"
+    comments:
+      - "The Variables defined in the scope of the StructuredActivityNode."
+operations:
+  - id: "StructuredActivityNode-allActions"
+    name: "allActions"
+    isQuery: true
+    parameters:
+      - id: "StructuredActivityNode-allActions-result"
+        name: "result"
+        type: "Action"
+        lower: 0
+        upper: "*"
+        isOrdered: false
+        isUnique: true
+        direction: "return"
+    constraints:
+      - id: "StructuredActivityNode-allActions-spec"
+        name: "spec"
+        constrainedElement:
+          - "StructuredActivityNode-allActions"
+        specification:
+          id: "StructuredActivityNode-allActions-spec-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "result = (node->select(oclIsKindOf(Action)).oclAsType(Action).allActions()->including(self)->asSet())"
+    bodyCondition:
+      - "StructuredActivityNode-allActions-spec"
+    redefinedOperation:
+      - "Action-allActions"
+    comments:
+      - "Returns this StructuredActivityNode and all Actions contained in it."
+  - id: "StructuredActivityNode-allOwnedNodes"
+    name: "allOwnedNodes"
+    isQuery: true
+    parameters:
+      - id: "StructuredActivityNode-allOwnedNodes-result"
+        name: "result"
+        type: "ActivityNode"
+        lower: 0
+        upper: "*"
+        isOrdered: false
+        isUnique: true
+        direction: "return"
+    constraints:
+      - id: "StructuredActivityNode-allOwnedNodes-spec"
+        name: "spec"
+        constrainedElement:
+          - "StructuredActivityNode-allOwnedNodes"
+        specification:
+          id: "StructuredActivityNode-allOwnedNodes-spec-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "result = (self.Action::allOwnedNodes()->union(node)->union(node->select(oclIsKindOf(Action)).oclAsType(Action).allOwnedNodes())->asSet())"
+    bodyCondition:
+      - "StructuredActivityNode-allOwnedNodes-spec"
+    redefinedOperation:
+      - "Action-allOwnedNodes"
+    comments:
+      - "Returns all the ActivityNodes contained directly or indirectly within this StructuredActivityNode, in addition to the Pins of the StructuredActivityNode."
+  - id: "StructuredActivityNode-sourceNodes"
+    name: "sourceNodes"
+    isQuery: true
+    parameters:
+      - id: "StructuredActivityNode-sourceNodes-result"
+        name: "result"
+        type: "ActivityNode"
+        lower: 0
+        upper: "*"
+        isOrdered: false
+        isUnique: true
+        direction: "return"
+    constraints:
+      - id: "StructuredActivityNode-sourceNodes-spec"
+        name: "spec"
+        constrainedElement:
+          - "StructuredActivityNode-sourceNodes"
+        specification:
+          id: "StructuredActivityNode-sourceNodes-spec-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "result = (node->union(input.oclAsType(ActivityNode)->asSet())->\n  union(node->select(oclIsKindOf(Action)).oclAsType(Action).output)->asSet())"
+    bodyCondition:
+      - "StructuredActivityNode-sourceNodes-spec"
+    comments:
+      - "Return those ActivityNodes contained immediately within the StructuredActivityNode that may act as sources of edges owned by the StructuredActivityNode."
+  - id: "StructuredActivityNode-targetNodes"
+    name: "targetNodes"
+    isQuery: true
+    parameters:
+      - id: "StructuredActivityNode-targetNodes-result"
+        name: "result"
+        type: "ActivityNode"
+        lower: 0
+        upper: "*"
+        isOrdered: false
+        isUnique: true
+        direction: "return"
+    constraints:
+      - id: "StructuredActivityNode-targetNodes-spec"
+        name: "spec"
+        constrainedElement:
+          - "StructuredActivityNode-targetNodes"
+        specification:
+          id: "StructuredActivityNode-targetNodes-spec-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "result = (node->union(output.oclAsType(ActivityNode)->asSet())->\n  union(node->select(oclIsKindOf(Action)).oclAsType(Action).input)->asSet())"
+    bodyCondition:
+      - "StructuredActivityNode-targetNodes-spec"
+    comments:
+      - "Return those ActivityNodes contained immediately within the StructuredActivityNode that may act as targets of edges owned by the StructuredActivityNode."
+  - id: "StructuredActivityNode-containingActivity"
+    name: "containingActivity"
+    isQuery: true
+    parameters:
+      - id: "StructuredActivityNode-containingActivity-result"
+        name: "result"
+        type: "Activity"
+        lower: 0
+        upper: 1
+        isOrdered: false
+        isUnique: true
+        direction: "return"
+    constraints:
+      - id: "StructuredActivityNode-containingActivity-spec"
+        name: "spec"
+        constrainedElement:
+          - "StructuredActivityNode-containingActivity"
+        specification:
+          id: "StructuredActivityNode-containingActivity-spec-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "result = (self.Action::containingActivity())"
+    bodyCondition:
+      - "StructuredActivityNode-containingActivity-spec"
+    redefinedOperation:
+      - "ActivityGroup-containingActivity"
+      - "ActivityNode-containingActivity"
+    comments:
+      - "The Activity that directly or indirectly contains this StructuredActivityNode (considered as an Action)."
+constraints:
+  - id: "StructuredActivityNode-output_pin_edges"
+    name: "output_pin_edges"
+    constrainedElement:
+      - "StructuredActivityNode"
+    comments:
+      - "The outgoing ActivityEdges of the OutputPins of a StructuredActivityNode must have targets that are not within the StructuredActivityNode."
+    specification:
+      id: "StructuredActivityNode-output_pin_edges-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "output.outgoing.target->excludesAll(allOwnedNodes()-input)"
+  - id: "StructuredActivityNode-edges"
+    name: "edges"
+    constrainedElement:
+      - "StructuredActivityNode"
+    comments:
+      - "The edges of a StructuredActivityNode are all the ActivityEdges with source and target ActivityNodes contained directly or indirectly within the StructuredActivityNode and at least one of the source or target not contained in any more deeply nested StructuredActivityNode."
+    specification:
+      id: "StructuredActivityNode-edges-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "edge=self.sourceNodes().outgoing->intersection(self.allOwnedNodes().incoming)->\n\tunion(self.targetNodes().incoming->intersection(self.allOwnedNodes().outgoing))->asSet()"
+  - id: "StructuredActivityNode-input_pin_edges"
+    name: "input_pin_edges"
+    constrainedElement:
+      - "StructuredActivityNode"
+    comments:
+      - "The incoming ActivityEdges of an InputPin of a StructuredActivityNode must have sources that are not within the StructuredActivityNode."
+    specification:
+      id: "StructuredActivityNode-input_pin_edges-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "input.incoming.source->excludesAll(allOwnedNodes()-output)"

@@ -1,0 +1,14 @@
+kind: "Stereotype"
+id: "Trace"
+name: "Trace"
+package: "StandardProfile"
+source: "ptc-18-01-03.xml"
+properties:
+  - id: "Trace-base_Abstraction"
+    name: "base_Abstraction"
+    type: "http://www.omg.org/spec/UML/20161101/UML.xmi#Abstraction"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "Abstraction_Trace"

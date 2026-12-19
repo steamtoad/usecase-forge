@@ -1,0 +1,18 @@
+kind: "Association"
+id: "A_context_action"
+name: "A_context_action"
+package: "UML::Actions"
+source: "ptc-18-01-01.xml"
+isDerived: true
+memberEnds:
+  - "Action-context"
+  - "A_context_action-action"
+ownedEnds:
+  - id: "A_context_action-action"
+    name: "action"
+    type: "Action"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    association: "A_context_action"

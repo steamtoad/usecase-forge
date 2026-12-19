@@ -1,0 +1,23 @@
+kind: "Class"
+id: "UMLCompartmentableShape"
+name: "UMLCompartmentableShape"
+package: "UMLDI"
+source: "ptc-18-01-04.xml"
+comments:
+  - "The most general class for UML elements that may have contents shown in separated portions inside the shape."
+generalizations:
+  - "UMLShape"
+properties:
+  - id: "UMLCompartmentableShape-compartment"
+    name: "compartment"
+    type: "UMLCompartment"
+    lower: 0
+    upper: "*"
+    isOrdered: true
+    isUnique: true
+    aggregation: "composite"
+    association: "A_UMLCompartmentableShape_compartmentedShape_shape"
+    subsettedProperty:
+      - "http://www.omg.org/spec/DD/20131001/DI.xmi#DiagramElement-ownedElement"
+    comments:
+      - "Separated portions of the shape."

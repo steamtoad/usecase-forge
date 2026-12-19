@@ -1,0 +1,8 @@
+kind: "Association"
+id: "A_extensionPoint_useCase"
+name: "A_extensionPoint_useCase"
+package: "UML::UseCases"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "UseCase-extensionPoint"
+  - "ExtensionPoint-useCase"

@@ -1,0 +1,169 @@
+kind: "Class"
+id: "Stereotype"
+name: "Stereotype"
+package: "UML::Packages"
+source: "ptc-18-01-01.xml"
+comments:
+  - "A stereotype defines how an existing metaclass may be extended, and enables the use of platform or domain specific terminology or notation in place of, or in addition to, the ones used for the extended metaclass."
+generalizations:
+  - "Class"
+properties:
+  - id: "Stereotype-icon"
+    name: "icon"
+    type: "Image"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    aggregation: "composite"
+    association: "A_icon_stereotype"
+    subsettedProperty:
+      - "Element-ownedElement"
+    comments:
+      - "Stereotype can change the graphical appearance of the extended model element by using attached icons. When this association is not null, it references the location of the icon content to be displayed within diagrams presenting the extended model elements."
+  - id: "Stereotype-profile"
+    name: "profile"
+    type: "Profile"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    isReadOnly: true
+    isDerived: true
+    association: "A_profile_stereotype"
+    comments:
+      - "The profile that directly or indirectly contains this stereotype."
+operations:
+  - id: "Stereotype-containingProfile"
+    name: "containingProfile"
+    isQuery: true
+    parameters:
+      - id: "Stereotype-containingProfile-result"
+        name: "result"
+        type: "Profile"
+        lower: 1
+        upper: 1
+        isOrdered: false
+        isUnique: true
+        direction: "return"
+    constraints:
+      - id: "Stereotype-containingProfile-spec"
+        name: "spec"
+        constrainedElement:
+          - "Stereotype-containingProfile"
+        specification:
+          id: "Stereotype-containingProfile-spec-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "result = (self.namespace.oclAsType(Package).containingProfile())"
+    bodyCondition:
+      - "Stereotype-containingProfile-spec"
+    comments:
+      - "The query containingProfile returns the closest profile directly or indirectly containing this stereotype."
+  - id: "Stereotype-profile.1"
+    name: "profile"
+    isQuery: true
+    parameters:
+      - id: "Stereotype-profile.1-result"
+        name: "result"
+        type: "Profile"
+        lower: 1
+        upper: 1
+        isOrdered: false
+        isUnique: true
+        direction: "return"
+    constraints:
+      - id: "Stereotype-profile.1-spec"
+        name: "spec"
+        constrainedElement:
+          - "Stereotype-profile.1"
+          - "Stereotype-profile"
+        specification:
+          id: "Stereotype-profile.1-spec-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "result = (self.containingProfile())"
+    bodyCondition:
+      - "Stereotype-profile.1-spec"
+    comments:
+      - "A stereotype must be contained, directly or indirectly, in a profile."
+constraints:
+  - id: "Stereotype-binaryAssociationsOnly"
+    name: "binaryAssociationsOnly"
+    constrainedElement:
+      - "Stereotype"
+    comments:
+      - "Stereotypes may only participate in binary associations."
+    specification:
+      id: "Stereotype-binaryAssociationsOnly-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "ownedAttribute.association->forAll(memberEnd->size()=2)"
+  - id: "Stereotype-generalize"
+    name: "generalize"
+    constrainedElement:
+      - "Stereotype"
+    comments:
+      - "A Stereotype may only generalize or specialize another Stereotype."
+    specification:
+      id: "Stereotype-generalize-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "allParents()->forAll(oclIsKindOf(Stereotype)) \nand Classifier.allInstances()->forAll(c | c.allParents()->exists(oclIsKindOf(Stereotype)) implies c.oclIsKindOf(Stereotype))\n"
+  - id: "Stereotype-name_not_clash"
+    name: "name_not_clash"
+    constrainedElement:
+      - "Stereotype"
+    comments:
+      - "Stereotype names should not clash with keyword names for the extended model element."
+    specification:
+      id: "Stereotype-name_not_clash-_specification"
+      kind: "OpaqueExpression"
+  - id: "Stereotype-associationEndOwnership"
+    name: "associationEndOwnership"
+    constrainedElement:
+      - "Stereotype"
+    comments:
+      - "Where a stereotype’s property is an association end for an association other than a kind of extension, and the other end is not a stereotype, the other end must be owned by the association itself."
+    specification:
+      id: "Stereotype-associationEndOwnership-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "ownedAttribute\n->select(association->notEmpty() and not association.oclIsKindOf(Extension) and not type.oclIsKindOf(Stereotype))\n->forAll(opposite.owner = association)"
+  - id: "Stereotype-base_property_upper_bound"
+    name: "base_property_upper_bound"
+    constrainedElement:
+      - "Stereotype"
+    comments:
+      - "The upper bound of base-properties is exactly 1."
+    specification:
+      id: "Stereotype-base_property_upper_bound-_specification"
+      kind: "OpaqueExpression"
+  - id: "Stereotype-base_property_multiplicity_single_extension"
+    name: "base_property_multiplicity_single_extension"
+    constrainedElement:
+      - "Stereotype"
+    comments:
+      - "If a Stereotype extends only one metaclass, the multiplicity of the corresponding base-property shall be 1..1."
+    specification:
+      id: "Stereotype-base_property_multiplicity_single_extension-_specification"
+      kind: "OpaqueExpression"
+  - id: "Stereotype-base_property_multiplicity_multiple_extension"
+    name: "base_property_multiplicity_multiple_extension"
+    constrainedElement:
+      - "Stereotype"
+    comments:
+      - "If a Stereotype extends more than one metaclass, the multiplicity of the corresponding base-properties shall be [0..1]. At any point in time, only one of these base-properties can contain a metaclass instance during runtime."
+    specification:
+      id: "Stereotype-base_property_multiplicity_multiple_extension-_specification"
+      kind: "OpaqueExpression"

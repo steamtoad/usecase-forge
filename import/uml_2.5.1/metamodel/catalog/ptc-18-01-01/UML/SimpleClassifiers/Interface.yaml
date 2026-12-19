@@ -1,0 +1,106 @@
+kind: "Class"
+id: "Interface"
+name: "Interface"
+package: "UML::SimpleClassifiers"
+source: "ptc-18-01-01.xml"
+comments:
+  - "Interfaces declare coherent services that are implemented by BehavioredClassifiers that implement the Interfaces via InterfaceRealizations."
+generalizations:
+  - "Classifier"
+properties:
+  - id: "Interface-nestedClassifier"
+    name: "nestedClassifier"
+    type: "Classifier"
+    lower: 0
+    upper: "*"
+    isOrdered: true
+    isUnique: true
+    aggregation: "composite"
+    association: "A_nestedClassifier_interface"
+    subsettedProperty:
+      - "A_redefinitionContext_redefinableElement-redefinableElement"
+      - "Namespace-ownedMember"
+    comments:
+      - "References all the Classifiers that are defined (nested) within the Interface."
+  - id: "Interface-ownedAttribute"
+    name: "ownedAttribute"
+    type: "Property"
+    lower: 0
+    upper: "*"
+    isOrdered: true
+    isUnique: true
+    aggregation: "composite"
+    association: "A_ownedAttribute_interface"
+    subsettedProperty:
+      - "Classifier-attribute"
+      - "Namespace-ownedMember"
+    comments:
+      - "The attributes (i.e., the Properties) owned by the Interface."
+  - id: "Interface-ownedOperation"
+    name: "ownedOperation"
+    type: "Operation"
+    lower: 0
+    upper: "*"
+    isOrdered: true
+    isUnique: true
+    aggregation: "composite"
+    association: "A_ownedOperation_interface"
+    subsettedProperty:
+      - "A_redefinitionContext_redefinableElement-redefinableElement"
+      - "Classifier-feature"
+      - "Namespace-ownedMember"
+    comments:
+      - "The Operations owned by the Interface."
+  - id: "Interface-ownedReception"
+    name: "ownedReception"
+    type: "Reception"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    aggregation: "composite"
+    association: "A_ownedReception_interface"
+    subsettedProperty:
+      - "Classifier-feature"
+      - "Namespace-ownedMember"
+    comments:
+      - "Receptions that objects providing this Interface are willing to accept."
+  - id: "Interface-protocol"
+    name: "protocol"
+    type: "ProtocolStateMachine"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    aggregation: "composite"
+    association: "A_protocol_interface"
+    subsettedProperty:
+      - "Namespace-ownedMember"
+    comments:
+      - "References a ProtocolStateMachine specifying the legal sequences of the invocation of the BehavioralFeatures described in the Interface."
+  - id: "Interface-redefinedInterface"
+    name: "redefinedInterface"
+    type: "Interface"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    association: "A_redefinedInterface_interface"
+    subsettedProperty:
+      - "Classifier-redefinedClassifier"
+    comments:
+      - "References all the Interfaces redefined by this Interface."
+constraints:
+  - id: "Interface-visibility"
+    name: "visibility"
+    constrainedElement:
+      - "Interface"
+    comments:
+      - "The visibility of all Features owned by an Interface must be public."
+    specification:
+      id: "Interface-visibility-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "feature->forAll(visibility = VisibilityKind::public)"

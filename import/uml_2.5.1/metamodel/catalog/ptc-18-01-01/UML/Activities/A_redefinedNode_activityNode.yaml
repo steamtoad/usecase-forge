@@ -1,0 +1,19 @@
+kind: "Association"
+id: "A_redefinedNode_activityNode"
+name: "A_redefinedNode_activityNode"
+package: "UML::Activities"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "ActivityNode-redefinedNode"
+  - "A_redefinedNode_activityNode-activityNode"
+ownedEnds:
+  - id: "A_redefinedNode_activityNode-activityNode"
+    name: "activityNode"
+    type: "ActivityNode"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    association: "A_redefinedNode_activityNode"
+    subsettedProperty:
+      - "A_redefinedElement_redefinableElement-redefinableElement"

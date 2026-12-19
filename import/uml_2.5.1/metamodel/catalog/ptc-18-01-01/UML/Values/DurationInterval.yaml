@@ -1,0 +1,34 @@
+kind: "Class"
+id: "DurationInterval"
+name: "DurationInterval"
+package: "UML::Values"
+source: "ptc-18-01-01.xml"
+comments:
+  - "A DurationInterval defines the range between two Durations."
+generalizations:
+  - "Interval"
+properties:
+  - id: "DurationInterval-max"
+    name: "max"
+    type: "Duration"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_max_durationInterval"
+    redefinedProperty:
+      - "Interval-max"
+    comments:
+      - "Refers to the Duration denoting the maximum value of the range."
+  - id: "DurationInterval-min"
+    name: "min"
+    type: "Duration"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_min_durationInterval"
+    redefinedProperty:
+      - "Interval-min"
+    comments:
+      - "Refers to the Duration denoting the minimum value of the range."

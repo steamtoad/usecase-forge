@@ -1,0 +1,18 @@
+kind: "Extension"
+id: "BehavioralFeature_Create"
+name: "BehavioralFeature_Create"
+package: "StandardProfile"
+source: "ptc-18-01-03.xml"
+memberEnds:
+  - "BehavioralFeature_Create-extension_Create"
+  - "Create-base_BehavioralFeature"
+ownedEnds:
+  - id: "BehavioralFeature_Create-extension_Create"
+    name: "extension_Create"
+    type: "Create"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    aggregation: "composite"
+    association: "BehavioralFeature_Create"

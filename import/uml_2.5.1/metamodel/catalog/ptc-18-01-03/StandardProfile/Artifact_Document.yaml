@@ -1,0 +1,18 @@
+kind: "Extension"
+id: "Artifact_Document"
+name: "Artifact_Document"
+package: "StandardProfile"
+source: "ptc-18-01-03.xml"
+memberEnds:
+  - "Artifact_Document-extension_Document"
+  - "Document-base_Artifact"
+ownedEnds:
+  - id: "Artifact_Document-extension_Document"
+    name: "extension_Document"
+    type: "Document"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    aggregation: "composite"
+    association: "Artifact_Document"

@@ -1,0 +1,19 @@
+kind: "Association"
+id: "A_nestedArtifact_artifact"
+name: "A_nestedArtifact_artifact"
+package: "UML::Deployments"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "Artifact-nestedArtifact"
+  - "A_nestedArtifact_artifact-artifact"
+ownedEnds:
+  - id: "A_nestedArtifact_artifact-artifact"
+    name: "artifact"
+    type: "Artifact"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_nestedArtifact_artifact"
+    subsettedProperty:
+      - "NamedElement-namespace"

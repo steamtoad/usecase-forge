@@ -1,0 +1,19 @@
+kind: "Association"
+id: "A_redefinedConnector_connector"
+name: "A_redefinedConnector_connector"
+package: "UML::StructuredClassifiers"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "Connector-redefinedConnector"
+  - "A_redefinedConnector_connector-connector"
+ownedEnds:
+  - id: "A_redefinedConnector_connector-connector"
+    name: "connector"
+    type: "Connector"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    association: "A_redefinedConnector_connector"
+    subsettedProperty:
+      - "A_redefinedElement_redefinableElement-redefinableElement"

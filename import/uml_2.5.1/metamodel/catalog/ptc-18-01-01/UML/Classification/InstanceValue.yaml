@@ -1,0 +1,20 @@
+kind: "Class"
+id: "InstanceValue"
+name: "InstanceValue"
+package: "UML::Classification"
+source: "ptc-18-01-01.xml"
+comments:
+  - "An InstanceValue is a ValueSpecification that identifies an instance."
+generalizations:
+  - "ValueSpecification"
+properties:
+  - id: "InstanceValue-instance"
+    name: "instance"
+    type: "InstanceSpecification"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_instance_instanceValue"
+    comments:
+      - "The InstanceSpecification that represents the specified value."

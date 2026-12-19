@@ -1,0 +1,17 @@
+kind: "Association"
+id: "A_reducer_reduceAction"
+name: "A_reducer_reduceAction"
+package: "UML::Actions"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "ReduceAction-reducer"
+  - "A_reducer_reduceAction-reduceAction"
+ownedEnds:
+  - id: "A_reducer_reduceAction-reduceAction"
+    name: "reduceAction"
+    type: "ReduceAction"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    association: "A_reducer_reduceAction"

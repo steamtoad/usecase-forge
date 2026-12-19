@@ -1,0 +1,19 @@
+kind: "Association"
+id: "A_UMLCompartment_elementInCompartment_owningCompartment"
+name: "A_UMLCompartment_elementInCompartment_owningCompartment"
+package: "UMLDI"
+source: "ptc-18-01-04.xml"
+memberEnds:
+  - "UMLCompartment-elementInCompartment"
+  - "A_UMLCompartment_elementInCompartment_owningCompartment-owningCompartment"
+ownedEnds:
+  - id: "A_UMLCompartment_elementInCompartment_owningCompartment-owningCompartment"
+    name: "owningCompartment"
+    type: "UMLCompartment"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_UMLCompartment_elementInCompartment_owningCompartment"
+    subsettedProperty:
+      - "http://www.omg.org/spec/DD/20131001/DI.xmi#DiagramElement-owningElement"

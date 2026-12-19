@@ -1,0 +1,19 @@
+kind: "Association"
+id: "A_object_startClassifierBehaviorAction"
+name: "A_object_startClassifierBehaviorAction"
+package: "UML::Actions"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "StartClassifierBehaviorAction-object"
+  - "A_object_startClassifierBehaviorAction-startClassifierBehaviorAction"
+ownedEnds:
+  - id: "A_object_startClassifierBehaviorAction-startClassifierBehaviorAction"
+    name: "startClassifierBehaviorAction"
+    type: "StartClassifierBehaviorAction"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_object_startClassifierBehaviorAction"
+    subsettedProperty:
+      - "A_input_action-action"

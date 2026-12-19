@@ -1,0 +1,35 @@
+kind: "Class"
+id: "VariableAction"
+name: "VariableAction"
+package: "UML::Actions"
+source: "ptc-18-01-01.xml"
+isAbstract: true
+comments:
+  - "VariableAction is an abstract class for Actions that operate on a specified Variable."
+generalizations:
+  - "Action"
+properties:
+  - id: "VariableAction-variable"
+    name: "variable"
+    type: "Variable"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_variable_variableAction"
+    comments:
+      - "The Variable to be read or written."
+constraints:
+  - id: "VariableAction-scope_of_variable"
+    name: "scope_of_variable"
+    constrainedElement:
+      - "VariableAction"
+    comments:
+      - "The VariableAction must be in the scope of the variable."
+    specification:
+      id: "VariableAction-scope_of_variable-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "variable.isAccessibleBy(self)"

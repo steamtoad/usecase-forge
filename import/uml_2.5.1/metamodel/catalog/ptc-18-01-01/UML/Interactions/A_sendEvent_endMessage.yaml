@@ -1,0 +1,19 @@
+kind: "Association"
+id: "A_sendEvent_endMessage"
+name: "A_sendEvent_endMessage"
+package: "UML::Interactions"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "Message-sendEvent"
+  - "A_sendEvent_endMessage-endMessage"
+ownedEnds:
+  - id: "A_sendEvent_endMessage-endMessage"
+    name: "endMessage"
+    type: "Message"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_sendEvent_endMessage"
+    subsettedProperty:
+      - "MessageEnd-message"

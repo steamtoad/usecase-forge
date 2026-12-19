@@ -1,0 +1,9 @@
+kind: "Association"
+id: "A_feature_featuringClassifier"
+name: "A_feature_featuringClassifier"
+package: "UML::Classification"
+source: "ptc-18-01-01.xml"
+isDerived: true
+memberEnds:
+  - "Classifier-feature"
+  - "Feature-featuringClassifier"

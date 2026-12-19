@@ -1,0 +1,351 @@
+kind: "Class"
+id: "Gate"
+name: "Gate"
+package: "UML::Interactions"
+source: "ptc-18-01-01.xml"
+comments:
+  - "A Gate is a MessageEnd which serves as a connection point for relating a Message which has a MessageEnd (sendEvent / receiveEvent) outside an InteractionFragment with another Message which has a MessageEnd (receiveEvent / sendEvent)  inside that InteractionFragment."
+generalizations:
+  - "MessageEnd"
+operations:
+  - id: "Gate-isOutsideCF"
+    name: "isOutsideCF"
+    isQuery: true
+    parameters:
+      - id: "Gate-isOutsideCF-result"
+        name: "result"
+        type: "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Boolean"
+        lower: 1
+        upper: 1
+        isOrdered: false
+        isUnique: true
+        direction: "return"
+    constraints:
+      - id: "Gate-isOutsideCF-spec"
+        name: "spec"
+        constrainedElement:
+          - "Gate-isOutsideCF"
+        specification:
+          id: "Gate-isOutsideCF-spec-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "result = (self.oppositeEnd()-> notEmpty() and combinedFragment->notEmpty() implies\nlet oppEnd : MessageEnd = self.oppositeEnd()->asOrderedSet()->first() in\nif oppEnd.oclIsKindOf(MessageOccurrenceSpecification) \nthen let oppMOS : MessageOccurrenceSpecification = oppEnd.oclAsType(MessageOccurrenceSpecification)\nin  self.combinedFragment.enclosingInteraction.oclAsType(InteractionFragment)->asSet()->\n     union(self.combinedFragment.enclosingOperand.oclAsType(InteractionFragment)->asSet()) =\n     oppMOS.enclosingInteraction.oclAsType(InteractionFragment)->asSet()->\n     union(oppMOS.enclosingOperand.oclAsType(InteractionFragment)->asSet())\nelse let oppGate : Gate = oppEnd.oclAsType(Gate) \nin self.combinedFragment.enclosingInteraction.oclAsType(InteractionFragment)->asSet()->\n     union(self.combinedFragment.enclosingOperand.oclAsType(InteractionFragment)->asSet()) =\n     oppGate.combinedFragment.enclosingInteraction.oclAsType(InteractionFragment)->asSet()->\n     union(oppGate.combinedFragment.enclosingOperand.oclAsType(InteractionFragment)->asSet())\nendif)"
+    bodyCondition:
+      - "Gate-isOutsideCF-spec"
+    comments:
+      - "This query returns true if this Gate is attached to the boundary of a CombinedFragment, and its other end (if present)  is outside of the same CombinedFragment."
+  - id: "Gate-isInsideCF"
+    name: "isInsideCF"
+    isQuery: true
+    parameters:
+      - id: "Gate-isInsideCF-result"
+        name: "result"
+        type: "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Boolean"
+        lower: 1
+        upper: 1
+        isOrdered: false
+        isUnique: true
+        direction: "return"
+    constraints:
+      - id: "Gate-isInsideCF-spec"
+        name: "spec"
+        constrainedElement:
+          - "Gate-isInsideCF"
+        specification:
+          id: "Gate-isInsideCF-spec-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "result = (self.oppositeEnd()-> notEmpty() and combinedFragment->notEmpty() implies\nlet oppEnd : MessageEnd = self.oppositeEnd()->asOrderedSet()->first() in\nif oppEnd.oclIsKindOf(MessageOccurrenceSpecification)\nthen let oppMOS : MessageOccurrenceSpecification\n= oppEnd.oclAsType(MessageOccurrenceSpecification)\nin combinedFragment = oppMOS.enclosingOperand.combinedFragment\nelse let oppGate : Gate = oppEnd.oclAsType(Gate)\nin combinedFragment = oppGate.combinedFragment.enclosingOperand.combinedFragment\nendif)"
+    bodyCondition:
+      - "Gate-isInsideCF-spec"
+    comments:
+      - "This query returns true if this Gate is attached to the boundary of a CombinedFragment, and its other end (if present) is inside of an InteractionOperator of the same CombinedFragment."
+  - id: "Gate-isActual"
+    name: "isActual"
+    isQuery: true
+    parameters:
+      - id: "Gate-isActual-result"
+        name: "result"
+        type: "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Boolean"
+        lower: 1
+        upper: 1
+        isOrdered: false
+        isUnique: true
+        direction: "return"
+    constraints:
+      - id: "Gate-isActual-spec"
+        name: "spec"
+        constrainedElement:
+          - "Gate-isActual"
+        specification:
+          id: "Gate-isActual-spec-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "result = (interactionUse->notEmpty())"
+    bodyCondition:
+      - "Gate-isActual-spec"
+    comments:
+      - "This query returns true value if this Gate is an actualGate of an InteractionUse."
+  - id: "Gate-isFormal"
+    name: "isFormal"
+    isQuery: true
+    parameters:
+      - id: "Gate-isFormal-result"
+        name: "result"
+        type: "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Boolean"
+        lower: 1
+        upper: 1
+        isOrdered: false
+        isUnique: true
+        direction: "return"
+    constraints:
+      - id: "Gate-isFormal-spec"
+        name: "spec"
+        constrainedElement:
+          - "Gate-isFormal"
+        comments:
+          - "<p>interaction-&gt;notEmpty()</p>"
+        specification:
+          id: "Gate-isFormal-spec-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "result = (interaction->notEmpty())"
+    bodyCondition:
+      - "Gate-isFormal-spec"
+    comments:
+      - "This query returns true if this Gate is a formalGate of an Interaction."
+  - id: "Gate-getName"
+    name: "getName"
+    isQuery: true
+    parameters:
+      - id: "Gate-getName-result"
+        name: "result"
+        type: "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#String"
+        lower: 1
+        upper: 1
+        isOrdered: false
+        isUnique: true
+        direction: "return"
+    constraints:
+      - id: "Gate-getName-spec"
+        name: "spec"
+        constrainedElement:
+          - "Gate-getName"
+        specification:
+          id: "Gate-getName-spec-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "result = (if name->notEmpty() then name->asOrderedSet()->first()\nelse  if isActual() or isOutsideCF() \n  then if isSend() \n    then 'out_'.concat(self.message.name->asOrderedSet()->first())\n    else 'in_'.concat(self.message.name->asOrderedSet()->first())\n    endif\n  else if isSend()\n    then 'in_'.concat(self.message.name->asOrderedSet()->first())\n    else 'out_'.concat(self.message.name->asOrderedSet()->first())\n    endif\n  endif\nendif)"
+    bodyCondition:
+      - "Gate-getName-spec"
+    comments:
+      - "This query returns the name of the gate, either the explicit name (.name) or the constructed name ('out_\" or 'in_' concatenated in front of .message.name) if the explicit name is not present."
+  - id: "Gate-matches"
+    name: "matches"
+    isQuery: true
+    parameters:
+      - id: "Gate-matches-result"
+        name: "result"
+        type: "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Boolean"
+        lower: 1
+        upper: 1
+        isOrdered: false
+        isUnique: true
+        direction: "return"
+      - id: "Gate-matches-gateToMatch"
+        name: "gateToMatch"
+        type: "Gate"
+        lower: 1
+        upper: 1
+        isOrdered: false
+        isUnique: true
+    constraints:
+      - id: "Gate-matches-spec"
+        name: "spec"
+        constrainedElement:
+          - "Gate-matches"
+        specification:
+          id: "Gate-matches-spec-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "result = (self.getName() = gateToMatch.getName() and \nself.message.messageSort = gateToMatch.message.messageSort and\nself.message.name = gateToMatch.message.name and\nself.message.sendEvent->includes(self) implies gateToMatch.message.receiveEvent->includes(gateToMatch)  and\nself.message.receiveEvent->includes(self) implies gateToMatch.message.sendEvent->includes(gateToMatch) and\nself.message.signature = gateToMatch.message.signature)"
+    bodyCondition:
+      - "Gate-matches-spec"
+    comments:
+      - "This query returns true if the name of this Gate matches the name of the in parameter Gate, and the messages for the two Gates correspond. The Message for one Gate (say A) corresponds to the Message for another Gate (say B) if (A and B have the same name value) and (if A is a sendEvent then B is a receiveEvent) and (if A is a receiveEvent then B is a sendEvent) and (A and B have the same messageSort value) and (A and B have the same signature value)."
+  - id: "Gate-isDistinguishableFrom"
+    name: "isDistinguishableFrom"
+    isQuery: true
+    parameters:
+      - id: "Gate-isDistinguishableFrom-result"
+        name: "result"
+        type: "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Boolean"
+        lower: 1
+        upper: 1
+        isOrdered: false
+        isUnique: true
+        direction: "return"
+      - id: "Gate-isDistinguishableFrom-n"
+        name: "n"
+        type: "NamedElement"
+        lower: 1
+        upper: 1
+        isOrdered: false
+        isUnique: true
+      - id: "Gate-isDistinguishableFrom-ns"
+        name: "ns"
+        type: "Namespace"
+        lower: 1
+        upper: 1
+        isOrdered: false
+        isUnique: true
+    constraints:
+      - id: "Gate-isDistinguishableFrom-spec"
+        name: "spec"
+        constrainedElement:
+          - "Gate-isDistinguishableFrom"
+        specification:
+          id: "Gate-isDistinguishableFrom-spec-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "result = (true)"
+    bodyCondition:
+      - "Gate-isDistinguishableFrom-spec"
+    redefinedOperation:
+      - "NamedElement-isDistinguishableFrom"
+    comments:
+      - "The query isDistinguishableFrom() specifies that two Gates may coexist in the same Namespace, without an explicit name property. The association end formalGate subsets ownedElement, and since the Gate name attribute\r\nis optional, it is allowed to have two formal gates without an explicit name, but having derived names which are distinct."
+  - id: "Gate-getOperand"
+    name: "getOperand"
+    isQuery: true
+    parameters:
+      - id: "Gate-getOperand-result"
+        name: "result"
+        type: "InteractionOperand"
+        lower: 1
+        upper: 1
+        isOrdered: false
+        isUnique: true
+        direction: "return"
+    constraints:
+      - id: "Gate-getOperand-spec"
+        name: "spec"
+        constrainedElement:
+          - "Gate-getOperand"
+        specification:
+          id: "Gate-getOperand-spec-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "result = (if isInsideCF() then\n  let oppEnd : MessageEnd = self.oppositeEnd()->asOrderedSet()->first() in\n    if oppEnd.oclIsKindOf(MessageOccurrenceSpecification)\n    then let oppMOS : MessageOccurrenceSpecification = oppEnd.oclAsType(MessageOccurrenceSpecification)\n        in oppMOS.enclosingOperand->asOrderedSet()->first()\n    else let oppGate : Gate = oppEnd.oclAsType(Gate)\n        in oppGate.combinedFragment.enclosingOperand->asOrderedSet()->first()\n    endif\n  else null\nendif)"
+    bodyCondition:
+      - "Gate-getOperand-spec"
+    comments:
+      - "If the Gate is an inside Combined Fragment Gate, this operation returns the InteractionOperand that the opposite end of this Gate is included within."
+constraints:
+  - id: "Gate-actual_gate_matched"
+    name: "actual_gate_matched"
+    constrainedElement:
+      - "Gate"
+    comments:
+      - "If this Gate is an actualGate, it must have exactly one matching formalGate within the referred Interaction."
+    specification:
+      id: "Gate-actual_gate_matched-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "interactionUse->notEmpty() implies interactionUse.refersTo.formalGate->select(matches(self))->size()=1"
+  - id: "Gate-inside_cf_matched"
+    name: "inside_cf_matched"
+    constrainedElement:
+      - "Gate"
+    comments:
+      - "If this Gate is inside a CombinedFragment, it must have exactly one matching Gate which is outside of that CombinedFragment."
+    specification:
+      id: "Gate-inside_cf_matched-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "isInsideCF() implies combinedFragment.cfragmentGate->select(isOutsideCF() and matches(self))->size()=1"
+  - id: "Gate-outside_cf_matched"
+    name: "outside_cf_matched"
+    constrainedElement:
+      - "Gate"
+    comments:
+      - "If this Gate is outside an 'alt' CombinedFragment,  for every InteractionOperator inside that CombinedFragment there must be exactly one matching Gate inside the CombindedFragment with its opposing end enclosed by that InteractionOperator. If this Gate is outside CombinedFragment with operator other than 'alt',   there must be exactly one matching Gate inside that CombinedFragment."
+    specification:
+      id: "Gate-outside_cf_matched-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "isOutsideCF() implies\n if self.combinedFragment.interactionOperator->asOrderedSet()->first() = InteractionOperatorKind::alt\n then self.combinedFragment.operand->forAll(op : InteractionOperand |\n self.combinedFragment.cfragmentGate->select(isInsideCF() and \n oppositeEnd().enclosingFragment()->includes(self.combinedFragment) and matches(self))->size()=1)\n else  self.combinedFragment.cfragmentGate->select(isInsideCF() and matches(self))->size()=1\n endif"
+  - id: "Gate-formal_gate_distinguishable"
+    name: "formal_gate_distinguishable"
+    constrainedElement:
+      - "Gate"
+    comments:
+      - "isFormal() implies that no other formalGate of the parent Interaction returns the same getName() as returned for self"
+    specification:
+      id: "Gate-formal_gate_distinguishable-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "isFormal() implies interaction.formalGate->select(getName() = self.getName())->size()=1"
+  - id: "Gate-actual_gate_distinguishable"
+    name: "actual_gate_distinguishable"
+    constrainedElement:
+      - "Gate"
+    comments:
+      - "isActual() implies that no other actualGate of the parent InteractionUse returns the same getName() as returned for self"
+    specification:
+      id: "Gate-actual_gate_distinguishable-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "isActual() implies interactionUse.actualGate->select(getName() = self.getName())->size()=1"
+  - id: "Gate-outside_cf_gate_distinguishable"
+    name: "outside_cf_gate_distinguishable"
+    constrainedElement:
+      - "Gate"
+    comments:
+      - "isOutsideCF() implies that no other outside cfragmentGate of the parent CombinedFragment returns the same getName() as returned for self"
+    specification:
+      id: "Gate-outside_cf_gate_distinguishable-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "isOutsideCF() implies combinedFragment.cfragmentGate->select(getName() = self.getName())->size()=1"
+  - id: "Gate-inside_cf_gate_distinguishable"
+    name: "inside_cf_gate_distinguishable"
+    constrainedElement:
+      - "Gate"
+    comments:
+      - "isInsideCF() implies that no other inside cfragmentGate attached to a message with its other end in the same InteractionOperator as self, returns the same getName() as returned for self"
+    specification:
+      id: "Gate-inside_cf_gate_distinguishable-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "isInsideCF() implies\nlet selfOperand : InteractionOperand = self.getOperand() in\n  combinedFragment.cfragmentGate->select(isInsideCF() and getName() = self.getName())->select(getOperand() = selfOperand)->size()=1"

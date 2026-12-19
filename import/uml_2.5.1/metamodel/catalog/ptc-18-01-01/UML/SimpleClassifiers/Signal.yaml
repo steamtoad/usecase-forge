@@ -1,0 +1,24 @@
+kind: "Class"
+id: "Signal"
+name: "Signal"
+package: "UML::SimpleClassifiers"
+source: "ptc-18-01-01.xml"
+comments:
+  - "A Signal is a specification of a kind of communication between objects in which a reaction is asynchronously triggered in the receiver without a reply."
+generalizations:
+  - "Classifier"
+properties:
+  - id: "Signal-ownedAttribute"
+    name: "ownedAttribute"
+    type: "Property"
+    lower: 0
+    upper: "*"
+    isOrdered: true
+    isUnique: true
+    aggregation: "composite"
+    association: "A_ownedAttribute_owningSignal"
+    subsettedProperty:
+      - "Classifier-attribute"
+      - "Namespace-ownedMember"
+    comments:
+      - "The attributes owned by the Signal."

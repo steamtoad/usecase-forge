@@ -1,0 +1,73 @@
+kind: "Class"
+id: "ParameterSet"
+name: "ParameterSet"
+package: "UML::Classification"
+source: "ptc-18-01-01.xml"
+comments:
+  - "A ParameterSet designates alternative sets of inputs or outputs that a Behavior may use."
+generalizations:
+  - "NamedElement"
+properties:
+  - id: "ParameterSet-condition"
+    name: "condition"
+    type: "Constraint"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    aggregation: "composite"
+    association: "A_condition_parameterSet"
+    subsettedProperty:
+      - "Element-ownedElement"
+    comments:
+      - "A constraint that should be satisfied for the owner of the Parameters in an input ParameterSet to start execution using the values provided for those Parameters, or the owner of the Parameters in an output ParameterSet to end execution providing the values for those Parameters, if all preconditions and conditions on input ParameterSets were satisfied."
+  - id: "ParameterSet-parameter"
+    name: "parameter"
+    type: "Parameter"
+    lower: 1
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    association: "A_parameterSet_parameter"
+    comments:
+      - "Parameters in the ParameterSet."
+constraints:
+  - id: "ParameterSet-same_parameterized_entity"
+    name: "same_parameterized_entity"
+    constrainedElement:
+      - "ParameterSet"
+    comments:
+      - "The Parameters in a ParameterSet must all be inputs or all be outputs of the same parameterized entity, and the ParameterSet is owned by that entity."
+    specification:
+      id: "ParameterSet-same_parameterized_entity-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "parameter->forAll(p1, p2 | self.owner = p1.owner and self.owner = p2.owner and p1.direction = p2.direction)"
+  - id: "ParameterSet-input"
+    name: "input"
+    constrainedElement:
+      - "ParameterSet"
+    comments:
+      - "If a parameterized entity has input Parameters that are in a ParameterSet, then any inputs that are not in a ParameterSet must be streaming. Same for output Parameters."
+    specification:
+      id: "ParameterSet-input-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "((parameter->exists(direction = ParameterDirectionKind::_'in')) implies \n    behavioralFeature.ownedParameter->select(p | p.direction = ParameterDirectionKind::_'in' and p.parameterSet->isEmpty())->forAll(isStream))\n    and\n((parameter->exists(direction = ParameterDirectionKind::out)) implies \n    behavioralFeature.ownedParameter->select(p | p.direction = ParameterDirectionKind::out and p.parameterSet->isEmpty())->forAll(isStream))  \n"
+  - id: "ParameterSet-two_parameter_sets"
+    name: "two_parameter_sets"
+    constrainedElement:
+      - "ParameterSet"
+    comments:
+      - "Two ParameterSets cannot have exactly the same set of Parameters."
+    specification:
+      id: "ParameterSet-two_parameter_sets-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "parameter->forAll(parameterSet->forAll(s1, s2 | s1->size() = s2->size() implies s1.parameter->exists(p | not s2.parameter->includes(p))))"

@@ -1,0 +1,47 @@
+kind: "Class"
+id: "Reception"
+name: "Reception"
+package: "UML::SimpleClassifiers"
+source: "ptc-18-01-01.xml"
+comments:
+  - "A Reception is a declaration stating that a Classifier is prepared to react to the receipt of a Signal."
+generalizations:
+  - "BehavioralFeature"
+properties:
+  - id: "Reception-signal"
+    name: "signal"
+    type: "Signal"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_signal_reception"
+    comments:
+      - "The Signal that this Reception handles."
+constraints:
+  - id: "Reception-same_name_as_signal"
+    name: "same_name_as_signal"
+    constrainedElement:
+      - "Reception"
+    comments:
+      - "A Reception has the same name as its signal"
+    specification:
+      id: "Reception-same_name_as_signal-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "name = signal.name"
+  - id: "Reception-same_structure_as_signal"
+    name: "same_structure_as_signal"
+    constrainedElement:
+      - "Reception"
+    comments:
+      - "A Reception's parameters match the ownedAttributes of its signal by name, type, and multiplicity"
+    specification:
+      id: "Reception-same_structure_as_signal-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "signal.ownedAttribute->size() = ownedParameter->size() and\nSequence{1..signal.ownedAttribute->size()}->forAll( i | \n    ownedParameter->at(i).direction = ParameterDirectionKind::_'in' and \n    ownedParameter->at(i).name = signal.ownedAttribute->at(i).name and\n    ownedParameter->at(i).type = signal.ownedAttribute->at(i).type and\n    ownedParameter->at(i).lowerBound() = signal.ownedAttribute->at(i).lowerBound() and\n    ownedParameter->at(i).upperBound() = signal.ownedAttribute->at(i).upperBound()\n)"

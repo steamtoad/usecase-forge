@@ -1,0 +1,65 @@
+kind: "Class"
+id: "Continuation"
+name: "Continuation"
+package: "UML::Interactions"
+source: "ptc-18-01-01.xml"
+comments:
+  - "A Continuation is a syntactic way to define continuations of different branches of an alternative CombinedFragment. Continuations are intuitively similar to labels representing intermediate points in a flow of control."
+generalizations:
+  - "InteractionFragment"
+properties:
+  - id: "Continuation-setting"
+    name: "setting"
+    type: "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Boolean"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    defaultValue:
+      element: "defaultValue"
+      attributes:
+        "xmi:type": "uml:LiteralBoolean"
+        "xmi:id": "Continuation-setting-_defaultValue"
+        "value": "true"
+    comments:
+      - "True: when the Continuation is at the end of the enclosing InteractionFragment and False when it is in the beginning."
+constraints:
+  - id: "Continuation-first_or_last_interaction_fragment"
+    name: "first_or_last_interaction_fragment"
+    constrainedElement:
+      - "Continuation"
+    comments:
+      - "Continuations always occur as the very first InteractionFragment or the very last InteractionFragment of the enclosing InteractionOperand."
+    specification:
+      id: "Continuation-first_or_last_interaction_fragment-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - " enclosingOperand->notEmpty() and \n let peerFragments : OrderedSet(InteractionFragment) =  enclosingOperand.fragment in \n   ( peerFragments->notEmpty() and \n   ((peerFragments->first() = self) or  (peerFragments->last() = self)))"
+  - id: "Continuation-same_name"
+    name: "same_name"
+    constrainedElement:
+      - "Continuation"
+    comments:
+      - "Across all Interaction instances having the same context value, every Lifeline instance covered by a Continuation (self) must be common with one covered Lifeline instance of all other Continuation instances with the same name as self, and every Lifeline instance covered by a Continuation instance with the same name as self must be common with one covered Lifeline instance of self. Lifeline instances are common if they have the same selector and represents associationEnd values."
+    specification:
+      id: "Continuation-same_name-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "enclosingOperand.combinedFragment->notEmpty() and\nlet parentInteraction : Set(Interaction) = \nenclosingOperand.combinedFragment->closure(enclosingOperand.combinedFragment)->\ncollect(enclosingInteraction).oclAsType(Interaction)->asSet()\nin \n(parentInteraction->size() = 1) \nand let peerInteractions : Set(Interaction) =\n (parentInteraction->union(parentInteraction->collect(_'context')->collect(behavior)->\n select(oclIsKindOf(Interaction)).oclAsType(Interaction)->asSet())->asSet()) in\n (peerInteractions->notEmpty()) and \n  let combinedFragments1 : Set(CombinedFragment) = peerInteractions.fragment->\n select(oclIsKindOf(CombinedFragment)).oclAsType(CombinedFragment)->asSet() in\n   combinedFragments1->notEmpty() and  combinedFragments1->closure(operand.fragment->\n   select(oclIsKindOf(CombinedFragment)).oclAsType(CombinedFragment))->asSet().operand.fragment->\n   select(oclIsKindOf(Continuation)).oclAsType(Continuation)->asSet()->\n   forAll(c : Continuation |  (c.name = self.name) implies \n  (c.covered->asSet()->forAll(cl : Lifeline | --  cl must be common to one lifeline covered by self\n  self.covered->asSet()->\n  select(represents = cl.represents and selector = cl.selector)->asSet()->size()=1))\n   and\n (self.covered->asSet()->forAll(cl : Lifeline | --  cl must be common to one lifeline covered by c\n c.covered->asSet()->\n  select(represents = cl.represents and selector = cl.selector)->asSet()->size()=1))\n  )"
+  - id: "Continuation-global"
+    name: "global"
+    constrainedElement:
+      - "Continuation"
+    comments:
+      - "Continuations are always global in the enclosing InteractionFragment e.g., it always covers all Lifelines covered by the enclosing InteractionOperator."
+    specification:
+      id: "Continuation-global-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "enclosingOperand->notEmpty() and\n  let operandLifelines : Set(Lifeline) =  enclosingOperand.covered in \n    (operandLifelines->notEmpty() and \n    operandLifelines->forAll(ol :Lifeline |self.covered->includes(ol)))"

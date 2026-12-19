@@ -1,0 +1,23 @@
+kind: "Class"
+id: "UMLKeywordLabel"
+name: "UMLKeywordLabel"
+package: "UMLDI"
+source: "ptc-18-01-04.xml"
+comments:
+  - "For showing the keywords of the modelElement."
+generalizations:
+  - "UMLLabel"
+constraints:
+  - id: "UMLKeywordLabel-modeElement_mult"
+    name: "modeElement_mult"
+    constrainedElement:
+      - "UMLKeywordLabel"
+    comments:
+      - "UMLKeywords must have exactly one modelElement."
+    specification:
+      id: "UMLKeywordLabel-modeElement_mult-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "modelElement->size() = 1"

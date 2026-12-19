@@ -1,0 +1,19 @@
+kind: "Association"
+id: "A_result_reduceAction"
+name: "A_result_reduceAction"
+package: "UML::Actions"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "ReduceAction-result"
+  - "A_result_reduceAction-reduceAction"
+ownedEnds:
+  - id: "A_result_reduceAction-reduceAction"
+    name: "reduceAction"
+    type: "ReduceAction"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_result_reduceAction"
+    subsettedProperty:
+      - "A_output_action-action"

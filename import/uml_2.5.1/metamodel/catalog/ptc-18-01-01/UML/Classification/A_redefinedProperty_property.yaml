@@ -1,0 +1,19 @@
+kind: "Association"
+id: "A_redefinedProperty_property"
+name: "A_redefinedProperty_property"
+package: "UML::Classification"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "Property-redefinedProperty"
+  - "A_redefinedProperty_property-property"
+ownedEnds:
+  - id: "A_redefinedProperty_property-property"
+    name: "property"
+    type: "Property"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    association: "A_redefinedProperty_property"
+    subsettedProperty:
+      - "A_redefinedElement_redefinableElement-redefinableElement"

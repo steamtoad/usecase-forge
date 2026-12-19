@@ -1,0 +1,17 @@
+kind: "Association"
+id: "A_behavior_callBehaviorAction"
+name: "A_behavior_callBehaviorAction"
+package: "UML::Actions"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "CallBehaviorAction-behavior"
+  - "A_behavior_callBehaviorAction-callBehaviorAction"
+ownedEnds:
+  - id: "A_behavior_callBehaviorAction-callBehaviorAction"
+    name: "callBehaviorAction"
+    type: "CallBehaviorAction"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    association: "A_behavior_callBehaviorAction"

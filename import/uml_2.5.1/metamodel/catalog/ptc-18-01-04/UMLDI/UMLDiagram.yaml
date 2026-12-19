@@ -1,0 +1,103 @@
+kind: "Class"
+id: "UMLDiagram"
+name: "UMLDiagram"
+package: "UMLDI"
+source: "ptc-18-01-04.xml"
+isAbstract: true
+comments:
+  - "The most general class for UML diagrams."
+generalizations:
+  - "http://www.omg.org/spec/DD/20131001/DI.xmi#Diagram"
+  - "http://www.omg.org/spec/UML/20161101/UML.xmi#PackageableElement"
+  - "UMLDiagramElement"
+properties:
+  - id: "UMLDiagram-isFrame"
+    name: "isFrame"
+    type: "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Boolean"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    defaultValue:
+      element: "defaultValue"
+      attributes:
+        "xmi:type": "uml:LiteralBoolean"
+        "xmi:id": "UMLDiagram-isFrame-_defaultValue"
+        "value": "true"
+      children:
+        - element: "type"
+          attributes:
+            "xmi:type": "uml:PrimitiveType"
+            "href": "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Boolean"
+    comments:
+      - "Indicates when diagram frames shall be shown."
+  - id: "UMLDiagram-isIso"
+    name: "isIso"
+    type: "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Boolean"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    defaultValue:
+      element: "defaultValue"
+      attributes:
+        "xmi:type": "uml:LiteralBoolean"
+        "xmi:id": "UMLDiagram-isIso-_defaultValue"
+        "value": "true"
+      children:
+        - element: "type"
+          attributes:
+            "xmi:type": "uml:PrimitiveType"
+            "href": "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Boolean"
+    comments:
+      - "Indicate when ISO notation rules shall be followed."
+  - id: "UMLDiagram-heading"
+    name: "heading"
+    type: "UMLLabel"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_UMLDiagram_heading_headedDiagram"
+  - id: "UMLDiagram-isInheritedLighter"
+    name: "isInheritedLighter"
+    type: "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Boolean"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    defaultValue:
+      element: "defaultValue"
+      attributes:
+        "xmi:type": "uml:LiteralBoolean"
+        "xmi:id": "UMLDiagram-isInheritedLighter-_defaultValue"
+      children:
+        - element: "type"
+          attributes:
+            "xmi:type": "uml:PrimitiveType"
+            "href": "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Boolean"
+constraints:
+  - id: "UMLDiagram-no-frame-no-heading"
+    name: "no-frame-no-heading"
+    comments:
+      - "UMLDiagrams cannot have headings without frames, or vice-versa."
+    specification:
+      id: "UMLDiagram-no-frame-no-heading-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "(isFrame = false) = (heading->isEmpty())"
+  - id: "UMLDiagram-heading_modelElement"
+    name: "heading_modelElement"
+    constrainedElement:
+      - "UMLDiagram"
+    comments:
+      - "The modelElement of the heading is the same as the modelElement of the diagram it heads."
+    specification:
+      id: "UMLDiagram-heading_modelElement-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "(heading->isEmpty()) or (heading.modelElement = modelElement)"

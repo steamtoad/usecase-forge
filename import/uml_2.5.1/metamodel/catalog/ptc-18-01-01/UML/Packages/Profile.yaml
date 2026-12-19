@@ -1,0 +1,63 @@
+kind: "Class"
+id: "Profile"
+name: "Profile"
+package: "UML::Packages"
+source: "ptc-18-01-01.xml"
+comments:
+  - "A profile defines limited extensions to a reference metamodel with the purpose of adapting the metamodel to a specific platform or domain."
+generalizations:
+  - "Package"
+properties:
+  - id: "Profile-metaclassReference"
+    name: "metaclassReference"
+    type: "ElementImport"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    aggregation: "composite"
+    association: "A_metaclassReference_profile"
+    subsettedProperty:
+      - "Namespace-elementImport"
+    comments:
+      - "References a metaclass that may be extended."
+  - id: "Profile-metamodelReference"
+    name: "metamodelReference"
+    type: "PackageImport"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    aggregation: "composite"
+    association: "A_metamodelReference_profile"
+    subsettedProperty:
+      - "Namespace-packageImport"
+    comments:
+      - "References a package containing (directly or indirectly) metaclasses that may be extended."
+constraints:
+  - id: "Profile-metaclass_reference_not_specialized"
+    name: "metaclass_reference_not_specialized"
+    constrainedElement:
+      - "Profile"
+    comments:
+      - "An element imported as a metaclassReference is not specialized or generalized in a Profile."
+    specification:
+      id: "Profile-metaclass_reference_not_specialized-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "metaclassReference.importedElement->\n\tselect(c | c.oclIsKindOf(Classifier) and\n\t\t(c.oclAsType(Classifier).allParents()->collect(namespace)->includes(self)))->isEmpty()\nand \npackagedElement->\n    select(oclIsKindOf(Classifier))->collect(oclAsType(Classifier).allParents())->\n       intersection(metaclassReference.importedElement->select(oclIsKindOf(Classifier))->collect(oclAsType(Classifier)))->isEmpty()"
+  - id: "Profile-references_same_metamodel"
+    name: "references_same_metamodel"
+    constrainedElement:
+      - "Profile"
+    comments:
+      - "All elements imported either as metaclassReferences or through metamodelReferences are members of the same base reference metamodel."
+    specification:
+      id: "Profile-references_same_metamodel-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "metamodelReference.importedPackage.elementImport.importedElement.allOwningPackages()->\n  union(metaclassReference.importedElement.allOwningPackages() )->notEmpty()"

@@ -1,0 +1,17 @@
+kind: "Association"
+id: "A_qualifier_readLinkObjectEndQualifierAction"
+name: "A_qualifier_readLinkObjectEndQualifierAction"
+package: "UML::Actions"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "ReadLinkObjectEndQualifierAction-qualifier"
+  - "A_qualifier_readLinkObjectEndQualifierAction-readLinkObjectEndQualifierAction"
+ownedEnds:
+  - id: "A_qualifier_readLinkObjectEndQualifierAction-readLinkObjectEndQualifierAction"
+    name: "readLinkObjectEndQualifierAction"
+    type: "ReadLinkObjectEndQualifierAction"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_qualifier_readLinkObjectEndQualifierAction"

@@ -1,0 +1,17 @@
+kind: "Association"
+id: "A_behavior_behaviorExecutionSpecification"
+name: "A_behavior_behaviorExecutionSpecification"
+package: "UML::Interactions"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "BehaviorExecutionSpecification-behavior"
+  - "A_behavior_behaviorExecutionSpecification-behaviorExecutionSpecification"
+ownedEnds:
+  - id: "A_behavior_behaviorExecutionSpecification-behaviorExecutionSpecification"
+    name: "behaviorExecutionSpecification"
+    type: "BehaviorExecutionSpecification"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    association: "A_behavior_behaviorExecutionSpecification"

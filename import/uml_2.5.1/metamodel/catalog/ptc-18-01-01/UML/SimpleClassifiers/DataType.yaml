@@ -1,0 +1,39 @@
+kind: "Class"
+id: "DataType"
+name: "DataType"
+package: "UML::SimpleClassifiers"
+source: "ptc-18-01-01.xml"
+comments:
+  - "A DataType is a type whose instances are identified only by their value."
+generalizations:
+  - "Classifier"
+properties:
+  - id: "DataType-ownedAttribute"
+    name: "ownedAttribute"
+    type: "Property"
+    lower: 0
+    upper: "*"
+    isOrdered: true
+    isUnique: true
+    aggregation: "composite"
+    association: "A_ownedAttribute_datatype"
+    subsettedProperty:
+      - "Classifier-attribute"
+      - "Namespace-ownedMember"
+    comments:
+      - "The attributes owned by the DataType."
+  - id: "DataType-ownedOperation"
+    name: "ownedOperation"
+    type: "Operation"
+    lower: 0
+    upper: "*"
+    isOrdered: true
+    isUnique: true
+    aggregation: "composite"
+    association: "A_ownedOperation_datatype"
+    subsettedProperty:
+      - "A_redefinitionContext_redefinableElement-redefinableElement"
+      - "Classifier-feature"
+      - "Namespace-ownedMember"
+    comments:
+      - "The Operations owned by the DataType."

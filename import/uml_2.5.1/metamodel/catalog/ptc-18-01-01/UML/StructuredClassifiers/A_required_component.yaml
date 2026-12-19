@@ -1,0 +1,18 @@
+kind: "Association"
+id: "A_required_component"
+name: "A_required_component"
+package: "UML::StructuredClassifiers"
+source: "ptc-18-01-01.xml"
+isDerived: true
+memberEnds:
+  - "Component-required"
+  - "A_required_component-component"
+ownedEnds:
+  - id: "A_required_component-component"
+    name: "component"
+    type: "Component"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    association: "A_required_component"

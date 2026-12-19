@@ -1,0 +1,19 @@
+kind: "Association"
+id: "A_operand_combinedFragment"
+name: "A_operand_combinedFragment"
+package: "UML::Interactions"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "CombinedFragment-operand"
+  - "A_operand_combinedFragment-combinedFragment"
+ownedEnds:
+  - id: "A_operand_combinedFragment-combinedFragment"
+    name: "combinedFragment"
+    type: "CombinedFragment"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_operand_combinedFragment"
+    subsettedProperty:
+      - "Element-owner"

@@ -1,0 +1,146 @@
+kind: "Class"
+id: "RedefinableTemplateSignature"
+name: "RedefinableTemplateSignature"
+package: "UML::Classification"
+source: "ptc-18-01-01.xml"
+comments:
+  - "A RedefinableTemplateSignature supports the addition of formal template parameters in a specialization of a template classifier."
+generalizations:
+  - "RedefinableElement"
+  - "TemplateSignature"
+properties:
+  - id: "RedefinableTemplateSignature-classifier"
+    name: "classifier"
+    type: "Classifier"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_ownedTemplateSignature_classifier"
+    subsettedProperty:
+      - "RedefinableElement-redefinitionContext"
+    redefinedProperty:
+      - "TemplateSignature-template"
+    comments:
+      - "The Classifier that owns this RedefinableTemplateSignature."
+  - id: "RedefinableTemplateSignature-extendedSignature"
+    name: "extendedSignature"
+    type: "RedefinableTemplateSignature"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    association: "A_extendedSignature_redefinableTemplateSignature"
+    subsettedProperty:
+      - "RedefinableElement-redefinedElement"
+    comments:
+      - "The signatures extended by this RedefinableTemplateSignature."
+  - id: "RedefinableTemplateSignature-inheritedParameter"
+    name: "inheritedParameter"
+    type: "TemplateParameter"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    isReadOnly: true
+    isDerived: true
+    association: "A_inheritedParameter_redefinableTemplateSignature"
+    subsettedProperty:
+      - "TemplateSignature-parameter"
+    comments:
+      - "The formal template parameters of the extended signatures."
+operations:
+  - id: "RedefinableTemplateSignature-inheritedParameter.1"
+    name: "inheritedParameter"
+    isQuery: true
+    parameters:
+      - id: "RedefinableTemplateSignature-inheritedParameter.1-result"
+        name: "result"
+        type: "TemplateParameter"
+        lower: 0
+        upper: "*"
+        isOrdered: false
+        isUnique: true
+        direction: "return"
+    constraints:
+      - id: "RedefinableTemplateSignature-inheritedParameter.1-spec"
+        name: "spec"
+        constrainedElement:
+          - "RedefinableTemplateSignature-inheritedParameter.1"
+          - "RedefinableTemplateSignature-inheritedParameter"
+        specification:
+          id: "RedefinableTemplateSignature-inheritedParameter.1-spec-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "result = (if extendedSignature->isEmpty() then Set{} else extendedSignature.parameter->asSet() endif)"
+    bodyCondition:
+      - "RedefinableTemplateSignature-inheritedParameter.1-spec"
+    comments:
+      - "Derivation for RedefinableTemplateSignature::/inheritedParameter"
+  - id: "RedefinableTemplateSignature-isConsistentWith"
+    name: "isConsistentWith"
+    isQuery: true
+    parameters:
+      - id: "RedefinableTemplateSignature-isConsistentWith-result"
+        name: "result"
+        type: "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Boolean"
+        lower: 1
+        upper: 1
+        isOrdered: false
+        isUnique: true
+        direction: "return"
+      - id: "RedefinableTemplateSignature-isConsistentWith-redefiningElement"
+        name: "redefiningElement"
+        type: "RedefinableElement"
+        lower: 1
+        upper: 1
+        isOrdered: false
+        isUnique: true
+    constraints:
+      - id: "RedefinableTemplateSignature-isConsistentWith-spec"
+        name: "spec"
+        constrainedElement:
+          - "RedefinableTemplateSignature-isConsistentWith"
+        specification:
+          id: "RedefinableTemplateSignature-isConsistentWith-spec-spec"
+          name: "spec"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "result = (redefiningElement.oclIsKindOf(RedefinableTemplateSignature))"
+      - id: "RedefinableTemplateSignature-isConsistentWith-pre"
+        name: "pre"
+        constrainedElement:
+          - "RedefinableTemplateSignature-isConsistentWith"
+        specification:
+          id: "RedefinableTemplateSignature-isConsistentWith-pre-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "redefiningElement.isRedefinitionContextValid(self)"
+    bodyCondition:
+      - "RedefinableTemplateSignature-isConsistentWith-spec"
+    precondition:
+      - "RedefinableTemplateSignature-isConsistentWith-pre"
+    redefinedOperation:
+      - "RedefinableElement-isConsistentWith"
+    comments:
+      - "The query isConsistentWith() specifies, for any two RedefinableTemplateSignatures in a context in which redefinition is possible, whether redefinition would be logically consistent. A redefining template signature is always consistent with a redefined template signature, as redefinition only adds new formal parameters."
+constraints:
+  - id: "RedefinableTemplateSignature-redefines_parents"
+    name: "redefines_parents"
+    constrainedElement:
+      - "RedefinableTemplateSignature"
+    comments:
+      - "If any of the parent Classifiers are a template, then the extendedSignature must include the signature of that Classifier."
+    specification:
+      id: "RedefinableTemplateSignature-redefines_parents-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "classifier.allParents()->forAll(c | c.ownedTemplateSignature->notEmpty() implies self->closure(extendedSignature)->includes(c.ownedTemplateSignature))"

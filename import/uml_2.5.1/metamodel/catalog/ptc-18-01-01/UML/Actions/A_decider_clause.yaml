@@ -1,0 +1,17 @@
+kind: "Association"
+id: "A_decider_clause"
+name: "A_decider_clause"
+package: "UML::Actions"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "Clause-decider"
+  - "A_decider_clause-clause"
+ownedEnds:
+  - id: "A_decider_clause-clause"
+    name: "clause"
+    type: "Clause"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_decider_clause"

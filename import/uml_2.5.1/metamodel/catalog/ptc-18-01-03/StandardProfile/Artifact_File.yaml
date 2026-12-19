@@ -1,0 +1,18 @@
+kind: "Extension"
+id: "Artifact_File"
+name: "Artifact_File"
+package: "StandardProfile"
+source: "ptc-18-01-03.xml"
+memberEnds:
+  - "Artifact_File-extension_File"
+  - "File-base_Artifact"
+ownedEnds:
+  - id: "Artifact_File-extension_File"
+    name: "extension_File"
+    type: "File"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    aggregation: "composite"
+    association: "Artifact_File"

@@ -1,0 +1,19 @@
+kind: "Association"
+id: "A_result_readVariableAction"
+name: "A_result_readVariableAction"
+package: "UML::Actions"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "ReadVariableAction-result"
+  - "A_result_readVariableAction-readVariableAction"
+ownedEnds:
+  - id: "A_result_readVariableAction-readVariableAction"
+    name: "readVariableAction"
+    type: "ReadVariableAction"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_result_readVariableAction"
+    subsettedProperty:
+      - "A_output_action-action"

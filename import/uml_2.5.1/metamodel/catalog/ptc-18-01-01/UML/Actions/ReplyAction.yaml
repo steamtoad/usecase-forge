@@ -1,0 +1,73 @@
+kind: "Class"
+id: "ReplyAction"
+name: "ReplyAction"
+package: "UML::Actions"
+source: "ptc-18-01-01.xml"
+comments:
+  - "A ReplyAction is an Action that accepts a set of reply values and a value containing return information produced by a previous AcceptCallAction. The ReplyAction returns the values to the caller of the previous call, completing execution of the call."
+generalizations:
+  - "Action"
+properties:
+  - id: "ReplyAction-replyToCall"
+    name: "replyToCall"
+    type: "Trigger"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_replyToCall_replyAction"
+    comments:
+      - "The Trigger specifying the Operation whose call is being replied to."
+  - id: "ReplyAction-replyValue"
+    name: "replyValue"
+    type: "InputPin"
+    lower: 0
+    upper: "*"
+    isOrdered: true
+    isUnique: true
+    aggregation: "composite"
+    association: "A_replyValue_replyAction"
+    subsettedProperty:
+      - "Action-input"
+    comments:
+      - "A list of InputPins providing the values for the output (inout, out, and return) Parameters of the Operation. These values are returned to the caller."
+  - id: "ReplyAction-returnInformation"
+    name: "returnInformation"
+    type: "InputPin"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    aggregation: "composite"
+    association: "A_returnInformation_replyAction"
+    subsettedProperty:
+      - "Action-input"
+    comments:
+      - "An InputPin that holds the return information value produced by an earlier AcceptCallAction."
+constraints:
+  - id: "ReplyAction-pins_match_parameter"
+    name: "pins_match_parameter"
+    constrainedElement:
+      - "ReplyAction"
+    comments:
+      - "The replyValue InputPins must match the output (return, out, and inout) parameters of the operation of the event of the replyToCall Trigger in number, type, ordering, and multiplicity."
+    specification:
+      id: "ReplyAction-pins_match_parameter-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "let parameter:OrderedSet(Parameter) = replyToCall.event.oclAsType(CallEvent).operation.outputParameters() in\nreplyValue->size()=parameter->size() and\nSequence{1..replyValue->size()}->forAll(i |\n\treplyValue->at(i).type.conformsTo(parameter->at(i).type) and\n\treplyValue->at(i).isOrdered=parameter->at(i).isOrdered and\n\treplyValue->at(i).compatibleWith(parameter->at(i)))"
+  - id: "ReplyAction-event_on_reply_to_call_trigger"
+    name: "event_on_reply_to_call_trigger"
+    constrainedElement:
+      - "ReplyAction"
+    comments:
+      - "The event of the replyToCall Trigger must be a CallEvent."
+    specification:
+      id: "ReplyAction-event_on_reply_to_call_trigger-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "replyToCall.event.oclIsKindOf(CallEvent)"

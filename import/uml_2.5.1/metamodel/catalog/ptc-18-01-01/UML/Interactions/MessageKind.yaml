@@ -1,0 +1,24 @@
+kind: "Enumeration"
+id: "MessageKind"
+name: "MessageKind"
+package: "UML::Interactions"
+source: "ptc-18-01-01.xml"
+comments:
+  - "This is an enumerated type that identifies the type of Message."
+literals:
+  - id: "MessageKind-complete"
+    name: "complete"
+    comments:
+      - "sendEvent and receiveEvent are present"
+  - id: "MessageKind-lost"
+    name: "lost"
+    comments:
+      - "sendEvent present and receiveEvent absent"
+  - id: "MessageKind-found"
+    name: "found"
+    comments:
+      - "sendEvent absent and receiveEvent present"
+  - id: "MessageKind-unknown"
+    name: "unknown"
+    comments:
+      - "sendEvent and receiveEvent absent (should not appear)"

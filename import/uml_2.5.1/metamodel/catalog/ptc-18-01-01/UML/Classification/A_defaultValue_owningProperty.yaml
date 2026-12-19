@@ -1,0 +1,19 @@
+kind: "Association"
+id: "A_defaultValue_owningProperty"
+name: "A_defaultValue_owningProperty"
+package: "UML::Classification"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "Property-defaultValue"
+  - "A_defaultValue_owningProperty-owningProperty"
+ownedEnds:
+  - id: "A_defaultValue_owningProperty-owningProperty"
+    name: "owningProperty"
+    type: "Property"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_defaultValue_owningProperty"
+    subsettedProperty:
+      - "Element-owner"

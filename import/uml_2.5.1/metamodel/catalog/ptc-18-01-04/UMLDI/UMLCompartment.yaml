@@ -1,0 +1,37 @@
+kind: "Class"
+id: "UMLCompartment"
+name: "UMLCompartment"
+package: "UMLDI"
+source: "ptc-18-01-04.xml"
+comments:
+  - "A separated portion of a UMLCompartmentableShape."
+generalizations:
+  - "UMLDiagramElement"
+properties:
+  - id: "UMLCompartment-elementInCompartment"
+    name: "elementInCompartment"
+    type: "UMLDiagramElement"
+    lower: 0
+    upper: "*"
+    isOrdered: true
+    isUnique: true
+    aggregation: "composite"
+    association: "A_UMLCompartment_elementInCompartment_owningCompartment"
+    subsettedProperty:
+      - "http://www.omg.org/spec/DD/20131001/DI.xmi#DiagramElement-ownedElement"
+    comments:
+      - "Contents of the compartment."
+constraints:
+  - id: "UMLCompartment-no_modelElement"
+    name: "no_modelElement"
+    constrainedElement:
+      - "UMLCompartment"
+    comments:
+      - "UMLCompartments have no modelElements."
+    specification:
+      id: "UMLCompartment-no_modelElement-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "modelElement->isEmpty()"

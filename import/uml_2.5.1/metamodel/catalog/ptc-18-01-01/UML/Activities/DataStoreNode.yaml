@@ -1,0 +1,9 @@
+kind: "Class"
+id: "DataStoreNode"
+name: "DataStoreNode"
+package: "UML::Activities"
+source: "ptc-18-01-01.xml"
+comments:
+  - "A DataStoreNode is a CentralBufferNode for persistent data."
+generalizations:
+  - "CentralBufferNode"

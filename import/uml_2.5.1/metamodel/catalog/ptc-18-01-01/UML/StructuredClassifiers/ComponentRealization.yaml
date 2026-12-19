@@ -1,0 +1,35 @@
+kind: "Class"
+id: "ComponentRealization"
+name: "ComponentRealization"
+package: "UML::StructuredClassifiers"
+source: "ptc-18-01-01.xml"
+comments:
+  - "Realization is specialized to (optionally) define the Classifiers that realize the contract offered by a Component in terms of its provided and required Interfaces. The Component forms an abstraction from these various Classifiers."
+generalizations:
+  - "Realization"
+properties:
+  - id: "ComponentRealization-abstraction"
+    name: "abstraction"
+    type: "Component"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_realization_abstraction_component"
+    subsettedProperty:
+      - "Dependency-supplier"
+      - "Element-owner"
+    comments:
+      - "The Component that owns this ComponentRealization and which is implemented by its realizing Classifiers."
+  - id: "ComponentRealization-realizingClassifier"
+    name: "realizingClassifier"
+    type: "Classifier"
+    lower: 1
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    association: "A_realizingClassifier_componentRealization"
+    subsettedProperty:
+      - "Dependency-client"
+    comments:
+      - "The Classifiers that are involved in the implementation of the Component that owns this Realization."

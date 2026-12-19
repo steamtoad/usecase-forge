@@ -1,0 +1,17 @@
+kind: "Association"
+id: "A_max_interval"
+name: "A_max_interval"
+package: "UML::Values"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "Interval-max"
+  - "A_max_interval-interval"
+ownedEnds:
+  - id: "A_max_interval-interval"
+    name: "interval"
+    type: "Interval"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    association: "A_max_interval"

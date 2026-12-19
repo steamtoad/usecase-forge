@@ -1,0 +1,77 @@
+kind: "Class"
+id: "Constraint"
+name: "Constraint"
+package: "UML::CommonStructure"
+source: "ptc-18-01-01.xml"
+comments:
+  - "A Constraint is a condition or restriction expressed in natural language text or in a machine readable language for the purpose of declaring some of the semantics of an Element or set of Elements."
+generalizations:
+  - "PackageableElement"
+properties:
+  - id: "Constraint-constrainedElement"
+    name: "constrainedElement"
+    type: "Element"
+    lower: 0
+    upper: "*"
+    isOrdered: true
+    isUnique: true
+    association: "A_constrainedElement_constraint"
+    comments:
+      - "The ordered set of Elements referenced by this Constraint."
+  - id: "Constraint-context"
+    name: "context"
+    type: "Namespace"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_ownedRule_context"
+    subsettedProperty:
+      - "NamedElement-namespace"
+    comments:
+      - "Specifies the Namespace that owns the Constraint."
+  - id: "Constraint-specification"
+    name: "specification"
+    type: "ValueSpecification"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    aggregation: "composite"
+    association: "A_specification_owningConstraint"
+    subsettedProperty:
+      - "Element-ownedElement"
+    comments:
+      - "A condition that must be true when evaluated in order for the Constraint to be satisfied."
+constraints:
+  - id: "Constraint-boolean_value"
+    name: "boolean_value"
+    constrainedElement:
+      - "Constraint"
+    comments:
+      - "The ValueSpecification for a Constraint must evaluate to a Boolean value."
+    specification:
+      id: "Constraint-boolean_value-_specification"
+      kind: "OpaqueExpression"
+  - id: "Constraint-no_side_effects"
+    name: "no_side_effects"
+    constrainedElement:
+      - "Constraint"
+    comments:
+      - "Evaluating the ValueSpecification for a Constraint must not have side effects."
+    specification:
+      id: "Constraint-no_side_effects-_specification"
+      kind: "OpaqueExpression"
+  - id: "Constraint-not_apply_to_self"
+    name: "not_apply_to_self"
+    constrainedElement:
+      - "Constraint"
+    comments:
+      - "A Constraint cannot be applied to itself."
+    specification:
+      id: "Constraint-not_apply_to_self-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "not constrainedElement->includes(self)"

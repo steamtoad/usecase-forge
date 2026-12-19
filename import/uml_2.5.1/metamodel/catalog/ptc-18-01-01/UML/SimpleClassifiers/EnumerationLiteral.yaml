@@ -1,0 +1,66 @@
+kind: "Class"
+id: "EnumerationLiteral"
+name: "EnumerationLiteral"
+package: "UML::SimpleClassifiers"
+source: "ptc-18-01-01.xml"
+comments:
+  - "An EnumerationLiteral is a user-defined data value for an Enumeration."
+generalizations:
+  - "InstanceSpecification"
+properties:
+  - id: "EnumerationLiteral-classifier"
+    name: "classifier"
+    type: "Enumeration"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    isReadOnly: true
+    isDerived: true
+    association: "A_classifier_enumerationLiteral"
+    redefinedProperty:
+      - "InstanceSpecification-classifier"
+    comments:
+      - "The classifier of this EnumerationLiteral derived to be equal to its Enumeration."
+  - id: "EnumerationLiteral-enumeration"
+    name: "enumeration"
+    type: "Enumeration"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_ownedLiteral_enumeration"
+    subsettedProperty:
+      - "NamedElement-namespace"
+    comments:
+      - "The Enumeration that this EnumerationLiteral is a member of."
+operations:
+  - id: "EnumerationLiteral-classifier.1"
+    name: "classifier"
+    isQuery: true
+    parameters:
+      - id: "EnumerationLiteral-classifier.1-result"
+        name: "result"
+        type: "Enumeration"
+        lower: 1
+        upper: 1
+        isOrdered: false
+        isUnique: true
+        direction: "return"
+    constraints:
+      - id: "EnumerationLiteral-classifier.1-spec"
+        name: "spec"
+        constrainedElement:
+          - "EnumerationLiteral-classifier.1"
+          - "EnumerationLiteral-classifier"
+        specification:
+          id: "EnumerationLiteral-classifier.1-spec-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "result = (enumeration)"
+    bodyCondition:
+      - "EnumerationLiteral-classifier.1-spec"
+    comments:
+      - "Derivation of Enumeration::/classifier"

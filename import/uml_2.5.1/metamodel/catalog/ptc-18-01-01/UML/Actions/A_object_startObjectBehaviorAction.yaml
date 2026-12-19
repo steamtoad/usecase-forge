@@ -1,0 +1,19 @@
+kind: "Association"
+id: "A_object_startObjectBehaviorAction"
+name: "A_object_startObjectBehaviorAction"
+package: "UML::Actions"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "StartObjectBehaviorAction-object"
+  - "A_object_startObjectBehaviorAction-startObjectBehaviorAction"
+ownedEnds:
+  - id: "A_object_startObjectBehaviorAction-startObjectBehaviorAction"
+    name: "startObjectBehaviorAction"
+    type: "StartObjectBehaviorAction"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_object_startObjectBehaviorAction"
+    subsettedProperty:
+      - "A_input_action-action"

@@ -1,0 +1,19 @@
+kind: "Association"
+id: "A_ownedUseCase_classifier"
+name: "A_ownedUseCase_classifier"
+package: "UML::Classification"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "Classifier-ownedUseCase"
+  - "A_ownedUseCase_classifier-classifier"
+ownedEnds:
+  - id: "A_ownedUseCase_classifier-classifier"
+    name: "classifier"
+    type: "Classifier"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_ownedUseCase_classifier"
+    subsettedProperty:
+      - "NamedElement-namespace"

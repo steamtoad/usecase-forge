@@ -1,0 +1,20 @@
+kind: "Association"
+id: "A_endType_association"
+name: "A_endType_association"
+package: "UML::StructuredClassifiers"
+source: "ptc-18-01-01.xml"
+isDerived: true
+memberEnds:
+  - "Association-endType"
+  - "A_endType_association-association"
+ownedEnds:
+  - id: "A_endType_association-association"
+    name: "association"
+    type: "Association"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    association: "A_endType_association"
+    subsettedProperty:
+      - "A_relatedElement_relationship-relationship"

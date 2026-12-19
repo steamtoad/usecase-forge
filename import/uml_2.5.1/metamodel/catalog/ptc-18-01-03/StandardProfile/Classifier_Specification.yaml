@@ -1,0 +1,18 @@
+kind: "Extension"
+id: "Classifier_Specification"
+name: "Classifier_Specification"
+package: "StandardProfile"
+source: "ptc-18-01-03.xml"
+memberEnds:
+  - "Classifier_Specification-extension_Specification"
+  - "Specification-base_Classifier"
+ownedEnds:
+  - id: "Classifier_Specification-extension_Specification"
+    name: "extension_Specification"
+    type: "Specification"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    aggregation: "composite"
+    association: "Classifier_Specification"

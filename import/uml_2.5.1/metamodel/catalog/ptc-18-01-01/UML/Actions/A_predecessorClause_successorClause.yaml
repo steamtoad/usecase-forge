@@ -1,0 +1,8 @@
+kind: "Association"
+id: "A_predecessorClause_successorClause"
+name: "A_predecessorClause_successorClause"
+package: "UML::Actions"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "Clause-predecessorClause"
+  - "Clause-successorClause"

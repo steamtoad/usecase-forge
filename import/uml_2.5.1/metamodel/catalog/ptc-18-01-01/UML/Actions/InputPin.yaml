@@ -1,0 +1,23 @@
+kind: "Class"
+id: "InputPin"
+name: "InputPin"
+package: "UML::Actions"
+source: "ptc-18-01-01.xml"
+comments:
+  - "An InputPin is a Pin that holds input values to be consumed by an Action."
+generalizations:
+  - "Pin"
+constraints:
+  - id: "InputPin-outgoing_edges_structured_only"
+    name: "outgoing_edges_structured_only"
+    constrainedElement:
+      - "InputPin"
+    comments:
+      - "An InputPin may have outgoing ActivityEdges only when it is owned by a StructuredActivityNode, and these edges must target a node contained (directly or indirectly) in the owning StructuredActivityNode."
+    specification:
+      id: "InputPin-outgoing_edges_structured_only-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "outgoing->notEmpty() implies\n\taction<>null and\n\taction.oclIsKindOf(StructuredActivityNode) and\n\taction.oclAsType(StructuredActivityNode).allOwnedNodes()->includesAll(outgoing.target)"

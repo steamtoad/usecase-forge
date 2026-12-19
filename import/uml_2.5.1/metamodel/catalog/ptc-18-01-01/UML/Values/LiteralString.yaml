@@ -1,0 +1,80 @@
+kind: "Class"
+id: "LiteralString"
+name: "LiteralString"
+package: "UML::Values"
+source: "ptc-18-01-01.xml"
+comments:
+  - "A LiteralString is a specification of a String value."
+generalizations:
+  - "LiteralSpecification"
+properties:
+  - id: "LiteralString-value"
+    name: "value"
+    type: "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#String"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    comments:
+      - "The specified String value."
+operations:
+  - id: "LiteralString-isComputable"
+    name: "isComputable"
+    isQuery: true
+    parameters:
+      - id: "LiteralString-isComputable-result"
+        name: "result"
+        type: "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Boolean"
+        lower: 1
+        upper: 1
+        isOrdered: false
+        isUnique: true
+        direction: "return"
+    constraints:
+      - id: "LiteralString-isComputable-spec"
+        name: "spec"
+        constrainedElement:
+          - "LiteralString-isComputable"
+        specification:
+          id: "LiteralString-isComputable-spec-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "result = (true)"
+    bodyCondition:
+      - "LiteralString-isComputable-spec"
+    redefinedOperation:
+      - "ValueSpecification-isComputable"
+    comments:
+      - "The query isComputable() is redefined to be true."
+  - id: "LiteralString-stringValue"
+    name: "stringValue"
+    isQuery: true
+    parameters:
+      - id: "LiteralString-stringValue-result"
+        name: "result"
+        type: "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#String"
+        lower: 1
+        upper: 1
+        isOrdered: false
+        isUnique: true
+        direction: "return"
+    constraints:
+      - id: "LiteralString-stringValue-spec"
+        name: "spec"
+        constrainedElement:
+          - "LiteralString-stringValue"
+        specification:
+          id: "LiteralString-stringValue-spec-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "result = (value)"
+    bodyCondition:
+      - "LiteralString-stringValue-spec"
+    redefinedOperation:
+      - "ValueSpecification-stringValue"
+    comments:
+      - "The query stringValue() gives the value."

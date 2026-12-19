@@ -1,0 +1,50 @@
+kind: "Class"
+id: "ReadStructuralFeatureAction"
+name: "ReadStructuralFeatureAction"
+package: "UML::Actions"
+source: "ptc-18-01-01.xml"
+comments:
+  - "A ReadStructuralFeatureAction is a StructuralFeatureAction that retrieves the values of a StructuralFeature."
+generalizations:
+  - "StructuralFeatureAction"
+properties:
+  - id: "ReadStructuralFeatureAction-result"
+    name: "result"
+    type: "OutputPin"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    aggregation: "composite"
+    association: "A_result_readStructuralFeatureAction"
+    subsettedProperty:
+      - "Action-output"
+    comments:
+      - "The OutputPin on which the result values are placed."
+constraints:
+  - id: "ReadStructuralFeatureAction-multiplicity"
+    name: "multiplicity"
+    constrainedElement:
+      - "ReadStructuralFeatureAction"
+    comments:
+      - "The multiplicity of the StructuralFeature must be compatible with the multiplicity of the result OutputPin."
+    specification:
+      id: "ReadStructuralFeatureAction-multiplicity-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "structuralFeature.compatibleWith(result)"
+  - id: "ReadStructuralFeatureAction-type_and_ordering"
+    name: "type_and_ordering"
+    constrainedElement:
+      - "ReadStructuralFeatureAction"
+    comments:
+      - "The type and ordering of the result OutputPin are the same as the type and ordering of the StructuralFeature."
+    specification:
+      id: "ReadStructuralFeatureAction-type_and_ordering-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "result.type =structuralFeature.type and \nresult.isOrdered = structuralFeature.isOrdered\n"

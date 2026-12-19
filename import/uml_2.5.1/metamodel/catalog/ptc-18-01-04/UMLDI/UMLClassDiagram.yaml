@@ -1,0 +1,23 @@
+kind: "Class"
+id: "UMLClassDiagram"
+name: "UMLClassDiagram"
+package: "UMLDI"
+source: "ptc-18-01-04.xml"
+comments:
+  - "See Annex A."
+generalizations:
+  - "UMLStructureDiagram"
+constraints:
+  - id: "UMLClassDiagram-no_modelElement"
+    name: "no_modelElement"
+    constrainedElement:
+      - "UMLClassDiagram"
+    comments:
+      - "UMLClassDiagrams must have no modelElements."
+    specification:
+      id: "UMLClassDiagram-no_modelElement-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "modelElement->isEmpty()"

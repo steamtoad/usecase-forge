@@ -1,0 +1,19 @@
+kind: "Association"
+id: "A_informationSource_informationFlow"
+name: "A_informationSource_informationFlow"
+package: "UML::InformationFlows"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "InformationFlow-informationSource"
+  - "A_informationSource_informationFlow-informationFlow"
+ownedEnds:
+  - id: "A_informationSource_informationFlow-informationFlow"
+    name: "informationFlow"
+    type: "InformationFlow"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    association: "A_informationSource_informationFlow"
+    subsettedProperty:
+      - "A_source_directedRelationship-directedRelationship"

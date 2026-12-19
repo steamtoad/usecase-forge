@@ -1,0 +1,17 @@
+kind: "Association"
+id: "A_event_trigger"
+name: "A_event_trigger"
+package: "UML::CommonBehavior"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "Trigger-event"
+  - "A_event_trigger-trigger"
+ownedEnds:
+  - id: "A_event_trigger-trigger"
+    name: "trigger"
+    type: "Trigger"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    association: "A_event_trigger"

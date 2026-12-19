@@ -1,0 +1,18 @@
+kind: "Extension"
+id: "Component_Subsystem"
+name: "Component_Subsystem"
+package: "StandardProfile"
+source: "ptc-18-01-03.xml"
+memberEnds:
+  - "Component_Subsystem-extension_Subsystem"
+  - "Subsystem-base_Component"
+ownedEnds:
+  - id: "Component_Subsystem-extension_Subsystem"
+    name: "extension_Subsystem"
+    type: "Subsystem"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    aggregation: "composite"
+    association: "Component_Subsystem"

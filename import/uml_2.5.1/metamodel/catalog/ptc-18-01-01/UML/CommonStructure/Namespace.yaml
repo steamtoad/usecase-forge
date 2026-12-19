@@ -1,0 +1,299 @@
+kind: "Class"
+id: "Namespace"
+name: "Namespace"
+package: "UML::CommonStructure"
+source: "ptc-18-01-01.xml"
+isAbstract: true
+comments:
+  - "A Namespace is an Element in a model that owns and/or imports a set of NamedElements that can be identified by name."
+generalizations:
+  - "NamedElement"
+properties:
+  - id: "Namespace-elementImport"
+    name: "elementImport"
+    type: "ElementImport"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    aggregation: "composite"
+    association: "A_elementImport_importingNamespace"
+    subsettedProperty:
+      - "A_source_directedRelationship-directedRelationship"
+      - "Element-ownedElement"
+    comments:
+      - "References the ElementImports owned by the Namespace."
+  - id: "Namespace-importedMember"
+    name: "importedMember"
+    type: "PackageableElement"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    isReadOnly: true
+    isDerived: true
+    association: "A_importedMember_namespace"
+    subsettedProperty:
+      - "Namespace-member"
+    comments:
+      - "References the PackageableElements that are members of this Namespace as a result of either PackageImports or ElementImports."
+  - id: "Namespace-member"
+    name: "member"
+    type: "NamedElement"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    isReadOnly: true
+    isDerived: true
+    isDerivedUnion: true
+    association: "A_member_memberNamespace"
+    comments:
+      - "A collection of NamedElements identifiable within the Namespace, either by being owned or by being introduced by importing or inheritance."
+  - id: "Namespace-ownedMember"
+    name: "ownedMember"
+    type: "NamedElement"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    isReadOnly: true
+    isDerived: true
+    isDerivedUnion: true
+    aggregation: "composite"
+    association: "A_ownedMember_namespace"
+    subsettedProperty:
+      - "Element-ownedElement"
+      - "Namespace-member"
+    comments:
+      - "A collection of NamedElements owned by the Namespace."
+  - id: "Namespace-ownedRule"
+    name: "ownedRule"
+    type: "Constraint"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    aggregation: "composite"
+    association: "A_ownedRule_context"
+    subsettedProperty:
+      - "Namespace-ownedMember"
+    comments:
+      - "Specifies a set of Constraints owned by this Namespace."
+  - id: "Namespace-packageImport"
+    name: "packageImport"
+    type: "PackageImport"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    aggregation: "composite"
+    association: "A_packageImport_importingNamespace"
+    subsettedProperty:
+      - "A_source_directedRelationship-directedRelationship"
+      - "Element-ownedElement"
+    comments:
+      - "References the PackageImports owned by the Namespace."
+operations:
+  - id: "Namespace-excludeCollisions"
+    name: "excludeCollisions"
+    isQuery: true
+    parameters:
+      - id: "Namespace-excludeCollisions-result"
+        name: "result"
+        type: "PackageableElement"
+        lower: 0
+        upper: "*"
+        isOrdered: false
+        isUnique: true
+        direction: "return"
+      - id: "Namespace-excludeCollisions-imps"
+        name: "imps"
+        type: "PackageableElement"
+        lower: 0
+        upper: "*"
+        isOrdered: false
+        isUnique: true
+    constraints:
+      - id: "Namespace-excludeCollisions-spec"
+        name: "spec"
+        constrainedElement:
+          - "Namespace-excludeCollisions"
+        specification:
+          id: "Namespace-excludeCollisions-spec-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "result = (imps->reject(imp1  | imps->exists(imp2 | not imp1.isDistinguishableFrom(imp2, self))))"
+    bodyCondition:
+      - "Namespace-excludeCollisions-spec"
+    comments:
+      - "The query excludeCollisions() excludes from a set of PackageableElements any that would not be distinguishable from each other in this Namespace."
+  - id: "Namespace-getNamesOfMember"
+    name: "getNamesOfMember"
+    isQuery: true
+    parameters:
+      - id: "Namespace-getNamesOfMember-result"
+        name: "result"
+        type: "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#String"
+        lower: 0
+        upper: "*"
+        isOrdered: false
+        isUnique: true
+        direction: "return"
+      - id: "Namespace-getNamesOfMember-element"
+        name: "element"
+        type: "NamedElement"
+        lower: 1
+        upper: 1
+        isOrdered: false
+        isUnique: true
+    constraints:
+      - id: "Namespace-getNamesOfMember-spec"
+        name: "spec"
+        constrainedElement:
+          - "Namespace-getNamesOfMember"
+        specification:
+          id: "Namespace-getNamesOfMember-spec-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "result = (if self.ownedMember ->includes(element)\nthen Set{element.name}\nelse let elementImports : Set(ElementImport) = self.elementImport->select(ei | ei.importedElement = element) in\n  if elementImports->notEmpty()\n  then\n     elementImports->collect(el | el.getName())->asSet()\n  else \n     self.packageImport->select(pi | pi.importedPackage.visibleMembers().oclAsType(NamedElement)->includes(element))-> collect(pi | pi.importedPackage.getNamesOfMember(element))->asSet()\n  endif\nendif)"
+    bodyCondition:
+      - "Namespace-getNamesOfMember-spec"
+    comments:
+      - "The query getNamesOfMember() gives a set of all of the names that a member would have in a Namespace, taking importing into account. In general a member can have multiple names in a Namespace if it is imported more than once with different aliases."
+  - id: "Namespace-importMembers"
+    name: "importMembers"
+    isQuery: true
+    parameters:
+      - id: "Namespace-importMembers-result"
+        name: "result"
+        type: "PackageableElement"
+        lower: 0
+        upper: "*"
+        isOrdered: false
+        isUnique: true
+        direction: "return"
+      - id: "Namespace-importMembers-imps"
+        name: "imps"
+        type: "PackageableElement"
+        lower: 0
+        upper: "*"
+        isOrdered: false
+        isUnique: true
+    constraints:
+      - id: "Namespace-importMembers-spec"
+        name: "spec"
+        constrainedElement:
+          - "Namespace-importMembers"
+        specification:
+          id: "Namespace-importMembers-spec-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "result = (self.excludeCollisions(imps)->select(imp | self.ownedMember->forAll(mem | imp.isDistinguishableFrom(mem, self))))"
+    bodyCondition:
+      - "Namespace-importMembers-spec"
+    comments:
+      - "The query importMembers() defines which of a set of PackageableElements are actually imported into the Namespace. This excludes hidden ones, i.e., those which have names that conflict with names of ownedMembers, and it also excludes PackageableElements that would have the indistinguishable names when imported."
+  - id: "Namespace-importedMember.1"
+    name: "importedMember"
+    isQuery: true
+    parameters:
+      - id: "Namespace-importedMember.1-result"
+        name: "result"
+        type: "PackageableElement"
+        lower: 0
+        upper: "*"
+        isOrdered: false
+        isUnique: true
+        direction: "return"
+    constraints:
+      - id: "Namespace-importedMember.1-spec"
+        name: "spec"
+        constrainedElement:
+          - "Namespace-importedMember.1"
+          - "Namespace-importedMember"
+        specification:
+          id: "Namespace-importedMember.1-spec-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "result = (self.importMembers(elementImport.importedElement->asSet()->union(packageImport.importedPackage->collect(p | p.visibleMembers()))->asSet()))"
+    bodyCondition:
+      - "Namespace-importedMember.1-spec"
+    comments:
+      - "The importedMember property is derived as the PackageableElements that are members of this Namespace as a result of either PackageImports or ElementImports."
+  - id: "Namespace-membersAreDistinguishable"
+    name: "membersAreDistinguishable"
+    isQuery: true
+    parameters:
+      - id: "Namespace-membersAreDistinguishable-result"
+        name: "result"
+        type: "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Boolean"
+        lower: 1
+        upper: 1
+        isOrdered: false
+        isUnique: true
+        direction: "return"
+    constraints:
+      - id: "Namespace-membersAreDistinguishable-spec"
+        name: "spec"
+        constrainedElement:
+          - "Namespace-membersAreDistinguishable"
+        specification:
+          id: "Namespace-membersAreDistinguishable-spec-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "result = (member->forAll( memb |\n   member->excluding(memb)->forAll(other |\n       memb.isDistinguishableFrom(other, self))))"
+    bodyCondition:
+      - "Namespace-membersAreDistinguishable-spec"
+    comments:
+      - "The Boolean query membersAreDistinguishable() determines whether all of the Namespace's members are distinguishable within it."
+constraints:
+  - id: "Namespace-members_distinguishable"
+    name: "members_distinguishable"
+    constrainedElement:
+      - "Namespace"
+    comments:
+      - "All the members of a Namespace are distinguishable within it."
+    specification:
+      id: "Namespace-members_distinguishable-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "membersAreDistinguishable()"
+  - id: "Namespace-cannot_import_self"
+    name: "cannot_import_self"
+    constrainedElement:
+      - "Namespace"
+    comments:
+      - "A Namespace cannot have a PackageImport to itself."
+    specification:
+      id: "Namespace-cannot_import_self-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "packageImport.importedPackage.oclAsType(Namespace)->excludes(self)"
+  - id: "Namespace-cannot_import_ownedMembers"
+    name: "cannot_import_ownedMembers"
+    constrainedElement:
+      - "Namespace"
+    comments:
+      - "A Namespace cannot have an ElementImport to one of its ownedMembers."
+    specification:
+      id: "Namespace-cannot_import_ownedMembers-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "elementImport.importedElement.oclAsType(Element)->excludesAll(ownedMember)"

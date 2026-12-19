@@ -1,0 +1,8 @@
+kind: "Association"
+id: "A_subvertex_container"
+name: "A_subvertex_container"
+package: "UML::StateMachines"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "Region-subvertex"
+  - "Vertex-container"

@@ -1,0 +1,19 @@
+kind: "Association"
+id: "A_postCondition_owningTransition"
+name: "A_postCondition_owningTransition"
+package: "UML::StateMachines"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "ProtocolTransition-postCondition"
+  - "A_postCondition_owningTransition-owningTransition"
+ownedEnds:
+  - id: "A_postCondition_owningTransition-owningTransition"
+    name: "owningTransition"
+    type: "ProtocolTransition"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_postCondition_owningTransition"
+    subsettedProperty:
+      - "Constraint-context"

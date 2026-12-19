@@ -1,0 +1,10 @@
+kind: "Class"
+id: "Event"
+name: "Event"
+package: "UML::CommonBehavior"
+source: "ptc-18-01-01.xml"
+isAbstract: true
+comments:
+  - "An Event is the specification of some occurrence that may potentially trigger effects by an object."
+generalizations:
+  - "PackageableElement"

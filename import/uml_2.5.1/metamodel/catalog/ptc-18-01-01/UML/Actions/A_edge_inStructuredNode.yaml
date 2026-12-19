@@ -1,0 +1,8 @@
+kind: "Association"
+id: "A_edge_inStructuredNode"
+name: "A_edge_inStructuredNode"
+package: "UML::Actions"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "StructuredActivityNode-edge"
+  - "ActivityEdge-inStructuredNode"

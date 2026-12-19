@@ -1,0 +1,21 @@
+kind: "Association"
+id: "A_specification_intervalConstraint"
+name: "A_specification_intervalConstraint"
+package: "UML::Values"
+source: "ptc-18-01-01.xml"
+generalizations:
+  - "A_specification_owningConstraint"
+memberEnds:
+  - "IntervalConstraint-specification"
+  - "A_specification_intervalConstraint-intervalConstraint"
+ownedEnds:
+  - id: "A_specification_intervalConstraint-intervalConstraint"
+    name: "intervalConstraint"
+    type: "IntervalConstraint"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_specification_intervalConstraint"
+    redefinedProperty:
+      - "A_specification_owningConstraint-owningConstraint"

@@ -1,0 +1,19 @@
+kind: "Association"
+id: "A_precondition_preContext"
+name: "A_precondition_preContext"
+package: "UML::Classification"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "Operation-precondition"
+  - "A_precondition_preContext-preContext"
+ownedEnds:
+  - id: "A_precondition_preContext-preContext"
+    name: "preContext"
+    type: "Operation"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_precondition_preContext"
+    subsettedProperty:
+      - "Constraint-context"

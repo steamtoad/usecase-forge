@@ -1,0 +1,19 @@
+kind: "Association"
+id: "A_postcondition_postContext"
+name: "A_postcondition_postContext"
+package: "UML::Classification"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "Operation-postcondition"
+  - "A_postcondition_postContext-postContext"
+ownedEnds:
+  - id: "A_postcondition_postContext-postContext"
+    name: "postContext"
+    type: "Operation"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_postcondition_postContext"
+    subsettedProperty:
+      - "Constraint-context"

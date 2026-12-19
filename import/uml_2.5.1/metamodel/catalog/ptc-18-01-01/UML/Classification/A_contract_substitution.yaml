@@ -1,0 +1,19 @@
+kind: "Association"
+id: "A_contract_substitution"
+name: "A_contract_substitution"
+package: "UML::Classification"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "Substitution-contract"
+  - "A_contract_substitution-substitution"
+ownedEnds:
+  - id: "A_contract_substitution-substitution"
+    name: "substitution"
+    type: "Substitution"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    association: "A_contract_substitution"
+    subsettedProperty:
+      - "A_supplier_supplierDependency-supplierDependency"

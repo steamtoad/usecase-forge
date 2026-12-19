@@ -1,0 +1,8 @@
+kind: "Association"
+id: "A_nestedPackage_nestingPackage"
+name: "A_nestedPackage_nestingPackage"
+package: "UML::Packages"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "Package-nestedPackage"
+  - "Package-nestingPackage"

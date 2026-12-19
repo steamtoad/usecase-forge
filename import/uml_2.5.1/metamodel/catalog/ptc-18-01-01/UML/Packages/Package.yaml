@@ -1,0 +1,381 @@
+kind: "Class"
+id: "Package"
+name: "Package"
+package: "UML::Packages"
+source: "ptc-18-01-01.xml"
+comments:
+  - "A package can have one or more profile applications to indicate which profiles have been applied. Because a profile is a package, it is possible to apply a profile not only to packages, but also to profiles.\nPackage specializes TemplateableElement and PackageableElement specializes ParameterableElement to specify that a package can be used as a template and a PackageableElement as a template parameter.\nA package is used to group elements, and provides a namespace for the grouped elements."
+generalizations:
+  - "PackageableElement"
+  - "TemplateableElement"
+  - "Namespace"
+properties:
+  - id: "Package-URI"
+    name: "URI"
+    type: "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#String"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    comments:
+      - "Provides an identifier for the package that can be used for many purposes. A URI is the universally unique identification of the package following the IETF URI specification, RFC 2396 http://www.ietf.org/rfc/rfc2396.txt and it must comply with those syntax rules."
+  - id: "Package-nestedPackage"
+    name: "nestedPackage"
+    type: "Package"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    isDerived: true
+    aggregation: "composite"
+    association: "A_nestedPackage_nestingPackage"
+    subsettedProperty:
+      - "Package-packagedElement"
+    comments:
+      - "References the packaged elements that are Packages."
+  - id: "Package-nestingPackage"
+    name: "nestingPackage"
+    type: "Package"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_nestedPackage_nestingPackage"
+    subsettedProperty:
+      - "A_packagedElement_owningPackage-owningPackage"
+    comments:
+      - "References the Package that owns this Package."
+  - id: "Package-ownedStereotype"
+    name: "ownedStereotype"
+    type: "Stereotype"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    isReadOnly: true
+    isDerived: true
+    aggregation: "composite"
+    association: "A_ownedStereotype_owningPackage"
+    subsettedProperty:
+      - "Package-packagedElement"
+    comments:
+      - "References the Stereotypes that are owned by the Package."
+  - id: "Package-ownedType"
+    name: "ownedType"
+    type: "Type"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    isDerived: true
+    aggregation: "composite"
+    association: "A_ownedType_package"
+    subsettedProperty:
+      - "Package-packagedElement"
+    comments:
+      - "References the packaged elements that are Types."
+  - id: "Package-packageMerge"
+    name: "packageMerge"
+    type: "PackageMerge"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    aggregation: "composite"
+    association: "A_packageMerge_receivingPackage"
+    subsettedProperty:
+      - "A_source_directedRelationship-directedRelationship"
+      - "Element-ownedElement"
+    comments:
+      - "References the PackageMerges that are owned by this Package."
+  - id: "Package-packagedElement"
+    name: "packagedElement"
+    type: "PackageableElement"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    aggregation: "composite"
+    association: "A_packagedElement_owningPackage"
+    subsettedProperty:
+      - "Namespace-ownedMember"
+    comments:
+      - "Specifies the packageable elements that are owned by this Package."
+  - id: "Package-profileApplication"
+    name: "profileApplication"
+    type: "ProfileApplication"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    aggregation: "composite"
+    association: "A_profileApplication_applyingPackage"
+    subsettedProperty:
+      - "A_source_directedRelationship-directedRelationship"
+      - "Element-ownedElement"
+    comments:
+      - "References the ProfileApplications that indicate which profiles have been applied to the Package."
+operations:
+  - id: "Package-allApplicableStereotypes"
+    name: "allApplicableStereotypes"
+    isQuery: true
+    parameters:
+      - id: "Package-allApplicableStereotypes-result"
+        name: "result"
+        type: "Stereotype"
+        lower: 0
+        upper: "*"
+        isOrdered: false
+        isUnique: true
+        direction: "return"
+    constraints:
+      - id: "Package-allApplicableStereotypes-spec"
+        name: "spec"
+        constrainedElement:
+          - "Package-allApplicableStereotypes"
+        specification:
+          id: "Package-allApplicableStereotypes-spec-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "result = (let ownedPackages : Bag(Package) = ownedMember->select(oclIsKindOf(Package))->collect(oclAsType(Package)) in\n ownedStereotype->union(ownedPackages.allApplicableStereotypes())->flatten()->asSet()\n)"
+    bodyCondition:
+      - "Package-allApplicableStereotypes-spec"
+    comments:
+      - "The query allApplicableStereotypes() returns all the directly or indirectly owned stereotypes, including stereotypes contained in sub-profiles."
+  - id: "Package-containingProfile"
+    name: "containingProfile"
+    isQuery: true
+    parameters:
+      - id: "Package-containingProfile-result"
+        name: "result"
+        type: "Profile"
+        lower: 0
+        upper: 1
+        isOrdered: false
+        isUnique: true
+        direction: "return"
+    constraints:
+      - id: "Package-containingProfile-spec"
+        name: "spec"
+        constrainedElement:
+          - "Package-containingProfile"
+        specification:
+          id: "Package-containingProfile-spec-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "result = (if self.oclIsKindOf(Profile) then \n\tself.oclAsType(Profile)\nelse\n\tself.namespace.oclAsType(Package).containingProfile()\nendif)"
+    bodyCondition:
+      - "Package-containingProfile-spec"
+    comments:
+      - "The query containingProfile() returns the closest profile directly or indirectly containing this package (or this package itself, if it is a profile)."
+  - id: "Package-makesVisible"
+    name: "makesVisible"
+    isQuery: true
+    parameters:
+      - id: "Package-makesVisible-result"
+        name: "result"
+        type: "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Boolean"
+        lower: 1
+        upper: 1
+        isOrdered: false
+        isUnique: true
+        direction: "return"
+      - id: "Package-makesVisible-el"
+        name: "el"
+        type: "NamedElement"
+        lower: 1
+        upper: 1
+        isOrdered: false
+        isUnique: true
+    constraints:
+      - id: "Package-makesVisible-pre"
+        name: "pre"
+        constrainedElement:
+          - "Package-makesVisible"
+        specification:
+          id: "Package-makesVisible-pre-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "member->includes(el)"
+      - id: "Package-makesVisible-spec"
+        name: "spec"
+        constrainedElement:
+          - "Package-makesVisible"
+        specification:
+          id: "Package-makesVisible-spec-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "result = (ownedMember->includes(el) or\n(elementImport->select(ei|ei.importedElement = VisibilityKind::public)->collect(importedElement.oclAsType(NamedElement))->includes(el)) or\n(packageImport->select(visibility = VisibilityKind::public)->collect(importedPackage.member->includes(el))->notEmpty()))"
+    bodyCondition:
+      - "Package-makesVisible-spec"
+    precondition:
+      - "Package-makesVisible-pre"
+    comments:
+      - "The query makesVisible() defines whether a Package makes an element visible outside itself. Elements with no visibility and elements with public visibility are made visible."
+  - id: "Package-mustBeOwned"
+    name: "mustBeOwned"
+    isQuery: true
+    parameters:
+      - id: "Package-mustBeOwned-result"
+        name: "result"
+        type: "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Boolean"
+        lower: 1
+        upper: 1
+        isOrdered: false
+        isUnique: true
+        direction: "return"
+    constraints:
+      - id: "Package-mustBeOwned-spec"
+        name: "spec"
+        constrainedElement:
+          - "Package-mustBeOwned"
+        specification:
+          id: "Package-mustBeOwned-spec-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "result = (false)"
+    bodyCondition:
+      - "Package-mustBeOwned-spec"
+    redefinedOperation:
+      - "Element-mustBeOwned"
+    comments:
+      - "The query mustBeOwned() indicates whether elements of this type must have an owner."
+  - id: "Package-nestedPackage.1"
+    name: "nestedPackage"
+    isQuery: true
+    parameters:
+      - id: "Package-nestedPackage.1-result"
+        name: "result"
+        type: "Package"
+        lower: 0
+        upper: "*"
+        isOrdered: false
+        isUnique: true
+        direction: "return"
+    constraints:
+      - id: "Package-nestedPackage.1-spec"
+        name: "spec"
+        constrainedElement:
+          - "Package-nestedPackage.1"
+          - "Package-nestedPackage"
+        specification:
+          id: "Package-nestedPackage.1-spec-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "result = (packagedElement->select(oclIsKindOf(Package))->collect(oclAsType(Package))->asSet())"
+    bodyCondition:
+      - "Package-nestedPackage.1-spec"
+    comments:
+      - "Derivation for Package::/nestedPackage "
+  - id: "Package-ownedStereotype.1"
+    name: "ownedStereotype"
+    isQuery: true
+    parameters:
+      - id: "Package-ownedStereotype.1-result"
+        name: "result"
+        type: "Stereotype"
+        lower: 0
+        upper: "*"
+        isOrdered: false
+        isUnique: true
+        direction: "return"
+    constraints:
+      - id: "Package-ownedStereotype.1-spec"
+        name: "spec"
+        constrainedElement:
+          - "Package-ownedStereotype.1"
+          - "Package-ownedStereotype"
+        specification:
+          id: "Package-ownedStereotype.1-spec-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "result = (packagedElement->select(oclIsKindOf(Stereotype))->collect(oclAsType(Stereotype))->asSet())"
+    bodyCondition:
+      - "Package-ownedStereotype.1-spec"
+    comments:
+      - "Derivation for Package::/ownedStereotype "
+  - id: "Package-ownedType.1"
+    name: "ownedType"
+    isQuery: true
+    parameters:
+      - id: "Package-ownedType.1-result"
+        name: "result"
+        type: "Type"
+        lower: 0
+        upper: "*"
+        isOrdered: false
+        isUnique: true
+        direction: "return"
+    constraints:
+      - id: "Package-ownedType.1-spec"
+        name: "spec"
+        constrainedElement:
+          - "Package-ownedType.1"
+          - "Package-ownedType"
+        specification:
+          id: "Package-ownedType.1-spec-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "result = (packagedElement->select(oclIsKindOf(Type))->collect(oclAsType(Type))->asSet())"
+    bodyCondition:
+      - "Package-ownedType.1-spec"
+    comments:
+      - "Derivation for Package::/ownedType"
+  - id: "Package-visibleMembers"
+    name: "visibleMembers"
+    isQuery: true
+    parameters:
+      - id: "Package-visibleMembers-result"
+        name: "result"
+        type: "PackageableElement"
+        lower: 0
+        upper: "*"
+        isOrdered: false
+        isUnique: true
+        direction: "return"
+    constraints:
+      - id: "Package-visibleMembers-spec"
+        name: "spec"
+        constrainedElement:
+          - "Package-visibleMembers"
+        specification:
+          id: "Package-visibleMembers-spec-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "result = (member->select( m | m.oclIsKindOf(PackageableElement) and self.makesVisible(m))->collect(oclAsType(PackageableElement))->asSet())"
+    bodyCondition:
+      - "Package-visibleMembers-spec"
+    comments:
+      - "The query visibleMembers() defines which members of a Package can be accessed outside it."
+constraints:
+  - id: "Package-elements_public_or_private"
+    name: "elements_public_or_private"
+    constrainedElement:
+      - "Package"
+    comments:
+      - "If an element that is owned by a package has visibility, it is public or private."
+    specification:
+      id: "Package-elements_public_or_private-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "packagedElement->forAll(e | e.visibility<> null implies e.visibility = VisibilityKind::public or e.visibility = VisibilityKind::private)"

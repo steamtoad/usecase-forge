@@ -1,0 +1,44 @@
+kind: "Class"
+id: "PackageableElement"
+name: "PackageableElement"
+package: "UML::CommonStructure"
+source: "ptc-18-01-01.xml"
+isAbstract: true
+comments:
+  - "A PackageableElement is a NamedElement that may be owned directly by a Package. A PackageableElement is also able to serve as the parameteredElement of a TemplateParameter."
+generalizations:
+  - "ParameterableElement"
+  - "NamedElement"
+properties:
+  - id: "PackageableElement-visibility"
+    name: "visibility"
+    type: "VisibilityKind"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    redefinedProperty:
+      - "NamedElement-visibility"
+    defaultValue:
+      element: "defaultValue"
+      attributes:
+        "xmi:type": "uml:InstanceValue"
+        "xmi:id": "PackageableElement-visibility-_defaultValue"
+        "type": "VisibilityKind"
+        "instance": "VisibilityKind-public"
+    comments:
+      - "A PackageableElement must have a visibility specified if it is owned by a Namespace. The default visibility is public."
+constraints:
+  - id: "PackageableElement-namespace_needs_visibility"
+    name: "namespace_needs_visibility"
+    constrainedElement:
+      - "PackageableElement"
+    comments:
+      - "A PackageableElement owned by a Namespace must have a visibility."
+    specification:
+      id: "PackageableElement-namespace_needs_visibility-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "visibility = null implies namespace = null"

@@ -1,0 +1,17 @@
+kind: "Association"
+id: "A_type_typedElement"
+name: "A_type_typedElement"
+package: "UML::CommonStructure"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "TypedElement-type"
+  - "A_type_typedElement-typedElement"
+ownedEnds:
+  - id: "A_type_typedElement-typedElement"
+    name: "typedElement"
+    type: "TypedElement"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    association: "A_type_typedElement"

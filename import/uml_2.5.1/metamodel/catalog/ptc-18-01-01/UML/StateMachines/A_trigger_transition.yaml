@@ -1,0 +1,19 @@
+kind: "Association"
+id: "A_trigger_transition"
+name: "A_trigger_transition"
+package: "UML::StateMachines"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "Transition-trigger"
+  - "A_trigger_transition-transition"
+ownedEnds:
+  - id: "A_trigger_transition-transition"
+    name: "transition"
+    type: "Transition"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_trigger_transition"
+    subsettedProperty:
+      - "Element-owner"

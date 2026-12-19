@@ -1,0 +1,23 @@
+kind: "Association"
+id: "A_source_directedRelationship"
+name: "A_source_directedRelationship"
+package: "UML::CommonStructure"
+source: "ptc-18-01-01.xml"
+isDerived: true
+memberEnds:
+  - "DirectedRelationship-source"
+  - "A_source_directedRelationship-directedRelationship"
+ownedEnds:
+  - id: "A_source_directedRelationship-directedRelationship"
+    name: "directedRelationship"
+    type: "DirectedRelationship"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    isReadOnly: true
+    isDerived: true
+    isDerivedUnion: true
+    association: "A_source_directedRelationship"
+    subsettedProperty:
+      - "A_relatedElement_relationship-relationship"

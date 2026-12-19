@@ -1,0 +1,59 @@
+kind: "Class"
+id: "DurationConstraint"
+name: "DurationConstraint"
+package: "UML::Values"
+source: "ptc-18-01-01.xml"
+comments:
+  - "A DurationConstraint is a Constraint that refers to a DurationInterval."
+generalizations:
+  - "IntervalConstraint"
+properties:
+  - id: "DurationConstraint-firstEvent"
+    name: "firstEvent"
+    type: "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Boolean"
+    lower: 0
+    upper: 2
+    isOrdered: false
+    isUnique: true
+    comments:
+      - "The value of firstEvent[i] is related to constrainedElement[i] (where i is 1 or 2). If firstEvent[i] is true, then the corresponding observation event is the first time instant the execution enters constrainedElement[i]. If firstEvent[i] is false, then the corresponding observation event is the last time instant the execution is within constrainedElement[i]."
+  - id: "DurationConstraint-specification"
+    name: "specification"
+    type: "DurationInterval"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    aggregation: "composite"
+    association: "A_specification_durationConstraint"
+    redefinedProperty:
+      - "IntervalConstraint-specification"
+    comments:
+      - "The DurationInterval constraining the duration."
+constraints:
+  - id: "DurationConstraint-first_event_multiplicity"
+    name: "first_event_multiplicity"
+    constrainedElement:
+      - "DurationConstraint"
+    comments:
+      - "The multiplicity of firstEvent must be 2 if the multiplicity of constrainedElement is 2. Otherwise the multiplicity of firstEvent is 0."
+    specification:
+      id: "DurationConstraint-first_event_multiplicity-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "if (constrainedElement->size() = 2)\n  then (firstEvent->size() = 2) else (firstEvent->size() = 0) \nendif"
+  - id: "DurationConstraint-has_one_or_two_constrainedElements"
+    name: "has_one_or_two_constrainedElements"
+    constrainedElement:
+      - "DurationConstraint"
+    comments:
+      - "A DurationConstraint has either one or two constrainedElements."
+    specification:
+      id: "DurationConstraint-has_one_or_two_constrainedElements-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "constrainedElement->size() = 1 or constrainedElement->size()=2"

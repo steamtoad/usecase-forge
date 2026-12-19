@@ -1,0 +1,19 @@
+kind: "Association"
+id: "A_exit_state"
+name: "A_exit_state"
+package: "UML::StateMachines"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "State-exit"
+  - "A_exit_state-state"
+ownedEnds:
+  - id: "A_exit_state-state"
+    name: "state"
+    type: "State"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_exit_state"
+    subsettedProperty:
+      - "Element-owner"

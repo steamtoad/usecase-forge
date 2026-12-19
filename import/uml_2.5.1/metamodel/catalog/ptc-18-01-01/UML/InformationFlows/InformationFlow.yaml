@@ -1,0 +1,121 @@
+kind: "Class"
+id: "InformationFlow"
+name: "InformationFlow"
+package: "UML::InformationFlows"
+source: "ptc-18-01-01.xml"
+comments:
+  - "InformationFlows describe circulation of information through a system in a general manner. They do not specify the nature of the information, mechanisms by which it is conveyed, sequences of exchange or any control conditions. During more detailed modeling, representation and realization links may be added to specify which model elements implement an InformationFlow and to show how information is conveyed.  InformationFlows require some kind of “information channel” for unidirectional transmission of information items from sources to targets.  They specify the information channel’s realizations, if any, and identify the information that flows along them.  Information moving along the information channel may be represented by abstract InformationItems and by concrete Classifiers."
+generalizations:
+  - "DirectedRelationship"
+  - "PackageableElement"
+properties:
+  - id: "InformationFlow-conveyed"
+    name: "conveyed"
+    type: "Classifier"
+    lower: 1
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    association: "A_conveyed_conveyingFlow"
+    comments:
+      - "Specifies the information items that may circulate on this information flow."
+  - id: "InformationFlow-informationSource"
+    name: "informationSource"
+    type: "NamedElement"
+    lower: 1
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    association: "A_informationSource_informationFlow"
+    subsettedProperty:
+      - "DirectedRelationship-source"
+    comments:
+      - "Defines from which source the conveyed InformationItems are initiated."
+  - id: "InformationFlow-informationTarget"
+    name: "informationTarget"
+    type: "NamedElement"
+    lower: 1
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    association: "A_informationTarget_informationFlow"
+    subsettedProperty:
+      - "DirectedRelationship-target"
+    comments:
+      - "Defines to which target the conveyed InformationItems are directed."
+  - id: "InformationFlow-realization"
+    name: "realization"
+    type: "Relationship"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    association: "A_realization_abstraction_flow"
+    comments:
+      - "Determines which Relationship will realize the specified flow."
+  - id: "InformationFlow-realizingActivityEdge"
+    name: "realizingActivityEdge"
+    type: "ActivityEdge"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    association: "A_realizingActivityEdge_informationFlow"
+    comments:
+      - "Determines which ActivityEdges will realize the specified flow."
+  - id: "InformationFlow-realizingConnector"
+    name: "realizingConnector"
+    type: "Connector"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    association: "A_realizingConnector_informationFlow"
+    comments:
+      - "Determines which Connectors will realize the specified flow."
+  - id: "InformationFlow-realizingMessage"
+    name: "realizingMessage"
+    type: "Message"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    association: "A_realizingMessage_informationFlow"
+    comments:
+      - "Determines which Messages will realize the specified flow."
+constraints:
+  - id: "InformationFlow-must_conform"
+    name: "must_conform"
+    constrainedElement:
+      - "InformationFlow"
+    comments:
+      - "The sources and targets of the information flow must conform to the sources and targets or conversely the targets and sources of the realization relationships."
+    specification:
+      id: "InformationFlow-must_conform-_specification"
+      kind: "OpaqueExpression"
+  - id: "InformationFlow-sources_and_targets_kind"
+    name: "sources_and_targets_kind"
+    constrainedElement:
+      - "InformationFlow"
+    comments:
+      - "The sources and targets of the information flow can only be one of the following kind: Actor, Node, UseCase, Artifact, Class, Component, Port, Property, Interface, Package, ActivityNode, ActivityPartition,\r\nBehavior and InstanceSpecification except when its classifier is a relationship (i.e. it represents a link)."
+    specification:
+      id: "InformationFlow-sources_and_targets_kind-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "(self.informationSource->forAll( sis |\n  oclIsKindOf(Actor) or oclIsKindOf(Node) or oclIsKindOf(UseCase) or oclIsKindOf(Artifact) or \n  oclIsKindOf(Class) or oclIsKindOf(Component) or oclIsKindOf(Port) or oclIsKindOf(Property) or \n  oclIsKindOf(Interface) or oclIsKindOf(Package) or oclIsKindOf(ActivityNode) or oclIsKindOf(ActivityPartition) or \n  (oclIsKindOf(InstanceSpecification) and not sis.oclAsType(InstanceSpecification).classifier->exists(oclIsKindOf(Relationship))))) \n\nand\n\n(self.informationTarget->forAll( sit | \n  oclIsKindOf(Actor) or oclIsKindOf(Node) or oclIsKindOf(UseCase) or oclIsKindOf(Artifact) or \n  oclIsKindOf(Class) or oclIsKindOf(Component) or oclIsKindOf(Port) or oclIsKindOf(Property) or \n  oclIsKindOf(Interface) or oclIsKindOf(Package) or oclIsKindOf(ActivityNode) or oclIsKindOf(ActivityPartition) or \n(oclIsKindOf(InstanceSpecification) and not sit.oclAsType(InstanceSpecification).classifier->exists(oclIsKindOf(Relationship)))))"
+  - id: "InformationFlow-convey_classifiers"
+    name: "convey_classifiers"
+    constrainedElement:
+      - "InformationFlow"
+    comments:
+      - "An information flow can only convey classifiers that are allowed to represent an information item."
+    specification:
+      id: "InformationFlow-convey_classifiers-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "self.conveyed->forAll(oclIsKindOf(Class) or oclIsKindOf(Interface)\n  or oclIsKindOf(InformationItem) or oclIsKindOf(Signal) or oclIsKindOf(Component))"

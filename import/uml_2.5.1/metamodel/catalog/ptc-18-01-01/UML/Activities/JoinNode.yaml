@@ -1,0 +1,65 @@
+kind: "Class"
+id: "JoinNode"
+name: "JoinNode"
+package: "UML::Activities"
+source: "ptc-18-01-01.xml"
+comments:
+  - "A JoinNode is a ControlNode that synchronizes multiple flows."
+generalizations:
+  - "ControlNode"
+properties:
+  - id: "JoinNode-isCombineDuplicate"
+    name: "isCombineDuplicate"
+    type: "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Boolean"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    defaultValue:
+      element: "defaultValue"
+      attributes:
+        "xmi:type": "uml:LiteralBoolean"
+        "xmi:id": "JoinNode-isCombineDuplicate-_defaultValue"
+        "value": "true"
+    comments:
+      - "Indicates whether incoming tokens having objects with the same identity are combined into one by the JoinNode."
+  - id: "JoinNode-joinSpec"
+    name: "joinSpec"
+    type: "ValueSpecification"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    aggregation: "composite"
+    association: "A_joinSpec_joinNode"
+    subsettedProperty:
+      - "Element-ownedElement"
+    comments:
+      - "A ValueSpecification giving the condition under which the JoinNode will offer a token on its outgoing ActivityEdge. If no joinSpec is specified, then the JoinNode will offer an outgoing token if tokens are offered on all of its incoming ActivityEdges (an \"and\" condition)."
+constraints:
+  - id: "JoinNode-one_outgoing_edge"
+    name: "one_outgoing_edge"
+    constrainedElement:
+      - "JoinNode"
+    comments:
+      - "A JoinNode has one outgoing ActivityEdge."
+    specification:
+      id: "JoinNode-one_outgoing_edge-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "outgoing->size() = 1"
+  - id: "JoinNode-incoming_object_flow"
+    name: "incoming_object_flow"
+    constrainedElement:
+      - "JoinNode"
+    comments:
+      - "If one of the incoming ActivityEdges of a JoinNode is an ObjectFlow, then its outgoing ActivityEdge must be an ObjectFlow. Otherwise its outgoing ActivityEdge must be a ControlFlow."
+    specification:
+      id: "JoinNode-incoming_object_flow-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "if incoming->exists(oclIsKindOf(ObjectFlow)) then outgoing->forAll(oclIsKindOf(ObjectFlow))\nelse outgoing->forAll(oclIsKindOf(ControlFlow))\nendif"

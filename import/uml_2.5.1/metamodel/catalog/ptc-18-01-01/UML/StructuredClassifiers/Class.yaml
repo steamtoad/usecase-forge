@@ -1,0 +1,198 @@
+kind: "Class"
+id: "Class"
+name: "Class"
+package: "UML::StructuredClassifiers"
+source: "ptc-18-01-01.xml"
+comments:
+  - "A Class classifies a set of objects and specifies the features that characterize the structure and behavior of those objects.  A Class may have an internal structure and Ports.\r\n"
+generalizations:
+  - "BehavioredClassifier"
+  - "EncapsulatedClassifier"
+properties:
+  - id: "Class-extension"
+    name: "extension"
+    type: "Extension"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    isReadOnly: true
+    isDerived: true
+    association: "A_extension_metaclass"
+    comments:
+      - "This property is used when the Class is acting as a metaclass. It references the Extensions that specify additional properties of the metaclass. The property is derived from the Extensions whose memberEnds are typed by the Class."
+  - id: "Class-isAbstract"
+    name: "isAbstract"
+    type: "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Boolean"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    redefinedProperty:
+      - "Classifier-isAbstract"
+    defaultValue:
+      element: "defaultValue"
+      attributes:
+        "xmi:type": "uml:LiteralBoolean"
+        "xmi:id": "Class-isAbstract-_defaultValue"
+    comments:
+      - "If true, the Class does not provide a complete declaration and cannot be instantiated. An abstract Class is typically used as a target of Associations or Generalizations."
+  - id: "Class-isActive"
+    name: "isActive"
+    type: "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Boolean"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    defaultValue:
+      element: "defaultValue"
+      attributes:
+        "xmi:type": "uml:LiteralBoolean"
+        "xmi:id": "Class-isActive-_defaultValue"
+    comments:
+      - "Determines whether an object specified by this Class is active or not. If true, then the owning Class is referred to as an active Class. If false, then such a Class is referred to as a passive Class."
+  - id: "Class-nestedClassifier"
+    name: "nestedClassifier"
+    type: "Classifier"
+    lower: 0
+    upper: "*"
+    isOrdered: true
+    isUnique: true
+    aggregation: "composite"
+    association: "A_nestedClassifier_nestingClass"
+    subsettedProperty:
+      - "A_redefinitionContext_redefinableElement-redefinableElement"
+      - "Namespace-ownedMember"
+    comments:
+      - "The Classifiers owned by the Class that are not ownedBehaviors."
+  - id: "Class-ownedAttribute"
+    name: "ownedAttribute"
+    type: "Property"
+    lower: 0
+    upper: "*"
+    isOrdered: true
+    isUnique: true
+    aggregation: "composite"
+    association: "A_ownedAttribute_class"
+    subsettedProperty:
+      - "Classifier-attribute"
+      - "Namespace-ownedMember"
+    redefinedProperty:
+      - "StructuredClassifier-ownedAttribute"
+    comments:
+      - "The attributes (i.e., the Properties) owned by the Class."
+  - id: "Class-ownedOperation"
+    name: "ownedOperation"
+    type: "Operation"
+    lower: 0
+    upper: "*"
+    isOrdered: true
+    isUnique: true
+    aggregation: "composite"
+    association: "A_ownedOperation_class"
+    subsettedProperty:
+      - "A_redefinitionContext_redefinableElement-redefinableElement"
+      - "Classifier-feature"
+      - "Namespace-ownedMember"
+    comments:
+      - "The Operations owned by the Class."
+  - id: "Class-ownedReception"
+    name: "ownedReception"
+    type: "Reception"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    aggregation: "composite"
+    association: "A_ownedReception_class"
+    subsettedProperty:
+      - "Classifier-feature"
+      - "Namespace-ownedMember"
+    comments:
+      - "The Receptions owned by the Class."
+  - id: "Class-superClass"
+    name: "superClass"
+    type: "Class"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    isDerived: true
+    association: "A_superClass_class"
+    redefinedProperty:
+      - "Classifier-general"
+    comments:
+      - "The superclasses of a Class, derived from its Generalizations."
+operations:
+  - id: "Class-extension.1"
+    name: "extension"
+    isQuery: true
+    parameters:
+      - id: "Class-extension.1-result"
+        name: "result"
+        type: "Extension"
+        lower: 0
+        upper: "*"
+        isOrdered: false
+        isUnique: true
+        direction: "return"
+    constraints:
+      - id: "Class-extension.1-spec"
+        name: "spec"
+        constrainedElement:
+          - "Class-extension.1"
+          - "Class-extension"
+        specification:
+          id: "Class-extension.1-spec-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "result = (Extension.allInstances()->select(ext | \n  let endTypes : Sequence(Classifier) = ext.memberEnd->collect(type.oclAsType(Classifier)) in\n  endTypes->includes(self) or endTypes.allParents()->includes(self) ))"
+    bodyCondition:
+      - "Class-extension.1-spec"
+    comments:
+      - "Derivation for Class::/extension : Extension"
+  - id: "Class-superClass.1"
+    name: "superClass"
+    isQuery: true
+    parameters:
+      - id: "Class-superClass.1-result"
+        name: "result"
+        type: "Class"
+        lower: 0
+        upper: "*"
+        isOrdered: false
+        isUnique: true
+        direction: "return"
+    constraints:
+      - id: "Class-superClass.1-spec"
+        name: "spec"
+        constrainedElement:
+          - "Class-superClass.1"
+          - "Class-superClass"
+        specification:
+          id: "Class-superClass.1-spec-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "result = (self.general()->select(oclIsKindOf(Class))->collect(oclAsType(Class))->asSet())"
+    bodyCondition:
+      - "Class-superClass.1-spec"
+    comments:
+      - "Derivation for Class::/superClass : Class"
+constraints:
+  - id: "Class-passive_class"
+    name: "passive_class"
+    constrainedElement:
+      - "Class"
+    comments:
+      - "Only an active Class may own Receptions and have a classifierBehavior."
+    specification:
+      id: "Class-passive_class-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "not isActive implies (ownedReception->isEmpty() and classifierBehavior = null)"

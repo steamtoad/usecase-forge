@@ -1,0 +1,19 @@
+kind: "Association"
+id: "A_fromAction_actionInputPin"
+name: "A_fromAction_actionInputPin"
+package: "UML::Actions"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "ActionInputPin-fromAction"
+  - "A_fromAction_actionInputPin-actionInputPin"
+ownedEnds:
+  - id: "A_fromAction_actionInputPin-actionInputPin"
+    name: "actionInputPin"
+    type: "ActionInputPin"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_fromAction_actionInputPin"
+    subsettedProperty:
+      - "Element-owner"

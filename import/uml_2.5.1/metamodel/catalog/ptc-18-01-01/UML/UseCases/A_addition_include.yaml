@@ -1,0 +1,19 @@
+kind: "Association"
+id: "A_addition_include"
+name: "A_addition_include"
+package: "UML::UseCases"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "Include-addition"
+  - "A_addition_include-include"
+ownedEnds:
+  - id: "A_addition_include-include"
+    name: "include"
+    type: "Include"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    association: "A_addition_include"
+    subsettedProperty:
+      - "A_target_directedRelationship-directedRelationship"

@@ -1,0 +1,72 @@
+kind: "Class"
+id: "FunctionBehavior"
+name: "FunctionBehavior"
+package: "UML::CommonBehavior"
+source: "ptc-18-01-01.xml"
+comments:
+  - "A FunctionBehavior is an OpaqueBehavior that does not access or modify any objects or other external data."
+generalizations:
+  - "OpaqueBehavior"
+operations:
+  - id: "FunctionBehavior-hasAllDataTypeAttributes"
+    name: "hasAllDataTypeAttributes"
+    isQuery: true
+    parameters:
+      - id: "FunctionBehavior-hasAllDataTypeAttributes-result"
+        name: "result"
+        type: "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Boolean"
+        lower: 1
+        upper: 1
+        isOrdered: false
+        isUnique: true
+        direction: "return"
+      - id: "FunctionBehavior-hasAllDataTypeAttributes-d"
+        name: "d"
+        type: "DataType"
+        lower: 1
+        upper: 1
+        isOrdered: false
+        isUnique: true
+    constraints:
+      - id: "FunctionBehavior-hasAllDataTypeAttributes-spec"
+        name: "spec"
+        constrainedElement:
+          - "FunctionBehavior-hasAllDataTypeAttributes"
+        specification:
+          id: "FunctionBehavior-hasAllDataTypeAttributes-spec-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "result = (d.ownedAttribute->forAll(a |\n    a.type.oclIsKindOf(DataType) and\n      hasAllDataTypeAttributes(a.type.oclAsType(DataType))))"
+    bodyCondition:
+      - "FunctionBehavior-hasAllDataTypeAttributes-spec"
+    comments:
+      - "The hasAllDataTypeAttributes query tests whether the types of the attributes of the given DataType are all DataTypes, and similarly for all those DataTypes."
+constraints:
+  - id: "FunctionBehavior-one_output_parameter"
+    name: "one_output_parameter"
+    constrainedElement:
+      - "FunctionBehavior"
+    comments:
+      - "A FunctionBehavior has at least one output Parameter."
+    specification:
+      id: "FunctionBehavior-one_output_parameter-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "self.ownedParameter->\n  select(p | p.direction = ParameterDirectionKind::out or p.direction= ParameterDirectionKind::inout or p.direction= ParameterDirectionKind::return)->size() >= 1"
+  - id: "FunctionBehavior-types_of_parameters"
+    name: "types_of_parameters"
+    constrainedElement:
+      - "FunctionBehavior"
+    comments:
+      - "The types of the ownedParameters are all DataTypes, which may not nest anything but other DataTypes."
+    specification:
+      id: "FunctionBehavior-types_of_parameters-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "ownedParameter->forAll(p | p.type <> null and\n  p.type.oclIsTypeOf(DataType) and hasAllDataTypeAttributes(p.type.oclAsType(DataType)))"

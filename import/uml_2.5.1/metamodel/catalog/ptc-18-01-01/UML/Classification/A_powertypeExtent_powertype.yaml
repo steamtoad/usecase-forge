@@ -1,0 +1,8 @@
+kind: "Association"
+id: "A_powertypeExtent_powertype"
+name: "A_powertypeExtent_powertype"
+package: "UML::Classification"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "Classifier-powertypeExtent"
+  - "GeneralizationSet-powertype"

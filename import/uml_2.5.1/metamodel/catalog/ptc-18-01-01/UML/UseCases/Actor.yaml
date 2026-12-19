@@ -1,0 +1,36 @@
+kind: "Class"
+id: "Actor"
+name: "Actor"
+package: "UML::UseCases"
+source: "ptc-18-01-01.xml"
+comments:
+  - "An Actor specifies a role played by a user or any other system that interacts with the subject."
+generalizations:
+  - "BehavioredClassifier"
+constraints:
+  - id: "Actor-associations"
+    name: "associations"
+    constrainedElement:
+      - "Actor"
+    comments:
+      - "An Actor can only have Associations to UseCases, Components, and Classes. Furthermore these Associations must be binary."
+    specification:
+      id: "Actor-associations-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "Association.allInstances()->forAll( a |\n  a.memberEnd->collect(type)->includes(self) implies\n  (\n    a.memberEnd->size() = 2 and\n    let actorEnd : Property = a.memberEnd->any(type = self) in\n      actorEnd.opposite.class.oclIsKindOf(UseCase) or\n      ( actorEnd.opposite.class.oclIsKindOf(Class) and not\n         actorEnd.opposite.class.oclIsKindOf(Behavior))\n      )\n  )"
+  - id: "Actor-must_have_name"
+    name: "must_have_name"
+    constrainedElement:
+      - "Actor"
+    comments:
+      - "An Actor must have a name."
+    specification:
+      id: "Actor-must_have_name-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "name->notEmpty()"

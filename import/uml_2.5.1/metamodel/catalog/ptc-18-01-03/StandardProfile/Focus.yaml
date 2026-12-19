@@ -1,0 +1,14 @@
+kind: "Stereotype"
+id: "Focus"
+name: "Focus"
+package: "StandardProfile"
+source: "ptc-18-01-03.xml"
+properties:
+  - id: "Focus-base_Class"
+    name: "base_Class"
+    type: "http://www.omg.org/spec/UML/20161101/UML.xmi#Class"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "Class_Focus"

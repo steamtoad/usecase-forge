@@ -1,0 +1,19 @@
+kind: "Association"
+id: "A_value_owningSlot"
+name: "A_value_owningSlot"
+package: "UML::Classification"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "Slot-value"
+  - "A_value_owningSlot-owningSlot"
+ownedEnds:
+  - id: "A_value_owningSlot-owningSlot"
+    name: "owningSlot"
+    type: "Slot"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_value_owningSlot"
+    subsettedProperty:
+      - "Element-owner"

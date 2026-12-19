@@ -1,0 +1,23 @@
+kind: "Association"
+id: "A_ownedDefault_templateParameter"
+name: "A_ownedDefault_templateParameter"
+package: "UML::CommonStructure"
+source: "ptc-18-01-01.xml"
+generalizations:
+  - "A_default_templateParameter"
+memberEnds:
+  - "TemplateParameter-ownedDefault"
+  - "A_ownedDefault_templateParameter-templateParameter"
+ownedEnds:
+  - id: "A_ownedDefault_templateParameter-templateParameter"
+    name: "templateParameter"
+    type: "TemplateParameter"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_ownedDefault_templateParameter"
+    subsettedProperty:
+      - "Element-owner"
+    redefinedProperty:
+      - "A_default_templateParameter-templateParameter"

@@ -1,0 +1,19 @@
+kind: "Association"
+id: "A_nameExpression_namedElement"
+name: "A_nameExpression_namedElement"
+package: "UML::CommonStructure"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "NamedElement-nameExpression"
+  - "A_nameExpression_namedElement-namedElement"
+ownedEnds:
+  - id: "A_nameExpression_namedElement-namedElement"
+    name: "namedElement"
+    type: "NamedElement"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_nameExpression_namedElement"
+    subsettedProperty:
+      - "Element-owner"

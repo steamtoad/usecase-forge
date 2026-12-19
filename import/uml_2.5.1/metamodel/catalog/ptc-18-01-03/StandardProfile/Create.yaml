@@ -1,0 +1,22 @@
+kind: "Stereotype"
+id: "Create"
+name: "Create"
+package: "StandardProfile"
+source: "ptc-18-01-03.xml"
+properties:
+  - id: "Create-base_BehavioralFeature"
+    name: "base_BehavioralFeature"
+    type: "http://www.omg.org/spec/UML/20161101/UML.xmi#BehavioralFeature"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "BehavioralFeature_Create"
+  - id: "Create-base_Usage"
+    name: "base_Usage"
+    type: "http://www.omg.org/spec/UML/20161101/UML.xmi#Usage"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "Usage_Create"

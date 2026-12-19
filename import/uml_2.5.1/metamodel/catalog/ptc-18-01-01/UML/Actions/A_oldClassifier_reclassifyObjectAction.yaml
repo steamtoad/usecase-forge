@@ -1,0 +1,17 @@
+kind: "Association"
+id: "A_oldClassifier_reclassifyObjectAction"
+name: "A_oldClassifier_reclassifyObjectAction"
+package: "UML::Actions"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "ReclassifyObjectAction-oldClassifier"
+  - "A_oldClassifier_reclassifyObjectAction-reclassifyObjectAction"
+ownedEnds:
+  - id: "A_oldClassifier_reclassifyObjectAction-reclassifyObjectAction"
+    name: "reclassifyObjectAction"
+    type: "ReclassifyObjectAction"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    association: "A_oldClassifier_reclassifyObjectAction"

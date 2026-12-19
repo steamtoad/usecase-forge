@@ -1,0 +1,17 @@
+kind: "Association"
+id: "A_onPort_invocationAction"
+name: "A_onPort_invocationAction"
+package: "UML::Actions"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "InvocationAction-onPort"
+  - "A_onPort_invocationAction-invocationAction"
+ownedEnds:
+  - id: "A_onPort_invocationAction-invocationAction"
+    name: "invocationAction"
+    type: "InvocationAction"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    association: "A_onPort_invocationAction"

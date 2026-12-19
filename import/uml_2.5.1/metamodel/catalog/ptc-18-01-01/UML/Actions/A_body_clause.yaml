@@ -1,0 +1,17 @@
+kind: "Association"
+id: "A_body_clause"
+name: "A_body_clause"
+package: "UML::Actions"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "Clause-body"
+  - "A_body_clause-clause"
+ownedEnds:
+  - id: "A_body_clause-clause"
+    name: "clause"
+    type: "Clause"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_body_clause"

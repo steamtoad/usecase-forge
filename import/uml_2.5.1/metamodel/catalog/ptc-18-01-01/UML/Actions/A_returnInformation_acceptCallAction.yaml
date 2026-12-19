@@ -1,0 +1,19 @@
+kind: "Association"
+id: "A_returnInformation_acceptCallAction"
+name: "A_returnInformation_acceptCallAction"
+package: "UML::Actions"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "AcceptCallAction-returnInformation"
+  - "A_returnInformation_acceptCallAction-acceptCallAction"
+ownedEnds:
+  - id: "A_returnInformation_acceptCallAction-acceptCallAction"
+    name: "acceptCallAction"
+    type: "AcceptCallAction"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_returnInformation_acceptCallAction"
+    subsettedProperty:
+      - "A_output_action-action"

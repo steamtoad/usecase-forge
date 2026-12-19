@@ -1,0 +1,152 @@
+kind: "Class"
+id: "StartObjectBehaviorAction"
+name: "StartObjectBehaviorAction"
+package: "UML::Actions"
+source: "ptc-18-01-01.xml"
+comments:
+  - "A StartObjectBehaviorAction is an InvocationAction that starts the execution either of a directly instantiated Behavior or of the classifierBehavior of an object. Argument values may be supplied for the input Parameters of the Behavior. If the Behavior is invoked synchronously, then output values may be obtained for output Parameters."
+generalizations:
+  - "CallAction"
+properties:
+  - id: "StartObjectBehaviorAction-object"
+    name: "object"
+    type: "InputPin"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    aggregation: "composite"
+    association: "A_object_startObjectBehaviorAction"
+    subsettedProperty:
+      - "Action-input"
+    comments:
+      - "An InputPin that holds the object that is either a Behavior to be started or has a classifierBehavior to be started."
+operations:
+  - id: "StartObjectBehaviorAction-outputParameters"
+    name: "outputParameters"
+    isQuery: true
+    parameters:
+      - id: "StartObjectBehaviorAction-outputParameters-result"
+        name: "result"
+        type: "Parameter"
+        lower: 0
+        upper: "*"
+        isOrdered: true
+        isUnique: true
+        direction: "return"
+    constraints:
+      - id: "StartObjectBehaviorAction-outputParameters-spec"
+        name: "spec"
+        constrainedElement:
+          - "StartObjectBehaviorAction-outputParameters"
+        specification:
+          id: "StartObjectBehaviorAction-outputParameters-spec-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "result = (self.behavior().outputParameters())"
+    bodyCondition:
+      - "StartObjectBehaviorAction-outputParameters-spec"
+    redefinedOperation:
+      - "CallAction-outputParameters"
+    comments:
+      - "Return the inout, out and return ownedParameters of the Behavior being called."
+  - id: "StartObjectBehaviorAction-inputParameters"
+    name: "inputParameters"
+    isQuery: true
+    parameters:
+      - id: "StartObjectBehaviorAction-inputParameters-result"
+        name: "result"
+        type: "Parameter"
+        lower: 0
+        upper: "*"
+        isOrdered: true
+        isUnique: true
+        direction: "return"
+    constraints:
+      - id: "StartObjectBehaviorAction-inputParameters-spec"
+        name: "spec"
+        constrainedElement:
+          - "StartObjectBehaviorAction-inputParameters"
+        specification:
+          id: "StartObjectBehaviorAction-inputParameters-spec-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "result = (self.behavior().inputParameters())"
+    bodyCondition:
+      - "StartObjectBehaviorAction-inputParameters-spec"
+    redefinedOperation:
+      - "CallAction-inputParameters"
+    comments:
+      - "Return the in and inout ownedParameters of the Behavior being called."
+  - id: "StartObjectBehaviorAction-behavior"
+    name: "behavior"
+    isQuery: true
+    parameters:
+      - id: "StartObjectBehaviorAction-behavior-result"
+        name: "result"
+        type: "Behavior"
+        lower: 0
+        upper: 1
+        isOrdered: false
+        isUnique: true
+        direction: "return"
+    constraints:
+      - id: "StartObjectBehaviorAction-behavior-spec"
+        name: "spec"
+        constrainedElement:
+          - "StartObjectBehaviorAction-behavior"
+        specification:
+          id: "StartObjectBehaviorAction-behavior-spec-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "result = (if object.type.oclIsKindOf(Behavior) then\n  object.type.oclAsType(Behavior)\nelse if object.type.oclIsKindOf(BehavioredClassifier) then\n  object.type.oclAsType(BehavioredClassifier).classifierBehavior\nelse\n  null\nendif\nendif)"
+    bodyCondition:
+      - "StartObjectBehaviorAction-behavior-spec"
+    comments:
+      - "If the type of the object InputPin is a Behavior, then that Behavior. Otherwise, if the type of the object InputPin is a BehavioredClassifier, then the classifierBehavior of that BehavioredClassifier."
+constraints:
+  - id: "StartObjectBehaviorAction-multiplicity_of_object"
+    name: "multiplicity_of_object"
+    constrainedElement:
+      - "StartObjectBehaviorAction"
+    comments:
+      - "The multiplicity of the object InputPin must be 1..1."
+    specification:
+      id: "StartObjectBehaviorAction-multiplicity_of_object-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "object.is(1,1)"
+  - id: "StartObjectBehaviorAction-type_of_object"
+    name: "type_of_object"
+    constrainedElement:
+      - "StartObjectBehaviorAction"
+    comments:
+      - "The type of the object InputPin must be either a Behavior or a BehavioredClassifier with a classifierBehavior."
+    specification:
+      id: "StartObjectBehaviorAction-type_of_object-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "self.behavior()<>null"
+  - id: "StartObjectBehaviorAction-no_onport"
+    name: "no_onport"
+    constrainedElement:
+      - "StartObjectBehaviorAction"
+    comments:
+      - "A StartObjectBehaviorAction may not specify onPort."
+    specification:
+      id: "StartObjectBehaviorAction-no_onport-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "onPort->isEmpty()"

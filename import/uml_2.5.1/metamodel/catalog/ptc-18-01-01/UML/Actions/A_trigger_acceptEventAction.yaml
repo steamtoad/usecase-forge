@@ -1,0 +1,19 @@
+kind: "Association"
+id: "A_trigger_acceptEventAction"
+name: "A_trigger_acceptEventAction"
+package: "UML::Actions"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "AcceptEventAction-trigger"
+  - "A_trigger_acceptEventAction-acceptEventAction"
+ownedEnds:
+  - id: "A_trigger_acceptEventAction-acceptEventAction"
+    name: "acceptEventAction"
+    type: "AcceptEventAction"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_trigger_acceptEventAction"
+    subsettedProperty:
+      - "Element-owner"

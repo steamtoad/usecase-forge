@@ -1,0 +1,19 @@
+kind: "Association"
+id: "A_covered_stateInvariant"
+name: "A_covered_stateInvariant"
+package: "UML::Interactions"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "StateInvariant-covered"
+  - "A_covered_stateInvariant-stateInvariant"
+ownedEnds:
+  - id: "A_covered_stateInvariant-stateInvariant"
+    name: "stateInvariant"
+    type: "StateInvariant"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    association: "A_covered_stateInvariant"
+    subsettedProperty:
+      - "Lifeline-coveredBy"

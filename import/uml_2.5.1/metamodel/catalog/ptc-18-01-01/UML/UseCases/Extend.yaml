@@ -1,0 +1,73 @@
+kind: "Class"
+id: "Extend"
+name: "Extend"
+package: "UML::UseCases"
+source: "ptc-18-01-01.xml"
+comments:
+  - "A relationship from an extending UseCase to an extended UseCase that specifies how and when the behavior defined in the extending UseCase can be inserted into the behavior defined in the extended UseCase."
+generalizations:
+  - "NamedElement"
+  - "DirectedRelationship"
+properties:
+  - id: "Extend-condition"
+    name: "condition"
+    type: "Constraint"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    aggregation: "composite"
+    association: "A_condition_extend"
+    subsettedProperty:
+      - "Element-ownedElement"
+    comments:
+      - "References the condition that must hold when the first ExtensionPoint is reached for the extension to take place. If no constraint is associated with the Extend relationship, the extension is unconditional."
+  - id: "Extend-extendedCase"
+    name: "extendedCase"
+    type: "UseCase"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_extendedCase_extend"
+    subsettedProperty:
+      - "DirectedRelationship-target"
+    comments:
+      - "The UseCase that is being extended."
+  - id: "Extend-extension"
+    name: "extension"
+    type: "UseCase"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_extend_extension"
+    subsettedProperty:
+      - "DirectedRelationship-source"
+      - "NamedElement-namespace"
+    comments:
+      - "The UseCase that represents the extension and owns the Extend relationship."
+  - id: "Extend-extensionLocation"
+    name: "extensionLocation"
+    type: "ExtensionPoint"
+    lower: 1
+    upper: "*"
+    isOrdered: true
+    isUnique: true
+    association: "A_extensionLocation_extension"
+    comments:
+      - "An ordered list of ExtensionPoints belonging to the extended UseCase, specifying where the respective behavioral fragments of the extending UseCase are to be inserted. The first fragment in the extending UseCase is associated with the first extension point in the list, the second fragment with the second point, and so on. Note that, in most practical cases, the extending UseCase has just a single behavior fragment, so that the list of ExtensionPoints is trivial."
+constraints:
+  - id: "Extend-extension_points"
+    name: "extension_points"
+    constrainedElement:
+      - "Extend"
+    comments:
+      - "The ExtensionPoints referenced by the Extend relationship must belong to the UseCase that is being extended."
+    specification:
+      id: "Extend-extension_points-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "extensionLocation->forAll (xp | extendedCase.extensionPoint->includes(xp))"

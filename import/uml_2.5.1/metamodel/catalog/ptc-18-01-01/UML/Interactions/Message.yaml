@@ -1,0 +1,277 @@
+kind: "Class"
+id: "Message"
+name: "Message"
+package: "UML::Interactions"
+source: "ptc-18-01-01.xml"
+comments:
+  - "A Message defines a particular communication between Lifelines of an Interaction."
+generalizations:
+  - "NamedElement"
+properties:
+  - id: "Message-argument"
+    name: "argument"
+    type: "ValueSpecification"
+    lower: 0
+    upper: "*"
+    isOrdered: true
+    isUnique: true
+    aggregation: "composite"
+    association: "A_argument_message"
+    subsettedProperty:
+      - "Element-ownedElement"
+    comments:
+      - "The arguments of the Message."
+  - id: "Message-connector"
+    name: "connector"
+    type: "Connector"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_connector_message"
+    comments:
+      - "The Connector on which this Message is sent."
+  - id: "Message-interaction"
+    name: "interaction"
+    type: "Interaction"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_message_interaction"
+    subsettedProperty:
+      - "NamedElement-namespace"
+    comments:
+      - "The enclosing Interaction owning the Message."
+  - id: "Message-messageKind"
+    name: "messageKind"
+    type: "MessageKind"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    isReadOnly: true
+    isDerived: true
+    comments:
+      - "The derived kind of the Message (complete, lost, found, or unknown)."
+  - id: "Message-messageSort"
+    name: "messageSort"
+    type: "MessageSort"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    defaultValue:
+      element: "defaultValue"
+      attributes:
+        "xmi:type": "uml:InstanceValue"
+        "xmi:id": "Message-messageSort-_defaultValue"
+        "type": "MessageSort"
+        "instance": "MessageSort-synchCall"
+    comments:
+      - "The sort of communication reflected by the Message."
+  - id: "Message-receiveEvent"
+    name: "receiveEvent"
+    type: "MessageEnd"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_receiveEvent_endMessage"
+    subsettedProperty:
+      - "A_message_messageEnd-messageEnd"
+    comments:
+      - "References the Receiving of the Message."
+  - id: "Message-sendEvent"
+    name: "sendEvent"
+    type: "MessageEnd"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_sendEvent_endMessage"
+    subsettedProperty:
+      - "A_message_messageEnd-messageEnd"
+    comments:
+      - "References the Sending of the Message."
+  - id: "Message-signature"
+    name: "signature"
+    type: "NamedElement"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_signature_message"
+    comments:
+      - "The signature of the Message is the specification of its content. It refers either an Operation or a Signal."
+operations:
+  - id: "Message-messageKind.1"
+    name: "messageKind"
+    isQuery: true
+    parameters:
+      - id: "Message-messageKind.1-result"
+        name: "result"
+        type: "MessageKind"
+        lower: 1
+        upper: 1
+        isOrdered: false
+        isUnique: true
+        direction: "return"
+    constraints:
+      - id: "Message-messageKind.1-spec"
+        name: "spec"
+        constrainedElement:
+          - "Message-messageKind.1"
+          - "Message-messageKind"
+        specification:
+          id: "Message-messageKind.1-spec-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "result = (messageKind)"
+    bodyCondition:
+      - "Message-messageKind.1-spec"
+    comments:
+      - "This query returns the MessageKind value for this Message."
+  - id: "Message-isDistinguishableFrom"
+    name: "isDistinguishableFrom"
+    isQuery: true
+    parameters:
+      - id: "Message-isDistinguishableFrom-result"
+        name: "result"
+        type: "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Boolean"
+        lower: 1
+        upper: 1
+        isOrdered: false
+        isUnique: true
+        direction: "return"
+      - id: "Message-isDistinguishableFrom-n"
+        name: "n"
+        type: "NamedElement"
+        lower: 1
+        upper: 1
+        isOrdered: false
+        isUnique: true
+      - id: "Message-isDistinguishableFrom-ns"
+        name: "ns"
+        type: "Namespace"
+        lower: 1
+        upper: 1
+        isOrdered: false
+        isUnique: true
+    constraints:
+      - id: "Message-isDistinguishableFrom-spec"
+        name: "spec"
+        constrainedElement:
+          - "Message-isDistinguishableFrom"
+        specification:
+          id: "Message-isDistinguishableFrom-spec-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "result = (true)"
+    bodyCondition:
+      - "Message-isDistinguishableFrom-spec"
+    redefinedOperation:
+      - "NamedElement-isDistinguishableFrom"
+    comments:
+      - "The query isDistinguishableFrom() specifies that any two Messages may coexist in the same Namespace, regardless of their names."
+constraints:
+  - id: "Message-sending_receiving_message_event"
+    name: "sending_receiving_message_event"
+    constrainedElement:
+      - "Message"
+    comments:
+      - "If the sendEvent and the receiveEvent of the same Message are on the same Lifeline, the sendEvent must be ordered before the receiveEvent."
+    specification:
+      id: "Message-sending_receiving_message_event-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "receiveEvent.oclIsKindOf(MessageOccurrenceSpecification)\nimplies\nlet f :  Lifeline = sendEvent->select(oclIsKindOf(MessageOccurrenceSpecification)).oclAsType(MessageOccurrenceSpecification)->asOrderedSet()->first().covered in\nf = receiveEvent->select(oclIsKindOf(MessageOccurrenceSpecification)).oclAsType(MessageOccurrenceSpecification)->asOrderedSet()->first().covered  implies\nf.events->indexOf(sendEvent.oclAsType(MessageOccurrenceSpecification)->asOrderedSet()->first() ) < \nf.events->indexOf(receiveEvent.oclAsType(MessageOccurrenceSpecification)->asOrderedSet()->first() )"
+  - id: "Message-arguments"
+    name: "arguments"
+    constrainedElement:
+      - "Message"
+    comments:
+      - "Arguments of a Message must only be: i) attributes of the sending lifeline, ii) constants, iii) symbolic values (which are wildcard values representing any legal value), iv) explicit parameters of the enclosing Interaction, v) attributes of the class owning the Interaction."
+    specification:
+      id: "Message-arguments-_specification"
+      kind: "OpaqueExpression"
+  - id: "Message-cannot_cross_boundaries"
+    name: "cannot_cross_boundaries"
+    constrainedElement:
+      - "Message"
+    comments:
+      - "Messages cannot cross boundaries of CombinedFragments or their operands.  This is true if and only if both MessageEnds are enclosed within the same InteractionFragment (i.e., an InteractionOperand or an Interaction)."
+    specification:
+      id: "Message-cannot_cross_boundaries-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "sendEvent->notEmpty() and receiveEvent->notEmpty() implies\nlet sendEnclosingFrag : Set(InteractionFragment) = \nsendEvent->asOrderedSet()->first().enclosingFragment()\nin \nlet receiveEnclosingFrag : Set(InteractionFragment) = \nreceiveEvent->asOrderedSet()->first().enclosingFragment()\nin  sendEnclosingFrag = receiveEnclosingFrag"
+  - id: "Message-signature_is_signal"
+    name: "signature_is_signal"
+    constrainedElement:
+      - "Message"
+    comments:
+      - "In the case when the Message signature is a Signal, the arguments of the Message must correspond to the attributes of the Signal. A Message Argument corresponds to a Signal Attribute if the Argument is of the same Class or a specialization of that of the Attribute."
+    specification:
+      id: "Message-signature_is_signal-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "(messageSort = MessageSort::asynchSignal ) and signature.oclIsKindOf(Signal) implies\n   let signalAttributes : OrderedSet(Property) = signature.oclAsType(Signal).inheritedMember()->\n             select(n:NamedElement | n.oclIsTypeOf(Property))->collect(oclAsType(Property))->asOrderedSet()\n   in signalAttributes->size() = self.argument->size()\n   and self.argument->forAll( o: ValueSpecification |\n          not (o.oclIsKindOf(Expression)\n          and o.oclAsType(Expression).symbol->size()=0\n          and o.oclAsType(Expression).operand->isEmpty() ) implies\n              let p : Property = signalAttributes->at(self.argument->indexOf(o))\n              in o.type.oclAsType(Classifier).conformsTo(p.type.oclAsType(Classifier)))\n"
+  - id: "Message-occurrence_specifications"
+    name: "occurrence_specifications"
+    constrainedElement:
+      - "Message"
+    comments:
+      - "If the MessageEnds are both OccurrenceSpecifications, then the connector must go between the Parts represented by the Lifelines of the two MessageEnds."
+    specification:
+      id: "Message-occurrence_specifications-_specification"
+      kind: "OpaqueExpression"
+  - id: "Message-signature_refer_to"
+    name: "signature_refer_to"
+    constrainedElement:
+      - "Message"
+    comments:
+      - "The signature must either refer an Operation (in which case messageSort is either synchCall or asynchCall or reply) or a Signal (in which case messageSort is asynchSignal). The name of the NamedElement referenced by signature must be the same as that of the Message."
+    specification:
+      id: "Message-signature_refer_to-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "signature->notEmpty() implies \n((signature.oclIsKindOf(Operation) and \n(messageSort = MessageSort::asynchCall or messageSort = MessageSort::synchCall or messageSort = MessageSort::reply) \n) or (signature.oclIsKindOf(Signal)  and messageSort = MessageSort::asynchSignal )\n ) and name = signature.name"
+  - id: "Message-signature_is_operation_request"
+    name: "signature_is_operation_request"
+    constrainedElement:
+      - "Message"
+    comments:
+      - "In the case when a Message with messageSort synchCall or asynchCall has a non empty Operation signature, the arguments of the Message must correspond to the in and inout parameters of the Operation. A Parameter corresponds to an Argument if the Argument is of the same Class or a specialization of that of the Parameter."
+    specification:
+      id: "Message-signature_is_operation_request-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "(messageSort = MessageSort::asynchCall or messageSort = MessageSort::synchCall) and signature.oclIsKindOf(Operation)  implies \n let requestParms : OrderedSet(Parameter) = signature.oclAsType(Operation).ownedParameter->\n select(direction = ParameterDirectionKind::inout or direction = ParameterDirectionKind::_'in'  )\nin requestParms->size() = self.argument->size() and\nself.argument->forAll( o: ValueSpecification | \nnot (o.oclIsKindOf(Expression) and o.oclAsType(Expression).symbol->size()=0 and o.oclAsType(Expression).operand->isEmpty() ) implies \nlet p : Parameter = requestParms->at(self.argument->indexOf(o)) in\no.type.oclAsType(Classifier).conformsTo(p.type.oclAsType(Classifier))\n)"
+  - id: "Message-signature_is_operation_reply"
+    name: "signature_is_operation_reply"
+    constrainedElement:
+      - "Message"
+    comments:
+      - "In the case when a Message with messageSort reply has a non empty Operation signature, the arguments of the Message must correspond to the out, inout, and return parameters of the Operation. A Parameter corresponds to an Argument if the Argument is of the same Class or a specialization of that of the Parameter."
+    specification:
+      id: "Message-signature_is_operation_reply-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "(messageSort = MessageSort::reply) and signature.oclIsKindOf(Operation) implies \n let replyParms : OrderedSet(Parameter) = signature.oclAsType(Operation).ownedParameter->\nselect(direction = ParameterDirectionKind::inout or direction = ParameterDirectionKind::out or direction = ParameterDirectionKind::return)\nin replyParms->size() = self.argument->size() and\nself.argument->forAll( o: ValueSpecification | o.oclIsKindOf(Expression) and let e : Expression = o.oclAsType(Expression) in\ne.operand->notEmpty()  implies \nlet p : Parameter = replyParms->at(self.argument->indexOf(o)) in\ne.operand->asSequence()->first().type.oclAsType(Classifier).conformsTo(p.type.oclAsType(Classifier))\n)"

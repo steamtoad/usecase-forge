@@ -1,0 +1,10 @@
+kind: "Class"
+id: "LiteralSpecification"
+name: "LiteralSpecification"
+package: "UML::Values"
+source: "ptc-18-01-01.xml"
+isAbstract: true
+comments:
+  - "A LiteralSpecification identifies a literal constant being modeled."
+generalizations:
+  - "ValueSpecification"

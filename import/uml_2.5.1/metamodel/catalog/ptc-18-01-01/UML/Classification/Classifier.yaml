@@ -1,0 +1,853 @@
+kind: "Class"
+id: "Classifier"
+name: "Classifier"
+package: "UML::Classification"
+source: "ptc-18-01-01.xml"
+isAbstract: true
+comments:
+  - "A Classifier represents a classification of instances according to their Features."
+generalizations:
+  - "Namespace"
+  - "Type"
+  - "TemplateableElement"
+  - "RedefinableElement"
+properties:
+  - id: "Classifier-attribute"
+    name: "attribute"
+    type: "Property"
+    lower: 0
+    upper: "*"
+    isOrdered: true
+    isUnique: true
+    isReadOnly: true
+    isDerived: true
+    isDerivedUnion: true
+    association: "A_attribute_classifier"
+    subsettedProperty:
+      - "A_redefinitionContext_redefinableElement-redefinableElement"
+      - "Classifier-feature"
+    comments:
+      - "All of the Properties that are direct (i.e., not inherited or imported) attributes of the Classifier."
+  - id: "Classifier-collaborationUse"
+    name: "collaborationUse"
+    type: "CollaborationUse"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    aggregation: "composite"
+    association: "A_collaborationUse_classifier"
+    subsettedProperty:
+      - "Element-ownedElement"
+    comments:
+      - "The CollaborationUses owned by the Classifier."
+  - id: "Classifier-feature"
+    name: "feature"
+    type: "Feature"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    isReadOnly: true
+    isDerived: true
+    isDerivedUnion: true
+    association: "A_feature_featuringClassifier"
+    subsettedProperty:
+      - "Namespace-member"
+    comments:
+      - "Specifies each Feature directly defined in the classifier. Note that there may be members of the Classifier that are of the type Feature but are not included, e.g., inherited features."
+  - id: "Classifier-general"
+    name: "general"
+    type: "Classifier"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    isDerived: true
+    association: "A_general_classifier"
+    comments:
+      - "The generalizing Classifiers for this Classifier."
+  - id: "Classifier-generalization"
+    name: "generalization"
+    type: "Generalization"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    aggregation: "composite"
+    association: "A_generalization_specific"
+    subsettedProperty:
+      - "A_source_directedRelationship-directedRelationship"
+      - "Element-ownedElement"
+    comments:
+      - "The Generalization relationships for this Classifier. These Generalizations navigate to more general Classifiers in the generalization hierarchy."
+  - id: "Classifier-inheritedMember"
+    name: "inheritedMember"
+    type: "NamedElement"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    isReadOnly: true
+    isDerived: true
+    association: "A_inheritedMember_inheritingClassifier"
+    subsettedProperty:
+      - "Namespace-member"
+    comments:
+      - "All elements inherited by this Classifier from its general Classifiers."
+  - id: "Classifier-isAbstract"
+    name: "isAbstract"
+    type: "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Boolean"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    defaultValue:
+      element: "defaultValue"
+      attributes:
+        "xmi:type": "uml:LiteralBoolean"
+        "xmi:id": "Classifier-isAbstract-_defaultValue"
+    comments:
+      - "If true, the Classifier can only be instantiated by instantiating one of its specializations. An abstract Classifier is intended to be used by other Classifiers e.g., as the target of Associations or Generalizations."
+  - id: "Classifier-isFinalSpecialization"
+    name: "isFinalSpecialization"
+    type: "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Boolean"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    defaultValue:
+      element: "defaultValue"
+      attributes:
+        "xmi:type": "uml:LiteralBoolean"
+        "xmi:id": "Classifier-isFinalSpecialization-_defaultValue"
+    comments:
+      - "If true, the Classifier cannot be specialized."
+  - id: "Classifier-ownedTemplateSignature"
+    name: "ownedTemplateSignature"
+    type: "RedefinableTemplateSignature"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    aggregation: "composite"
+    association: "A_ownedTemplateSignature_classifier"
+    subsettedProperty:
+      - "A_redefinitionContext_redefinableElement-redefinableElement"
+    redefinedProperty:
+      - "TemplateableElement-ownedTemplateSignature"
+    comments:
+      - "The optional RedefinableTemplateSignature specifying the formal template parameters."
+  - id: "Classifier-ownedUseCase"
+    name: "ownedUseCase"
+    type: "UseCase"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    aggregation: "composite"
+    association: "A_ownedUseCase_classifier"
+    subsettedProperty:
+      - "Namespace-ownedMember"
+    comments:
+      - "The UseCases owned by this classifier."
+  - id: "Classifier-powertypeExtent"
+    name: "powertypeExtent"
+    type: "GeneralizationSet"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    association: "A_powertypeExtent_powertype"
+    comments:
+      - "The GeneralizationSet of which this Classifier is a power type."
+  - id: "Classifier-redefinedClassifier"
+    name: "redefinedClassifier"
+    type: "Classifier"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    association: "A_redefinedClassifier_classifier"
+    subsettedProperty:
+      - "RedefinableElement-redefinedElement"
+    comments:
+      - "The Classifiers redefined by this Classifier."
+  - id: "Classifier-representation"
+    name: "representation"
+    type: "CollaborationUse"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_representation_classifier"
+    subsettedProperty:
+      - "Classifier-collaborationUse"
+    comments:
+      - "A CollaborationUse which indicates the Collaboration that represents this Classifier."
+  - id: "Classifier-substitution"
+    name: "substitution"
+    type: "Substitution"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    aggregation: "composite"
+    association: "A_substitution_substitutingClassifier"
+    subsettedProperty:
+      - "Element-ownedElement"
+      - "NamedElement-clientDependency"
+    comments:
+      - "The Substitutions owned by this Classifier."
+  - id: "Classifier-templateParameter"
+    name: "templateParameter"
+    type: "ClassifierTemplateParameter"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_classifier_templateParameter_parameteredElement"
+    redefinedProperty:
+      - "ParameterableElement-templateParameter"
+    comments:
+      - "TheClassifierTemplateParameter that exposes this element as a formal parameter."
+  - id: "Classifier-useCase"
+    name: "useCase"
+    type: "UseCase"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    association: "A_subject_useCase"
+    comments:
+      - "The set of UseCases for which this Classifier is the subject."
+operations:
+  - id: "Classifier-allFeatures"
+    name: "allFeatures"
+    isQuery: true
+    parameters:
+      - id: "Classifier-allFeatures-result"
+        name: "result"
+        type: "Feature"
+        lower: 0
+        upper: "*"
+        isOrdered: false
+        isUnique: true
+        direction: "return"
+    constraints:
+      - id: "Classifier-allFeatures-spec"
+        name: "spec"
+        constrainedElement:
+          - "Classifier-allFeatures"
+        specification:
+          id: "Classifier-allFeatures-spec-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "result = (member->select(oclIsKindOf(Feature))->collect(oclAsType(Feature))->asSet())"
+    bodyCondition:
+      - "Classifier-allFeatures-spec"
+    comments:
+      - "The query allFeatures() gives all of the Features in the namespace of the Classifier. In general, through mechanisms such as inheritance, this will be a larger set than feature."
+  - id: "Classifier-allParents"
+    name: "allParents"
+    isQuery: true
+    parameters:
+      - id: "Classifier-allParents-result"
+        name: "result"
+        type: "Classifier"
+        lower: 0
+        upper: "*"
+        isOrdered: false
+        isUnique: true
+        direction: "return"
+    constraints:
+      - id: "Classifier-allParents-spec"
+        name: "spec"
+        constrainedElement:
+          - "Classifier-allParents"
+        specification:
+          id: "Classifier-allParents-spec-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "result = (parents()->union(parents()->collect(allParents())->asSet()))"
+    bodyCondition:
+      - "Classifier-allParents-spec"
+    comments:
+      - "The query allParents() gives all of the direct and indirect ancestors of a generalized Classifier."
+  - id: "Classifier-conformsTo"
+    name: "conformsTo"
+    isQuery: true
+    parameters:
+      - id: "Classifier-conformsTo-result"
+        name: "result"
+        type: "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Boolean"
+        lower: 1
+        upper: 1
+        isOrdered: false
+        isUnique: true
+        direction: "return"
+      - id: "Classifier-conformsTo-other"
+        name: "other"
+        type: "Type"
+        lower: 1
+        upper: 1
+        isOrdered: false
+        isUnique: true
+    constraints:
+      - id: "Classifier-conformsTo-spec"
+        name: "spec"
+        constrainedElement:
+          - "Classifier-conformsTo"
+        specification:
+          id: "Classifier-conformsTo-spec-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "result = (if other.oclIsKindOf(Classifier) then\n  let otherClassifier : Classifier = other.oclAsType(Classifier) in\n    self = otherClassifier or allParents()->includes(otherClassifier)\nelse\n  false\nendif)"
+    bodyCondition:
+      - "Classifier-conformsTo-spec"
+    redefinedOperation:
+      - "Type-conformsTo"
+    comments:
+      - "The query conformsTo() gives true for a Classifier that defines a type that conforms to another. This is used, for example, in the specification of signature conformance for operations."
+  - id: "Classifier-general.1"
+    name: "general"
+    isQuery: true
+    parameters:
+      - id: "Classifier-general.1-result"
+        name: "result"
+        type: "Classifier"
+        lower: 0
+        upper: "*"
+        isOrdered: false
+        isUnique: true
+        direction: "return"
+    constraints:
+      - id: "Classifier-general.1-spec"
+        name: "spec"
+        constrainedElement:
+          - "Classifier-general.1"
+          - "Classifier-general"
+        specification:
+          id: "Classifier-general.1-spec-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "result = (parents())"
+    bodyCondition:
+      - "Classifier-general.1-spec"
+    comments:
+      - "The general Classifiers are the ones referenced by the Generalization relationships."
+  - id: "Classifier-hasVisibilityOf"
+    name: "hasVisibilityOf"
+    isQuery: true
+    parameters:
+      - id: "Classifier-hasVisibilityOf-result"
+        name: "result"
+        type: "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Boolean"
+        lower: 1
+        upper: 1
+        isOrdered: false
+        isUnique: true
+        direction: "return"
+      - id: "Classifier-hasVisibilityOf-n"
+        name: "n"
+        type: "NamedElement"
+        lower: 1
+        upper: 1
+        isOrdered: false
+        isUnique: true
+    constraints:
+      - id: "Classifier-hasVisibilityOf-pre"
+        name: "pre"
+        constrainedElement:
+          - "Classifier-hasVisibilityOf"
+        specification:
+          id: "Classifier-hasVisibilityOf-pre-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "allParents()->including(self)->collect(member)->includes(n)"
+      - id: "Classifier-hasVisibilityOf-spec"
+        name: "spec"
+        constrainedElement:
+          - "Classifier-hasVisibilityOf"
+        specification:
+          id: "Classifier-hasVisibilityOf-spec-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "result = (n.visibility <> VisibilityKind::private)"
+    bodyCondition:
+      - "Classifier-hasVisibilityOf-spec"
+    precondition:
+      - "Classifier-hasVisibilityOf-pre"
+    comments:
+      - "The query hasVisibilityOf() determines whether a NamedElement is visible in the classifier. Non-private members are visible. It is only called when the argument is something owned by a parent."
+  - id: "Classifier-inherit"
+    name: "inherit"
+    isQuery: true
+    parameters:
+      - id: "Classifier-inherit-result"
+        name: "result"
+        type: "NamedElement"
+        lower: 0
+        upper: "*"
+        isOrdered: false
+        isUnique: true
+        direction: "return"
+      - id: "Classifier-inherit-inhs"
+        name: "inhs"
+        type: "NamedElement"
+        lower: 0
+        upper: "*"
+        isOrdered: false
+        isUnique: true
+    constraints:
+      - id: "Classifier-inherit-spec"
+        name: "spec"
+        constrainedElement:
+          - "Classifier-inherit"
+        specification:
+          id: "Classifier-inherit-spec-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "result = (inhs->reject(inh |\n  inh.oclIsKindOf(RedefinableElement) and\n  ownedMember->select(oclIsKindOf(RedefinableElement))->\n    select(redefinedElement->includes(inh.oclAsType(RedefinableElement)))\n       ->notEmpty()))"
+    bodyCondition:
+      - "Classifier-inherit-spec"
+    comments:
+      - "The query inherit() defines how to inherit a set of elements passed as its argument.  It excludes redefined elements from the result."
+  - id: "Classifier-inheritableMembers"
+    name: "inheritableMembers"
+    isQuery: true
+    parameters:
+      - id: "Classifier-inheritableMembers-result"
+        name: "result"
+        type: "NamedElement"
+        lower: 0
+        upper: "*"
+        isOrdered: false
+        isUnique: true
+        direction: "return"
+      - id: "Classifier-inheritableMembers-c"
+        name: "c"
+        type: "Classifier"
+        lower: 1
+        upper: 1
+        isOrdered: false
+        isUnique: true
+    constraints:
+      - id: "Classifier-inheritableMembers-pre"
+        name: "pre"
+        constrainedElement:
+          - "Classifier-inheritableMembers"
+        specification:
+          id: "Classifier-inheritableMembers-pre-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "c.allParents()->includes(self)"
+      - id: "Classifier-inheritableMembers-spec"
+        name: "spec"
+        constrainedElement:
+          - "Classifier-inheritableMembers"
+        specification:
+          id: "Classifier-inheritableMembers-spec-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "result = (member->select(m | c.hasVisibilityOf(m)))"
+    bodyCondition:
+      - "Classifier-inheritableMembers-spec"
+    precondition:
+      - "Classifier-inheritableMembers-pre"
+    comments:
+      - "The query inheritableMembers() gives all of the members of a Classifier that may be inherited in one of its descendants, subject to whatever visibility restrictions apply."
+  - id: "Classifier-inheritedMember.1"
+    name: "inheritedMember"
+    isQuery: true
+    parameters:
+      - id: "Classifier-inheritedMember.1-result"
+        name: "result"
+        type: "NamedElement"
+        lower: 0
+        upper: "*"
+        isOrdered: false
+        isUnique: true
+        direction: "return"
+    constraints:
+      - id: "Classifier-inheritedMember.1-spec"
+        name: "spec"
+        constrainedElement:
+          - "Classifier-inheritedMember.1"
+          - "Classifier-inheritedMember"
+        specification:
+          id: "Classifier-inheritedMember.1-spec-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "result = (inherit(parents()->collect(inheritableMembers(self))->asSet()))"
+    bodyCondition:
+      - "Classifier-inheritedMember.1-spec"
+    comments:
+      - "The inheritedMember association is derived by inheriting the inheritable members of the parents."
+  - id: "Classifier-isTemplate"
+    name: "isTemplate"
+    isQuery: true
+    parameters:
+      - id: "Classifier-isTemplate-result"
+        name: "result"
+        type: "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Boolean"
+        lower: 1
+        upper: 1
+        isOrdered: false
+        isUnique: true
+        direction: "return"
+    constraints:
+      - id: "Classifier-isTemplate-spec"
+        name: "spec"
+        constrainedElement:
+          - "Classifier-isTemplate"
+        specification:
+          id: "Classifier-isTemplate-spec-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "result = (ownedTemplateSignature <> null or general->exists(g | g.isTemplate()))"
+    bodyCondition:
+      - "Classifier-isTemplate-spec"
+    redefinedOperation:
+      - "TemplateableElement-isTemplate"
+    comments:
+      - "The query isTemplate() returns whether this Classifier is actually a template."
+  - id: "Classifier-maySpecializeType"
+    name: "maySpecializeType"
+    isQuery: true
+    parameters:
+      - id: "Classifier-maySpecializeType-result"
+        name: "result"
+        type: "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Boolean"
+        lower: 1
+        upper: 1
+        isOrdered: false
+        isUnique: true
+        direction: "return"
+      - id: "Classifier-maySpecializeType-c"
+        name: "c"
+        type: "Classifier"
+        lower: 1
+        upper: 1
+        isOrdered: false
+        isUnique: true
+    constraints:
+      - id: "Classifier-maySpecializeType-spec"
+        name: "spec"
+        constrainedElement:
+          - "Classifier-maySpecializeType"
+        specification:
+          id: "Classifier-maySpecializeType-spec-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "result = (self.oclIsKindOf(c.oclType()))"
+    bodyCondition:
+      - "Classifier-maySpecializeType-spec"
+    comments:
+      - "The query maySpecializeType() determines whether this classifier may have a generalization relationship to classifiers of the specified type. By default a classifier may specialize classifiers of the same or a more general type. It is intended to be redefined by classifiers that have different specialization constraints."
+  - id: "Classifier-parents"
+    name: "parents"
+    isQuery: true
+    parameters:
+      - id: "Classifier-parents-result"
+        name: "result"
+        type: "Classifier"
+        lower: 0
+        upper: "*"
+        isOrdered: false
+        isUnique: true
+        direction: "return"
+    constraints:
+      - id: "Classifier-parents-spec"
+        name: "spec"
+        constrainedElement:
+          - "Classifier-parents"
+        specification:
+          id: "Classifier-parents-spec-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "result = (generalization.general->asSet())"
+    bodyCondition:
+      - "Classifier-parents-spec"
+    comments:
+      - "The query parents() gives all of the immediate ancestors of a generalized Classifier."
+  - id: "Classifier-directlyRealizedInterfaces"
+    name: "directlyRealizedInterfaces"
+    isQuery: true
+    parameters:
+      - id: "Classifier-directlyRealizedInterfaces-result"
+        name: "result"
+        type: "Interface"
+        lower: 0
+        upper: "*"
+        isOrdered: false
+        isUnique: true
+        direction: "return"
+    constraints:
+      - id: "Classifier-directlyRealizedInterfaces-spec"
+        name: "spec"
+        constrainedElement:
+          - "Classifier-directlyRealizedInterfaces"
+        specification:
+          id: "Classifier-directlyRealizedInterfaces-spec-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "result = ((clientDependency->\n  select(oclIsKindOf(Realization) and supplier->forAll(oclIsKindOf(Interface))))->\n      collect(supplier.oclAsType(Interface))->asSet())"
+    bodyCondition:
+      - "Classifier-directlyRealizedInterfaces-spec"
+    comments:
+      - "The Interfaces directly realized by this Classifier"
+  - id: "Classifier-directlyUsedInterfaces"
+    name: "directlyUsedInterfaces"
+    isQuery: true
+    parameters:
+      - id: "Classifier-directlyUsedInterfaces-result"
+        name: "result"
+        type: "Interface"
+        lower: 0
+        upper: "*"
+        isOrdered: false
+        isUnique: true
+        direction: "return"
+    constraints:
+      - id: "Classifier-directlyUsedInterfaces-spec"
+        name: "spec"
+        constrainedElement:
+          - "Classifier-directlyUsedInterfaces"
+        specification:
+          id: "Classifier-directlyUsedInterfaces-spec-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "result = ((supplierDependency->\n  select(oclIsKindOf(Usage) and client->forAll(oclIsKindOf(Interface))))->\n    collect(client.oclAsType(Interface))->asSet())"
+    bodyCondition:
+      - "Classifier-directlyUsedInterfaces-spec"
+    comments:
+      - "The Interfaces directly used by this Classifier"
+  - id: "Classifier-allRealizedInterfaces"
+    name: "allRealizedInterfaces"
+    isQuery: true
+    parameters:
+      - id: "Classifier-allRealizedInterfaces-result"
+        name: "result"
+        type: "Interface"
+        lower: 0
+        upper: "*"
+        isOrdered: false
+        isUnique: true
+        direction: "return"
+    constraints:
+      - id: "Classifier-allRealizedInterfaces-spec"
+        name: "spec"
+        constrainedElement:
+          - "Classifier-allRealizedInterfaces"
+        specification:
+          id: "Classifier-allRealizedInterfaces-spec-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "result = (directlyRealizedInterfaces()->union(self.allParents()->collect(directlyRealizedInterfaces()))->asSet())"
+    bodyCondition:
+      - "Classifier-allRealizedInterfaces-spec"
+    comments:
+      - "The Interfaces realized by this Classifier and all of its generalizations"
+  - id: "Classifier-allUsedInterfaces"
+    name: "allUsedInterfaces"
+    isQuery: true
+    parameters:
+      - id: "Classifier-allUsedInterfaces-result"
+        name: "result"
+        type: "Interface"
+        lower: 0
+        upper: "*"
+        isOrdered: false
+        isUnique: true
+        direction: "return"
+    constraints:
+      - id: "Classifier-allUsedInterfaces-spec"
+        name: "spec"
+        constrainedElement:
+          - "Classifier-allUsedInterfaces"
+        specification:
+          id: "Classifier-allUsedInterfaces-spec-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "result = (directlyUsedInterfaces()->union(self.allParents()->collect(directlyUsedInterfaces()))->asSet())"
+    bodyCondition:
+      - "Classifier-allUsedInterfaces-spec"
+    comments:
+      - "The Interfaces used by this Classifier and all of its generalizations"
+  - id: "Classifier-isSubstitutableFor"
+    name: "isSubstitutableFor"
+    isQuery: true
+    parameters:
+      - id: "Classifier-isSubstitutableFor-contract"
+        name: "contract"
+        type: "Classifier"
+        lower: 1
+        upper: 1
+        isOrdered: false
+        isUnique: true
+      - id: "Classifier-isSubstitutableFor-result"
+        name: "result"
+        type: "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Boolean"
+        lower: 1
+        upper: 1
+        isOrdered: false
+        isUnique: true
+        direction: "return"
+    constraints:
+      - id: "Classifier-isSubstitutableFor-spec"
+        name: "spec"
+        constrainedElement:
+          - "Classifier-isSubstitutableFor"
+        specification:
+          id: "Classifier-isSubstitutableFor-spec-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "result = (substitution.contract->includes(contract))"
+    bodyCondition:
+      - "Classifier-isSubstitutableFor-spec"
+  - id: "Classifier-allAttributes"
+    name: "allAttributes"
+    isQuery: true
+    parameters:
+      - id: "Classifier-allAttributes-result"
+        name: "result"
+        type: "Property"
+        lower: 0
+        upper: "*"
+        isOrdered: true
+        isUnique: true
+        direction: "return"
+    constraints:
+      - id: "Classifier-allAttributes-spec"
+        name: "spec"
+        constrainedElement:
+          - "Classifier-allAttributes"
+        specification:
+          id: "Classifier-allAttributes-spec-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "result = (attribute->asSequence()->union(parents()->asSequence().allAttributes())->select(p | member->includes(p))->asOrderedSet())"
+    bodyCondition:
+      - "Classifier-allAttributes-spec"
+    comments:
+      - "The query allAttributes gives an ordered set of all owned and inherited attributes of the Classifier. All owned attributes appear before any inherited attributes, and the attributes inherited from any more specific parent Classifier appear before those of any more general parent Classifier. However, if the Classifier has multiple immediate parents, then the relative ordering of the sets of attributes from those parents is not defined."
+  - id: "Classifier-allSlottableFeatures"
+    name: "allSlottableFeatures"
+    isQuery: true
+    parameters:
+      - id: "Classifier-allSlottableFeatures-result"
+        name: "result"
+        type: "StructuralFeature"
+        lower: 0
+        upper: "*"
+        isOrdered: false
+        isUnique: true
+        direction: "return"
+    constraints:
+      - id: "Classifier-allSlottableFeatures-spec"
+        name: "spec"
+        constrainedElement:
+          - "Classifier-allSlottableFeatures"
+        specification:
+          id: "Classifier-allSlottableFeatures-spec-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "result = (member->select(oclIsKindOf(StructuralFeature))->\n  collect(oclAsType(StructuralFeature))->\n   union(self.inherit(self.allParents()->collect(p | p.attribute)->asSet())->\n     collect(oclAsType(StructuralFeature)))->asSet())"
+    bodyCondition:
+      - "Classifier-allSlottableFeatures-spec"
+    comments:
+      - "All StructuralFeatures related to the Classifier that may have Slots, including direct attributes, inherited attributes, private attributes in generalizations, and memberEnds of Associations, but excluding redefined StructuralFeatures."
+constraints:
+  - id: "Classifier-specialize_type"
+    name: "specialize_type"
+    constrainedElement:
+      - "Classifier"
+    comments:
+      - "A Classifier may only specialize Classifiers of a valid type."
+    specification:
+      id: "Classifier-specialize_type-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "parents()->forAll(c | self.maySpecializeType(c))"
+  - id: "Classifier-maps_to_generalization_set"
+    name: "maps_to_generalization_set"
+    constrainedElement:
+      - "Classifier"
+    comments:
+      - "The Classifier that maps to a GeneralizationSet may neither be a specific nor a general Classifier in any of the Generalization relationships defined for that GeneralizationSet. In other words, a power type may not be an instance of itself nor may its instances also be its subclasses."
+    specification:
+      id: "Classifier-maps_to_generalization_set-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "powertypeExtent->forAll( gs | \n  gs.generalization->forAll( gen | \n    not (gen.general = self) and not gen.general.allParents()->includes(self) and not (gen.specific = self) and not self.allParents()->includes(gen.specific) \n  ))"
+  - id: "Classifier-non_final_parents"
+    name: "non_final_parents"
+    constrainedElement:
+      - "Classifier"
+    comments:
+      - "The parents of a Classifier must be non-final."
+    specification:
+      id: "Classifier-non_final_parents-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "parents()->forAll(not isFinalSpecialization)"
+  - id: "Classifier-no_cycles_in_generalization"
+    name: "no_cycles_in_generalization"
+    constrainedElement:
+      - "Classifier"
+    comments:
+      - "Generalization hierarchies must be directed and acyclical. A Classifier can not be both a transitively general and transitively specific Classifier of the same Classifier."
+    specification:
+      id: "Classifier-no_cycles_in_generalization-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "not allParents()->includes(self)"

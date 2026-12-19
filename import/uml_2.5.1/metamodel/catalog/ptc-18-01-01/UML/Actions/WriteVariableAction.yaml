@@ -1,0 +1,51 @@
+kind: "Class"
+id: "WriteVariableAction"
+name: "WriteVariableAction"
+package: "UML::Actions"
+source: "ptc-18-01-01.xml"
+isAbstract: true
+comments:
+  - "WriteVariableAction is an abstract class for VariableActions that change Variable values."
+generalizations:
+  - "VariableAction"
+properties:
+  - id: "WriteVariableAction-value"
+    name: "value"
+    type: "InputPin"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    aggregation: "composite"
+    association: "A_value_writeVariableAction"
+    subsettedProperty:
+      - "Action-input"
+    comments:
+      - "The InputPin that gives the value to be added or removed from the Variable."
+constraints:
+  - id: "WriteVariableAction-value_type"
+    name: "value_type"
+    constrainedElement:
+      - "WriteVariableAction"
+    comments:
+      - "The type of the value InputPin must conform to the type of the variable."
+    specification:
+      id: "WriteVariableAction-value_type-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "value <> null implies value.type.conformsTo(variable.type)"
+  - id: "WriteVariableAction-multiplicity"
+    name: "multiplicity"
+    constrainedElement:
+      - "WriteVariableAction"
+    comments:
+      - "The multiplicity of the value InputPin is 1..1."
+    specification:
+      id: "WriteVariableAction-multiplicity-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "value<>null implies value.is(1,1)"

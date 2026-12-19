@@ -1,0 +1,17 @@
+kind: "Association"
+id: "A_type_connector"
+name: "A_type_connector"
+package: "UML::StructuredClassifiers"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "Connector-type"
+  - "A_type_connector-connector"
+ownedEnds:
+  - id: "A_type_connector-connector"
+    name: "connector"
+    type: "Connector"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    association: "A_type_connector"

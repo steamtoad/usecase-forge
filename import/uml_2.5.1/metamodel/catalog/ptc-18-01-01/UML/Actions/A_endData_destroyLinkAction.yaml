@@ -1,0 +1,21 @@
+kind: "Association"
+id: "A_endData_destroyLinkAction"
+name: "A_endData_destroyLinkAction"
+package: "UML::Actions"
+source: "ptc-18-01-01.xml"
+generalizations:
+  - "A_endData_linkAction"
+memberEnds:
+  - "DestroyLinkAction-endData"
+  - "A_endData_destroyLinkAction-destroyLinkAction"
+ownedEnds:
+  - id: "A_endData_destroyLinkAction-destroyLinkAction"
+    name: "destroyLinkAction"
+    type: "DestroyLinkAction"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_endData_destroyLinkAction"
+    redefinedProperty:
+      - "A_endData_linkAction-linkAction"

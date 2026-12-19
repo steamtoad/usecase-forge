@@ -1,0 +1,20 @@
+kind: "Association"
+id: "A_manifestation_artifact"
+name: "A_manifestation_artifact"
+package: "UML::Deployments"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "Artifact-manifestation"
+  - "A_manifestation_artifact-artifact"
+ownedEnds:
+  - id: "A_manifestation_artifact-artifact"
+    name: "artifact"
+    type: "Artifact"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_manifestation_artifact"
+    subsettedProperty:
+      - "Dependency-client"
+      - "Element-owner"

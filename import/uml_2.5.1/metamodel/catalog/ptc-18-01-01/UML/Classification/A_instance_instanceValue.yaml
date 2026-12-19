@@ -1,0 +1,17 @@
+kind: "Association"
+id: "A_instance_instanceValue"
+name: "A_instance_instanceValue"
+package: "UML::Classification"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "InstanceValue-instance"
+  - "A_instance_instanceValue-instanceValue"
+ownedEnds:
+  - id: "A_instance_instanceValue-instanceValue"
+    name: "instanceValue"
+    type: "InstanceValue"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    association: "A_instance_instanceValue"

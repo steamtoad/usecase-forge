@@ -1,0 +1,48 @@
+kind: "Class"
+id: "Deployment"
+name: "Deployment"
+package: "UML::Deployments"
+source: "ptc-18-01-01.xml"
+comments:
+  - "A deployment is the allocation of an artifact or artifact instance to a deployment target.\nA component deployment is the deployment of one or more artifacts or artifact instances to a deployment target, optionally parameterized by a deployment specification. Examples are executables and configuration files."
+generalizations:
+  - "Dependency"
+properties:
+  - id: "Deployment-configuration"
+    name: "configuration"
+    type: "DeploymentSpecification"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    aggregation: "composite"
+    association: "A_configuration_deployment"
+    subsettedProperty:
+      - "Element-ownedElement"
+    comments:
+      - "The specification of properties that parameterize the deployment and execution of one or more Artifacts."
+  - id: "Deployment-deployedArtifact"
+    name: "deployedArtifact"
+    type: "DeployedArtifact"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    association: "A_deployedArtifact_deploymentForArtifact"
+    subsettedProperty:
+      - "Dependency-supplier"
+    comments:
+      - "The Artifacts that are deployed onto a Node. This association specializes the supplier association."
+  - id: "Deployment-location"
+    name: "location"
+    type: "DeploymentTarget"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_deployment_location"
+    subsettedProperty:
+      - "Dependency-client"
+      - "Element-owner"
+    comments:
+      - "The DeployedTarget which is the target of a Deployment."

@@ -1,0 +1,50 @@
+kind: "Class"
+id: "ReadVariableAction"
+name: "ReadVariableAction"
+package: "UML::Actions"
+source: "ptc-18-01-01.xml"
+comments:
+  - "A ReadVariableAction is a VariableAction that retrieves the values of a Variable."
+generalizations:
+  - "VariableAction"
+properties:
+  - id: "ReadVariableAction-result"
+    name: "result"
+    type: "OutputPin"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    aggregation: "composite"
+    association: "A_result_readVariableAction"
+    subsettedProperty:
+      - "Action-output"
+    comments:
+      - "The OutputPin on which the result values are placed."
+constraints:
+  - id: "ReadVariableAction-type_and_ordering"
+    name: "type_and_ordering"
+    constrainedElement:
+      - "ReadVariableAction"
+    comments:
+      - "The type and ordering of the result OutputPin are the same as the type and ordering of the variable."
+    specification:
+      id: "ReadVariableAction-type_and_ordering-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "result.type =variable.type and \nresult.isOrdered = variable.isOrdered\n"
+  - id: "ReadVariableAction-compatible_multiplicity"
+    name: "compatible_multiplicity"
+    constrainedElement:
+      - "ReadVariableAction"
+    comments:
+      - "The multiplicity of the variable must be compatible with the multiplicity of the output pin."
+    specification:
+      id: "ReadVariableAction-compatible_multiplicity-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "variable.compatibleWith(result)"

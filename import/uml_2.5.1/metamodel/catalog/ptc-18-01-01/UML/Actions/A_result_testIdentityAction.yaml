@@ -1,0 +1,19 @@
+kind: "Association"
+id: "A_result_testIdentityAction"
+name: "A_result_testIdentityAction"
+package: "UML::Actions"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "TestIdentityAction-result"
+  - "A_result_testIdentityAction-testIdentityAction"
+ownedEnds:
+  - id: "A_result_testIdentityAction-testIdentityAction"
+    name: "testIdentityAction"
+    type: "TestIdentityAction"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_result_testIdentityAction"
+    subsettedProperty:
+      - "A_output_action-action"

@@ -1,0 +1,97 @@
+kind: "Class"
+id: "ReclassifyObjectAction"
+name: "ReclassifyObjectAction"
+package: "UML::Actions"
+source: "ptc-18-01-01.xml"
+comments:
+  - "A ReclassifyObjectAction is an Action that changes the Classifiers that classify an object."
+generalizations:
+  - "Action"
+properties:
+  - id: "ReclassifyObjectAction-isReplaceAll"
+    name: "isReplaceAll"
+    type: "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Boolean"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    defaultValue:
+      element: "defaultValue"
+      attributes:
+        "xmi:type": "uml:LiteralBoolean"
+        "xmi:id": "ReclassifyObjectAction-isReplaceAll-_defaultValue"
+    comments:
+      - "Specifies whether existing Classifiers should be removed before adding the new Classifiers."
+  - id: "ReclassifyObjectAction-newClassifier"
+    name: "newClassifier"
+    type: "Classifier"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    association: "A_newClassifier_reclassifyObjectAction"
+    comments:
+      - "A set of Classifiers to be added to the Classifiers of the given object."
+  - id: "ReclassifyObjectAction-object"
+    name: "object"
+    type: "InputPin"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    aggregation: "composite"
+    association: "A_object_reclassifyObjectAction"
+    subsettedProperty:
+      - "Action-input"
+    comments:
+      - "The InputPin that holds the object to be reclassified."
+  - id: "ReclassifyObjectAction-oldClassifier"
+    name: "oldClassifier"
+    type: "Classifier"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    association: "A_oldClassifier_reclassifyObjectAction"
+    comments:
+      - "A set of Classifiers to be removed from the Classifiers of the given object."
+constraints:
+  - id: "ReclassifyObjectAction-input_pin"
+    name: "input_pin"
+    constrainedElement:
+      - "ReclassifyObjectAction"
+    comments:
+      - "The object InputPin has no type."
+    specification:
+      id: "ReclassifyObjectAction-input_pin-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "object.type = null"
+  - id: "ReclassifyObjectAction-classifier_not_abstract"
+    name: "classifier_not_abstract"
+    constrainedElement:
+      - "ReclassifyObjectAction"
+    comments:
+      - "None of the newClassifiers may be abstract."
+    specification:
+      id: "ReclassifyObjectAction-classifier_not_abstract-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "not newClassifier->exists(isAbstract)"
+  - id: "ReclassifyObjectAction-multiplicity"
+    name: "multiplicity"
+    constrainedElement:
+      - "ReclassifyObjectAction"
+    comments:
+      - "The multiplicity of the object InputPin is 1..1."
+    specification:
+      id: "ReclassifyObjectAction-multiplicity-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "object.is(1,1)"

@@ -1,0 +1,19 @@
+kind: "Association"
+id: "A_action_interaction"
+name: "A_action_interaction"
+package: "UML::Interactions"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "Interaction-action"
+  - "A_action_interaction-interaction"
+ownedEnds:
+  - id: "A_action_interaction-interaction"
+    name: "interaction"
+    type: "Interaction"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_action_interaction"
+    subsettedProperty:
+      - "Element-owner"

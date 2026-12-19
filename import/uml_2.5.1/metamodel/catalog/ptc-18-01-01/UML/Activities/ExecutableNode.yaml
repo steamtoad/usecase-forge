@@ -1,0 +1,24 @@
+kind: "Class"
+id: "ExecutableNode"
+name: "ExecutableNode"
+package: "UML::Activities"
+source: "ptc-18-01-01.xml"
+isAbstract: true
+comments:
+  - "An ExecutableNode is an abstract class for ActivityNodes whose execution may be controlled using ControlFlows and to which ExceptionHandlers may be attached."
+generalizations:
+  - "ActivityNode"
+properties:
+  - id: "ExecutableNode-handler"
+    name: "handler"
+    type: "ExceptionHandler"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    aggregation: "composite"
+    association: "A_handler_protectedNode"
+    subsettedProperty:
+      - "Element-ownedElement"
+    comments:
+      - "A set of ExceptionHandlers that are examined if an exception propagates out of the ExceptionNode."

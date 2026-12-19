@@ -1,0 +1,23 @@
+kind: "Class"
+id: "DestroyLinkAction"
+name: "DestroyLinkAction"
+package: "UML::Actions"
+source: "ptc-18-01-01.xml"
+comments:
+  - "A DestroyLinkAction is a WriteLinkAction that destroys links (including link objects)."
+generalizations:
+  - "WriteLinkAction"
+properties:
+  - id: "DestroyLinkAction-endData"
+    name: "endData"
+    type: "LinkEndDestructionData"
+    lower: 2
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    aggregation: "composite"
+    association: "A_endData_destroyLinkAction"
+    redefinedProperty:
+      - "LinkAction-endData"
+    comments:
+      - "The LinkEndData that the values of the Association ends for the links to be destroyed."

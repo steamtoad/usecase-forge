@@ -1,0 +1,8 @@
+kind: "Association"
+id: "A_slot_owningInstance"
+name: "A_slot_owningInstance"
+package: "UML::Classification"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "InstanceSpecification-slot"
+  - "Slot-owningInstance"

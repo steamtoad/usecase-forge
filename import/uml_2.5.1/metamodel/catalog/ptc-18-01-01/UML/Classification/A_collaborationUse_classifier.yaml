@@ -1,0 +1,19 @@
+kind: "Association"
+id: "A_collaborationUse_classifier"
+name: "A_collaborationUse_classifier"
+package: "UML::Classification"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "Classifier-collaborationUse"
+  - "A_collaborationUse_classifier-classifier"
+ownedEnds:
+  - id: "A_collaborationUse_classifier-classifier"
+    name: "classifier"
+    type: "Classifier"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_collaborationUse_classifier"
+    subsettedProperty:
+      - "Element-owner"

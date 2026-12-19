@@ -1,0 +1,14 @@
+kind: "Stereotype"
+id: "File"
+name: "File"
+package: "StandardProfile"
+source: "ptc-18-01-03.xml"
+properties:
+  - id: "File-base_Artifact"
+    name: "base_Artifact"
+    type: "http://www.omg.org/spec/UML/20161101/UML.xmi#Artifact"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "Artifact_File"

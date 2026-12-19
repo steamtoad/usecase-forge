@@ -1,0 +1,101 @@
+kind: "Class"
+id: "InstanceSpecification"
+name: "InstanceSpecification"
+package: "UML::Classification"
+source: "ptc-18-01-01.xml"
+comments:
+  - "An InstanceSpecification is a model element that represents an instance in a modeled system. An InstanceSpecification can act as a DeploymentTarget in a Deployment relationship, in the case that it represents an instance of a Node. It can also act as a DeployedArtifact, if it represents an instance of an Artifact."
+generalizations:
+  - "DeploymentTarget"
+  - "PackageableElement"
+  - "DeployedArtifact"
+properties:
+  - id: "InstanceSpecification-classifier"
+    name: "classifier"
+    type: "Classifier"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    association: "A_classifier_instanceSpecification"
+    comments:
+      - "The Classifier or Classifiers of the represented instance. If multiple Classifiers are specified, the instance is classified by all of them."
+  - id: "InstanceSpecification-slot"
+    name: "slot"
+    type: "Slot"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    aggregation: "composite"
+    association: "A_slot_owningInstance"
+    subsettedProperty:
+      - "Element-ownedElement"
+    comments:
+      - "A Slot giving the value or values of a StructuralFeature of the instance. An InstanceSpecification can have one Slot per StructuralFeature of its Classifiers, including inherited features. It is not necessary to model a Slot for every StructuralFeature, in which case the InstanceSpecification is a partial description."
+  - id: "InstanceSpecification-specification"
+    name: "specification"
+    type: "ValueSpecification"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    aggregation: "composite"
+    association: "A_specification_owningInstanceSpec"
+    subsettedProperty:
+      - "Element-ownedElement"
+    comments:
+      - "A specification of how to compute, derive, or construct the instance."
+constraints:
+  - id: "InstanceSpecification-deployment_artifact"
+    name: "deployment_artifact"
+    constrainedElement:
+      - "InstanceSpecification"
+    comments:
+      - "An InstanceSpecification can act as a DeployedArtifact if it represents an instance of an Artifact."
+    specification:
+      id: "InstanceSpecification-deployment_artifact-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "deploymentForArtifact->notEmpty() implies classifier->exists(oclIsKindOf(Artifact))"
+  - id: "InstanceSpecification-structural_feature"
+    name: "structural_feature"
+    constrainedElement:
+      - "InstanceSpecification"
+    comments:
+      - "No more than one slot in an InstanceSpecification may have the same definingFeature."
+    specification:
+      id: "InstanceSpecification-structural_feature-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "classifier->forAll(c | (c.allSlottableFeatures()->forAll(f | slot->select(s | s.definingFeature = f)->size() <= 1)))"
+  - id: "InstanceSpecification-defining_feature"
+    name: "defining_feature"
+    constrainedElement:
+      - "InstanceSpecification"
+    comments:
+      - "The definingFeature of each slot is a StructuralFeature related to a classifier of the InstanceSpecification, including direct attributes, inherited attributes, private attributes in generalizations, and memberEnds of Associations, but excluding redefined StructuralFeatures."
+    specification:
+      id: "InstanceSpecification-defining_feature-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "slot->forAll(s | classifier->exists (c | c.allSlottableFeatures()->includes (s.definingFeature)))"
+  - id: "InstanceSpecification-deployment_target"
+    name: "deployment_target"
+    constrainedElement:
+      - "InstanceSpecification"
+    comments:
+      - "An InstanceSpecification can act as a DeploymentTarget if it represents an instance of a Node and functions as a part in the internal structure of an encompassing Node."
+    specification:
+      id: "InstanceSpecification-deployment_target-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "deployment->notEmpty() implies classifier->exists(node | node.oclIsKindOf(Node) and Node.allInstances()->exists(n | n.part->exists(p | p.type = node)))"

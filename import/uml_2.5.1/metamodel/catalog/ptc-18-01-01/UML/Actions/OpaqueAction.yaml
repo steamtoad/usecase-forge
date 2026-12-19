@@ -1,0 +1,68 @@
+kind: "Class"
+id: "OpaqueAction"
+name: "OpaqueAction"
+package: "UML::Actions"
+source: "ptc-18-01-01.xml"
+comments:
+  - "An OpaqueAction is an Action whose functionality is not specified within UML."
+generalizations:
+  - "Action"
+properties:
+  - id: "OpaqueAction-body"
+    name: "body"
+    type: "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#String"
+    lower: 0
+    upper: "*"
+    isOrdered: true
+    isUnique: false
+    comments:
+      - "Provides a textual specification of the functionality of the Action, in one or more languages other than UML."
+  - id: "OpaqueAction-inputValue"
+    name: "inputValue"
+    type: "InputPin"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    aggregation: "composite"
+    association: "A_inputValue_opaqueAction"
+    subsettedProperty:
+      - "Action-input"
+    comments:
+      - "The InputPins providing inputs to the OpaqueAction."
+  - id: "OpaqueAction-language"
+    name: "language"
+    type: "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#String"
+    lower: 0
+    upper: "*"
+    isOrdered: true
+    isUnique: true
+    comments:
+      - "If provided, a specification of the language used for each of the body Strings."
+  - id: "OpaqueAction-outputValue"
+    name: "outputValue"
+    type: "OutputPin"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    aggregation: "composite"
+    association: "A_outputValue_opaqueAction"
+    subsettedProperty:
+      - "Action-output"
+    comments:
+      - "The OutputPins on which the OpaqueAction provides outputs."
+constraints:
+  - id: "OpaqueAction-language_body_size"
+    name: "language_body_size"
+    constrainedElement:
+      - "OpaqueAction"
+    comments:
+      - "If the language attribute is not empty, then the size of the body and language lists must be the same."
+    specification:
+      id: "OpaqueAction-language_body_size-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "language->notEmpty() implies (_'body'->size() = language->size())"

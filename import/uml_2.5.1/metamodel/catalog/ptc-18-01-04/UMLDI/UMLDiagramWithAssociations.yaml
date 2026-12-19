@@ -1,0 +1,64 @@
+kind: "Class"
+id: "UMLDiagramWithAssociations"
+name: "UMLDiagramWithAssociations"
+package: "UMLDI"
+source: "ptc-18-01-04.xml"
+isAbstract: true
+comments:
+  - "Specifies the common aspects of diagrams that show associations."
+generalizations:
+  - "UMLDiagram"
+properties:
+  - id: "UMLDiagramWithAssociations-isAssociationDotShown"
+    name: "isAssociationDotShown"
+    type: "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Boolean"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    defaultValue:
+      element: "defaultValue"
+      attributes:
+        "xmi:type": "uml:LiteralBoolean"
+        "xmi:id": "UMLDiagramWithAssociations-isAssociationDotShown-_defaultValue"
+      children:
+        - element: "type"
+          attributes:
+            "xmi:type": "uml:PrimitiveType"
+            "href": "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Boolean"
+    comments:
+      - "Indicates whether dot notation for associations shall be used."
+  - id: "UMLDiagramWithAssociations-navigabilityNotation"
+    name: "navigabilityNotation"
+    type: "UMLNavigabilityNotationKind"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    defaultValue:
+      element: "defaultValue"
+      attributes:
+        "xmi:type": "uml:InstanceValue"
+        "xmi:id": "UMLDiagramWithAssociations-navigabilityNotation-oneWay"
+        "name": "oneWay"
+        "type": "UMLNavigabilityNotationKind"
+        "instance": "UMLNavigabilityNotationKind-oneWay"
+    comments:
+      - "Indicates when to show navigability of associations or connectors typed by associations."
+  - id: "UMLDiagramWithAssociations-nonNavigabilityNotation"
+    name: "nonNavigabilityNotation"
+    type: "UMLNavigabilityNotationKind"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    defaultValue:
+      element: "defaultValue"
+      attributes:
+        "xmi:type": "uml:InstanceValue"
+        "xmi:id": "UMLDiagramWithAssociations-nonNavigabilityNotation-never"
+        "name": "never"
+        "type": "UMLNavigabilityNotationKind"
+        "instance": "UMLNavigabilityNotationKind-never"
+    comments:
+      - "Indicates when to show non-navigability of associations or connectors typed by associations."

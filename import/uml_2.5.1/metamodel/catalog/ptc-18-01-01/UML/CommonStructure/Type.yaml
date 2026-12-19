@@ -1,0 +1,59 @@
+kind: "Class"
+id: "Type"
+name: "Type"
+package: "UML::CommonStructure"
+source: "ptc-18-01-01.xml"
+isAbstract: true
+comments:
+  - "A Type constrains the values represented by a TypedElement."
+generalizations:
+  - "PackageableElement"
+properties:
+  - id: "Type-package"
+    name: "package"
+    type: "Package"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_ownedType_package"
+    subsettedProperty:
+      - "A_packagedElement_owningPackage-owningPackage"
+    comments:
+      - "Specifies the owning Package of this Type, if any."
+operations:
+  - id: "Type-conformsTo"
+    name: "conformsTo"
+    isQuery: true
+    parameters:
+      - id: "Type-conformsTo-result"
+        name: "result"
+        type: "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Boolean"
+        lower: 1
+        upper: 1
+        isOrdered: false
+        isUnique: true
+        direction: "return"
+      - id: "Type-conformsTo-other"
+        name: "other"
+        type: "Type"
+        lower: 1
+        upper: 1
+        isOrdered: false
+        isUnique: true
+    constraints:
+      - id: "Type-conformsTo-spec"
+        name: "spec"
+        constrainedElement:
+          - "Type-conformsTo"
+        specification:
+          id: "Type-conformsTo-spec-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "result = (false)"
+    bodyCondition:
+      - "Type-conformsTo-spec"
+    comments:
+      - "The query conformsTo() gives true for a Type that conforms to another. By default, two Types do not conform to each other. This query is intended to be redefined for specific conformance situations."

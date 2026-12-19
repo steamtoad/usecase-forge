@@ -1,0 +1,8 @@
+kind: "Association"
+id: "A_memberEnd_association"
+name: "A_memberEnd_association"
+package: "UML::StructuredClassifiers"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "Association-memberEnd"
+  - "Property-association"

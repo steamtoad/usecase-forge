@@ -1,0 +1,46 @@
+kind: "Class"
+id: "UMLLabel"
+name: "UMLLabel"
+package: "UMLDI"
+source: "ptc-18-01-04.xml"
+comments:
+  - "The most general class for UML shapes that are rendered only as text."
+generalizations:
+  - "UMLShape"
+properties:
+  - id: "UMLLabel-text"
+    name: "text"
+    type: "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#String"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    comments:
+      - "String to be rendered."
+constraints:
+  - id: "UMLLabel-modelElement_mult"
+    name: "modelElement_mult"
+    constrainedElement:
+      - "UMLLabel"
+    comments:
+      - "UMLLabels must have no more than one modelElement."
+    specification:
+      id: "UMLLabel-modelElement_mult-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "modelElement->size() <= 1"
+  - id: "UMLLabel-no_icon"
+    name: "no_icon"
+    constrainedElement:
+      - "UMLLabel"
+    comments:
+      - "UMLLabels must have the value of false for isIcon."
+    specification:
+      id: "UMLLabel-no_icon-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "isIcon=false"

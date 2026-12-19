@@ -1,0 +1,63 @@
+kind: "Class"
+id: "ValueSpecificationAction"
+name: "ValueSpecificationAction"
+package: "UML::Actions"
+source: "ptc-18-01-01.xml"
+comments:
+  - "A ValueSpecificationAction is an Action that evaluates a ValueSpecification and provides a result."
+generalizations:
+  - "Action"
+properties:
+  - id: "ValueSpecificationAction-result"
+    name: "result"
+    type: "OutputPin"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    aggregation: "composite"
+    association: "A_result_valueSpecificationAction"
+    subsettedProperty:
+      - "Action-output"
+    comments:
+      - "The OutputPin on which the result value is placed."
+  - id: "ValueSpecificationAction-value"
+    name: "value"
+    type: "ValueSpecification"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    aggregation: "composite"
+    association: "A_value_valueSpecificationAction"
+    subsettedProperty:
+      - "Element-ownedElement"
+    comments:
+      - "The ValueSpecification to be evaluated."
+constraints:
+  - id: "ValueSpecificationAction-multiplicity"
+    name: "multiplicity"
+    constrainedElement:
+      - "ValueSpecificationAction"
+    comments:
+      - "The multiplicity of the result OutputPin is 1..1"
+    specification:
+      id: "ValueSpecificationAction-multiplicity-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "result.is(1,1)"
+  - id: "ValueSpecificationAction-compatible_type"
+    name: "compatible_type"
+    constrainedElement:
+      - "ValueSpecificationAction"
+    comments:
+      - "The type of the value ValueSpecification must conform to the type of the result OutputPin."
+    specification:
+      id: "ValueSpecificationAction-compatible_type-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "value.type.conformsTo(result.type)"

@@ -1,0 +1,14 @@
+kind: "Stereotype"
+id: "Metamodel"
+name: "Metamodel"
+package: "StandardProfile"
+source: "ptc-18-01-03.xml"
+properties:
+  - id: "Metamodel-base_Model"
+    name: "base_Model"
+    type: "http://www.omg.org/spec/UML/20161101/UML.xmi#Model"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "Model_Metamodel"

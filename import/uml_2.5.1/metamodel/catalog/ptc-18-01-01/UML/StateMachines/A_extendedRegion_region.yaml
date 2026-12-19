@@ -1,0 +1,19 @@
+kind: "Association"
+id: "A_extendedRegion_region"
+name: "A_extendedRegion_region"
+package: "UML::StateMachines"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "Region-extendedRegion"
+  - "A_extendedRegion_region-region"
+ownedEnds:
+  - id: "A_extendedRegion_region-region"
+    name: "region"
+    type: "Region"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    association: "A_extendedRegion_region"
+    subsettedProperty:
+      - "A_redefinedElement_redefinableElement-redefinableElement"

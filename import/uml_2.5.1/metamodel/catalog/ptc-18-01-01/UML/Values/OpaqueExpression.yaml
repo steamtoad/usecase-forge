@@ -1,0 +1,271 @@
+kind: "Class"
+id: "OpaqueExpression"
+name: "OpaqueExpression"
+package: "UML::Values"
+source: "ptc-18-01-01.xml"
+comments:
+  - "An OpaqueExpression is a ValueSpecification that specifies the computation of a collection of values either in terms of a UML Behavior or based on a textual statement in a language other than UML"
+generalizations:
+  - "ValueSpecification"
+properties:
+  - id: "OpaqueExpression-behavior"
+    name: "behavior"
+    type: "Behavior"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_behavior_opaqueExpression"
+    comments:
+      - "Specifies the behavior of the OpaqueExpression as a UML Behavior."
+  - id: "OpaqueExpression-body"
+    name: "body"
+    type: "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#String"
+    lower: 0
+    upper: "*"
+    isOrdered: true
+    isUnique: false
+    comments:
+      - "A textual definition of the behavior of the OpaqueExpression, possibly in multiple languages."
+  - id: "OpaqueExpression-language"
+    name: "language"
+    type: "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#String"
+    lower: 0
+    upper: "*"
+    isOrdered: true
+    isUnique: true
+    comments:
+      - "Specifies the languages used to express the textual bodies of the OpaqueExpression.  Languages are matched to body Strings by order. The interpretation of the body depends on the languages. If the languages are unspecified, they may be implicit from the expression body or the context."
+  - id: "OpaqueExpression-result"
+    name: "result"
+    type: "Parameter"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    isReadOnly: true
+    isDerived: true
+    association: "A_result_opaqueExpression"
+    comments:
+      - "If an OpaqueExpression is specified using a UML Behavior, then this refers to the single required return Parameter of that Behavior. When the Behavior completes execution, the values on this Parameter give the result of evaluating the OpaqueExpression."
+operations:
+  - id: "OpaqueExpression-isIntegral"
+    name: "isIntegral"
+    isQuery: true
+    parameters:
+      - id: "OpaqueExpression-isIntegral-result"
+        name: "result"
+        type: "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Boolean"
+        lower: 1
+        upper: 1
+        isOrdered: false
+        isUnique: true
+        direction: "return"
+    constraints:
+      - id: "OpaqueExpression-isIntegral-spec"
+        name: "spec"
+        constrainedElement:
+          - "OpaqueExpression-isIntegral"
+        specification:
+          id: "OpaqueExpression-isIntegral-spec-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "result = (false)"
+    bodyCondition:
+      - "OpaqueExpression-isIntegral-spec"
+    comments:
+      - "The query isIntegral() tells whether an expression is intended to produce an Integer."
+  - id: "OpaqueExpression-isNonNegative"
+    name: "isNonNegative"
+    isQuery: true
+    parameters:
+      - id: "OpaqueExpression-isNonNegative-result"
+        name: "result"
+        type: "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Boolean"
+        lower: 1
+        upper: 1
+        isOrdered: false
+        isUnique: true
+        direction: "return"
+    constraints:
+      - id: "OpaqueExpression-isNonNegative-pre"
+        name: "pre"
+        constrainedElement:
+          - "OpaqueExpression-isNonNegative"
+        specification:
+          id: "OpaqueExpression-isNonNegative-pre-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "self.isIntegral()"
+      - id: "OpaqueExpression-isNonNegative-spec"
+        name: "spec"
+        constrainedElement:
+          - "OpaqueExpression-isNonNegative"
+        specification:
+          id: "OpaqueExpression-isNonNegative-spec-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "result = (false)"
+    bodyCondition:
+      - "OpaqueExpression-isNonNegative-spec"
+    precondition:
+      - "OpaqueExpression-isNonNegative-pre"
+    comments:
+      - "The query isNonNegative() tells whether an integer expression has a non-negative value."
+  - id: "OpaqueExpression-isPositive"
+    name: "isPositive"
+    isQuery: true
+    parameters:
+      - id: "OpaqueExpression-isPositive-result"
+        name: "result"
+        type: "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Boolean"
+        lower: 1
+        upper: 1
+        isOrdered: false
+        isUnique: true
+        direction: "return"
+    constraints:
+      - id: "OpaqueExpression-isPositive-spec"
+        name: "spec"
+        constrainedElement:
+          - "OpaqueExpression-isPositive"
+        specification:
+          id: "OpaqueExpression-isPositive-spec-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "result = (false)"
+      - id: "OpaqueExpression-isPositive-pre"
+        name: "pre"
+        constrainedElement:
+          - "OpaqueExpression-isPositive"
+        specification:
+          id: "OpaqueExpression-isPositive-pre-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "self.isIntegral()"
+    bodyCondition:
+      - "OpaqueExpression-isPositive-spec"
+    precondition:
+      - "OpaqueExpression-isPositive-pre"
+    comments:
+      - "The query isPositive() tells whether an integer expression has a positive value."
+  - id: "OpaqueExpression-result.1"
+    name: "result"
+    isQuery: true
+    parameters:
+      - id: "OpaqueExpression-result.1-result"
+        name: "result"
+        type: "Parameter"
+        lower: 0
+        upper: 1
+        isOrdered: false
+        isUnique: true
+        direction: "return"
+    constraints:
+      - id: "OpaqueExpression-result.1-spec"
+        name: "spec"
+        constrainedElement:
+          - "OpaqueExpression-result.1"
+          - "OpaqueExpression-result"
+        specification:
+          id: "OpaqueExpression-result.1-spec-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "result = (if behavior = null then\n\tnull\nelse\n\tbehavior.ownedParameter->first()\nendif)"
+    bodyCondition:
+      - "OpaqueExpression-result.1-spec"
+    comments:
+      - "Derivation for OpaqueExpression::/result "
+  - id: "OpaqueExpression-value"
+    name: "value"
+    isQuery: true
+    parameters:
+      - id: "OpaqueExpression-value-result"
+        name: "result"
+        type: "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Integer"
+        lower: 1
+        upper: 1
+        isOrdered: false
+        isUnique: true
+        direction: "return"
+    constraints:
+      - id: "OpaqueExpression-value-pre"
+        name: "pre"
+        constrainedElement:
+          - "OpaqueExpression-value"
+        specification:
+          id: "OpaqueExpression-value-pre-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "self.isIntegral()"
+      - id: "OpaqueExpression-value-spec"
+        name: "spec"
+        constrainedElement:
+          - "OpaqueExpression-value"
+        specification:
+          id: "OpaqueExpression-value-spec-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "result = (0)"
+    bodyCondition:
+      - "OpaqueExpression-value-spec"
+    precondition:
+      - "OpaqueExpression-value-pre"
+    comments:
+      - "The query value() gives an integer value for an expression intended to produce one."
+constraints:
+  - id: "OpaqueExpression-language_body_size"
+    name: "language_body_size"
+    constrainedElement:
+      - "OpaqueExpression"
+    comments:
+      - "If the language attribute is not empty, then the size of the body and language arrays must be the same."
+    specification:
+      id: "OpaqueExpression-language_body_size-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "language->notEmpty() implies (_'body'->size() = language->size())"
+  - id: "OpaqueExpression-one_return_result_parameter"
+    name: "one_return_result_parameter"
+    constrainedElement:
+      - "OpaqueExpression"
+    comments:
+      - "The behavior must have exactly one return result parameter."
+    specification:
+      id: "OpaqueExpression-one_return_result_parameter-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "behavior <> null implies\n   behavior.ownedParameter->select(direction=ParameterDirectionKind::return)->size() = 1"
+  - id: "OpaqueExpression-only_in_or_return_parameters"
+    name: "only_in_or_return_parameters"
+    constrainedElement:
+      - "OpaqueExpression"
+    comments:
+      - "The behavior may only have non-stream in or return parameters."
+    specification:
+      id: "OpaqueExpression-only_in_or_return_parameters-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "behavior <> null implies behavior.ownedParameter->forAll(not isStream and\n(direction=ParameterDirectionKind::in or direction=ParameterDirectionKind::return))"

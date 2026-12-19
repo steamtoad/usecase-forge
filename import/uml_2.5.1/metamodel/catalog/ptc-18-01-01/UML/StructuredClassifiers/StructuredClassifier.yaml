@@ -1,0 +1,126 @@
+kind: "Class"
+id: "StructuredClassifier"
+name: "StructuredClassifier"
+package: "UML::StructuredClassifiers"
+source: "ptc-18-01-01.xml"
+isAbstract: true
+comments:
+  - "StructuredClassifiers may contain an internal structure of connected elements each of which plays a role in the overall Behavior modeled by the StructuredClassifier."
+generalizations:
+  - "Classifier"
+properties:
+  - id: "StructuredClassifier-ownedAttribute"
+    name: "ownedAttribute"
+    type: "Property"
+    lower: 0
+    upper: "*"
+    isOrdered: true
+    isUnique: true
+    aggregation: "composite"
+    association: "A_ownedAttribute_structuredClassifier"
+    subsettedProperty:
+      - "Classifier-attribute"
+      - "Namespace-ownedMember"
+      - "StructuredClassifier-role"
+    comments:
+      - "The Properties owned by the StructuredClassifier."
+  - id: "StructuredClassifier-ownedConnector"
+    name: "ownedConnector"
+    type: "Connector"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    aggregation: "composite"
+    association: "A_ownedConnector_structuredClassifier"
+    subsettedProperty:
+      - "A_redefinitionContext_redefinableElement-redefinableElement"
+      - "Classifier-feature"
+      - "Namespace-ownedMember"
+    comments:
+      - "The connectors owned by the StructuredClassifier."
+  - id: "StructuredClassifier-part"
+    name: "part"
+    type: "Property"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    isReadOnly: true
+    isDerived: true
+    association: "A_part_structuredClassifier"
+    comments:
+      - "The Properties specifying instances that the StructuredClassifier owns by composition. This collection is derived, selecting those owned Properties where isComposite is true."
+  - id: "StructuredClassifier-role"
+    name: "role"
+    type: "ConnectableElement"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    isReadOnly: true
+    isDerived: true
+    isDerivedUnion: true
+    association: "A_role_structuredClassifier"
+    subsettedProperty:
+      - "Namespace-member"
+    comments:
+      - "The roles that instances may play in this StructuredClassifier."
+operations:
+  - id: "StructuredClassifier-part.1"
+    name: "part"
+    isQuery: true
+    parameters:
+      - id: "StructuredClassifier-part.1-result"
+        name: "result"
+        type: "Property"
+        lower: 0
+        upper: "*"
+        isOrdered: false
+        isUnique: true
+        direction: "return"
+    constraints:
+      - id: "StructuredClassifier-part.1-spec"
+        name: "spec"
+        constrainedElement:
+          - "StructuredClassifier-part.1"
+          - "StructuredClassifier-part"
+        specification:
+          id: "StructuredClassifier-part.1-spec-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "result = (ownedAttribute->select(isComposite))"
+    bodyCondition:
+      - "StructuredClassifier-part.1-spec"
+    comments:
+      - "Derivation for StructuredClassifier::/part"
+  - id: "StructuredClassifier-allRoles"
+    name: "allRoles"
+    isQuery: true
+    parameters:
+      - id: "StructuredClassifier-allRoles-result"
+        name: "result"
+        type: "ConnectableElement"
+        lower: 0
+        upper: "*"
+        isOrdered: false
+        isUnique: true
+        direction: "return"
+    constraints:
+      - id: "StructuredClassifier-allRoles-spec"
+        name: "spec"
+        constrainedElement:
+          - "StructuredClassifier-allRoles"
+        specification:
+          id: "StructuredClassifier-allRoles-spec-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "result = (allFeatures()->select(oclIsKindOf(ConnectableElement))->collect(oclAsType(ConnectableElement))->asSet())"
+    bodyCondition:
+      - "StructuredClassifier-allRoles-spec"
+    comments:
+      - "All features of type ConnectableElement, equivalent to all direct and inherited roles."

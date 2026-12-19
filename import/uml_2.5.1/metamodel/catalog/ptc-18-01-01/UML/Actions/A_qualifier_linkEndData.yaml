@@ -1,0 +1,19 @@
+kind: "Association"
+id: "A_qualifier_linkEndData"
+name: "A_qualifier_linkEndData"
+package: "UML::Actions"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "LinkEndData-qualifier"
+  - "A_qualifier_linkEndData-linkEndData"
+ownedEnds:
+  - id: "A_qualifier_linkEndData-linkEndData"
+    name: "linkEndData"
+    type: "LinkEndData"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_qualifier_linkEndData"
+    subsettedProperty:
+      - "Element-owner"

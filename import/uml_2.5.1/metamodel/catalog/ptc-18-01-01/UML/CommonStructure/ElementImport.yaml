@@ -1,0 +1,116 @@
+kind: "Class"
+id: "ElementImport"
+name: "ElementImport"
+package: "UML::CommonStructure"
+source: "ptc-18-01-01.xml"
+comments:
+  - "An ElementImport identifies a NamedElement in a Namespace other than the one that owns that NamedElement and allows the NamedElement to be referenced using an unqualified name in the Namespace owning the ElementImport."
+generalizations:
+  - "DirectedRelationship"
+properties:
+  - id: "ElementImport-alias"
+    name: "alias"
+    type: "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#String"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    comments:
+      - "Specifies the name that should be added to the importing Namespace in lieu of the name of the imported PackagableElement. The alias must not clash with any other member in the importing Namespace. By default, no alias is used."
+  - id: "ElementImport-importedElement"
+    name: "importedElement"
+    type: "PackageableElement"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_importedElement_import"
+    subsettedProperty:
+      - "DirectedRelationship-target"
+    comments:
+      - "Specifies the PackageableElement whose name is to be added to a Namespace."
+  - id: "ElementImport-importingNamespace"
+    name: "importingNamespace"
+    type: "Namespace"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_elementImport_importingNamespace"
+    subsettedProperty:
+      - "DirectedRelationship-source"
+      - "Element-owner"
+    comments:
+      - "Specifies the Namespace that imports a PackageableElement from another Namespace."
+  - id: "ElementImport-visibility"
+    name: "visibility"
+    type: "VisibilityKind"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    defaultValue:
+      element: "defaultValue"
+      attributes:
+        "xmi:type": "uml:InstanceValue"
+        "xmi:id": "ElementImport-visibility-_defaultValue"
+        "type": "VisibilityKind"
+        "instance": "VisibilityKind-public"
+    comments:
+      - "Specifies the visibility of the imported PackageableElement within the importingNamespace, i.e., whether the  importedElement will in turn be visible to other Namespaces. If the ElementImport is public, the importedElement will be visible outside the importingNamespace while, if the ElementImport is private, it will not."
+operations:
+  - id: "ElementImport-getName"
+    name: "getName"
+    isQuery: true
+    parameters:
+      - id: "ElementImport-getName-result"
+        name: "result"
+        type: "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#String"
+        lower: 1
+        upper: 1
+        isOrdered: false
+        isUnique: true
+        direction: "return"
+    constraints:
+      - id: "ElementImport-getName-spec"
+        name: "spec"
+        constrainedElement:
+          - "ElementImport-getName"
+        specification:
+          id: "ElementImport-getName-spec-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "result = (if alias->notEmpty() then\n  alias\nelse\n  importedElement.name\nendif)"
+    bodyCondition:
+      - "ElementImport-getName-spec"
+    comments:
+      - "The query getName() returns the name under which the imported PackageableElement will be known in the importing namespace."
+constraints:
+  - id: "ElementImport-imported_element_is_public"
+    name: "imported_element_is_public"
+    constrainedElement:
+      - "ElementImport"
+    comments:
+      - "An importedElement has either public visibility or no visibility at all."
+    specification:
+      id: "ElementImport-imported_element_is_public-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "importedElement.visibility <> null implies importedElement.visibility = VisibilityKind::public"
+  - id: "ElementImport-visibility_public_or_private"
+    name: "visibility_public_or_private"
+    constrainedElement:
+      - "ElementImport"
+    comments:
+      - "The visibility of an ElementImport is either public or private."
+    specification:
+      id: "ElementImport-visibility_public_or_private-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "visibility = VisibilityKind::public or visibility = VisibilityKind::private"

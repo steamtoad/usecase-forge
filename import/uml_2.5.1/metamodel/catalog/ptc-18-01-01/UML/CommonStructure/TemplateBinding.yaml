@@ -1,0 +1,75 @@
+kind: "Class"
+id: "TemplateBinding"
+name: "TemplateBinding"
+package: "UML::CommonStructure"
+source: "ptc-18-01-01.xml"
+comments:
+  - "A TemplateBinding is a DirectedRelationship between a TemplateableElement and a template. A TemplateBinding specifies the TemplateParameterSubstitutions of actual parameters for the formal parameters of the template."
+generalizations:
+  - "DirectedRelationship"
+properties:
+  - id: "TemplateBinding-boundElement"
+    name: "boundElement"
+    type: "TemplateableElement"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_templateBinding_boundElement"
+    subsettedProperty:
+      - "DirectedRelationship-source"
+      - "Element-owner"
+    comments:
+      - "The TemplateableElement that is bound by this TemplateBinding."
+  - id: "TemplateBinding-parameterSubstitution"
+    name: "parameterSubstitution"
+    type: "TemplateParameterSubstitution"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    aggregation: "composite"
+    association: "A_parameterSubstitution_templateBinding"
+    subsettedProperty:
+      - "Element-ownedElement"
+    comments:
+      - "The TemplateParameterSubstitutions owned by this TemplateBinding."
+  - id: "TemplateBinding-signature"
+    name: "signature"
+    type: "TemplateSignature"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_signature_templateBinding"
+    subsettedProperty:
+      - "DirectedRelationship-target"
+    comments:
+      - "The TemplateSignature for the template that is the target of this TemplateBinding."
+constraints:
+  - id: "TemplateBinding-parameter_substitution_formal"
+    name: "parameter_substitution_formal"
+    constrainedElement:
+      - "TemplateBinding"
+    comments:
+      - "Each parameterSubstitution must refer to a formal TemplateParameter of the target TemplateSignature."
+    specification:
+      id: "TemplateBinding-parameter_substitution_formal-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "parameterSubstitution->forAll(b | signature.parameter->includes(b.formal))"
+  - id: "TemplateBinding-one_parameter_substitution"
+    name: "one_parameter_substitution"
+    constrainedElement:
+      - "TemplateBinding"
+    comments:
+      - "A TemplateBiinding contains at most one TemplateParameterSubstitution for each formal TemplateParameter of the target TemplateSignature."
+    specification:
+      id: "TemplateBinding-one_parameter_substitution-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "signature.parameter->forAll(p | parameterSubstitution->select(b | b.formal = p)->size() <= 1)"

@@ -1,0 +1,19 @@
+kind: "Association"
+id: "A_insertAt_addStructuralFeatureValueAction"
+name: "A_insertAt_addStructuralFeatureValueAction"
+package: "UML::Actions"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "AddStructuralFeatureValueAction-insertAt"
+  - "A_insertAt_addStructuralFeatureValueAction-addStructuralFeatureValueAction"
+ownedEnds:
+  - id: "A_insertAt_addStructuralFeatureValueAction-addStructuralFeatureValueAction"
+    name: "addStructuralFeatureValueAction"
+    type: "AddStructuralFeatureValueAction"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_insertAt_addStructuralFeatureValueAction"
+    subsettedProperty:
+      - "A_input_action-action"

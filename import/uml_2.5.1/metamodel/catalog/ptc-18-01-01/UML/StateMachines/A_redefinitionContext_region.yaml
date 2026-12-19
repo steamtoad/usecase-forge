@@ -1,0 +1,22 @@
+kind: "Association"
+id: "A_redefinitionContext_region"
+name: "A_redefinitionContext_region"
+package: "UML::StateMachines"
+source: "ptc-18-01-01.xml"
+isDerived: true
+generalizations:
+  - "A_redefinitionContext_redefinableElement"
+memberEnds:
+  - "Region-redefinitionContext"
+  - "A_redefinitionContext_region-region"
+ownedEnds:
+  - id: "A_redefinitionContext_region-region"
+    name: "region"
+    type: "Region"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    association: "A_redefinitionContext_region"
+    subsettedProperty:
+      - "A_redefinitionContext_redefinableElement-redefinableElement"

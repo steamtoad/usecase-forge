@@ -1,0 +1,19 @@
+kind: "Association"
+id: "A_object_reclassifyObjectAction"
+name: "A_object_reclassifyObjectAction"
+package: "UML::Actions"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "ReclassifyObjectAction-object"
+  - "A_object_reclassifyObjectAction-reclassifyObjectAction"
+ownedEnds:
+  - id: "A_object_reclassifyObjectAction-reclassifyObjectAction"
+    name: "reclassifyObjectAction"
+    type: "ReclassifyObjectAction"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_object_reclassifyObjectAction"
+    subsettedProperty:
+      - "A_input_action-action"

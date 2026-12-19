@@ -1,0 +1,17 @@
+kind: "Association"
+id: "A_message_messageEnd"
+name: "A_message_messageEnd"
+package: "UML::Interactions"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "MessageEnd-message"
+  - "A_message_messageEnd-messageEnd"
+ownedEnds:
+  - id: "A_message_messageEnd-messageEnd"
+    name: "messageEnd"
+    type: "MessageEnd"
+    lower: 0
+    upper: 2
+    isOrdered: false
+    isUnique: true
+    association: "A_message_messageEnd"

@@ -1,0 +1,24 @@
+kind: "Association"
+id: "A_attribute_classifier"
+name: "A_attribute_classifier"
+package: "UML::Classification"
+source: "ptc-18-01-01.xml"
+isDerived: true
+memberEnds:
+  - "Classifier-attribute"
+  - "A_attribute_classifier-classifier"
+ownedEnds:
+  - id: "A_attribute_classifier-classifier"
+    name: "classifier"
+    type: "Classifier"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    isReadOnly: true
+    isDerived: true
+    isDerivedUnion: true
+    association: "A_attribute_classifier"
+    subsettedProperty:
+      - "Feature-featuringClassifier"
+      - "RedefinableElement-redefinitionContext"

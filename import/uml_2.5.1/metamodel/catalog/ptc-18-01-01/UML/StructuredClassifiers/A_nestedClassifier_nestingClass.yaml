@@ -1,0 +1,20 @@
+kind: "Association"
+id: "A_nestedClassifier_nestingClass"
+name: "A_nestedClassifier_nestingClass"
+package: "UML::StructuredClassifiers"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "Class-nestedClassifier"
+  - "A_nestedClassifier_nestingClass-nestingClass"
+ownedEnds:
+  - id: "A_nestedClassifier_nestingClass-nestingClass"
+    name: "nestingClass"
+    type: "Class"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_nestedClassifier_nestingClass"
+    subsettedProperty:
+      - "NamedElement-namespace"
+      - "RedefinableElement-redefinitionContext"

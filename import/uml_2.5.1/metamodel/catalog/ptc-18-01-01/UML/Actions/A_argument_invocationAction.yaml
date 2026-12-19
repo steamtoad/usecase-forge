@@ -1,0 +1,19 @@
+kind: "Association"
+id: "A_argument_invocationAction"
+name: "A_argument_invocationAction"
+package: "UML::Actions"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "InvocationAction-argument"
+  - "A_argument_invocationAction-invocationAction"
+ownedEnds:
+  - id: "A_argument_invocationAction-invocationAction"
+    name: "invocationAction"
+    type: "InvocationAction"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_argument_invocationAction"
+    subsettedProperty:
+      - "A_input_action-action"

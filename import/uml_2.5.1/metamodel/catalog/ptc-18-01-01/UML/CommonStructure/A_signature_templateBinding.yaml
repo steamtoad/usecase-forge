@@ -1,0 +1,19 @@
+kind: "Association"
+id: "A_signature_templateBinding"
+name: "A_signature_templateBinding"
+package: "UML::CommonStructure"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "TemplateBinding-signature"
+  - "A_signature_templateBinding-templateBinding"
+ownedEnds:
+  - id: "A_signature_templateBinding-templateBinding"
+    name: "templateBinding"
+    type: "TemplateBinding"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    association: "A_signature_templateBinding"
+    subsettedProperty:
+      - "A_target_directedRelationship-directedRelationship"

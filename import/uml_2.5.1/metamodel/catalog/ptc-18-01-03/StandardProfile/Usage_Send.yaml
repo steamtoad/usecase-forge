@@ -1,0 +1,18 @@
+kind: "Extension"
+id: "Usage_Send"
+name: "Usage_Send"
+package: "StandardProfile"
+source: "ptc-18-01-03.xml"
+memberEnds:
+  - "Usage_Send-extension_Send"
+  - "Send-base_Usage"
+ownedEnds:
+  - id: "Usage_Send-extension_Send"
+    name: "extension_Send"
+    type: "Send"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    aggregation: "composite"
+    association: "Usage_Send"

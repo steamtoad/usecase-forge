@@ -1,0 +1,310 @@
+kind: "Class"
+id: "Vertex"
+name: "Vertex"
+package: "UML::StateMachines"
+source: "ptc-18-01-01.xml"
+isAbstract: true
+comments:
+  - "A Vertex is an abstraction of a node in a StateMachine graph. It can be the source or destination of any number of Transitions."
+generalizations:
+  - "NamedElement"
+  - "RedefinableElement"
+properties:
+  - id: "Vertex-container"
+    name: "container"
+    type: "Region"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_subvertex_container"
+    subsettedProperty:
+      - "NamedElement-namespace"
+    comments:
+      - "The Region that contains this Vertex."
+  - id: "Vertex-incoming"
+    name: "incoming"
+    type: "Transition"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    isReadOnly: true
+    isDerived: true
+    association: "A_incoming_target_vertex"
+    comments:
+      - "Specifies the Transitions entering this Vertex."
+  - id: "Vertex-outgoing"
+    name: "outgoing"
+    type: "Transition"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    isReadOnly: true
+    isDerived: true
+    association: "A_outgoing_source_vertex"
+    comments:
+      - "Specifies the Transitions departing from this Vertex."
+  - id: "State-redefinitionContext"
+    name: "redefinitionContext"
+    type: "Classifier"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    isReadOnly: true
+    isDerived: true
+    association: "A_redefinitionContext_state"
+    redefinedProperty:
+      - "RedefinableElement-redefinitionContext"
+    comments:
+      - "References the Classifier in which context this element may be redefined."
+  - id: "State-redefinedState"
+    name: "redefinedVertex"
+    type: "Vertex"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_redefinedState_state"
+    subsettedProperty:
+      - "RedefinableElement-redefinedElement"
+    comments:
+      - "The Vertex of which this Vertex is a redefinition."
+operations:
+  - id: "Vertex-containingStateMachine"
+    name: "containingStateMachine"
+    isQuery: true
+    parameters:
+      - id: "Vertex-containingStateMachine-result"
+        name: "result"
+        type: "StateMachine"
+        lower: 1
+        upper: 1
+        isOrdered: false
+        isUnique: true
+        direction: "return"
+    constraints:
+      - id: "Vertex-containingStateMachine-spec"
+        name: "spec"
+        constrainedElement:
+          - "Vertex-containingStateMachine"
+        specification:
+          id: "Vertex-containingStateMachine-spec-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "result = (if container <> null\nthen\n-- the container is a region\n   container.containingStateMachine()\nelse \n   if (self.oclIsKindOf(Pseudostate)) and ((self.oclAsType(Pseudostate).kind = PseudostateKind::entryPoint) or (self.oclAsType(Pseudostate).kind = PseudostateKind::exitPoint)) then\n      self.oclAsType(Pseudostate).stateMachine\n   else \n      if (self.oclIsKindOf(ConnectionPointReference)) then\n          self.oclAsType(ConnectionPointReference).state.containingStateMachine() -- no other valid cases possible\n      else \n          null\n      endif\n   endif\nendif\n\n)"
+    bodyCondition:
+      - "Vertex-containingStateMachine-spec"
+    comments:
+      - "The operation containingStateMachine() returns the StateMachine in which this Vertex is defined."
+  - id: "Vertex-incoming.1"
+    name: "incoming"
+    isQuery: true
+    parameters:
+      - id: "Vertex-incoming.1-result"
+        name: "result"
+        type: "Transition"
+        lower: 0
+        upper: "*"
+        isOrdered: false
+        isUnique: true
+        direction: "return"
+    constraints:
+      - id: "Vertex-incoming.1-spec"
+        name: "spec"
+        constrainedElement:
+          - "Vertex-incoming.1"
+          - "Vertex-incoming"
+        specification:
+          id: "Vertex-incoming.1-spec-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "result = (Transition.allInstances()->select(target=self))"
+    bodyCondition:
+      - "Vertex-incoming.1-spec"
+    comments:
+      - "Derivation for Vertex::/incoming."
+  - id: "Vertex-outgoing.1"
+    name: "outgoing"
+    isQuery: true
+    parameters:
+      - id: "Vertex-outgoing.1-result"
+        name: "result"
+        type: "Transition"
+        lower: 0
+        upper: "*"
+        isOrdered: false
+        isUnique: true
+        direction: "return"
+    constraints:
+      - id: "Vertex-outgoing.1-spec"
+        name: "spec"
+        constrainedElement:
+          - "Vertex-outgoing.1"
+          - "Vertex-outgoing"
+        specification:
+          id: "Vertex-outgoing.1-spec-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "result = (Transition.allInstances()->select(source=self))"
+    bodyCondition:
+      - "Vertex-outgoing.1-spec"
+    comments:
+      - "Derivation for Vertex::/outgoing"
+  - id: "Vertex-isContainedInState"
+    name: "isContainedInState"
+    isQuery: true
+    parameters:
+      - id: "Vertex-isContainedInState-result"
+        name: "result"
+        type: "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Boolean"
+        lower: 1
+        upper: 1
+        isOrdered: false
+        isUnique: true
+        direction: "return"
+      - id: "Vertex-isContainedInState-s"
+        name: "s"
+        type: "State"
+        lower: 1
+        upper: 1
+        isOrdered: false
+        isUnique: true
+    constraints:
+      - id: "Vertex-isContainedInState-spec"
+        name: "spec"
+        constrainedElement:
+          - "Vertex-isContainedInState"
+        specification:
+          id: "Vertex-isContainedInState-spec-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "result = (if not s.isComposite() or container->isEmpty() then\n\tfalse\nelse\n\tif container.state = s then \n\t\ttrue\n\telse\n\t\tcontainer.state.isContainedInState(s)\n\tendif\nendif)"
+    bodyCondition:
+      - "Vertex-isContainedInState-spec"
+    comments:
+      - "This utility operation returns true if the Vertex is contained in the State s (input argument)."
+  - id: "Vertex-isContainedInRegion"
+    name: "isContainedInRegion"
+    isQuery: true
+    parameters:
+      - id: "Vertex-isContainedInRegion-result"
+        name: "result"
+        type: "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Boolean"
+        lower: 1
+        upper: 1
+        isOrdered: false
+        isUnique: true
+        direction: "return"
+      - id: "Vertex-isContainedInRegion-r"
+        name: "r"
+        type: "Region"
+        lower: 1
+        upper: 1
+        isOrdered: false
+        isUnique: true
+    constraints:
+      - id: "Vertex-isContainedInRegion-spec"
+        name: "spec"
+        constrainedElement:
+          - "Vertex-isContainedInRegion"
+        specification:
+          id: "Vertex-isContainedInRegion-spec-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "result = (if (container = r) then\n\ttrue\nelse\n\tif (r.state->isEmpty()) then\n\t\tfalse\n\telse\n\t\tcontainer.state.isContainedInRegion(r)\n\tendif\nendif)"
+    bodyCondition:
+      - "Vertex-isContainedInRegion-spec"
+    comments:
+      - "This utility query returns true if the Vertex is contained in the Region r (input argument)."
+  - id: "State-redefinitionContext.1"
+    name: "redefinitionContext"
+    isQuery: true
+    parameters:
+      - id: "State-redefinitionContext.1-result"
+        name: "result"
+        type: "Classifier"
+        lower: 1
+        upper: 1
+        isOrdered: false
+        isUnique: true
+        direction: "return"
+    constraints:
+      - id: "State-redefinitionContext.1-spec"
+        name: "spec"
+        constrainedElement:
+          - "State-redefinitionContext.1"
+          - "State-redefinitionContext"
+        specification:
+          id: "State-redefinitionContext.1-spec-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "result = containingStateMachine()"
+    bodyCondition:
+      - "State-redefinitionContext.1-spec"
+    comments:
+      - "The redefinition context of a Vertex is the nearest containing StateMachine."
+  - id: "State-isConsistentWith"
+    name: "isConsistentWith"
+    isQuery: true
+    parameters:
+      - id: "State-isConsistentWith-result"
+        name: "result"
+        type: "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Boolean"
+        lower: 1
+        upper: 1
+        isOrdered: false
+        isUnique: true
+        direction: "return"
+      - id: "State-isConsistentWith-redefiningElement"
+        name: "redefiningElement"
+        type: "RedefinableElement"
+        lower: 1
+        upper: 1
+        isOrdered: false
+        isUnique: true
+    constraints:
+      - id: "State-isConsistentWith-pre"
+        name: "pre"
+        constrainedElement:
+          - "State-isConsistentWith"
+        specification:
+          id: "State-isConsistentWith-pre-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "redefiningElement.isRedefinitionContextValid(self)"
+      - id: "State-isConsistentWith-spec"
+        name: "spec"
+        constrainedElement:
+          - "State-isConsistentWith"
+        specification:
+          id: "State-isConsistentWith-spec-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "result = (redefinedElement.oclIsKindOf(Vertex) and\n  owner.oclAsType(RedefinableElement).redefinedElement->includes(redefinedElement.owner))"
+    bodyCondition:
+      - "State-isConsistentWith-spec"
+    precondition:
+      - "State-isConsistentWith-pre"
+    redefinedOperation:
+      - "RedefinableElement-isConsistentWith"
+    comments:
+      - "The query isRedefinitionContextValid specifies that the redefinition context of a redefining Vertex is properly related to the redefinition context of the redefined Vertex if the owner of the redefining Vertex is a redefinition of the owner of the redefined Vertex. Note that the owner of a Vertex may be a Region, a StateMachine (for a connectionPoint Pseudostate), or a State (for a connectionPoint Pseudostate or a connection ConnectionPointReference), all of which are RedefinableElements."

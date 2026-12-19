@@ -1,0 +1,17 @@
+kind: "Association"
+id: "A_extensionLocation_extension"
+name: "A_extensionLocation_extension"
+package: "UML::UseCases"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "Extend-extensionLocation"
+  - "A_extensionLocation_extension-extension"
+ownedEnds:
+  - id: "A_extensionLocation_extension-extension"
+    name: "extension"
+    type: "Extend"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    association: "A_extensionLocation_extension"

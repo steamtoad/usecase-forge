@@ -1,0 +1,18 @@
+kind: "Extension"
+id: "Package_ModelLibrary"
+name: "Package_ModelLibrary"
+package: "StandardProfile"
+source: "ptc-18-01-03.xml"
+memberEnds:
+  - "Package_ModelLibrary-extension_ModelLibrary"
+  - "ModelLibrary-base_Package"
+ownedEnds:
+  - id: "Package_ModelLibrary-extension_ModelLibrary"
+    name: "extension_ModelLibrary"
+    type: "ModelLibrary"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    aggregation: "composite"
+    association: "Package_ModelLibrary"

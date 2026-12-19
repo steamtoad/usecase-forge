@@ -1,0 +1,64 @@
+kind: "Class"
+id: "AddStructuralFeatureValueAction"
+name: "AddStructuralFeatureValueAction"
+package: "UML::Actions"
+source: "ptc-18-01-01.xml"
+comments:
+  - "An AddStructuralFeatureValueAction is a WriteStructuralFeatureAction for adding values to a StructuralFeature."
+generalizations:
+  - "WriteStructuralFeatureAction"
+properties:
+  - id: "AddStructuralFeatureValueAction-insertAt"
+    name: "insertAt"
+    type: "InputPin"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    aggregation: "composite"
+    association: "A_insertAt_addStructuralFeatureValueAction"
+    subsettedProperty:
+      - "Action-input"
+    comments:
+      - "The InputPin that gives the position at which to insert the value in an ordered StructuralFeature. The type of the insertAt InputPin is UnlimitedNatural, but the value cannot be zero. It is omitted for unordered StructuralFeatures."
+  - id: "AddStructuralFeatureValueAction-isReplaceAll"
+    name: "isReplaceAll"
+    type: "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Boolean"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    defaultValue:
+      element: "defaultValue"
+      attributes:
+        "xmi:type": "uml:LiteralBoolean"
+        "xmi:id": "AddStructuralFeatureValueAction-isReplaceAll-_defaultValue"
+    comments:
+      - "Specifies whether existing values of the StructuralFeature should be removed before adding the new value."
+constraints:
+  - id: "AddStructuralFeatureValueAction-required_value"
+    name: "required_value"
+    constrainedElement:
+      - "AddStructuralFeatureValueAction"
+    comments:
+      - "A value InputPin is required."
+    specification:
+      id: "AddStructuralFeatureValueAction-required_value-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "value<>null"
+  - id: "AddStructuralFeatureValueAction-insertAt_pin"
+    name: "insertAt_pin"
+    constrainedElement:
+      - "AddStructuralFeatureValueAction"
+    comments:
+      - "AddStructuralFeatureActions adding a value to ordered StructuralFeatures must have a single InputPin for the insertion point with type UnlimitedNatural and multiplicity of 1..1 if isReplaceAll=false, and must have no Input Pin for the insertion point when the StructuralFeature is unordered."
+    specification:
+      id: "AddStructuralFeatureValueAction-insertAt_pin-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "if not structuralFeature.isOrdered then insertAt = null\nelse \n  not isReplaceAll implies\n  \tinsertAt<>null and \n  \tinsertAt->forAll(type=UnlimitedNatural and is(1,1.oclAsType(UnlimitedNatural)))\nendif\n"

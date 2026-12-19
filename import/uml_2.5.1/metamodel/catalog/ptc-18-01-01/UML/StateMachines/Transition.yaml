@@ -1,0 +1,363 @@
+kind: "Class"
+id: "Transition"
+name: "Transition"
+package: "UML::StateMachines"
+source: "ptc-18-01-01.xml"
+comments:
+  - "A Transition represents an arc between exactly one source Vertex and exactly one Target vertex (the source and targets may be the same Vertex). It may form part of a compound transition, which takes the StateMachine from one steady State configuration to another, representing the full response of the StateMachine to an occurrence of an Event that triggered it."
+generalizations:
+  - "Namespace"
+  - "RedefinableElement"
+properties:
+  - id: "Transition-container"
+    name: "container"
+    type: "Region"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_transition_container"
+    subsettedProperty:
+      - "NamedElement-namespace"
+    comments:
+      - "Designates the Region that owns this Transition."
+  - id: "Transition-effect"
+    name: "effect"
+    type: "Behavior"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    aggregation: "composite"
+    association: "A_effect_transition"
+    subsettedProperty:
+      - "Element-ownedElement"
+    comments:
+      - "Specifies an optional behavior to be performed when the Transition fires."
+  - id: "Transition-guard"
+    name: "guard"
+    type: "Constraint"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    aggregation: "composite"
+    association: "A_guard_transition"
+    subsettedProperty:
+      - "Namespace-ownedRule"
+    comments:
+      - "A guard is a Constraint that provides a fine-grained control over the firing of the Transition. The guard is evaluated when an Event occurrence is dispatched by the StateMachine. If the guard is true at that time, the Transition may be enabled, otherwise, it is disabled. Guards should be pure expressions without side effects. Guard expressions with side effects are ill formed."
+  - id: "Transition-kind"
+    name: "kind"
+    type: "TransitionKind"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    defaultValue:
+      element: "defaultValue"
+      attributes:
+        "xmi:type": "uml:InstanceValue"
+        "xmi:id": "Transition-kind-_defaultValue"
+        "type": "TransitionKind"
+        "instance": "TransitionKind-external"
+    comments:
+      - "Indicates the precise type of the Transition."
+  - id: "Transition-redefinedTransition"
+    name: "redefinedTransition"
+    type: "Transition"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_redefinedTransition_transition"
+    subsettedProperty:
+      - "RedefinableElement-redefinedElement"
+    comments:
+      - "The Transition that is redefined by this Transition."
+  - id: "Transition-redefinitionContext"
+    name: "redefinitionContext"
+    type: "Classifier"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    isReadOnly: true
+    isDerived: true
+    association: "A_redefinitionContext_transition"
+    redefinedProperty:
+      - "RedefinableElement-redefinitionContext"
+    comments:
+      - "References the Classifier in which context this element may be redefined."
+  - id: "Transition-source"
+    name: "source"
+    type: "Vertex"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_outgoing_source_vertex"
+    comments:
+      - "Designates the originating Vertex (State or Pseudostate) of the Transition."
+  - id: "Transition-target"
+    name: "target"
+    type: "Vertex"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_incoming_target_vertex"
+    comments:
+      - "Designates the target Vertex that is reached when the Transition is taken."
+  - id: "Transition-trigger"
+    name: "trigger"
+    type: "Trigger"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    aggregation: "composite"
+    association: "A_trigger_transition"
+    subsettedProperty:
+      - "Element-ownedElement"
+    comments:
+      - "Specifies the Triggers that may fire the transition."
+operations:
+  - id: "Transition-containingStateMachine"
+    name: "containingStateMachine"
+    isQuery: true
+    parameters:
+      - id: "Transition-containingStateMachine-result"
+        name: "result"
+        type: "StateMachine"
+        lower: 1
+        upper: 1
+        isOrdered: false
+        isUnique: true
+        direction: "return"
+    constraints:
+      - id: "Transition-containingStateMachine-spec"
+        name: "spec"
+        constrainedElement:
+          - "Transition-containingStateMachine"
+        specification:
+          id: "Transition-containingStateMachine-spec-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "result = (container.containingStateMachine())"
+    bodyCondition:
+      - "Transition-containingStateMachine-spec"
+    comments:
+      - "The query containingStateMachine() returns the StateMachine that contains the Transition either directly or transitively."
+  - id: "Transition-isConsistentWith"
+    name: "isConsistentWith"
+    isQuery: true
+    parameters:
+      - id: "Transition-isConsistentWith-result"
+        name: "result"
+        type: "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Boolean"
+        lower: 1
+        upper: 1
+        isOrdered: false
+        isUnique: true
+        direction: "return"
+      - id: "Transition-isConsistentWith-redefiningElement"
+        name: "redefiningElement"
+        type: "RedefinableElement"
+        lower: 1
+        upper: 1
+        isOrdered: false
+        isUnique: true
+    constraints:
+      - id: "Transition-isConsistentWith-spec"
+        name: "spec"
+        constrainedElement:
+          - "Transition-isConsistentWith"
+        specification:
+          id: "Transition-isConsistentWith-spec-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "result = (redefiningElement.oclIsKindOf(Transition) and\n  redefiningElement.oclAsType(Transition).source.redefinedTransition = source)"
+      - id: "Transition-isConsistentWith-pre"
+        name: "pre"
+        constrainedElement:
+          - "Transition-isConsistentWith"
+        specification:
+          id: "Transition-isConsistentWith-pre-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "redefiningElement.isRedefinitionContextValid(self)"
+    bodyCondition:
+      - "Transition-isConsistentWith-spec"
+    precondition:
+      - "Transition-isConsistentWith-pre"
+    redefinedOperation:
+      - "RedefinableElement-isConsistentWith"
+    comments:
+      - "The query isConsistentWith specifies that a redefining Transition is consistent with a redefined Transition provided that the source Vertex of the redefining Transition redefines the source Vertex of the redefined Transition."
+  - id: "Transition-redefinitionContext.1"
+    name: "redefinitionContext"
+    isQuery: true
+    parameters:
+      - id: "Transition-redefinitionContext.1-result"
+        name: "result"
+        type: "Classifier"
+        lower: 1
+        upper: 1
+        isOrdered: false
+        isUnique: true
+        direction: "return"
+    constraints:
+      - id: "Transition-redefinitionContext.1-spec"
+        name: "spec"
+        constrainedElement:
+          - "Transition-redefinitionContext.1"
+          - "Transition-redefinitionContext"
+        specification:
+          id: "Transition-redefinitionContext.1-spec-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "result = containingStateMachine()"
+    bodyCondition:
+      - "Transition-redefinitionContext.1-spec"
+    comments:
+      - "The redefinition context of a Transition is the nearest containing StateMachine."
+constraints:
+  - id: "Transition-state_is_external"
+    name: "state_is_external"
+    constrainedElement:
+      - "Transition"
+    comments:
+      - "A Transition with kind external can source any Vertex except entry points."
+    specification:
+      id: "Transition-state_is_external-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "(kind = TransitionKind::external) implies\n\tnot (source.oclIsKindOf(Pseudostate) and source.oclAsType(Pseudostate).kind = PseudostateKind::entryPoint)"
+  - id: "Transition-join_segment_guards"
+    name: "join_segment_guards"
+    constrainedElement:
+      - "Transition"
+    comments:
+      - "A join segment must not have Guards or Triggers."
+    specification:
+      id: "Transition-join_segment_guards-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "(target.oclIsKindOf(Pseudostate) and target.oclAsType(Pseudostate).kind = PseudostateKind::join) implies (guard = null and trigger->isEmpty())"
+  - id: "Transition-state_is_internal"
+    name: "state_is_internal"
+    constrainedElement:
+      - "Transition"
+    comments:
+      - "A Transition with kind internal must have a State as its source, and its source and target must be equal."
+    specification:
+      id: "Transition-state_is_internal-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "(kind = TransitionKind::internal) implies\n\t\t(source.oclIsKindOf (State) and source = target)"
+  - id: "Transition-outgoing_pseudostates"
+    name: "outgoing_pseudostates"
+    constrainedElement:
+      - "Transition"
+    comments:
+      - "Transitions outgoing Pseudostates may not have a Trigger."
+    specification:
+      id: "Transition-outgoing_pseudostates-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "source.oclIsKindOf(Pseudostate) and (source.oclAsType(Pseudostate).kind <> PseudostateKind::initial) implies trigger->isEmpty()"
+  - id: "Transition-join_segment_state"
+    name: "join_segment_state"
+    constrainedElement:
+      - "Transition"
+    comments:
+      - "A join segment must always originate from a State."
+    specification:
+      id: "Transition-join_segment_state-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "(target.oclIsKindOf(Pseudostate) and target.oclAsType(Pseudostate).kind = PseudostateKind::join) implies (source.oclIsKindOf(State))"
+  - id: "Transition-fork_segment_state"
+    name: "fork_segment_state"
+    constrainedElement:
+      - "Transition"
+    comments:
+      - "A fork segment must always target a State."
+    specification:
+      id: "Transition-fork_segment_state-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "(source.oclIsKindOf(Pseudostate) and  source.oclAsType(Pseudostate).kind = PseudostateKind::fork) implies (target.oclIsKindOf(State))"
+  - id: "Transition-state_is_local"
+    name: "state_is_local"
+    constrainedElement:
+      - "Transition"
+    comments:
+      - "A Transition with kind local must have a composite State or an entry point as its source."
+    specification:
+      id: "Transition-state_is_local-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "(kind = TransitionKind::local) implies\n\t\t((source.oclIsKindOf (State) and source.oclAsType(State).isComposite) or\n\t\t(source.oclIsKindOf (Pseudostate) and source.oclAsType(Pseudostate).kind = PseudostateKind::entryPoint))"
+  - id: "Transition-initial_transition"
+    name: "initial_transition"
+    constrainedElement:
+      - "Transition"
+    comments:
+      - "An initial Transition at the topmost level Region of a StateMachine that has no Trigger."
+    specification:
+      id: "Transition-initial_transition-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "(source.oclIsKindOf(Pseudostate) and container.stateMachine->notEmpty()) implies\n\ttrigger->isEmpty()\n"
+  - id: "Transition-fork_segment_guards"
+    name: "fork_segment_guards"
+    constrainedElement:
+      - "Transition"
+    comments:
+      - "A fork segment must not have Guards or Triggers."
+    specification:
+      id: "Transition-fork_segment_guards-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "(source.oclIsKindOf(Pseudostate) and source.oclAsType(Pseudostate).kind = PseudostateKind::fork) implies (guard = null and trigger->isEmpty())"
+  - id: "Transition-transition_vertices"
+    name: "transition_vertices"
+    constrainedElement:
+      - "Transition"
+    comments:
+      - "The source and target Vertices of a Transition must be contained in the same StateMachine as the Transition."
+    specification:
+      id: "Transition-transition_vertices-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "let stateMachine = self.containingStateMachine() in \nsource.containingStateMachine() = stateMachine and \ntarget.containingStateMachine() = stateMachine"

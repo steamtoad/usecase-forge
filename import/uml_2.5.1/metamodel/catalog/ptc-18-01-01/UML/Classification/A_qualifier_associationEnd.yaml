@@ -1,0 +1,8 @@
+kind: "Association"
+id: "A_qualifier_associationEnd"
+name: "A_qualifier_associationEnd"
+package: "UML::Classification"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "Property-qualifier"
+  - "Property-associationEnd"

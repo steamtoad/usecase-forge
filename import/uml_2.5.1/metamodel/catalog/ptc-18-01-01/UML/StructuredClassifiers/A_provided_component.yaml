@@ -1,0 +1,18 @@
+kind: "Association"
+id: "A_provided_component"
+name: "A_provided_component"
+package: "UML::StructuredClassifiers"
+source: "ptc-18-01-01.xml"
+isDerived: true
+memberEnds:
+  - "Component-provided"
+  - "A_provided_component-component"
+ownedEnds:
+  - id: "A_provided_component-component"
+    name: "component"
+    type: "Component"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    association: "A_provided_component"

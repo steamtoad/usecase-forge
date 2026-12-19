@@ -1,0 +1,76 @@
+kind: "Class"
+id: "Artifact"
+name: "Artifact"
+package: "UML::Deployments"
+source: "ptc-18-01-01.xml"
+comments:
+  - "An artifact is the specification of a physical piece of information that is used or produced by a software development process, or by deployment and operation of a system. Examples of artifacts include model files, source files, scripts, and binary executable files, a table in a database system, a development deliverable, or a word-processing document, a mail message.\nAn artifact is the source of a deployment to a node."
+generalizations:
+  - "Classifier"
+  - "DeployedArtifact"
+properties:
+  - id: "Artifact-fileName"
+    name: "fileName"
+    type: "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#String"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    comments:
+      - "A concrete name that is used to refer to the Artifact in a physical context. Example: file system name, universal resource locator."
+  - id: "Artifact-manifestation"
+    name: "manifestation"
+    type: "Manifestation"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    aggregation: "composite"
+    association: "A_manifestation_artifact"
+    subsettedProperty:
+      - "Element-ownedElement"
+      - "NamedElement-clientDependency"
+    comments:
+      - "The set of model elements that are manifested in the Artifact. That is, these model elements are utilized in the construction (or generation) of the artifact."
+  - id: "Artifact-nestedArtifact"
+    name: "nestedArtifact"
+    type: "Artifact"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    aggregation: "composite"
+    association: "A_nestedArtifact_artifact"
+    subsettedProperty:
+      - "Namespace-ownedMember"
+    comments:
+      - "The Artifacts that are defined (nested) within the Artifact. The association is a specialization of the ownedMember association from Namespace to NamedElement."
+  - id: "Artifact-ownedAttribute"
+    name: "ownedAttribute"
+    type: "Property"
+    lower: 0
+    upper: "*"
+    isOrdered: true
+    isUnique: true
+    aggregation: "composite"
+    association: "A_ownedAttribute_artifact"
+    subsettedProperty:
+      - "Classifier-attribute"
+      - "Namespace-ownedMember"
+    comments:
+      - "The attributes or association ends defined for the Artifact. The association is a specialization of the ownedMember association."
+  - id: "Artifact-ownedOperation"
+    name: "ownedOperation"
+    type: "Operation"
+    lower: 0
+    upper: "*"
+    isOrdered: true
+    isUnique: true
+    aggregation: "composite"
+    association: "A_ownedOperation_artifact"
+    subsettedProperty:
+      - "A_redefinitionContext_redefinableElement-redefinableElement"
+      - "Classifier-feature"
+      - "Namespace-ownedMember"
+    comments:
+      - "The Operations defined for the Artifact. The association is a specialization of the ownedMember association."

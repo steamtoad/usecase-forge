@@ -1,0 +1,8 @@
+kind: "Association"
+id: "A_node_activity"
+name: "A_node_activity"
+package: "UML::Activities"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "Activity-node"
+  - "ActivityNode-activity"

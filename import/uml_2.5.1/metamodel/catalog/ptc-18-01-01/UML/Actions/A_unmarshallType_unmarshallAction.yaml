@@ -1,0 +1,17 @@
+kind: "Association"
+id: "A_unmarshallType_unmarshallAction"
+name: "A_unmarshallType_unmarshallAction"
+package: "UML::Actions"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "UnmarshallAction-unmarshallType"
+  - "A_unmarshallType_unmarshallAction-unmarshallAction"
+ownedEnds:
+  - id: "A_unmarshallType_unmarshallAction-unmarshallAction"
+    name: "unmarshallAction"
+    type: "UnmarshallAction"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    association: "A_unmarshallType_unmarshallAction"

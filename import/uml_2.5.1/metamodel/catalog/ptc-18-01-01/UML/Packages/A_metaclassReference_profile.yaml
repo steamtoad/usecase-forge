@@ -1,0 +1,19 @@
+kind: "Association"
+id: "A_metaclassReference_profile"
+name: "A_metaclassReference_profile"
+package: "UML::Packages"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "Profile-metaclassReference"
+  - "A_metaclassReference_profile-profile"
+ownedEnds:
+  - id: "A_metaclassReference_profile-profile"
+    name: "profile"
+    type: "Profile"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_metaclassReference_profile"
+    subsettedProperty:
+      - "ElementImport-importingNamespace"

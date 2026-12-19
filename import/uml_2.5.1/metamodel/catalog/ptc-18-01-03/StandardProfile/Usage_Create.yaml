@@ -1,0 +1,18 @@
+kind: "Extension"
+id: "Usage_Create"
+name: "Usage_Create"
+package: "StandardProfile"
+source: "ptc-18-01-03.xml"
+memberEnds:
+  - "Usage_Create-extension_Create"
+  - "Create-base_Usage"
+ownedEnds:
+  - id: "Usage_Create-extension_Create"
+    name: "extension_Create"
+    type: "Create"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    aggregation: "composite"
+    association: "Usage_Create"

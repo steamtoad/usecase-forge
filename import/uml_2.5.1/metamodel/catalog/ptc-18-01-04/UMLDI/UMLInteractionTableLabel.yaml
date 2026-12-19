@@ -1,0 +1,15 @@
+kind: "Class"
+id: "UMLInteractionTableLabel"
+name: "UMLInteractionTableLabel"
+package: "UMLDI"
+source: "ptc-18-01-04.xml"
+generalizations:
+  - "UMLLabel"
+properties:
+  - id: "UMLInteractionTableLabel-kind"
+    name: "kind"
+    type: "UMLInteractionTableLabelKind"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true

@@ -1,0 +1,86 @@
+kind: "Class"
+id: "CreateObjectAction"
+name: "CreateObjectAction"
+package: "UML::Actions"
+source: "ptc-18-01-01.xml"
+comments:
+  - "A CreateObjectAction is an Action that creates an instance of the specified Classifier."
+generalizations:
+  - "Action"
+properties:
+  - id: "CreateObjectAction-classifier"
+    name: "classifier"
+    type: "Classifier"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_classifier_createObjectAction"
+    comments:
+      - "The Classifier to be instantiated."
+  - id: "CreateObjectAction-result"
+    name: "result"
+    type: "OutputPin"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    aggregation: "composite"
+    association: "A_result_createObjectAction"
+    subsettedProperty:
+      - "Action-output"
+    comments:
+      - "The OutputPin on which the newly created object is placed."
+constraints:
+  - id: "CreateObjectAction-classifier_not_abstract"
+    name: "classifier_not_abstract"
+    constrainedElement:
+      - "CreateObjectAction"
+    comments:
+      - "The classifier cannot be abstract."
+    specification:
+      id: "CreateObjectAction-classifier_not_abstract-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "not classifier.isAbstract "
+  - id: "CreateObjectAction-multiplicity"
+    name: "multiplicity"
+    constrainedElement:
+      - "CreateObjectAction"
+    comments:
+      - "The multiplicity of the result OutputPin is 1..1."
+    specification:
+      id: "CreateObjectAction-multiplicity-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "result.is(1,1)"
+  - id: "CreateObjectAction-classifier_not_association_class"
+    name: "classifier_not_association_class"
+    constrainedElement:
+      - "CreateObjectAction"
+    comments:
+      - "The classifier cannot be an AssociationClass."
+    specification:
+      id: "CreateObjectAction-classifier_not_association_class-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "not classifier.oclIsKindOf(AssociationClass)"
+  - id: "CreateObjectAction-same_type"
+    name: "same_type"
+    constrainedElement:
+      - "CreateObjectAction"
+    comments:
+      - "The type of the result OutputPin must be the same as the classifier of the CreateObjectAction."
+    specification:
+      id: "CreateObjectAction-same_type-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "result.type = classifier"

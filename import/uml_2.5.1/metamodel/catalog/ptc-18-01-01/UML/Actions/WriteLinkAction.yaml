@@ -1,0 +1,24 @@
+kind: "Class"
+id: "WriteLinkAction"
+name: "WriteLinkAction"
+package: "UML::Actions"
+source: "ptc-18-01-01.xml"
+isAbstract: true
+comments:
+  - "WriteLinkAction is an abstract class for LinkActions that create and destroy links."
+generalizations:
+  - "LinkAction"
+constraints:
+  - id: "WriteLinkAction-allow_access"
+    name: "allow_access"
+    constrainedElement:
+      - "WriteLinkAction"
+    comments:
+      - "The visibility of at least one end must allow access from the context Classifier of the WriteLinkAction."
+    specification:
+      id: "WriteLinkAction-allow_access-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "endData.end->exists(end |\n  end.type=_'context' or\n  end.visibility=VisibilityKind::public or \n  end.visibility=VisibilityKind::protected and\n  endData.end->exists(other | \n    other<>end and _'context'.conformsTo(other.type.oclAsType(Classifier))))\n"

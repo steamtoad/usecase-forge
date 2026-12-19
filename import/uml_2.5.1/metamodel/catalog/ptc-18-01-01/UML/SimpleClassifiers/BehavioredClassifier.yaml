@@ -1,0 +1,64 @@
+kind: "Class"
+id: "BehavioredClassifier"
+name: "BehavioredClassifier"
+package: "UML::SimpleClassifiers"
+source: "ptc-18-01-01.xml"
+isAbstract: true
+comments:
+  - "A BehavioredClassifier may have InterfaceRealizations, and owns a set of Behaviors one of which may specify the behavior of the BehavioredClassifier itself."
+generalizations:
+  - "Classifier"
+properties:
+  - id: "BehavioredClassifier-classifierBehavior"
+    name: "classifierBehavior"
+    type: "Behavior"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_classifierBehavior_behavioredClassifier"
+    subsettedProperty:
+      - "BehavioredClassifier-ownedBehavior"
+    comments:
+      - "A Behavior that specifies the behavior of the BehavioredClassifier itself."
+  - id: "BehavioredClassifier-interfaceRealization"
+    name: "interfaceRealization"
+    type: "InterfaceRealization"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    aggregation: "composite"
+    association: "A_interfaceRealization_implementingClassifier"
+    subsettedProperty:
+      - "Element-ownedElement"
+      - "NamedElement-clientDependency"
+    comments:
+      - "The set of InterfaceRealizations owned by the BehavioredClassifier. Interface realizations reference the Interfaces of which the BehavioredClassifier is an implementation."
+  - id: "BehavioredClassifier-ownedBehavior"
+    name: "ownedBehavior"
+    type: "Behavior"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    aggregation: "composite"
+    association: "A_ownedBehavior_behavioredClassifier"
+    subsettedProperty:
+      - "Namespace-ownedMember"
+    comments:
+      - "Behaviors owned by a BehavioredClassifier."
+constraints:
+  - id: "BehavioredClassifier-class_behavior"
+    name: "class_behavior"
+    constrainedElement:
+      - "BehavioredClassifier"
+    comments:
+      - "If a behavior is classifier behavior, it does not have a specification."
+    specification:
+      id: "BehavioredClassifier-class_behavior-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "classifierBehavior->notEmpty() implies classifierBehavior.specification->isEmpty()"

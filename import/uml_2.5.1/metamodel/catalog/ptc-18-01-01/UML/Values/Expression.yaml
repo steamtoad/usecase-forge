@@ -1,0 +1,32 @@
+kind: "Class"
+id: "Expression"
+name: "Expression"
+package: "UML::Values"
+source: "ptc-18-01-01.xml"
+comments:
+  - "An Expression represents a node in an expression tree, which may be non-terminal or terminal. It defines a symbol, and has a possibly empty sequence of operands that are ValueSpecifications. It denotes a (possibly empty) set of values when evaluated in a context."
+generalizations:
+  - "ValueSpecification"
+properties:
+  - id: "Expression-operand"
+    name: "operand"
+    type: "ValueSpecification"
+    lower: 0
+    upper: "*"
+    isOrdered: true
+    isUnique: true
+    aggregation: "composite"
+    association: "A_operand_expression"
+    subsettedProperty:
+      - "Element-ownedElement"
+    comments:
+      - "Specifies a sequence of operand ValueSpecifications."
+  - id: "Expression-symbol"
+    name: "symbol"
+    type: "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#String"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    comments:
+      - "The symbol associated with this node in the expression tree."

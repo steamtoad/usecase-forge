@@ -1,0 +1,143 @@
+kind: "Class"
+id: "Activity"
+name: "Activity"
+package: "UML::Activities"
+source: "ptc-18-01-01.xml"
+comments:
+  - "An Activity is the specification of parameterized Behavior as the coordinated sequencing of subordinate units."
+generalizations:
+  - "Behavior"
+properties:
+  - id: "Activity-edge"
+    name: "edge"
+    type: "ActivityEdge"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    aggregation: "composite"
+    association: "A_edge_activity"
+    subsettedProperty:
+      - "Element-ownedElement"
+    comments:
+      - "ActivityEdges expressing flow between the nodes of the Activity."
+  - id: "Activity-group"
+    name: "group"
+    type: "ActivityGroup"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    aggregation: "composite"
+    association: "A_group_inActivity"
+    subsettedProperty:
+      - "Element-ownedElement"
+    comments:
+      - "Top-level ActivityGroups in the Activity."
+  - id: "Activity-isReadOnly"
+    name: "isReadOnly"
+    type: "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Boolean"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    defaultValue:
+      element: "defaultValue"
+      attributes:
+        "xmi:type": "uml:LiteralBoolean"
+        "xmi:id": "Activity-isReadOnly-_defaultValue"
+    comments:
+      - "If true, this Activity must not make any changes to objects. The default is false (an Activity may make nonlocal changes). (This is an assertion, not an executable property. It may be used by an execution engine to optimize model execution. If the assertion is violated by the Activity, then the model is ill-formed.) "
+  - id: "Activity-isSingleExecution"
+    name: "isSingleExecution"
+    type: "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Boolean"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    defaultValue:
+      element: "defaultValue"
+      attributes:
+        "xmi:type": "uml:LiteralBoolean"
+        "xmi:id": "Activity-isSingleExecution-_defaultValue"
+    comments:
+      - "If true, all invocations of the Activity are handled by the same execution."
+  - id: "Activity-node"
+    name: "node"
+    type: "ActivityNode"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    aggregation: "composite"
+    association: "A_node_activity"
+    subsettedProperty:
+      - "Element-ownedElement"
+    comments:
+      - "ActivityNodes coordinated by the Activity."
+  - id: "Activity-partition"
+    name: "partition"
+    type: "ActivityPartition"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    association: "A_partition_activity"
+    subsettedProperty:
+      - "Activity-group"
+    comments:
+      - "Top-level ActivityPartitions in the Activity."
+  - id: "Activity-structuredNode"
+    name: "structuredNode"
+    type: "StructuredActivityNode"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    aggregation: "composite"
+    association: "A_structuredNode_activity"
+    subsettedProperty:
+      - "Activity-group"
+      - "Activity-node"
+    comments:
+      - "Top-level StructuredActivityNodes in the Activity."
+  - id: "Activity-variable"
+    name: "variable"
+    type: "Variable"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    aggregation: "composite"
+    association: "A_variable_activityScope"
+    subsettedProperty:
+      - "Namespace-ownedMember"
+    comments:
+      - "Top-level Variables defined by the Activity."
+constraints:
+  - id: "Activity-maximum_one_parameter_node"
+    name: "maximum_one_parameter_node"
+    constrainedElement:
+      - "Activity"
+    comments:
+      - "A Parameter with direction other than inout must have exactly one ActivityParameterNode in an Activity."
+    specification:
+      id: "Activity-maximum_one_parameter_node-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "ownedParameter->forAll(p | \n   p.direction <> ParameterDirectionKind::inout implies node->select(\n       oclIsKindOf(ActivityParameterNode) and oclAsType(ActivityParameterNode).parameter = p)->size()= 1)"
+  - id: "Activity-maximum_two_parameter_nodes"
+    name: "maximum_two_parameter_nodes"
+    constrainedElement:
+      - "Activity"
+    comments:
+      - "A Parameter with direction inout must have exactly two ActivityParameterNodes in an Activity, at most one with incoming ActivityEdges and at most one with outgoing ActivityEdges."
+    specification:
+      id: "Activity-maximum_two_parameter_nodes-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "ownedParameter->forAll(p | \np.direction = ParameterDirectionKind::inout implies\nlet associatedNodes : Set(ActivityNode) = node->select(\n       oclIsKindOf(ActivityParameterNode) and oclAsType(ActivityParameterNode).parameter = p) in \n  associatedNodes->size()=2 and\n  associatedNodes->select(incoming->notEmpty())->size()<=1 and\n  associatedNodes->select(outgoing->notEmpty())->size()<=1\n)\n"

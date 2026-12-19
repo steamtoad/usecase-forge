@@ -1,0 +1,43 @@
+kind: "Class"
+id: "UMLStyle"
+name: "UMLStyle"
+package: "UMLDI"
+source: "ptc-18-01-04.xml"
+comments:
+  - "The most general class for Styles in UML."
+generalizations:
+  - "http://www.omg.org/spec/DD/20131001/DI.xmi#Style"
+  - "http://www.omg.org/spec/UML/20161101/UML.xmi#PackageableElement"
+properties:
+  - id: "UMLStyle-fontName"
+    name: "fontName"
+    type: "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#String"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    comments:
+      - "Name of a font used to render strings."
+  - id: "UMLStyle-fontSize"
+    name: "fontSize"
+    type: "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Real"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    comments:
+      - "Size of a font for rendering strings, given in typographical points."
+constraints:
+  - id: "UMLStyle-fontsize_positive"
+    name: "fontsize_positive"
+    constrainedElement:
+      - "UMLStyle"
+    comments:
+      - "fontSize must be greater than zero."
+    specification:
+      id: "UMLStyle-fontsize_positive-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "fontSize > 0"

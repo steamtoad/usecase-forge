@@ -1,0 +1,118 @@
+kind: "Class"
+id: "ProtocolTransition"
+name: "ProtocolTransition"
+package: "UML::StateMachines"
+source: "ptc-18-01-01.xml"
+comments:
+  - "A ProtocolTransition specifies a legal Transition for an Operation. Transitions of ProtocolStateMachines have the following information: a pre-condition (guard), a Trigger, and a post-condition. Every ProtocolTransition is associated with at most one BehavioralFeature belonging to the context Classifier of the ProtocolStateMachine."
+generalizations:
+  - "Transition"
+properties:
+  - id: "ProtocolTransition-postCondition"
+    name: "postCondition"
+    type: "Constraint"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    aggregation: "composite"
+    association: "A_postCondition_owningTransition"
+    subsettedProperty:
+      - "Namespace-ownedRule"
+    comments:
+      - "Specifies the post condition of the Transition which is the Condition that should be obtained once the Transition is triggered. This post condition is part of the post condition of the Operation connected to the Transition."
+  - id: "ProtocolTransition-preCondition"
+    name: "preCondition"
+    type: "Constraint"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    aggregation: "composite"
+    association: "A_preCondition_protocolTransition"
+    subsettedProperty:
+      - "Transition-guard"
+    comments:
+      - "Specifies the precondition of the Transition. It specifies the Condition that should be verified before triggering the Transition. This guard condition added to the source State will be evaluated as part of the precondition of the Operation referred by the Transition if any."
+  - id: "ProtocolTransition-referred"
+    name: "referred"
+    type: "Operation"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    isReadOnly: true
+    isDerived: true
+    association: "A_referred_protocolTransition"
+    comments:
+      - "This association refers to the associated Operation. It is derived from the Operation of the CallEvent Trigger when applicable."
+operations:
+  - id: "ProtocolTransition-referred.1"
+    name: "referred"
+    isQuery: true
+    parameters:
+      - id: "ProtocolTransition-referred.1-result"
+        name: "result"
+        type: "Operation"
+        lower: 0
+        upper: "*"
+        isOrdered: false
+        isUnique: true
+        direction: "return"
+    constraints:
+      - id: "ProtocolTransition-referred.1-spec"
+        name: "spec"
+        constrainedElement:
+          - "ProtocolTransition-referred.1"
+          - "ProtocolTransition-referred"
+        specification:
+          id: "ProtocolTransition-referred.1-spec-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "result = (trigger->collect(event)->select(oclIsKindOf(CallEvent))->collect(oclAsType(CallEvent).operation)->asSet())"
+    bodyCondition:
+      - "ProtocolTransition-referred.1-spec"
+    comments:
+      - "Derivation for ProtocolTransition::/referred"
+constraints:
+  - id: "ProtocolTransition-refers_to_operation"
+    name: "refers_to_operation"
+    constrainedElement:
+      - "ProtocolTransition"
+    comments:
+      - "If a ProtocolTransition refers to an Operation (i.e., has a CallEvent trigger corresponding to an Operation), then that Operation should apply to the context Classifier of the StateMachine of the ProtocolTransition."
+    specification:
+      id: "ProtocolTransition-refers_to_operation-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "if (referred()->notEmpty() and containingStateMachine()._'context'->notEmpty()) then \n    containingStateMachine()._'context'.oclAsType(BehavioredClassifier).allFeatures()->includesAll(referred())\nelse true endif"
+  - id: "ProtocolTransition-associated_actions"
+    name: "associated_actions"
+    constrainedElement:
+      - "ProtocolTransition"
+    comments:
+      - "A ProtocolTransition never has associated Behaviors."
+    specification:
+      id: "ProtocolTransition-associated_actions-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "effect = null"
+  - id: "ProtocolTransition-belongs_to_psm"
+    name: "belongs_to_psm"
+    constrainedElement:
+      - "ProtocolTransition"
+    comments:
+      - "A ProtocolTransition always belongs to a ProtocolStateMachine."
+    specification:
+      id: "ProtocolTransition-belongs_to_psm-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "container.belongsToPSM()"

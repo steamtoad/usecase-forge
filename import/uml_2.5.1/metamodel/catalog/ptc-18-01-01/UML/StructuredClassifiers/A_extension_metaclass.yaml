@@ -1,0 +1,9 @@
+kind: "Association"
+id: "A_extension_metaclass"
+name: "A_extension_metaclass"
+package: "UML::StructuredClassifiers"
+source: "ptc-18-01-01.xml"
+isDerived: true
+memberEnds:
+  - "Class-extension"
+  - "Extension-metaclass"

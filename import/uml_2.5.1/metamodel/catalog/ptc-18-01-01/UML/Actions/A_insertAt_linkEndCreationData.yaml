@@ -1,0 +1,17 @@
+kind: "Association"
+id: "A_insertAt_linkEndCreationData"
+name: "A_insertAt_linkEndCreationData"
+package: "UML::Actions"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "LinkEndCreationData-insertAt"
+  - "A_insertAt_linkEndCreationData-linkEndCreationData"
+ownedEnds:
+  - id: "A_insertAt_linkEndCreationData-linkEndCreationData"
+    name: "linkEndCreationData"
+    type: "LinkEndCreationData"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_insertAt_linkEndCreationData"

@@ -1,0 +1,20 @@
+kind: "Association"
+id: "A_inheritedMember_inheritingClassifier"
+name: "A_inheritedMember_inheritingClassifier"
+package: "UML::Classification"
+source: "ptc-18-01-01.xml"
+isDerived: true
+memberEnds:
+  - "Classifier-inheritedMember"
+  - "A_inheritedMember_inheritingClassifier-inheritingClassifier"
+ownedEnds:
+  - id: "A_inheritedMember_inheritingClassifier-inheritingClassifier"
+    name: "inheritingClassifier"
+    type: "Classifier"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    association: "A_inheritedMember_inheritingClassifier"
+    subsettedProperty:
+      - "A_member_memberNamespace-memberNamespace"

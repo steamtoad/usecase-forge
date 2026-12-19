@@ -1,0 +1,35 @@
+kind: "Class"
+id: "UMLEdge"
+name: "UMLEdge"
+package: "UMLDI"
+source: "ptc-18-01-04.xml"
+comments:
+  - "The most general class for UML diagram elements that are rendered as lines."
+generalizations:
+  - "http://www.omg.org/spec/DD/20131001/DI.xmi#Edge"
+  - "UMLDiagramElement"
+properties:
+  - id: "UMLEdge-source"
+    name: "source"
+    type: "UMLDiagramElement"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_UMLEdge_source_sourceEdge"
+    redefinedProperty:
+      - "http://www.omg.org/spec/DD/20131001/DI.xmi#Edge-source"
+    comments:
+      - "Restricts the sources of UMLEdges to UMLDiagramElements."
+  - id: "UMLEdge-target"
+    name: "target"
+    type: "UMLDiagramElement"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_UMLEdge_target_targetEdge"
+    redefinedProperty:
+      - "http://www.omg.org/spec/DD/20131001/DI.xmi#Edge-target"
+    comments:
+      - "Restricts the targets of UMLEdges to UMLDiagramElements."

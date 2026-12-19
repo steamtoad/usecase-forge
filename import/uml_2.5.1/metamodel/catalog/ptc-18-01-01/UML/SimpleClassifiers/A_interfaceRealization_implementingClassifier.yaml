@@ -1,0 +1,8 @@
+kind: "Association"
+id: "A_interfaceRealization_implementingClassifier"
+name: "A_interfaceRealization_implementingClassifier"
+package: "UML::SimpleClassifiers"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "BehavioredClassifier-interfaceRealization"
+  - "InterfaceRealization-implementingClassifier"

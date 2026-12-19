@@ -1,0 +1,34 @@
+kind: "Class"
+id: "InvocationAction"
+name: "InvocationAction"
+package: "UML::Actions"
+source: "ptc-18-01-01.xml"
+isAbstract: true
+comments:
+  - "InvocationAction is an abstract class for the various actions that request Behavior invocation.\r\n"
+generalizations:
+  - "Action"
+properties:
+  - id: "InvocationAction-argument"
+    name: "argument"
+    type: "InputPin"
+    lower: 0
+    upper: "*"
+    isOrdered: true
+    isUnique: true
+    aggregation: "composite"
+    association: "A_argument_invocationAction"
+    subsettedProperty:
+      - "Action-input"
+    comments:
+      - "The InputPins that provide the argument values passed in the invocation request."
+  - id: "InvocationAction-onPort"
+    name: "onPort"
+    type: "Port"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_onPort_invocationAction"
+    comments:
+      - "For CallOperationActions, SendSignalActions, and SendObjectActions, an optional Port of the target object through which the invocation request is sent."

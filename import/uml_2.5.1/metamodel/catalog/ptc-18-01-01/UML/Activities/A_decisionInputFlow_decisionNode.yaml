@@ -1,0 +1,17 @@
+kind: "Association"
+id: "A_decisionInputFlow_decisionNode"
+name: "A_decisionInputFlow_decisionNode"
+package: "UML::Activities"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "DecisionNode-decisionInputFlow"
+  - "A_decisionInputFlow_decisionNode-decisionNode"
+ownedEnds:
+  - id: "A_decisionInputFlow_decisionNode-decisionNode"
+    name: "decisionNode"
+    type: "DecisionNode"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_decisionInputFlow_decisionNode"

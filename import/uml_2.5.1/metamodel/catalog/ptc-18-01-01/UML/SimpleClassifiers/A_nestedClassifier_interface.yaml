@@ -1,0 +1,20 @@
+kind: "Association"
+id: "A_nestedClassifier_interface"
+name: "A_nestedClassifier_interface"
+package: "UML::SimpleClassifiers"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "Interface-nestedClassifier"
+  - "A_nestedClassifier_interface-interface"
+ownedEnds:
+  - id: "A_nestedClassifier_interface-interface"
+    name: "interface"
+    type: "Interface"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_nestedClassifier_interface"
+    subsettedProperty:
+      - "NamedElement-namespace"
+      - "RedefinableElement-redefinitionContext"

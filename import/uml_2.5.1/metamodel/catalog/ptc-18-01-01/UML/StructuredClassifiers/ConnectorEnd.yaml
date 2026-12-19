@@ -1,0 +1,125 @@
+kind: "Class"
+id: "ConnectorEnd"
+name: "ConnectorEnd"
+package: "UML::StructuredClassifiers"
+source: "ptc-18-01-01.xml"
+comments:
+  - "A ConnectorEnd is an endpoint of a Connector, which attaches the Connector to a ConnectableElement."
+generalizations:
+  - "MultiplicityElement"
+properties:
+  - id: "ConnectorEnd-definingEnd"
+    name: "definingEnd"
+    type: "Property"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    isReadOnly: true
+    isDerived: true
+    association: "A_definingEnd_connectorEnd"
+    comments:
+      - "A derived property referencing the corresponding end on the Association which types the Connector owing this ConnectorEnd, if any. It is derived by selecting the end at the same place in the ordering of Association ends as this ConnectorEnd."
+  - id: "ConnectorEnd-partWithPort"
+    name: "partWithPort"
+    type: "Property"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_partWithPort_connectorEnd"
+    comments:
+      - "Indicates the role of the internal structure of a Classifier with the Port to which the ConnectorEnd is attached."
+  - id: "ConnectorEnd-role"
+    name: "role"
+    type: "ConnectableElement"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_end_role"
+    comments:
+      - "The ConnectableElement attached at this ConnectorEnd. When an instance of the containing Classifier is created, a link may (depending on the multiplicities) be created to an instance of the Classifier that types this ConnectableElement."
+operations:
+  - id: "ConnectorEnd-definingEnd.1"
+    name: "definingEnd"
+    isQuery: true
+    parameters:
+      - id: "ConnectorEnd-definingEnd.1-result"
+        name: "result"
+        type: "Property"
+        lower: 0
+        upper: 1
+        isOrdered: false
+        isUnique: true
+        direction: "return"
+    constraints:
+      - id: "ConnectorEnd-definingEnd.1-spec"
+        name: "spec"
+        constrainedElement:
+          - "ConnectorEnd-definingEnd.1"
+          - "ConnectorEnd-definingEnd"
+        specification:
+          id: "ConnectorEnd-definingEnd.1-spec-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "result = (if connector.type = null \nthen\n  null \nelse\n  let index : Integer = connector.end->indexOf(self) in\n    connector.type.memberEnd->at(index)\nendif)"
+    bodyCondition:
+      - "ConnectorEnd-definingEnd.1-spec"
+    comments:
+      - "Derivation for ConnectorEnd::/definingEnd : Property"
+constraints:
+  - id: "ConnectorEnd-role_and_part_with_port"
+    name: "role_and_part_with_port"
+    constrainedElement:
+      - "ConnectorEnd"
+    comments:
+      - "If a ConnectorEnd references a partWithPort, then the role must be a Port that is defined or inherited by the type of the partWithPort."
+    specification:
+      id: "ConnectorEnd-role_and_part_with_port-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "partWithPort->notEmpty() implies \n  (role.oclIsKindOf(Port) and partWithPort.type.oclAsType(Namespace).member->includes(role))"
+  - id: "ConnectorEnd-part_with_port_empty"
+    name: "part_with_port_empty"
+    constrainedElement:
+      - "ConnectorEnd"
+    comments:
+      - "If a ConnectorEnd is attached to a Port of the containing Classifier, partWithPort will be empty."
+    specification:
+      id: "ConnectorEnd-part_with_port_empty-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "(role.oclIsKindOf(Port) and role.owner = connector.owner) implies partWithPort->isEmpty()"
+  - id: "ConnectorEnd-multiplicity"
+    name: "multiplicity"
+    constrainedElement:
+      - "ConnectorEnd"
+    comments:
+      - "The multiplicity of the ConnectorEnd may not be more general than the multiplicity of the corresponding end of the Association typing the owning Connector, if any."
+    specification:
+      id: "ConnectorEnd-multiplicity-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "self.compatibleWith(definingEnd)"
+  - id: "ConnectorEnd-self_part_with_port"
+    name: "self_part_with_port"
+    constrainedElement:
+      - "ConnectorEnd"
+    comments:
+      - "The Property held in self.partWithPort must not be a Port."
+    specification:
+      id: "ConnectorEnd-self_part_with_port-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "partWithPort->notEmpty() implies not partWithPort.oclIsKindOf(Port)"

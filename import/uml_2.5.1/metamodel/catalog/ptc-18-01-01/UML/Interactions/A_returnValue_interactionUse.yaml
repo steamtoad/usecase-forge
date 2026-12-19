@@ -1,0 +1,19 @@
+kind: "Association"
+id: "A_returnValue_interactionUse"
+name: "A_returnValue_interactionUse"
+package: "UML::Interactions"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "InteractionUse-returnValue"
+  - "A_returnValue_interactionUse-interactionUse"
+ownedEnds:
+  - id: "A_returnValue_interactionUse-interactionUse"
+    name: "interactionUse"
+    type: "InteractionUse"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_returnValue_interactionUse"
+    subsettedProperty:
+      - "Element-owner"

@@ -1,0 +1,18 @@
+kind: "Extension"
+id: "Component_Implement"
+name: "Component_Implement"
+package: "StandardProfile"
+source: "ptc-18-01-03.xml"
+memberEnds:
+  - "Component_Implement-extension_Implement"
+  - "Implement-base_Component"
+ownedEnds:
+  - id: "Component_Implement-extension_Implement"
+    name: "extension_Implement"
+    type: "Implement"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    aggregation: "composite"
+    association: "Component_Implement"

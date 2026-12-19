@@ -1,0 +1,8 @@
+kind: "Association"
+id: "A_parameterSubstitution_templateBinding"
+name: "A_parameterSubstitution_templateBinding"
+package: "UML::CommonStructure"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "TemplateBinding-parameterSubstitution"
+  - "TemplateParameterSubstitution-templateBinding"

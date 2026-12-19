@@ -1,0 +1,19 @@
+kind: "Association"
+id: "A_appliedProfile_profileApplication"
+name: "A_appliedProfile_profileApplication"
+package: "UML::Packages"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "ProfileApplication-appliedProfile"
+  - "A_appliedProfile_profileApplication-profileApplication"
+ownedEnds:
+  - id: "A_appliedProfile_profileApplication-profileApplication"
+    name: "profileApplication"
+    type: "ProfileApplication"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    association: "A_appliedProfile_profileApplication"
+    subsettedProperty:
+      - "A_target_directedRelationship-directedRelationship"

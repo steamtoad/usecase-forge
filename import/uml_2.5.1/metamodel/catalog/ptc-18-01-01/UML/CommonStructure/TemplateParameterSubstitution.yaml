@@ -1,0 +1,70 @@
+kind: "Class"
+id: "TemplateParameterSubstitution"
+name: "TemplateParameterSubstitution"
+package: "UML::CommonStructure"
+source: "ptc-18-01-01.xml"
+comments:
+  - "A TemplateParameterSubstitution relates the actual parameter to a formal TemplateParameter as part of a template binding."
+generalizations:
+  - "Element"
+properties:
+  - id: "TemplateParameterSubstitution-actual"
+    name: "actual"
+    type: "ParameterableElement"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_actual_templateParameterSubstitution"
+    comments:
+      - "The ParameterableElement that is the actual parameter for this TemplateParameterSubstitution."
+  - id: "TemplateParameterSubstitution-formal"
+    name: "formal"
+    type: "TemplateParameter"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_formal_templateParameterSubstitution"
+    comments:
+      - "The formal TemplateParameter that is associated with this TemplateParameterSubstitution."
+  - id: "TemplateParameterSubstitution-ownedActual"
+    name: "ownedActual"
+    type: "ParameterableElement"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    aggregation: "composite"
+    association: "A_ownedActual_owningTemplateParameterSubstitution"
+    subsettedProperty:
+      - "Element-ownedElement"
+      - "TemplateParameterSubstitution-actual"
+    comments:
+      - "The ParameterableElement that is owned by this TemplateParameterSubstitution as its actual parameter."
+  - id: "TemplateParameterSubstitution-templateBinding"
+    name: "templateBinding"
+    type: "TemplateBinding"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_parameterSubstitution_templateBinding"
+    subsettedProperty:
+      - "Element-owner"
+    comments:
+      - "The TemplateBinding that owns this TemplateParameterSubstitution."
+constraints:
+  - id: "TemplateParameterSubstitution-must_be_compatible"
+    name: "must_be_compatible"
+    constrainedElement:
+      - "TemplateParameterSubstitution"
+    comments:
+      - "The actual ParameterableElement must be compatible with the formal TemplateParameter, e.g., the actual ParameterableElement for a Class TemplateParameter must be a Class."
+    specification:
+      id: "TemplateParameterSubstitution-must_be_compatible-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "actual->forAll(a | a.isCompatibleWith(formal.parameteredElement))"

@@ -1,0 +1,21 @@
+kind: "Association"
+id: "A_supplier_supplierDependency"
+name: "A_supplier_supplierDependency"
+package: "UML::CommonStructure"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "Dependency-supplier"
+  - "A_supplier_supplierDependency-supplierDependency"
+ownedEnds:
+  - id: "A_supplier_supplierDependency-supplierDependency"
+    name: "supplierDependency"
+    type: "Dependency"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    association: "A_supplier_supplierDependency"
+    subsettedProperty:
+      - "A_target_directedRelationship-directedRelationship"
+    comments:
+      - "Indicates the dependencies that reference the supplier."

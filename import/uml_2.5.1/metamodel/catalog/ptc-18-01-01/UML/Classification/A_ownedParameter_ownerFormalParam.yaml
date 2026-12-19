@@ -1,0 +1,19 @@
+kind: "Association"
+id: "A_ownedParameter_ownerFormalParam"
+name: "A_ownedParameter_ownerFormalParam"
+package: "UML::Classification"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "BehavioralFeature-ownedParameter"
+  - "A_ownedParameter_ownerFormalParam-ownerFormalParam"
+ownedEnds:
+  - id: "A_ownedParameter_ownerFormalParam-ownerFormalParam"
+    name: "ownerFormalParam"
+    type: "BehavioralFeature"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_ownedParameter_ownerFormalParam"
+    subsettedProperty:
+      - "NamedElement-namespace"

@@ -1,0 +1,17 @@
+kind: "Association"
+id: "A_represented_representation"
+name: "A_represented_representation"
+package: "UML::InformationFlows"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "InformationItem-represented"
+  - "A_represented_representation-representation"
+ownedEnds:
+  - id: "A_represented_representation-representation"
+    name: "representation"
+    type: "InformationItem"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    association: "A_represented_representation"

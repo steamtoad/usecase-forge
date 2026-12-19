@@ -1,0 +1,14 @@
+kind: "Stereotype"
+id: "Implement"
+name: "Implement"
+package: "StandardProfile"
+source: "ptc-18-01-03.xml"
+properties:
+  - id: "Implement-base_Component"
+    name: "base_Component"
+    type: "http://www.omg.org/spec/UML/20161101/UML.xmi#Component"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "Component_Implement"

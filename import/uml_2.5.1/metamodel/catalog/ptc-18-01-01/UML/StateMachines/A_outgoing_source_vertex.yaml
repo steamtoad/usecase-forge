@@ -1,0 +1,8 @@
+kind: "Association"
+id: "A_outgoing_source_vertex"
+name: "A_outgoing_source_vertex"
+package: "UML::StateMachines"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "Vertex-outgoing"
+  - "Transition-source"

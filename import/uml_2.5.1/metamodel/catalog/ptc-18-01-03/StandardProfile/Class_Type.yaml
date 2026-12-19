@@ -1,0 +1,18 @@
+kind: "Extension"
+id: "Class_Type"
+name: "Class_Type"
+package: "StandardProfile"
+source: "ptc-18-01-03.xml"
+memberEnds:
+  - "Class_Type-extension_Type"
+  - "Type-base_Class"
+ownedEnds:
+  - id: "Class_Type-extension_Type"
+    name: "extension_Type"
+    type: "Type"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    aggregation: "composite"
+    association: "Class_Type"

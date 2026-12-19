@@ -1,0 +1,17 @@
+kind: "Association"
+id: "A_annotatedElement_comment"
+name: "A_annotatedElement_comment"
+package: "UML::CommonStructure"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "Comment-annotatedElement"
+  - "A_annotatedElement_comment-comment"
+ownedEnds:
+  - id: "A_annotatedElement_comment-comment"
+    name: "comment"
+    type: "Comment"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    association: "A_annotatedElement_comment"

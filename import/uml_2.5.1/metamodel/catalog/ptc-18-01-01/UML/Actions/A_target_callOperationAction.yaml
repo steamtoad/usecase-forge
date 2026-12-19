@@ -1,0 +1,19 @@
+kind: "Association"
+id: "A_target_callOperationAction"
+name: "A_target_callOperationAction"
+package: "UML::Actions"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "CallOperationAction-target"
+  - "A_target_callOperationAction-callOperationAction"
+ownedEnds:
+  - id: "A_target_callOperationAction-callOperationAction"
+    name: "callOperationAction"
+    type: "CallOperationAction"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_target_callOperationAction"
+    subsettedProperty:
+      - "A_input_action-action"

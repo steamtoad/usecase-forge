@@ -1,0 +1,19 @@
+kind: "Association"
+id: "A_result_loopNode"
+name: "A_result_loopNode"
+package: "UML::Actions"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "LoopNode-result"
+  - "A_result_loopNode-loopNode"
+ownedEnds:
+  - id: "A_result_loopNode-loopNode"
+    name: "loopNode"
+    type: "LoopNode"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_result_loopNode"
+    subsettedProperty:
+      - "A_structuredNodeOutput_structuredActivityNode-structuredActivityNode"

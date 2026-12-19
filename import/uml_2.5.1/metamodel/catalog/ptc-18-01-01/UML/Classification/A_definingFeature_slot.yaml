@@ -1,0 +1,17 @@
+kind: "Association"
+id: "A_definingFeature_slot"
+name: "A_definingFeature_slot"
+package: "UML::Classification"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "Slot-definingFeature"
+  - "A_definingFeature_slot-slot"
+ownedEnds:
+  - id: "A_definingFeature_slot-slot"
+    name: "slot"
+    type: "Slot"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    association: "A_definingFeature_slot"

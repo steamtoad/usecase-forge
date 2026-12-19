@@ -1,0 +1,14 @@
+kind: "Stereotype"
+id: "Auxiliary"
+name: "Auxiliary"
+package: "StandardProfile"
+source: "ptc-18-01-03.xml"
+properties:
+  - id: "Auxiliary-base_Class"
+    name: "base_Class"
+    type: "http://www.omg.org/spec/UML/20161101/UML.xmi#Class"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "Class_Auxiliary"

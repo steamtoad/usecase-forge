@@ -1,0 +1,151 @@
+kind: "Class"
+id: "ReadLinkObjectEndQualifierAction"
+name: "ReadLinkObjectEndQualifierAction"
+package: "UML::Actions"
+source: "ptc-18-01-01.xml"
+comments:
+  - "A ReadLinkObjectEndQualifierAction is an Action that retrieves a qualifier end value from a link object."
+generalizations:
+  - "Action"
+properties:
+  - id: "ReadLinkObjectEndQualifierAction-object"
+    name: "object"
+    type: "InputPin"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    aggregation: "composite"
+    association: "A_object_readLinkObjectEndQualifierAction"
+    subsettedProperty:
+      - "Action-input"
+    comments:
+      - "The InputPin from which the link object is obtained."
+  - id: "ReadLinkObjectEndQualifierAction-qualifier"
+    name: "qualifier"
+    type: "Property"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_qualifier_readLinkObjectEndQualifierAction"
+    comments:
+      - "The qualifier Property to be read."
+  - id: "ReadLinkObjectEndQualifierAction-result"
+    name: "result"
+    type: "OutputPin"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    aggregation: "composite"
+    association: "A_result_readLinkObjectEndQualifierAction"
+    subsettedProperty:
+      - "Action-output"
+    comments:
+      - "The OutputPin where the result value is placed."
+constraints:
+  - id: "ReadLinkObjectEndQualifierAction-multiplicity_of_object"
+    name: "multiplicity_of_object"
+    constrainedElement:
+      - "ReadLinkObjectEndQualifierAction"
+    comments:
+      - "The multiplicity of the object InputPin is 1..1."
+    specification:
+      id: "ReadLinkObjectEndQualifierAction-multiplicity_of_object-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "object.is(1,1)"
+  - id: "ReadLinkObjectEndQualifierAction-type_of_object"
+    name: "type_of_object"
+    constrainedElement:
+      - "ReadLinkObjectEndQualifierAction"
+    comments:
+      - "The type of the object InputPin is the AssociationClass that owns the Association end that has the given qualifier Property."
+    specification:
+      id: "ReadLinkObjectEndQualifierAction-type_of_object-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "object.type = qualifier.associationEnd.association"
+  - id: "ReadLinkObjectEndQualifierAction-multiplicity_of_qualifier"
+    name: "multiplicity_of_qualifier"
+    constrainedElement:
+      - "ReadLinkObjectEndQualifierAction"
+    comments:
+      - "The multiplicity of the qualifier Property is 1..1."
+    specification:
+      id: "ReadLinkObjectEndQualifierAction-multiplicity_of_qualifier-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "qualifier.is(1,1)"
+  - id: "ReadLinkObjectEndQualifierAction-ends_of_association"
+    name: "ends_of_association"
+    constrainedElement:
+      - "ReadLinkObjectEndQualifierAction"
+    comments:
+      - "The ends of the Association must not be static."
+    specification:
+      id: "ReadLinkObjectEndQualifierAction-ends_of_association-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "qualifier.associationEnd.association.memberEnd->forAll(e | not e.isStatic)"
+  - id: "ReadLinkObjectEndQualifierAction-multiplicity_of_result"
+    name: "multiplicity_of_result"
+    constrainedElement:
+      - "ReadLinkObjectEndQualifierAction"
+    comments:
+      - "The multiplicity of the result OutputPin is 1..1."
+    specification:
+      id: "ReadLinkObjectEndQualifierAction-multiplicity_of_result-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "result.is(1,1)"
+  - id: "ReadLinkObjectEndQualifierAction-same_type"
+    name: "same_type"
+    constrainedElement:
+      - "ReadLinkObjectEndQualifierAction"
+    comments:
+      - "The type of the result OutputPin is the same as the type of the qualifier Property."
+    specification:
+      id: "ReadLinkObjectEndQualifierAction-same_type-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "result.type = qualifier.type"
+  - id: "ReadLinkObjectEndQualifierAction-association_of_association"
+    name: "association_of_association"
+    constrainedElement:
+      - "ReadLinkObjectEndQualifierAction"
+    comments:
+      - "The association of the Association end of the qualifier Property must be an AssociationClass."
+    specification:
+      id: "ReadLinkObjectEndQualifierAction-association_of_association-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "qualifier.associationEnd.association.oclIsKindOf(AssociationClass)"
+  - id: "ReadLinkObjectEndQualifierAction-qualifier_attribute"
+    name: "qualifier_attribute"
+    constrainedElement:
+      - "ReadLinkObjectEndQualifierAction"
+    comments:
+      - "The qualifier Property must be a qualifier of an Association end."
+    specification:
+      id: "ReadLinkObjectEndQualifierAction-qualifier_attribute-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "qualifier.associationEnd <> null"

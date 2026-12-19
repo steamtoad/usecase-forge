@@ -1,0 +1,19 @@
+kind: "Association"
+id: "A_result_readStructuralFeatureAction"
+name: "A_result_readStructuralFeatureAction"
+package: "UML::Actions"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "ReadStructuralFeatureAction-result"
+  - "A_result_readStructuralFeatureAction-readStructuralFeatureAction"
+ownedEnds:
+  - id: "A_result_readStructuralFeatureAction-readStructuralFeatureAction"
+    name: "readStructuralFeatureAction"
+    type: "ReadStructuralFeatureAction"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_result_readStructuralFeatureAction"
+    subsettedProperty:
+      - "A_output_action-action"

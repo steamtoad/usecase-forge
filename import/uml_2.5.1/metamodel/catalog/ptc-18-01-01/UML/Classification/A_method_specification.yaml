@@ -1,0 +1,8 @@
+kind: "Association"
+id: "A_method_specification"
+name: "A_method_specification"
+package: "UML::Classification"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "BehavioralFeature-method"
+  - "Behavior-specification"

@@ -1,0 +1,47 @@
+kind: "Class"
+id: "Duration"
+name: "Duration"
+package: "UML::Values"
+source: "ptc-18-01-01.xml"
+comments:
+  - "A Duration is a ValueSpecification that specifies the temporal distance between two time instants."
+generalizations:
+  - "ValueSpecification"
+properties:
+  - id: "Duration-expr"
+    name: "expr"
+    type: "ValueSpecification"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    aggregation: "composite"
+    association: "A_expr_duration"
+    subsettedProperty:
+      - "Element-ownedElement"
+    comments:
+      - "A ValueSpecification that evaluates to the value of the Duration."
+  - id: "Duration-observation"
+    name: "observation"
+    type: "Observation"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    association: "A_observation_duration"
+    comments:
+      - "Refers to the Observations that are involved in the computation of the Duration value"
+constraints:
+  - id: "Duration-no_expr_requires_observation"
+    name: "no_expr_requires_observation"
+    constrainedElement:
+      - "Duration"
+    comments:
+      - "If a Duration has no expr, then it must have a single observation that is a DurationObservation."
+    specification:
+      id: "Duration-no_expr_requires_observation-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "expr = null implies (observation->size() = 1 and observation->forAll(oclIsKindOf(DurationObservation)))"

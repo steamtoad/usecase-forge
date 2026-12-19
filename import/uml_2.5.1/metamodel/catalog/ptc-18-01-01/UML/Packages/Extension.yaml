@@ -1,0 +1,160 @@
+kind: "Class"
+id: "Extension"
+name: "Extension"
+package: "UML::Packages"
+source: "ptc-18-01-01.xml"
+comments:
+  - "An extension is used to indicate that the properties of a metaclass are extended through a stereotype, and gives the ability to flexibly add (and later remove) stereotypes to classes."
+generalizations:
+  - "Association"
+properties:
+  - id: "Extension-isRequired"
+    name: "isRequired"
+    type: "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Boolean"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    isReadOnly: true
+    isDerived: true
+    comments:
+      - "Indicates whether an instance of the extending stereotype must be created when an instance of the extended class is created. The attribute value is derived from the value of the lower property of the ExtensionEnd referenced by Extension::ownedEnd; a lower value of 1 means that isRequired is true, but otherwise it is false. Since the default value of ExtensionEnd::lower is 0, the default value of isRequired is false."
+  - id: "Extension-metaclass"
+    name: "metaclass"
+    type: "Class"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    isReadOnly: true
+    isDerived: true
+    association: "A_extension_metaclass"
+    comments:
+      - "References the Class that is extended through an Extension. The property is derived from the type of the memberEnd that is not the ownedEnd."
+  - id: "Extension-ownedEnd"
+    name: "ownedEnd"
+    type: "ExtensionEnd"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    aggregation: "composite"
+    association: "A_ownedEnd_extension"
+    redefinedProperty:
+      - "Association-ownedEnd"
+    comments:
+      - "References the end of the extension that is typed by a Stereotype."
+operations:
+  - id: "Extension-isRequired.1"
+    name: "isRequired"
+    isQuery: true
+    parameters:
+      - id: "Extension-isRequired.1-result"
+        name: "result"
+        type: "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Boolean"
+        lower: 1
+        upper: 1
+        isOrdered: false
+        isUnique: true
+        direction: "return"
+    constraints:
+      - id: "Extension-isRequired.1-spec"
+        name: "spec"
+        constrainedElement:
+          - "Extension-isRequired.1"
+          - "Extension-isRequired"
+        specification:
+          id: "Extension-isRequired.1-spec-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "result = (ownedEnd.lowerBound() = 1)"
+    bodyCondition:
+      - "Extension-isRequired.1-spec"
+    comments:
+      - "The query isRequired() is true if the owned end has a multiplicity with the lower bound of 1."
+  - id: "Extension-metaclass.1"
+    name: "metaclass"
+    isQuery: true
+    parameters:
+      - id: "Extension-metaclass.1-result"
+        name: "result"
+        type: "Class"
+        lower: 1
+        upper: 1
+        isOrdered: false
+        isUnique: true
+        direction: "return"
+    constraints:
+      - id: "Extension-metaclass.1-spec"
+        name: "spec"
+        constrainedElement:
+          - "Extension-metaclass.1"
+          - "Extension-metaclass"
+        specification:
+          id: "Extension-metaclass.1-spec-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "result = (metaclassEnd().type.oclAsType(Class))"
+    bodyCondition:
+      - "Extension-metaclass.1-spec"
+    comments:
+      - "The query metaclass() returns the metaclass that is being extended (as opposed to the extending stereotype)."
+  - id: "Extension-metaclassEnd"
+    name: "metaclassEnd"
+    isQuery: true
+    parameters:
+      - id: "Extension-metaclassEnd-result"
+        name: "result"
+        type: "Property"
+        lower: 1
+        upper: 1
+        isOrdered: false
+        isUnique: true
+        direction: "return"
+    constraints:
+      - id: "Extension-metaclassEnd-spec"
+        name: "spec"
+        constrainedElement:
+          - "Extension-metaclassEnd"
+        specification:
+          id: "Extension-metaclassEnd-spec-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "result = (memberEnd->reject(p | ownedEnd->includes(p.oclAsType(ExtensionEnd)))->any(true))"
+    bodyCondition:
+      - "Extension-metaclassEnd-spec"
+    comments:
+      - "The query metaclassEnd() returns the Property that is typed by a metaclass (as opposed to a stereotype)."
+constraints:
+  - id: "Extension-non_owned_end"
+    name: "non_owned_end"
+    constrainedElement:
+      - "Extension"
+    comments:
+      - "The non-owned end of an Extension is typed by a Class."
+    specification:
+      id: "Extension-non_owned_end-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "metaclassEnd()->notEmpty() and metaclassEnd().type.oclIsKindOf(Class)"
+  - id: "Extension-is_binary"
+    name: "is_binary"
+    constrainedElement:
+      - "Extension"
+    comments:
+      - "An Extension is binary, i.e., it has only two memberEnds."
+    specification:
+      id: "Extension-is_binary-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "memberEnd->size() = 2"

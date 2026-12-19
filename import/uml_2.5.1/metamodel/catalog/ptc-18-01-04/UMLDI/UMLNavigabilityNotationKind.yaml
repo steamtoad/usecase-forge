@@ -1,0 +1,20 @@
+kind: "Enumeration"
+id: "UMLNavigabilityNotationKind"
+name: "UMLNavigabilityNotationKind"
+package: "UMLDI"
+source: "ptc-18-01-04.xml"
+comments:
+  - "Alternatives for showing navigability or non-navigability of associations and connectors typed associations."
+literals:
+  - id: "UMLNavigabilityNotationKind-always"
+    name: "always"
+    comments:
+      - "Always show navigability or non-navigability."
+  - id: "UMLNavigabilityNotationKind-oneWay"
+    name: "oneWay"
+    comments:
+      - "Show navigability or non-navigability only for unidirectional associations and connectors typed by unidirectional associations."
+  - id: "UMLNavigabilityNotationKind-never"
+    name: "never"
+    comments:
+      - "Never show navigability or non-navigability."

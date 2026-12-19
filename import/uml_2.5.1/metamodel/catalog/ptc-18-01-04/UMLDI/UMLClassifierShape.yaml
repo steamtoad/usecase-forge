@@ -1,0 +1,74 @@
+kind: "Class"
+id: "UMLClassifierShape"
+name: "UMLClassifierShape"
+package: "UMLDI"
+source: "ptc-18-01-04.xml"
+comments:
+  - "Shows Classifiers with shapes that may have compartments."
+generalizations:
+  - "UMLCompartmentableShape"
+properties:
+  - id: "UMLClassifierShape-modelElement"
+    name: "modelElement"
+    type: "http://www.omg.org/spec/UML/20161101/UML.xmi#Classifier"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_UMLClassifierShape_modelElement_umlDiagramElement"
+    redefinedProperty:
+      - "UMLDiagramElement-modelElement"
+    comments:
+      - "Restricts UMLClassifierShapes to showing exactly one Classifier."
+  - id: "UMLClassifierShape-isIndentForVisibility"
+    name: "isIndentForVisibility"
+    type: "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Boolean"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    defaultValue:
+      element: "defaultValue"
+      attributes:
+        "xmi:type": "uml:LiteralBoolean"
+        "xmi:id": "UMLClassifierShape-isIndentForVisibility-_defaultValue"
+      children:
+        - element: "type"
+          attributes:
+            "xmi:type": "uml:PrimitiveType"
+            "href": "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Boolean"
+    comments:
+      - "For modelElements that are shown with feature compartments, indicates whether features are shown indented under visibility headings."
+  - id: "UMLClassifierShape-isDoubleSided"
+    name: "isDoubleSided"
+    type: "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Boolean"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    defaultValue:
+      element: "defaultValue"
+      attributes:
+        "xmi:type": "uml:LiteralBoolean"
+        "xmi:id": "UMLClassifierShape-isDoubleSided-_defaultValue"
+      children:
+        - element: "type"
+          attributes:
+            "xmi:type": "uml:PrimitiveType"
+            "href": "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Boolean"
+    comments:
+      - "For modelElements that are Classes with true as a value for isActive that are shown as rectangles, indicates whether the vertical sides shall be rendered as double lines."
+constraints:
+  - id: "UMLClassifierShape-doubleSided_isActive"
+    name: "doubleSided_isActive"
+    constrainedElement:
+      - "UMLClassifierShape"
+    comments:
+      - "isDoubleSided may be true only when modelElement is an active Class."
+    specification:
+      id: "UMLClassifierShape-doubleSided_isActive-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "isDoubleSided implies (modelElement->forAll(oclIsKindOf(Class)) and modelElement.oclAsType(Class)->forAll(isActive))"

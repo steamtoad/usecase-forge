@@ -1,0 +1,135 @@
+kind: "Class"
+id: "DecisionNode"
+name: "DecisionNode"
+package: "UML::Activities"
+source: "ptc-18-01-01.xml"
+comments:
+  - "A DecisionNode is a ControlNode that chooses between outgoing ActivityEdges for the routing of tokens."
+generalizations:
+  - "ControlNode"
+properties:
+  - id: "DecisionNode-decisionInput"
+    name: "decisionInput"
+    type: "Behavior"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_decisionInput_decisionNode"
+    comments:
+      - "A Behavior that is executed to provide an input to guard ValueSpecifications on ActivityEdges outgoing from the DecisionNode."
+  - id: "DecisionNode-decisionInputFlow"
+    name: "decisionInputFlow"
+    type: "ObjectFlow"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_decisionInputFlow_decisionNode"
+    comments:
+      - "An additional ActivityEdge incoming to the DecisionNode that provides a decision input value for the guards ValueSpecifications on ActivityEdges outgoing from the DecisionNode."
+constraints:
+  - id: "DecisionNode-zero_input_parameters"
+    name: "zero_input_parameters"
+    constrainedElement:
+      - "DecisionNode"
+    comments:
+      - "If the DecisionNode has no decisionInputFlow and an incoming ControlFlow, then any decisionInput Behavior has no in parameters."
+    specification:
+      id: "DecisionNode-zero_input_parameters-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "(decisionInput<>null and decisionInputFlow=null and incoming->exists(oclIsKindOf(ControlFlow))) implies\n   decisionInput.inputParameters()->isEmpty()"
+  - id: "DecisionNode-edges"
+    name: "edges"
+    constrainedElement:
+      - "DecisionNode"
+    comments:
+      - "The ActivityEdges incoming to and outgoing from a DecisionNode, other than the decisionInputFlow (if any), must be either all ObjectFlows or all ControlFlows."
+    specification:
+      id: "DecisionNode-edges-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "let allEdges: Set(ActivityEdge) = incoming->union(outgoing) in\nlet allRelevantEdges: Set(ActivityEdge) = if decisionInputFlow->notEmpty() then allEdges->excluding(decisionInputFlow) else allEdges endif in\nallRelevantEdges->forAll(oclIsKindOf(ControlFlow)) or allRelevantEdges->forAll(oclIsKindOf(ObjectFlow))\n"
+  - id: "DecisionNode-decision_input_flow_incoming"
+    name: "decision_input_flow_incoming"
+    constrainedElement:
+      - "DecisionNode"
+    comments:
+      - "The decisionInputFlow of a DecisionNode must be an incoming ActivityEdge of the DecisionNode."
+    specification:
+      id: "DecisionNode-decision_input_flow_incoming-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "incoming->includes(decisionInputFlow)"
+  - id: "DecisionNode-two_input_parameters"
+    name: "two_input_parameters"
+    constrainedElement:
+      - "DecisionNode"
+    comments:
+      - "If the DecisionNode has a decisionInputFlow and an second incoming ObjectFlow, then any decisionInput has two in Parameters, the first of which has a type that is the same as or a supertype of the type of object tokens offered on the non-decisionInputFlow and the second of which has a type that is the same as or a supertype of the type of object tokens offered on the decisionInputFlow."
+    specification:
+      id: "DecisionNode-two_input_parameters-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "(decisionInput<>null and decisionInputFlow<>null and incoming->forAll(oclIsKindOf(ObjectFlow))) implies\n\tdecisionInput.inputParameters()->size()=2"
+  - id: "DecisionNode-incoming_outgoing_edges"
+    name: "incoming_outgoing_edges"
+    constrainedElement:
+      - "DecisionNode"
+    comments:
+      - "A DecisionNode has one or two incoming ActivityEdges and at least one outgoing ActivityEdge."
+    specification:
+      id: "DecisionNode-incoming_outgoing_edges-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "(incoming->size() = 1 or incoming->size() = 2) and outgoing->size() > 0"
+  - id: "DecisionNode-incoming_control_one_input_parameter"
+    name: "incoming_control_one_input_parameter"
+    constrainedElement:
+      - "DecisionNode"
+    comments:
+      - "If the DecisionNode has a decisionInputFlow and an incoming ControlFlow, then any decisionInput Behavior has one in Parameter whose type is the same as or a supertype of the type of object tokens offered on the decisionInputFlow."
+    specification:
+      id: "DecisionNode-incoming_control_one_input_parameter-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "(decisionInput<>null and decisionInputFlow<>null and incoming->exists(oclIsKindOf(ControlFlow))) implies\n\tdecisionInput.inputParameters()->size()=1"
+  - id: "DecisionNode-parameters"
+    name: "parameters"
+    constrainedElement:
+      - "DecisionNode"
+    comments:
+      - "A decisionInput Behavior has no out parameters, no inout parameters, and one return parameter."
+    specification:
+      id: "DecisionNode-parameters-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "decisionInput<>null implies \n  (decisionInput.ownedParameter->forAll(par | \n     par.direction <> ParameterDirectionKind::out and \n     par.direction <> ParameterDirectionKind::inout ) and\n   decisionInput.ownedParameter->one(par | \n     par.direction <> ParameterDirectionKind::return))\n     "
+  - id: "DecisionNode-incoming_object_one_input_parameter"
+    name: "incoming_object_one_input_parameter"
+    constrainedElement:
+      - "DecisionNode"
+    comments:
+      - "If the DecisionNode has no decisionInputFlow and an incoming ObjectFlow, then any decisionInput Behavior has one in Parameter whose type is the same as or a supertype of the type of object tokens offered on the incoming ObjectFlow."
+    specification:
+      id: "DecisionNode-incoming_object_one_input_parameter-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "(decisionInput<>null and decisionInputFlow=null and incoming->forAll(oclIsKindOf(ObjectFlow))) implies\n\tdecisionInput.inputParameters()->size()=1"

@@ -1,0 +1,19 @@
+kind: "Association"
+id: "A_roleBinding_collaborationUse"
+name: "A_roleBinding_collaborationUse"
+package: "UML::StructuredClassifiers"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "CollaborationUse-roleBinding"
+  - "A_roleBinding_collaborationUse-collaborationUse"
+ownedEnds:
+  - id: "A_roleBinding_collaborationUse-collaborationUse"
+    name: "collaborationUse"
+    type: "CollaborationUse"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_roleBinding_collaborationUse"
+    subsettedProperty:
+      - "Element-owner"

@@ -1,0 +1,17 @@
+kind: "Association"
+id: "A_connector_message"
+name: "A_connector_message"
+package: "UML::Interactions"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "Message-connector"
+  - "A_connector_message-message"
+ownedEnds:
+  - id: "A_connector_message-message"
+    name: "message"
+    type: "Message"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    association: "A_connector_message"

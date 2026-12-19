@@ -1,0 +1,19 @@
+kind: "Association"
+id: "A_extendedSignature_redefinableTemplateSignature"
+name: "A_extendedSignature_redefinableTemplateSignature"
+package: "UML::Classification"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "RedefinableTemplateSignature-extendedSignature"
+  - "A_extendedSignature_redefinableTemplateSignature-redefinableTemplateSignature"
+ownedEnds:
+  - id: "A_extendedSignature_redefinableTemplateSignature-redefinableTemplateSignature"
+    name: "redefinableTemplateSignature"
+    type: "RedefinableTemplateSignature"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    association: "A_extendedSignature_redefinableTemplateSignature"
+    subsettedProperty:
+      - "A_redefinedElement_redefinableElement-redefinableElement"

@@ -1,0 +1,66 @@
+kind: "Class"
+id: "ConnectableElement"
+name: "ConnectableElement"
+package: "UML::StructuredClassifiers"
+source: "ptc-18-01-01.xml"
+isAbstract: true
+comments:
+  - "ConnectableElement is an abstract metaclass representing a set of instances that play roles of a StructuredClassifier. ConnectableElements may be joined by attached Connectors and specify configurations of linked instances to be created within an instance of the containing StructuredClassifier."
+generalizations:
+  - "TypedElement"
+  - "ParameterableElement"
+properties:
+  - id: "ConnectableElement-end"
+    name: "end"
+    type: "ConnectorEnd"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    isReadOnly: true
+    isDerived: true
+    association: "A_end_role"
+    comments:
+      - "A set of ConnectorEnds that attach to this ConnectableElement."
+  - id: "ConnectableElement-templateParameter"
+    name: "templateParameter"
+    type: "ConnectableElementTemplateParameter"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_connectableElement_templateParameter_parameteredElement"
+    redefinedProperty:
+      - "ParameterableElement-templateParameter"
+    comments:
+      - "The ConnectableElementTemplateParameter for this ConnectableElement parameter."
+operations:
+  - id: "ConnectableElement-end.1"
+    name: "end"
+    isQuery: true
+    parameters:
+      - id: "ConnectableElement-end.1-result"
+        name: "result"
+        type: "ConnectorEnd"
+        lower: 0
+        upper: "*"
+        isOrdered: false
+        isUnique: true
+        direction: "return"
+    constraints:
+      - id: "ConnectableElement-end.1-spec"
+        name: "spec"
+        constrainedElement:
+          - "ConnectableElement-end.1"
+          - "ConnectableElement-end"
+        specification:
+          id: "ConnectableElement-end.1-spec-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "result = (ConnectorEnd.allInstances()->select(role = self))"
+    bodyCondition:
+      - "ConnectableElement-end.1-spec"
+    comments:
+      - "Derivation for ConnectableElement::/end : ConnectorEnd"

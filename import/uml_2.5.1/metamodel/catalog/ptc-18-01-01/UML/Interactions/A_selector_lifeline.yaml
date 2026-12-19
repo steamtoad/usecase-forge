@@ -1,0 +1,19 @@
+kind: "Association"
+id: "A_selector_lifeline"
+name: "A_selector_lifeline"
+package: "UML::Interactions"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "Lifeline-selector"
+  - "A_selector_lifeline-lifeline"
+ownedEnds:
+  - id: "A_selector_lifeline-lifeline"
+    name: "lifeline"
+    type: "Lifeline"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_selector_lifeline"
+    subsettedProperty:
+      - "Element-owner"

@@ -1,0 +1,17 @@
+kind: "Association"
+id: "A_constrainingClassifier_classifierTemplateParameter"
+name: "A_constrainingClassifier_classifierTemplateParameter"
+package: "UML::Classification"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "ClassifierTemplateParameter-constrainingClassifier"
+  - "A_constrainingClassifier_classifierTemplateParameter-classifierTemplateParameter"
+ownedEnds:
+  - id: "A_constrainingClassifier_classifierTemplateParameter-classifierTemplateParameter"
+    name: "classifierTemplateParameter"
+    type: "ClassifierTemplateParameter"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    association: "A_constrainingClassifier_classifierTemplateParameter"

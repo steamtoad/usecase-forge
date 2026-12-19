@@ -1,0 +1,17 @@
+kind: "Association"
+id: "A_parameter_templateSignature"
+name: "A_parameter_templateSignature"
+package: "UML::CommonStructure"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "TemplateSignature-parameter"
+  - "A_parameter_templateSignature-templateSignature"
+ownedEnds:
+  - id: "A_parameter_templateSignature-templateSignature"
+    name: "templateSignature"
+    type: "TemplateSignature"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    association: "A_parameter_templateSignature"

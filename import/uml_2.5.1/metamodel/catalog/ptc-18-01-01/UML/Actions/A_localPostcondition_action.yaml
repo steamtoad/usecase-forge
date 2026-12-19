@@ -1,0 +1,19 @@
+kind: "Association"
+id: "A_localPostcondition_action"
+name: "A_localPostcondition_action"
+package: "UML::Actions"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "Action-localPostcondition"
+  - "A_localPostcondition_action-action"
+ownedEnds:
+  - id: "A_localPostcondition_action-action"
+    name: "action"
+    type: "Action"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_localPostcondition_action"
+    subsettedProperty:
+      - "Element-owner"

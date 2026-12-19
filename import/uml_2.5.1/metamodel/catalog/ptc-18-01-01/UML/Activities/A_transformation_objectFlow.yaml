@@ -1,0 +1,17 @@
+kind: "Association"
+id: "A_transformation_objectFlow"
+name: "A_transformation_objectFlow"
+package: "UML::Activities"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "ObjectFlow-transformation"
+  - "A_transformation_objectFlow-objectFlow"
+ownedEnds:
+  - id: "A_transformation_objectFlow-objectFlow"
+    name: "objectFlow"
+    type: "ObjectFlow"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    association: "A_transformation_objectFlow"

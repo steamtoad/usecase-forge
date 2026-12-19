@@ -1,0 +1,85 @@
+kind: "Class"
+id: "LiteralUnlimitedNatural"
+name: "LiteralUnlimitedNatural"
+package: "UML::Values"
+source: "ptc-18-01-01.xml"
+comments:
+  - "A LiteralUnlimitedNatural is a specification of an UnlimitedNatural number."
+generalizations:
+  - "LiteralSpecification"
+properties:
+  - id: "LiteralUnlimitedNatural-value"
+    name: "value"
+    type: "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#UnlimitedNatural"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    defaultValue:
+      element: "defaultValue"
+      attributes:
+        "xmi:type": "uml:LiteralUnlimitedNatural"
+        "xmi:id": "LiteralUnlimitedNatural-value-_defaultValue"
+    comments:
+      - "The specified UnlimitedNatural value."
+operations:
+  - id: "LiteralUnlimitedNatural-isComputable"
+    name: "isComputable"
+    isQuery: true
+    parameters:
+      - id: "LiteralUnlimitedNatural-isComputable-result"
+        name: "result"
+        type: "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Boolean"
+        lower: 1
+        upper: 1
+        isOrdered: false
+        isUnique: true
+        direction: "return"
+    constraints:
+      - id: "LiteralUnlimitedNatural-isComputable-spec"
+        name: "spec"
+        constrainedElement:
+          - "LiteralUnlimitedNatural-isComputable"
+        specification:
+          id: "LiteralUnlimitedNatural-isComputable-spec-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "result = (true)"
+    bodyCondition:
+      - "LiteralUnlimitedNatural-isComputable-spec"
+    redefinedOperation:
+      - "ValueSpecification-isComputable"
+    comments:
+      - "The query isComputable() is redefined to be true."
+  - id: "LiteralUnlimitedNatural-unlimitedValue"
+    name: "unlimitedValue"
+    isQuery: true
+    parameters:
+      - id: "LiteralUnlimitedNatural-unlimitedValue-result"
+        name: "result"
+        type: "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#UnlimitedNatural"
+        lower: 1
+        upper: 1
+        isOrdered: false
+        isUnique: true
+        direction: "return"
+    constraints:
+      - id: "LiteralUnlimitedNatural-unlimitedValue-spec"
+        name: "spec"
+        constrainedElement:
+          - "LiteralUnlimitedNatural-unlimitedValue"
+        specification:
+          id: "LiteralUnlimitedNatural-unlimitedValue-spec-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "result = (value)"
+    bodyCondition:
+      - "LiteralUnlimitedNatural-unlimitedValue-spec"
+    redefinedOperation:
+      - "ValueSpecification-unlimitedValue"
+    comments:
+      - "The query unlimitedValue() gives the value."

@@ -1,0 +1,597 @@
+kind: "Class"
+id: "Property"
+name: "Property"
+package: "UML::Classification"
+source: "ptc-18-01-01.xml"
+comments:
+  - "A Property is a StructuralFeature. A Property related by ownedAttribute to a Classifier (other than an association) represents an attribute and might also represent an association end. It relates an instance of the Classifier to a value or set of values of the type of the attribute. A Property related by memberEnd to an Association represents an end of the Association. The type of the Property is the type of the end of the Association. A Property has the capability of being a DeploymentTarget in a Deployment relationship. This enables modeling the deployment to hierarchical nodes that have Properties functioning as internal parts.  Property specializes ParameterableElement to specify that a Property can be exposed as a formal template parameter, and provided as an actual parameter in a binding of a template."
+generalizations:
+  - "ConnectableElement"
+  - "DeploymentTarget"
+  - "StructuralFeature"
+properties:
+  - id: "Property-aggregation"
+    name: "aggregation"
+    type: "AggregationKind"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    defaultValue:
+      element: "defaultValue"
+      attributes:
+        "xmi:type": "uml:InstanceValue"
+        "xmi:id": "Property-aggregation-_defaultValue"
+        "type": "AggregationKind"
+        "instance": "AggregationKind-none"
+    comments:
+      - "Specifies the kind of aggregation that applies to the Property."
+  - id: "Property-association"
+    name: "association"
+    type: "Association"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_memberEnd_association"
+    subsettedProperty:
+      - "A_member_memberNamespace-memberNamespace"
+    comments:
+      - "The Association of which this Property is a member, if any."
+  - id: "Property-associationEnd"
+    name: "associationEnd"
+    type: "Property"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_qualifier_associationEnd"
+    subsettedProperty:
+      - "Element-owner"
+    comments:
+      - "Designates the optional association end that owns a qualifier attribute."
+  - id: "Property-class"
+    name: "class"
+    type: "Class"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_ownedAttribute_class"
+    subsettedProperty:
+      - "A_attribute_classifier-classifier"
+      - "A_ownedAttribute_structuredClassifier-structuredClassifier"
+      - "NamedElement-namespace"
+    comments:
+      - "The Class that owns this Property, if any."
+  - id: "Property-datatype"
+    name: "datatype"
+    type: "DataType"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_ownedAttribute_datatype"
+    subsettedProperty:
+      - "A_attribute_classifier-classifier"
+      - "NamedElement-namespace"
+    comments:
+      - "The DataType that owns this Property, if any."
+  - id: "Property-defaultValue"
+    name: "defaultValue"
+    type: "ValueSpecification"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    aggregation: "composite"
+    association: "A_defaultValue_owningProperty"
+    subsettedProperty:
+      - "Element-ownedElement"
+    comments:
+      - "A ValueSpecification that is evaluated to give a default value for the Property when an instance of the owning Classifier is instantiated."
+  - id: "Property-interface"
+    name: "interface"
+    type: "Interface"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_ownedAttribute_interface"
+    subsettedProperty:
+      - "A_attribute_classifier-classifier"
+      - "NamedElement-namespace"
+    comments:
+      - "The Interface that owns this Property, if any."
+  - id: "Property-isComposite"
+    name: "isComposite"
+    type: "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Boolean"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    isDerived: true
+    defaultValue:
+      element: "defaultValue"
+      attributes:
+        "xmi:type": "uml:LiteralBoolean"
+        "xmi:id": "Property-isComposite-_defaultValue"
+    comments:
+      - "If isComposite is true, the object containing the attribute is a container for the object or value contained in the attribute. This is a derived value, indicating whether the aggregation of the Property is composite or not."
+  - id: "Property-isDerived"
+    name: "isDerived"
+    type: "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Boolean"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    defaultValue:
+      element: "defaultValue"
+      attributes:
+        "xmi:type": "uml:LiteralBoolean"
+        "xmi:id": "Property-isDerived-_defaultValue"
+    comments:
+      - "Specifies whether the Property is derived, i.e., whether its value or values can be computed from other information."
+  - id: "Property-isDerivedUnion"
+    name: "isDerivedUnion"
+    type: "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Boolean"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    defaultValue:
+      element: "defaultValue"
+      attributes:
+        "xmi:type": "uml:LiteralBoolean"
+        "xmi:id": "Property-isDerivedUnion-_defaultValue"
+    comments:
+      - "Specifies whether the property is derived as the union of all of the Properties that are constrained to subset it."
+  - id: "Property-isID"
+    name: "isID"
+    type: "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Boolean"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    defaultValue:
+      element: "defaultValue"
+      attributes:
+        "xmi:type": "uml:LiteralBoolean"
+        "xmi:id": "Property-isID-_defaultValue"
+    comments:
+      - "True indicates this property can be used to uniquely identify an instance of the containing Class."
+  - id: "Property-opposite"
+    name: "opposite"
+    type: "Property"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    isDerived: true
+    association: "A_opposite_property"
+    comments:
+      - "In the case where the Property is one end of a binary association this gives the other end."
+  - id: "Property-owningAssociation"
+    name: "owningAssociation"
+    type: "Association"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_ownedEnd_owningAssociation"
+    subsettedProperty:
+      - "Feature-featuringClassifier"
+      - "NamedElement-namespace"
+      - "Property-association"
+      - "RedefinableElement-redefinitionContext"
+    comments:
+      - "The owning association of this property, if any."
+  - id: "Property-qualifier"
+    name: "qualifier"
+    type: "Property"
+    lower: 0
+    upper: "*"
+    isOrdered: true
+    isUnique: true
+    aggregation: "composite"
+    association: "A_qualifier_associationEnd"
+    subsettedProperty:
+      - "Element-ownedElement"
+    comments:
+      - "An optional list of ordered qualifier attributes for the end."
+  - id: "Property-redefinedProperty"
+    name: "redefinedProperty"
+    type: "Property"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    association: "A_redefinedProperty_property"
+    subsettedProperty:
+      - "RedefinableElement-redefinedElement"
+    comments:
+      - "The properties that are redefined by this property, if any."
+  - id: "Property-subsettedProperty"
+    name: "subsettedProperty"
+    type: "Property"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    association: "A_subsettedProperty_property"
+    comments:
+      - "The properties of which this Property is constrained to be a subset, if any."
+operations:
+  - id: "Property-isAttribute"
+    name: "isAttribute"
+    isQuery: true
+    parameters:
+      - id: "Property-isAttribute-result"
+        name: "result"
+        type: "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Boolean"
+        lower: 1
+        upper: 1
+        isOrdered: false
+        isUnique: true
+        direction: "return"
+    constraints:
+      - id: "Property-isAttribute-spec"
+        name: "spec"
+        constrainedElement:
+          - "Property-isAttribute"
+        specification:
+          id: "Property-isAttribute-spec-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "result = (not classifier->isEmpty())"
+    bodyCondition:
+      - "Property-isAttribute-spec"
+    comments:
+      - "The query isAttribute() is true if the Property is defined as an attribute of some Classifier."
+  - id: "Property-isCompatibleWith"
+    name: "isCompatibleWith"
+    isQuery: true
+    parameters:
+      - id: "Property-isCompatibleWith-result"
+        name: "result"
+        type: "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Boolean"
+        lower: 1
+        upper: 1
+        isOrdered: false
+        isUnique: true
+        direction: "return"
+      - id: "Property-isCompatibleWith-p"
+        name: "p"
+        type: "ParameterableElement"
+        lower: 1
+        upper: 1
+        isOrdered: false
+        isUnique: true
+    constraints:
+      - id: "Property-isCompatibleWith-spec"
+        name: "spec"
+        constrainedElement:
+          - "Property-isCompatibleWith"
+        specification:
+          id: "Property-isCompatibleWith-spec-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "result = (self.oclIsKindOf(p.oclType()) and (p.oclIsKindOf(TypeElement) implies\nself.type.conformsTo(p.oclAsType(TypedElement).type)))"
+    bodyCondition:
+      - "Property-isCompatibleWith-spec"
+    redefinedOperation:
+      - "ParameterableElement-isCompatibleWith"
+    comments:
+      - "The query isCompatibleWith() determines if this Property is compatible with the specified ParameterableElement. This Property is compatible with ParameterableElement p if the kind of this Property is thesame as or a subtype of the kind of p. Further, if p is a TypedElement, then the type of this Property must be conformant with the type of p."
+  - id: "Property-isComposite.1"
+    name: "isComposite"
+    isQuery: true
+    parameters:
+      - id: "Property-isComposite.1-result"
+        name: "result"
+        type: "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Boolean"
+        lower: 1
+        upper: 1
+        isOrdered: false
+        isUnique: true
+        direction: "return"
+    constraints:
+      - id: "Property-isComposite.1-spec"
+        name: "spec"
+        constrainedElement:
+          - "Property-isComposite.1"
+          - "Property-isComposite"
+        specification:
+          id: "Property-isComposite.1-spec-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "result = (aggregation = AggregationKind::composite)"
+    bodyCondition:
+      - "Property-isComposite.1-spec"
+    comments:
+      - "The value of isComposite is true only if aggregation is composite."
+  - id: "Property-isConsistentWith"
+    name: "isConsistentWith"
+    isQuery: true
+    parameters:
+      - id: "Property-isConsistentWith-result"
+        name: "result"
+        type: "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Boolean"
+        lower: 1
+        upper: 1
+        isOrdered: false
+        isUnique: true
+        direction: "return"
+      - id: "Property-isConsistentWith-redefiningElement"
+        name: "redefiningElement"
+        type: "RedefinableElement"
+        lower: 1
+        upper: 1
+        isOrdered: false
+        isUnique: true
+    constraints:
+      - id: "Property-isConsistentWith-pre"
+        name: "pre"
+        constrainedElement:
+          - "Property-isConsistentWith"
+        specification:
+          id: "Property-isConsistentWith-pre-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "redefiningElement.isRedefinitionContextValid(self)"
+      - id: "Property-isConsistentWith-spec"
+        name: "spec"
+        constrainedElement:
+          - "Property-isConsistentWith"
+        specification:
+          id: "Property-isConsistentWith-spec-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "result = (redefiningElement.oclIsKindOf(Property) and \n  let prop : Property = redefiningElement.oclAsType(Property) in \n  (prop.type.conformsTo(self.type) and \n  ((prop.lowerBound()->notEmpty() and self.lowerBound()->notEmpty()) implies prop.lowerBound() >= self.lowerBound()) and \n  ((prop.upperBound()->notEmpty() and self.upperBound()->notEmpty()) implies prop.lowerBound() <= self.lowerBound()) and \n  (self.isComposite implies prop.isComposite)))"
+    bodyCondition:
+      - "Property-isConsistentWith-spec"
+    precondition:
+      - "Property-isConsistentWith-pre"
+    redefinedOperation:
+      - "RedefinableElement-isConsistentWith"
+    comments:
+      - "The query isConsistentWith() specifies, for any two Properties in a context in which redefinition is possible, whether redefinition would be logically consistent. A redefining Property is consistent with a redefined Property if the type of the redefining Property conforms to the type of the redefined Property, and the multiplicity of the redefining Property (if specified) is contained in the multiplicity of the redefined Property."
+  - id: "Property-isNavigable"
+    name: "isNavigable"
+    isQuery: true
+    parameters:
+      - id: "Property-isNavigable-result"
+        name: "result"
+        type: "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Boolean"
+        lower: 1
+        upper: 1
+        isOrdered: false
+        isUnique: true
+        direction: "return"
+    constraints:
+      - id: "Property-isNavigable-spec"
+        name: "spec"
+        constrainedElement:
+          - "Property-isNavigable"
+        specification:
+          id: "Property-isNavigable-spec-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "result = (not classifier->isEmpty() or association.navigableOwnedEnd->includes(self))"
+    bodyCondition:
+      - "Property-isNavigable-spec"
+    comments:
+      - "The query isNavigable() indicates whether it is possible to navigate across the property."
+  - id: "Property-opposite.1"
+    name: "opposite"
+    isQuery: true
+    parameters:
+      - id: "Property-opposite.1-result"
+        name: "result"
+        type: "Property"
+        lower: 1
+        upper: 1
+        isOrdered: false
+        isUnique: true
+        direction: "return"
+    constraints:
+      - id: "Property-opposite.1-spec"
+        name: "spec"
+        constrainedElement:
+          - "Property-opposite.1"
+          - "Property-opposite"
+        specification:
+          id: "Property-opposite.1-spec-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "result = (if association <> null and association.memberEnd->size() = 2\nthen\n    association.memberEnd->any(e | e <> self)\nelse\n    null\nendif)"
+    bodyCondition:
+      - "Property-opposite.1-spec"
+    comments:
+      - "If this property is a memberEnd of a binary association, then opposite gives the other end."
+  - id: "Property-subsettingContext"
+    name: "subsettingContext"
+    isQuery: true
+    parameters:
+      - id: "Property-subsettingContext-result"
+        name: "result"
+        type: "Type"
+        lower: 0
+        upper: "*"
+        isOrdered: false
+        isUnique: true
+        direction: "return"
+    constraints:
+      - id: "Property-subsettingContext-spec"
+        name: "spec"
+        constrainedElement:
+          - "Property-subsettingContext"
+        specification:
+          id: "Property-subsettingContext-spec-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "result = (if association <> null\nthen association.memberEnd->excluding(self)->collect(type)->asSet()\nelse \n  if classifier<>null\n  then classifier->asSet()\n  else Set{} \n  endif\nendif)"
+    bodyCondition:
+      - "Property-subsettingContext-spec"
+    comments:
+      - "The query subsettingContext() gives the context for subsetting a Property. It consists, in the case of an attribute, of the corresponding Classifier, and in the case of an association end, all of the Classifiers at the other ends."
+constraints:
+  - id: "Property-subsetting_context_conforms"
+    name: "subsetting_context_conforms"
+    constrainedElement:
+      - "Property"
+    comments:
+      - "Subsetting may only occur when the context of the subsetting property conforms to the context of the subsetted property."
+    specification:
+      id: "Property-subsetting_context_conforms-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "subsettedProperty->notEmpty() implies\n  (subsettingContext()->notEmpty() and subsettingContext()->forAll (sc |\n    subsettedProperty->forAll(sp |\n      sp.subsettingContext()->exists(c | sc.conformsTo(c)))))"
+  - id: "Property-derived_union_is_read_only"
+    name: "derived_union_is_read_only"
+    constrainedElement:
+      - "Property"
+    comments:
+      - "A derived union is read only."
+    specification:
+      id: "Property-derived_union_is_read_only-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "isDerivedUnion implies isReadOnly"
+  - id: "Property-multiplicity_of_composite"
+    name: "multiplicity_of_composite"
+    constrainedElement:
+      - "Property"
+    comments:
+      - "A multiplicity on the composing end of a composite aggregation must not have an upper bound greater than 1."
+    specification:
+      id: "Property-multiplicity_of_composite-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "isComposite and association <> null implies opposite.upperBound() <= 1\n\n"
+  - id: "Property-redefined_property_inherited"
+    name: "redefined_property_inherited"
+    constrainedElement:
+      - "Property"
+    comments:
+      - "A redefined Property must be inherited from a more general Classifier."
+    specification:
+      id: "Property-redefined_property_inherited-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "(redefinedProperty->notEmpty()) implies\n  (redefinitionContext->notEmpty() and\n      redefinedProperty->forAll(rp|\n        ((redefinitionContext->collect(fc|\n          fc.allParents()))->asSet())->collect(c| c.allFeatures())->asSet()->includes(rp)))"
+  - id: "Property-subsetting_rules"
+    name: "subsetting_rules"
+    constrainedElement:
+      - "Property"
+    comments:
+      - "A subsetting Property may strengthen the type of the subsetted Property, and its upper bound may be less."
+    specification:
+      id: "Property-subsetting_rules-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "subsettedProperty->forAll(sp |\n  self.type.conformsTo(sp.type) and\n    ((self.upperBound()->notEmpty() and sp.upperBound()->notEmpty()) implies\n      self.upperBound() <= sp.upperBound() ))"
+  - id: "Property-binding_to_attribute"
+    name: "binding_to_attribute"
+    constrainedElement:
+      - "Property"
+    comments:
+      - "A binding of a PropertyTemplateParameter representing an attribute must be to an attribute."
+    specification:
+      id: "Property-binding_to_attribute-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "(self.isAttribute()\nand (templateParameterSubstitution->notEmpty())\nimplies (templateParameterSubstitution->forAll(ts |\n    ts.formal.oclIsKindOf(Property)\n    and ts.formal.oclAsType(Property).isAttribute())))"
+  - id: "Property-derived_union_is_derived"
+    name: "derived_union_is_derived"
+    constrainedElement:
+      - "Property"
+    comments:
+      - "A derived union is derived."
+    specification:
+      id: "Property-derived_union_is_derived-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "isDerivedUnion implies isDerived"
+  - id: "Property-deployment_target"
+    name: "deployment_target"
+    constrainedElement:
+      - "Property"
+    comments:
+      - "A Property can be a DeploymentTarget if it is a kind of Node and functions as a part in the internal structure of an encompassing Node."
+    specification:
+      id: "Property-deployment_target-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "deployment->notEmpty() implies owner.oclIsKindOf(Node) and Node.allInstances()->exists(n | n.part->exists(p | p = self))"
+  - id: "Property-subsetted_property_names"
+    name: "subsetted_property_names"
+    constrainedElement:
+      - "Property"
+    comments:
+      - "A Property may not subset a Property with the same name."
+    specification:
+      id: "Property-subsetted_property_names-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "subsettedProperty->forAll(sp | sp.name <> name)"
+  - id: "Property-type_of_opposite_end"
+    name: "type_of_opposite_end"
+    constrainedElement:
+      - "Property"
+    comments:
+      - "If a Property is a classifier-owned end of a binary Association, its owner must be the type of the opposite end."
+    specification:
+      id: "Property-type_of_opposite_end-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "(opposite->notEmpty() and owningAssociation->isEmpty()) implies classifier = opposite.type"
+  - id: "Property-qualified_is_association_end"
+    name: "qualified_is_association_end"
+    constrainedElement:
+      - "Property"
+    comments:
+      - "All qualified Properties must be Association ends"
+    specification:
+      id: "Property-qualified_is_association_end-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "qualifier->notEmpty() implies association->notEmpty()"

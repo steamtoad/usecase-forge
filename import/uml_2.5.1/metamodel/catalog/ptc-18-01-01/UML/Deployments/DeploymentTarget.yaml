@@ -1,0 +1,67 @@
+kind: "Class"
+id: "DeploymentTarget"
+name: "DeploymentTarget"
+package: "UML::Deployments"
+source: "ptc-18-01-01.xml"
+isAbstract: true
+comments:
+  - "A deployment target is the location for a deployed artifact."
+generalizations:
+  - "NamedElement"
+properties:
+  - id: "DeploymentTarget-deployedElement"
+    name: "deployedElement"
+    type: "PackageableElement"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    isReadOnly: true
+    isDerived: true
+    association: "A_deployedElement_deploymentTarget"
+    comments:
+      - "The set of elements that are manifested in an Artifact that is involved in Deployment to a DeploymentTarget."
+  - id: "DeploymentTarget-deployment"
+    name: "deployment"
+    type: "Deployment"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    aggregation: "composite"
+    association: "A_deployment_location"
+    subsettedProperty:
+      - "Element-ownedElement"
+      - "NamedElement-clientDependency"
+    comments:
+      - "The set of Deployments for a DeploymentTarget."
+operations:
+  - id: "DeploymentTarget-deployedElement.1"
+    name: "deployedElement"
+    isQuery: true
+    parameters:
+      - id: "DeploymentTarget-deployedElement.1-result"
+        name: "result"
+        type: "PackageableElement"
+        lower: 0
+        upper: "*"
+        isOrdered: false
+        isUnique: true
+        direction: "return"
+    constraints:
+      - id: "DeploymentTarget-deployedElement.1-spec"
+        name: "spec"
+        constrainedElement:
+          - "DeploymentTarget-deployedElement.1"
+          - "DeploymentTarget-deployedElement"
+        specification:
+          id: "DeploymentTarget-deployedElement.1-spec-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "result = (deployment.deployedArtifact->select(oclIsKindOf(Artifact))->collect(oclAsType(Artifact).manifestation)->collect(utilizedElement)->asSet())"
+    bodyCondition:
+      - "DeploymentTarget-deployedElement.1-spec"
+    comments:
+      - "Derivation for DeploymentTarget::/deployedElement"

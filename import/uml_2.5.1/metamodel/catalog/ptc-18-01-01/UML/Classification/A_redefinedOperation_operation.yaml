@@ -1,0 +1,19 @@
+kind: "Association"
+id: "A_redefinedOperation_operation"
+name: "A_redefinedOperation_operation"
+package: "UML::Classification"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "Operation-redefinedOperation"
+  - "A_redefinedOperation_operation-operation"
+ownedEnds:
+  - id: "A_redefinedOperation_operation-operation"
+    name: "operation"
+    type: "Operation"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    association: "A_redefinedOperation_operation"
+    subsettedProperty:
+      - "A_redefinedElement_redefinableElement-redefinableElement"

@@ -1,0 +1,46 @@
+kind: "Class"
+id: "InterruptibleActivityRegion"
+name: "InterruptibleActivityRegion"
+package: "UML::Activities"
+source: "ptc-18-01-01.xml"
+comments:
+  - "An InterruptibleActivityRegion is an ActivityGroup that supports the termination of tokens flowing in the portions of an activity within it."
+generalizations:
+  - "ActivityGroup"
+properties:
+  - id: "InterruptibleActivityRegion-interruptingEdge"
+    name: "interruptingEdge"
+    type: "ActivityEdge"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    association: "A_interruptingEdge_interrupts"
+    comments:
+      - "The ActivityEdges leaving the InterruptibleActivityRegion on which a traversing token will result in the termination of other tokens flowing in the InterruptibleActivityRegion."
+  - id: "InterruptibleActivityRegion-node"
+    name: "node"
+    type: "ActivityNode"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    association: "A_inInterruptibleRegion_node"
+    subsettedProperty:
+      - "ActivityGroup-containedNode"
+    comments:
+      - "ActivityNodes immediately contained in the InterruptibleActivityRegion."
+constraints:
+  - id: "InterruptibleActivityRegion-interrupting_edges"
+    name: "interrupting_edges"
+    constrainedElement:
+      - "InterruptibleActivityRegion"
+    comments:
+      - "The interruptingEdges of an InterruptibleActivityRegion must have their source in the region and their target outside the region, but within the same Activity containing the region."
+    specification:
+      id: "InterruptibleActivityRegion-interrupting_edges-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "interruptingEdge->forAll(edge | \n  node->includes(edge.source) and node->excludes(edge.target) and edge.target.containingActivity() = inActivity)"

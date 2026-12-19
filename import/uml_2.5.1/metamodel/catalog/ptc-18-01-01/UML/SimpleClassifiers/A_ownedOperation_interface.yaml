@@ -1,0 +1,8 @@
+kind: "Association"
+id: "A_ownedOperation_interface"
+name: "A_ownedOperation_interface"
+package: "UML::SimpleClassifiers"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "Interface-ownedOperation"
+  - "Operation-interface"

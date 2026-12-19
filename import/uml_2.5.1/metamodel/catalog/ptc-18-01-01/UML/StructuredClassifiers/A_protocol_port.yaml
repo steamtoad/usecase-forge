@@ -1,0 +1,17 @@
+kind: "Association"
+id: "A_protocol_port"
+name: "A_protocol_port"
+package: "UML::StructuredClassifiers"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "Port-protocol"
+  - "A_protocol_port-port"
+ownedEnds:
+  - id: "A_protocol_port-port"
+    name: "port"
+    type: "Port"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    association: "A_protocol_port"

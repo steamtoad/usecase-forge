@@ -1,0 +1,19 @@
+kind: "Association"
+id: "A_value_valueSpecificationAction"
+name: "A_value_valueSpecificationAction"
+package: "UML::Actions"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "ValueSpecificationAction-value"
+  - "A_value_valueSpecificationAction-valueSpecificationAction"
+ownedEnds:
+  - id: "A_value_valueSpecificationAction-valueSpecificationAction"
+    name: "valueSpecificationAction"
+    type: "ValueSpecificationAction"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_value_valueSpecificationAction"
+    subsettedProperty:
+      - "Element-owner"

@@ -1,0 +1,18 @@
+kind: "Extension"
+id: "Artifact_Script"
+name: "Artifact_Script"
+package: "StandardProfile"
+source: "ptc-18-01-03.xml"
+memberEnds:
+  - "Artifact_Script-extension_Script"
+  - "Script-base_Artifact"
+ownedEnds:
+  - id: "Artifact_Script-extension_Script"
+    name: "extension_Script"
+    type: "Script"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    aggregation: "composite"
+    association: "Artifact_Script"

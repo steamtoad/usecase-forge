@@ -1,0 +1,8 @@
+kind: "Association"
+id: "A_ownedLiteral_enumeration"
+name: "A_ownedLiteral_enumeration"
+package: "UML::SimpleClassifiers"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "Enumeration-ownedLiteral"
+  - "EnumerationLiteral-enumeration"

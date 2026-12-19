@@ -1,0 +1,19 @@
+kind: "Association"
+id: "A_clause_conditionalNode"
+name: "A_clause_conditionalNode"
+package: "UML::Actions"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "ConditionalNode-clause"
+  - "A_clause_conditionalNode-conditionalNode"
+ownedEnds:
+  - id: "A_clause_conditionalNode-conditionalNode"
+    name: "conditionalNode"
+    type: "ConditionalNode"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_clause_conditionalNode"
+    subsettedProperty:
+      - "Element-owner"

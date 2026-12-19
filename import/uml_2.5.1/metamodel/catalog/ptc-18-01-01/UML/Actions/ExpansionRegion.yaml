@@ -1,0 +1,46 @@
+kind: "Class"
+id: "ExpansionRegion"
+name: "ExpansionRegion"
+package: "UML::Actions"
+source: "ptc-18-01-01.xml"
+comments:
+  - "An ExpansionRegion is a StructuredActivityNode that executes its content multiple times corresponding to elements of input collection(s)."
+generalizations:
+  - "StructuredActivityNode"
+properties:
+  - id: "ExpansionRegion-inputElement"
+    name: "inputElement"
+    type: "ExpansionNode"
+    lower: 1
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    association: "A_inputElement_regionAsInput"
+    comments:
+      - "The ExpansionNodes that hold the input collections for the ExpansionRegion."
+  - id: "ExpansionRegion-mode"
+    name: "mode"
+    type: "ExpansionKind"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    defaultValue:
+      element: "defaultValue"
+      attributes:
+        "xmi:type": "uml:InstanceValue"
+        "xmi:id": "ExpansionRegion-mode-_defaultValue"
+        "type": "ExpansionKind"
+        "instance": "ExpansionKind-iterative"
+    comments:
+      - "The mode in which the ExpansionRegion executes its contents. If parallel, executions are concurrent. If iterative, executions are sequential. If stream, a stream of values flows into a single execution."
+  - id: "ExpansionRegion-outputElement"
+    name: "outputElement"
+    type: "ExpansionNode"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    association: "A_outputElement_regionAsOutput"
+    comments:
+      - "The ExpansionNodes that form the output collections of the ExpansionRegion."

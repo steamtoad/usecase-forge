@@ -1,0 +1,19 @@
+kind: "Association"
+id: "A_ownedParameterSet_behavior"
+name: "A_ownedParameterSet_behavior"
+package: "UML::CommonBehavior"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "Behavior-ownedParameterSet"
+  - "A_ownedParameterSet_behavior-behavior"
+ownedEnds:
+  - id: "A_ownedParameterSet_behavior-behavior"
+    name: "behavior"
+    type: "Behavior"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_ownedParameterSet_behavior"
+    subsettedProperty:
+      - "NamedElement-namespace"

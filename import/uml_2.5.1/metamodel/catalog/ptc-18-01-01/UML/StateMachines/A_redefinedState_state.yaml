@@ -1,0 +1,19 @@
+kind: "Association"
+id: "A_redefinedState_state"
+name: "A_redefinedVertex_vertex"
+package: "UML::StateMachines"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "State-redefinedState"
+  - "A_redefinedState_state-state"
+ownedEnds:
+  - id: "A_redefinedState_state-state"
+    name: "vertex"
+    type: "Vertex"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    association: "A_redefinedState_state"
+    subsettedProperty:
+      - "A_redefinedElement_redefinableElement-redefinableElement"

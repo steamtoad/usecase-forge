@@ -1,0 +1,8 @@
+kind: "Association"
+id: "A_subpartition_superPartition"
+name: "A_subpartition_superPartition"
+package: "UML::Activities"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "ActivityPartition-subpartition"
+  - "ActivityPartition-superPartition"

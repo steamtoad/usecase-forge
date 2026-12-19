@@ -1,0 +1,8 @@
+kind: "Association"
+id: "A_ownedTemplateSignature_template"
+name: "A_ownedTemplateSignature_template"
+package: "UML::CommonStructure"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "TemplateableElement-ownedTemplateSignature"
+  - "TemplateSignature-template"

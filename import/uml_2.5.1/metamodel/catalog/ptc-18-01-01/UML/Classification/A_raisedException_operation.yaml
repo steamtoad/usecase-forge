@@ -1,0 +1,19 @@
+kind: "Association"
+id: "A_raisedException_operation"
+name: "A_raisedException_operation"
+package: "UML::Classification"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "Operation-raisedException"
+  - "A_raisedException_operation-operation"
+ownedEnds:
+  - id: "A_raisedException_operation-operation"
+    name: "operation"
+    type: "Operation"
+    lower: 0
+    upper: "*"
+    isOrdered: false
+    isUnique: true
+    association: "A_raisedException_operation"
+    subsettedProperty:
+      - "A_raisedException_behavioralFeature-behavioralFeature"

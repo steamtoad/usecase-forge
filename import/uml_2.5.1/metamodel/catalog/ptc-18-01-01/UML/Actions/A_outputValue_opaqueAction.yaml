@@ -1,0 +1,19 @@
+kind: "Association"
+id: "A_outputValue_opaqueAction"
+name: "A_outputValue_opaqueAction"
+package: "UML::Actions"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "OpaqueAction-outputValue"
+  - "A_outputValue_opaqueAction-opaqueAction"
+ownedEnds:
+  - id: "A_outputValue_opaqueAction-opaqueAction"
+    name: "opaqueAction"
+    type: "OpaqueAction"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_outputValue_opaqueAction"
+    subsettedProperty:
+      - "A_output_action-action"

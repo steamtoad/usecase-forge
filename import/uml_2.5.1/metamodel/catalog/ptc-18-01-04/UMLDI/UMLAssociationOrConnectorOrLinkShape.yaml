@@ -1,0 +1,84 @@
+kind: "Class"
+id: "UMLAssociationOrConnectorOrLinkShape"
+name: "UMLAssociationOrConnectorOrLinkShape"
+package: "UMLDI"
+source: "ptc-18-01-04.xml"
+comments:
+  - "Shows shapes for binary relationships."
+generalizations:
+  - "UMLShape"
+properties:
+  - id: "UMLAssociationOrConnectorOrLinkShape-kind"
+    name: "kind"
+    type: "UMLAssociationOrConnectorOrLinkShapeKind"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    visibility: "private"
+constraints:
+  - id: "UMLAssociationOrConnectorOrLinkShape-modelElement_mult"
+    name: "modelElement_mult"
+    constrainedElement:
+      - "UMLAssociationOrConnectorOrLinkShape"
+    comments:
+      - "UMLAssociationOrConnectorOrLinkShapes must have exactly one modelElement."
+    specification:
+      id: "UMLAssociationOrConnectorOrLinkShape-modelElement_mult-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "modelElement->size()=1"
+  - id: "UMLAssociationOrConnectorOrLinkShape-modelElement_type"
+    name: "modelElement_type"
+    constrainedElement:
+      - "UMLAssociationOrConnectorOrLinkShape"
+    comments:
+      - "modelElement must be an Association, Connector, or InstanceSpecification with an Association classifier."
+    specification:
+      id: "UMLAssociationOrConnectorOrLinkShape-modelElement_type-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "modelElement->asSequence()->first().oclIsKindOf(Association) or modelElement->asSequence()->first().oclIsKindOf(Connector)\r\nor (       modelElement->asSequence()->first().oclIsKindOf(InstanceSpecification)\r\n      and (modelElement->asSequence()->first().oclAsType(InstanceSpecification).classifier->select(oclIsKindOf(Association))->size() > 0))"
+  - id: "UMLAssociationOrConnectorOrLinkShape-edge_association"
+    name: "edge_association"
+    constrainedElement:
+      - "UMLAssociationOrConnectorOrLinkShape"
+    comments:
+      - "For diamond kind and an Association modelElement, the Association has exactly two memberEnds, and exactly two of the UMLEdges linked to the shape have those memberEnds as modelElements."
+    specification:
+      id: "UMLAssociationOrConnectorOrLinkShape-edge_association-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "(kind=UMLAssociationOrConnectorOrLinkShapeKind::diamond and modelElement->forAll(oclIsKindOf(Association))) implies\r\nlet association : Association = modelElement->any(true).oclAsType(Association) in\r\n   ((association.memberEnd->size() = 2) and\r\n      (sourceEdge.modelElement->union(targetEdge.modelElement)->select(em |  association.memberEnd->includes(em))->size()=2))"
+  - id: "UMLAssociationOrConnectorOrLinkShape-edge_instancespec"
+    name: "edge_instancespec"
+    constrainedElement:
+      - "UMLAssociationOrConnectorOrLinkShape"
+    comments:
+      - "For diamond kind and an InstanceSpecification modelElement, exactly one Association classifier of the InstanceSpecification has exactly two memberEnds and exactly two of the UMLEdges linked to the shape have those memberEnds as modelElements."
+    specification:
+      id: "UMLAssociationOrConnectorOrLinkShape-edge_instancespec-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "(kind=UMLAssociationOrConnectorOrLinkShapeKind::diamond and modelElement->forAll(oclIsKindOf(InstanceSpecification))) implies\r\nlet instanceSpecification : InstanceSpecification = modelElement->any(true).oclAsType(InstanceSpecification) in\r\n  (instanceSpecification.classifier->select(a | a.oclIsKindOf(Association) and \r\n                                                            (a.oclAsType(Association).memberEnd->size() = 2) and\r\n                                                             (sourceEdge.modelElement->union(targetEdge.modelElement)\r\n                                                              ->select(e |  a.oclAsType(Association).memberEnd->includes(e.modelElement))\r\n                                                                ->size()=2))\r\n                                                      ->size()=1)\r\n\r\n"
+  - id: "UMLAssociationOrConnectorOrLinkShape-edge_connector"
+    name: "edge_connector"
+    constrainedElement:
+      - "UMLAssociationOrConnectorOrLinkShape"
+    comments:
+      - "For diamond kind and a Connector modelElement, the Connector has exactly two ends, and exactly two of the UMLEdges linked to the shape have definingEnds of those ends as modelElements."
+    specification:
+      id: "UMLAssociationOrConnectorOrLinkShape-edge_connector-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "(kind=UMLAssociationOrConnectorOrLinkShapeKind::diamond and modelElement->forAll(oclIsKindOf(Connector))) implies\r\nlet connector : Connector = modelElement->any(true).oclAsType(Connector) in\r\n   ((connector.end->size() = 2) and\r\n      (sourceEdge.modelElement->union(targetEdge.modelElement)->select(em |  connector.end.definingEnd->includes(em))->size()=2))\r\n"

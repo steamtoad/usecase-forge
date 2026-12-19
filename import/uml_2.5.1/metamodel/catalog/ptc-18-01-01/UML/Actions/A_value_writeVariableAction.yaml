@@ -1,0 +1,19 @@
+kind: "Association"
+id: "A_value_writeVariableAction"
+name: "A_value_writeVariableAction"
+package: "UML::Actions"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "WriteVariableAction-value"
+  - "A_value_writeVariableAction-writeVariableAction"
+ownedEnds:
+  - id: "A_value_writeVariableAction-writeVariableAction"
+    name: "writeVariableAction"
+    type: "WriteVariableAction"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_value_writeVariableAction"
+    subsettedProperty:
+      - "A_input_action-action"

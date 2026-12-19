@@ -1,0 +1,19 @@
+kind: "Association"
+id: "A_executableNode_sequenceNode"
+name: "A_executableNode_sequenceNode"
+package: "UML::Actions"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "SequenceNode-executableNode"
+  - "A_executableNode_sequenceNode-sequenceNode"
+ownedEnds:
+  - id: "A_executableNode_sequenceNode-sequenceNode"
+    name: "sequenceNode"
+    type: "SequenceNode"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_executableNode_sequenceNode"
+    subsettedProperty:
+      - "ActivityNode-inStructuredNode"

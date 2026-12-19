@@ -1,0 +1,64 @@
+kind: "Class"
+id: "AddVariableValueAction"
+name: "AddVariableValueAction"
+package: "UML::Actions"
+source: "ptc-18-01-01.xml"
+comments:
+  - "An AddVariableValueAction is a WriteVariableAction for adding values to a Variable."
+generalizations:
+  - "WriteVariableAction"
+properties:
+  - id: "AddVariableValueAction-insertAt"
+    name: "insertAt"
+    type: "InputPin"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    aggregation: "composite"
+    association: "A_insertAt_addVariableValueAction"
+    subsettedProperty:
+      - "Action-input"
+    comments:
+      - "The InputPin that gives the position at which to insert a new value or move an existing value in ordered Variables. The type of the insertAt InputPin is UnlimitedNatural, but the value cannot be zero. It is omitted for unordered Variables."
+  - id: "AddVariableValueAction-isReplaceAll"
+    name: "isReplaceAll"
+    type: "http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi#Boolean"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    defaultValue:
+      element: "defaultValue"
+      attributes:
+        "xmi:type": "uml:LiteralBoolean"
+        "xmi:id": "AddVariableValueAction-isReplaceAll-_defaultValue"
+    comments:
+      - "Specifies whether existing values of the Variable should be removed before adding the new value."
+constraints:
+  - id: "AddVariableValueAction-required_value"
+    name: "required_value"
+    constrainedElement:
+      - "AddVariableValueAction"
+    comments:
+      - "A value InputPin is required."
+    specification:
+      id: "AddVariableValueAction-required_value-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "value <> null"
+  - id: "AddVariableValueAction-insertAt_pin"
+    name: "insertAt_pin"
+    constrainedElement:
+      - "AddVariableValueAction"
+    comments:
+      - "AddVariableValueActions for ordered Variables must have a single InputPin for the insertion point with type UnlimtedNatural and multiplicity of 1..1 if isReplaceAll=false, otherwise the Action has no InputPin for the insertion point."
+    specification:
+      id: "AddVariableValueAction-insertAt_pin-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "if not variable.isOrdered then insertAt = null\nelse \n  not isReplaceAll implies\n  \tinsertAt<>null and \n  \tinsertAt->forAll(type=UnlimitedNatural and is(1,1.oclAsType(UnlimitedNatural)))\nendif\n"

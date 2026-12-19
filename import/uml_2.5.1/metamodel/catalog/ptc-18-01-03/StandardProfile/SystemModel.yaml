@@ -1,0 +1,14 @@
+kind: "Stereotype"
+id: "SystemModel"
+name: "SystemModel"
+package: "StandardProfile"
+source: "ptc-18-01-03.xml"
+properties:
+  - id: "SystemModel-base_Model"
+    name: "base_Model"
+    type: "http://www.omg.org/spec/UML/20161101/UML.xmi#Model"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "Model_SystemModel"

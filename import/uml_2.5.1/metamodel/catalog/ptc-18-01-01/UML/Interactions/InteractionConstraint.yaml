@@ -1,0 +1,107 @@
+kind: "Class"
+id: "InteractionConstraint"
+name: "InteractionConstraint"
+package: "UML::Interactions"
+source: "ptc-18-01-01.xml"
+comments:
+  - "An InteractionConstraint is a Boolean expression that guards an operand in a CombinedFragment."
+generalizations:
+  - "Constraint"
+properties:
+  - id: "InteractionConstraint-maxint"
+    name: "maxint"
+    type: "ValueSpecification"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    aggregation: "composite"
+    association: "A_maxint_interactionConstraint"
+    subsettedProperty:
+      - "Element-ownedElement"
+    comments:
+      - "The maximum number of iterations of a loop"
+  - id: "InteractionConstraint-minint"
+    name: "minint"
+    type: "ValueSpecification"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    aggregation: "composite"
+    association: "A_minint_interactionConstraint"
+    subsettedProperty:
+      - "Element-ownedElement"
+    comments:
+      - "The minimum number of iterations of a loop"
+constraints:
+  - id: "InteractionConstraint-minint_maxint"
+    name: "minint_maxint"
+    constrainedElement:
+      - "InteractionConstraint"
+    comments:
+      - "Minint/maxint can only be present if the InteractionConstraint is associated with the operand of a loop CombinedFragment."
+    specification:
+      id: "InteractionConstraint-minint_maxint-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "maxint->notEmpty() or minint->notEmpty() implies\ninteractionOperand.combinedFragment.interactionOperator =\nInteractionOperatorKind::loop"
+  - id: "InteractionConstraint-minint_non_negative"
+    name: "minint_non_negative"
+    constrainedElement:
+      - "InteractionConstraint"
+    comments:
+      - "If minint is specified, then the expression must evaluate to a non-negative integer."
+    specification:
+      id: "InteractionConstraint-minint_non_negative-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "minint->notEmpty() implies \nminint->asSequence()->first().integerValue() >= 0"
+  - id: "InteractionConstraint-maxint_positive"
+    name: "maxint_positive"
+    constrainedElement:
+      - "InteractionConstraint"
+    comments:
+      - "If maxint is specified, then the expression must evaluate to a positive integer."
+    specification:
+      id: "InteractionConstraint-maxint_positive-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "maxint->notEmpty() implies \nmaxint->asSequence()->first().integerValue() > 0"
+  - id: "InteractionConstraint-dynamic_variables"
+    name: "dynamic_variables"
+    constrainedElement:
+      - "InteractionConstraint"
+    comments:
+      - "The dynamic variables that take part in the constraint must be owned by the ConnectableElement corresponding to the covered Lifeline."
+    specification:
+      id: "InteractionConstraint-dynamic_variables-_specification"
+      kind: "OpaqueExpression"
+  - id: "InteractionConstraint-global_data"
+    name: "global_data"
+    constrainedElement:
+      - "InteractionConstraint"
+    comments:
+      - "The constraint may contain references to global data or write-once data."
+    specification:
+      id: "InteractionConstraint-global_data-_specification"
+      kind: "OpaqueExpression"
+  - id: "InteractionConstraint-maxint_greater_equal_minint"
+    name: "maxint_greater_equal_minint"
+    constrainedElement:
+      - "InteractionConstraint"
+    comments:
+      - "If maxint is specified, then minint must be specified and the evaluation of maxint must be >= the evaluation of minint."
+    specification:
+      id: "InteractionConstraint-maxint_greater_equal_minint-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "maxint->notEmpty() implies (minint->notEmpty() and \nmaxint->asSequence()->first().integerValue() >=\nminint->asSequence()->first().integerValue() )"

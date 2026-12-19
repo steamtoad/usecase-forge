@@ -1,0 +1,125 @@
+element: "xmi:XMI"
+attributes:
+  "xmlns:xmi": "http://www.omg.org/spec/XMI/20131001"
+  "xmlns:uml": "http://www.omg.org/spec/UML/20161101"
+  "xmlns:mofext": "http://www.omg.org/spec/MOF/20131001"
+children:
+  - element: "uml:Package"
+    attributes:
+      "xmi:type": "uml:Package"
+      "xmi:id": "_0"
+      "name": "PrimitiveTypes"
+      "URI": "http://www.omg.org/spec/PrimitiveTypes/20161101"
+    children:
+      - element: "packagedElement"
+        attributes:
+          "xmi:type": "uml:PrimitiveType"
+          "xmi:id": "Boolean"
+          "name": "Boolean"
+        children:
+          - element: "ownedComment"
+            attributes:
+              "xmi:type": "uml:Comment"
+              "xmi:id": "Boolean-_ownedComment.0"
+              "annotatedElement": "Boolean"
+            children:
+              - element: "body"
+                text: "Boolean is used for logical expressions, consisting of the predefined values true and false."
+      - element: "packagedElement"
+        attributes:
+          "xmi:type": "uml:PrimitiveType"
+          "xmi:id": "Integer"
+          "name": "Integer"
+        children:
+          - element: "ownedComment"
+            attributes:
+              "xmi:type": "uml:Comment"
+              "xmi:id": "Integer-_ownedComment.0"
+              "annotatedElement": "Integer"
+            children:
+              - element: "body"
+                text: "Integer is a primitive type representing integer values."
+      - element: "packagedElement"
+        attributes:
+          "xmi:type": "uml:PrimitiveType"
+          "xmi:id": "Real"
+          "name": "Real"
+        children:
+          - element: "ownedComment"
+            attributes:
+              "xmi:type": "uml:Comment"
+              "xmi:id": "Real-_ownedComment.0"
+              "annotatedElement": "Real"
+            children:
+              - element: "body"
+                text: "Real is a primitive type representing the mathematical concept of real."
+      - element: "packagedElement"
+        attributes:
+          "xmi:type": "uml:PrimitiveType"
+          "xmi:id": "String"
+          "name": "String"
+        children:
+          - element: "ownedComment"
+            attributes:
+              "xmi:type": "uml:Comment"
+              "xmi:id": "String-_ownedComment.0"
+              "annotatedElement": "String"
+            children:
+              - element: "body"
+                text: "String is a sequence of characters in some suitable character set used to display information about the model. Character sets may include non-Roman alphabets and characters."
+      - element: "packagedElement"
+        attributes:
+          "xmi:type": "uml:PrimitiveType"
+          "xmi:id": "UnlimitedNatural"
+          "name": "UnlimitedNatural"
+        children:
+          - element: "ownedComment"
+            attributes:
+              "xmi:type": "uml:Comment"
+              "xmi:id": "UnlimitedNatural-_ownedComment.0"
+              "annotatedElement": "UnlimitedNatural"
+            children:
+              - element: "body"
+                text: "UnlimitedNatural is a primitive type representing unlimited natural values."
+  - element: "mofext:Tag"
+    attributes:
+      "xmi:type": "mofext:Tag"
+      "xmi:id": "_1"
+      "name": "org.omg.xmi.nsPrefix"
+      "value": "primitives"
+      "element": "_0"
+  - element: "mofext:Tag"
+    attributes:
+      "xmi:type": "mofext:Tag"
+      "xmi:id": "_2"
+      "name": "org.omg.xmi.schemaType"
+      "value": "http://www.w3.org/2001/XMLSchema#boolean"
+      "element": "Boolean"
+  - element: "mofext:Tag"
+    attributes:
+      "xmi:type": "mofext:Tag"
+      "xmi:id": "_3"
+      "name": "org.omg.xmi.schemaType"
+      "value": "http://www.w3.org/2001/XMLSchema#integer"
+      "element": "Integer"
+  - element: "mofext:Tag"
+    attributes:
+      "xmi:type": "mofext:Tag"
+      "xmi:id": "_4"
+      "name": "org.omg.xmi.schemaType"
+      "value": "http://www.w3.org/2001/XMLSchema#double"
+      "element": "Real"
+  - element: "mofext:Tag"
+    attributes:
+      "xmi:type": "mofext:Tag"
+      "xmi:id": "_5"
+      "name": "org.omg.xmi.schemaType"
+      "value": "http://www.w3.org/2001/XMLSchema#string"
+      "element": "String"
+  - element: "mofext:Tag"
+    attributes:
+      "xmi:type": "mofext:Tag"
+      "xmi:id": "_6"
+      "name": "org.omg.xmi.schemaType"
+      "value": "http://www.w3.org/2001/XMLSchema#string"
+      "element": "UnlimitedNatural"

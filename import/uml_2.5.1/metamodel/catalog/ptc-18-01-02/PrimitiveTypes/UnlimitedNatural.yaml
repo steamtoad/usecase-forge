@@ -1,0 +1,7 @@
+kind: "PrimitiveType"
+id: "UnlimitedNatural"
+name: "UnlimitedNatural"
+package: "PrimitiveTypes"
+source: "ptc-18-01-02.xml"
+comments:
+  - "UnlimitedNatural is a primitive type representing unlimited natural values."

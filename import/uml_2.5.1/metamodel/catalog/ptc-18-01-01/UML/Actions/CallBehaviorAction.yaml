@@ -1,0 +1,95 @@
+kind: "Class"
+id: "CallBehaviorAction"
+name: "CallBehaviorAction"
+package: "UML::Actions"
+source: "ptc-18-01-01.xml"
+comments:
+  - "A CallBehaviorAction is a CallAction that invokes a Behavior directly. The argument values of the CallBehaviorAction are passed on the input Parameters of the invoked Behavior. If the call is synchronous, the execution of the CallBehaviorAction waits until the execution of the invoked Behavior completes and the values of output Parameters of the Behavior are placed on the result OutputPins. If the call is asynchronous, the CallBehaviorAction completes immediately and no results values can be provided."
+generalizations:
+  - "CallAction"
+properties:
+  - id: "CallBehaviorAction-behavior"
+    name: "behavior"
+    type: "Behavior"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_behavior_callBehaviorAction"
+    comments:
+      - "The Behavior being invoked."
+operations:
+  - id: "CallBehaviorAction-outputParameters"
+    name: "outputParameters"
+    isQuery: true
+    parameters:
+      - id: "CallBehaviorAction-outputParameters-result"
+        name: "result"
+        type: "Parameter"
+        lower: 0
+        upper: "*"
+        isOrdered: true
+        isUnique: true
+        direction: "return"
+    constraints:
+      - id: "CallBehaviorAction-outputParameters-spec"
+        name: "spec"
+        constrainedElement:
+          - "CallBehaviorAction-outputParameters"
+        specification:
+          id: "CallBehaviorAction-outputParameters-spec-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "result = (behavior.outputParameters())"
+    bodyCondition:
+      - "CallBehaviorAction-outputParameters-spec"
+    redefinedOperation:
+      - "CallAction-outputParameters"
+    comments:
+      - "Return the inout, out and return ownedParameters of the Behavior being called."
+  - id: "CallBehaviorAction-inputParameters"
+    name: "inputParameters"
+    isQuery: true
+    parameters:
+      - id: "CallBehaviorAction-inputParameters-result"
+        name: "result"
+        type: "Parameter"
+        lower: 0
+        upper: "*"
+        isOrdered: true
+        isUnique: true
+        direction: "return"
+    constraints:
+      - id: "CallBehaviorAction-inputParameters-spec"
+        name: "spec"
+        constrainedElement:
+          - "CallBehaviorAction-inputParameters"
+        specification:
+          id: "CallBehaviorAction-inputParameters-spec-_specification"
+          kind: "OpaqueExpression"
+          language:
+            - "OCL"
+          body:
+            - "result = (behavior.inputParameters())"
+    bodyCondition:
+      - "CallBehaviorAction-inputParameters-spec"
+    redefinedOperation:
+      - "CallAction-inputParameters"
+    comments:
+      - "Return the in and inout ownedParameters of the Behavior being called."
+constraints:
+  - id: "CallBehaviorAction-no_onport"
+    name: "no_onport"
+    constrainedElement:
+      - "CallBehaviorAction"
+    comments:
+      - "A CallBehaviorAction may not specify onPort."
+    specification:
+      id: "CallBehaviorAction-no_onport-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "onPort=null"

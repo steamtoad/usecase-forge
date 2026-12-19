@@ -1,0 +1,19 @@
+kind: "Association"
+id: "A_result_readExtentAction"
+name: "A_result_readExtentAction"
+package: "UML::Actions"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "ReadExtentAction-result"
+  - "A_result_readExtentAction-readExtentAction"
+ownedEnds:
+  - id: "A_result_readExtentAction-readExtentAction"
+    name: "readExtentAction"
+    type: "ReadExtentAction"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_result_readExtentAction"
+    subsettedProperty:
+      - "A_output_action-action"

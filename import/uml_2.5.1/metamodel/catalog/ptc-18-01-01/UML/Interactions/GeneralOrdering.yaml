@@ -1,0 +1,44 @@
+kind: "Class"
+id: "GeneralOrdering"
+name: "GeneralOrdering"
+package: "UML::Interactions"
+source: "ptc-18-01-01.xml"
+comments:
+  - "A GeneralOrdering represents a binary relation between two OccurrenceSpecifications, to describe that one OccurrenceSpecification must occur before the other in a valid trace. This mechanism provides the ability to define partial orders of OccurrenceSpecifications that may otherwise not have a specified order."
+generalizations:
+  - "NamedElement"
+properties:
+  - id: "GeneralOrdering-after"
+    name: "after"
+    type: "OccurrenceSpecification"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_toBefore_after"
+    comments:
+      - "The OccurrenceSpecification referenced comes after the OccurrenceSpecification referenced by before."
+  - id: "GeneralOrdering-before"
+    name: "before"
+    type: "OccurrenceSpecification"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_before_toAfter"
+    comments:
+      - "The OccurrenceSpecification referenced comes before the OccurrenceSpecification referenced by after."
+constraints:
+  - id: "GeneralOrdering-irreflexive_transitive_closure"
+    name: "irreflexive_transitive_closure"
+    constrainedElement:
+      - "GeneralOrdering"
+    comments:
+      - "An occurrence specification must not be ordered relative to itself through a series of general orderings. (In other words, the transitive closure of the general orderings is irreflexive.)"
+    specification:
+      id: "GeneralOrdering-irreflexive_transitive_closure-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "after->closure(toAfter.after)->excludes(before)"

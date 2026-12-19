@@ -1,0 +1,19 @@
+kind: "Association"
+id: "A_generalOrdering_interactionFragment"
+name: "A_generalOrdering_interactionFragment"
+package: "UML::Interactions"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "InteractionFragment-generalOrdering"
+  - "A_generalOrdering_interactionFragment-interactionFragment"
+ownedEnds:
+  - id: "A_generalOrdering_interactionFragment-interactionFragment"
+    name: "interactionFragment"
+    type: "InteractionFragment"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_generalOrdering_interactionFragment"
+    subsettedProperty:
+      - "Element-owner"

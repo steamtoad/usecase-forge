@@ -1,0 +1,8 @@
+kind: "Association"
+id: "A_connection_state"
+name: "A_connection_state"
+package: "UML::StateMachines"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "State-connection"
+  - "ConnectionPointReference-state"

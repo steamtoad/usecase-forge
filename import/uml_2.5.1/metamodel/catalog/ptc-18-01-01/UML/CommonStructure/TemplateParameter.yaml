@@ -1,0 +1,85 @@
+kind: "Class"
+id: "TemplateParameter"
+name: "TemplateParameter"
+package: "UML::CommonStructure"
+source: "ptc-18-01-01.xml"
+comments:
+  - "A TemplateParameter exposes a ParameterableElement as a formal parameter of a template."
+generalizations:
+  - "Element"
+properties:
+  - id: "TemplateParameter-default"
+    name: "default"
+    type: "ParameterableElement"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_default_templateParameter"
+    comments:
+      - "The ParameterableElement that is the default for this formal TemplateParameter."
+  - id: "TemplateParameter-ownedDefault"
+    name: "ownedDefault"
+    type: "ParameterableElement"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    aggregation: "composite"
+    association: "A_ownedDefault_templateParameter"
+    subsettedProperty:
+      - "Element-ownedElement"
+      - "TemplateParameter-default"
+    comments:
+      - "The ParameterableElement that is owned by this TemplateParameter for the purpose of providing a default."
+  - id: "TemplateParameter-ownedParameteredElement"
+    name: "ownedParameteredElement"
+    type: "ParameterableElement"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    aggregation: "composite"
+    association: "A_ownedParameteredElement_owningTemplateParameter"
+    subsettedProperty:
+      - "Element-ownedElement"
+      - "TemplateParameter-parameteredElement"
+    comments:
+      - "The ParameterableElement that is owned by this TemplateParameter for the purpose of exposing it as the parameteredElement."
+  - id: "TemplateParameter-parameteredElement"
+    name: "parameteredElement"
+    type: "ParameterableElement"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_parameteredElement_templateParameter"
+    comments:
+      - "The ParameterableElement exposed by this TemplateParameter."
+  - id: "TemplateParameter-signature"
+    name: "signature"
+    type: "TemplateSignature"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_ownedParameter_signature"
+    subsettedProperty:
+      - "A_parameter_templateSignature-templateSignature"
+      - "Element-owner"
+    comments:
+      - "The TemplateSignature that owns this TemplateParameter."
+constraints:
+  - id: "TemplateParameter-must_be_compatible"
+    name: "must_be_compatible"
+    constrainedElement:
+      - "TemplateParameter"
+    comments:
+      - "The default must be compatible with the formal TemplateParameter."
+    specification:
+      id: "TemplateParameter-must_be_compatible-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "default <> null implies default.isCompatibleWith(parameteredElement)"

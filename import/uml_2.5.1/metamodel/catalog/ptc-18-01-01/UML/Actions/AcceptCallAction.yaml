@@ -1,0 +1,63 @@
+kind: "Class"
+id: "AcceptCallAction"
+name: "AcceptCallAction"
+package: "UML::Actions"
+source: "ptc-18-01-01.xml"
+comments:
+  - "An AcceptCallAction is an AcceptEventAction that handles the receipt of a synchronous call request. In addition to the values from the Operation input parameters, the Action produces an output that is needed later to supply the information to the ReplyAction necessary to return control to the caller. An AcceptCallAction is for synchronous calls. If it is used to handle an asynchronous call, execution of the subsequent ReplyAction will complete immediately with no effect."
+generalizations:
+  - "AcceptEventAction"
+properties:
+  - id: "AcceptCallAction-returnInformation"
+    name: "returnInformation"
+    type: "OutputPin"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    aggregation: "composite"
+    association: "A_returnInformation_acceptCallAction"
+    subsettedProperty:
+      - "Action-output"
+    comments:
+      - "An OutputPin where a value is placed containing sufficient information to perform a subsequent ReplyAction and return control to the caller. The contents of this value are opaque. It can be passed and copied but it cannot be manipulated by the model."
+constraints:
+  - id: "AcceptCallAction-result_pins"
+    name: "result_pins"
+    constrainedElement:
+      - "AcceptCallAction"
+    comments:
+      - "The number of result OutputPins must be the same as the number of input (in and inout) ownedParameters of the Operation specified by the trigger Event. The type, ordering and multiplicity of each result OutputPin must be consistent with the corresponding input Parameter."
+    specification:
+      id: "AcceptCallAction-result_pins-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "let parameter: OrderedSet(Parameter) = trigger.event->asSequence()->first().oclAsType(CallEvent).operation.inputParameters() in\nresult->size() = parameter->size() and\nSequence{1..result->size()}->forAll(i | \n\tparameter->at(i).type.conformsTo(result->at(i).type) and \n\tparameter->at(i).isOrdered = result->at(i).isOrdered and\n\tparameter->at(i).compatibleWith(result->at(i)))"
+  - id: "AcceptCallAction-trigger_call_event"
+    name: "trigger_call_event"
+    constrainedElement:
+      - "AcceptCallAction"
+    comments:
+      - "The action must have exactly one trigger, which must be for a CallEvent."
+    specification:
+      id: "AcceptCallAction-trigger_call_event-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "trigger->size()=1 and\ntrigger->asSequence()->first().event.oclIsKindOf(CallEvent)\n"
+  - id: "AcceptCallAction-unmarshall"
+    name: "unmarshall"
+    constrainedElement:
+      - "AcceptCallAction"
+    comments:
+      - "isUnmrashall must be true for an AcceptCallAction."
+    specification:
+      id: "AcceptCallAction-unmarshall-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "isUnmarshall = true"

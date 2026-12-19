@@ -1,0 +1,20 @@
+kind: "Class"
+id: "ExecutionOccurrenceSpecification"
+name: "ExecutionOccurrenceSpecification"
+package: "UML::Interactions"
+source: "ptc-18-01-01.xml"
+comments:
+  - "An ExecutionOccurrenceSpecification represents moments in time at which Actions or Behaviors start or finish."
+generalizations:
+  - "OccurrenceSpecification"
+properties:
+  - id: "ExecutionOccurrenceSpecification-execution"
+    name: "execution"
+    type: "ExecutionSpecification"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_execution_executionOccurrenceSpecification"
+    comments:
+      - "References the execution specification describing the execution that is started or finished at this execution event."

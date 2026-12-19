@@ -1,0 +1,8 @@
+kind: "Association"
+id: "A_ownedRule_context"
+name: "A_ownedRule_context"
+package: "UML::CommonStructure"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "Namespace-ownedRule"
+  - "Constraint-context"

@@ -1,0 +1,19 @@
+kind: "Association"
+id: "A_value_valuePin"
+name: "A_value_valuePin"
+package: "UML::Actions"
+source: "ptc-18-01-01.xml"
+memberEnds:
+  - "ValuePin-value"
+  - "A_value_valuePin-valuePin"
+ownedEnds:
+  - id: "A_value_valuePin-valuePin"
+    name: "valuePin"
+    type: "ValuePin"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_value_valuePin"
+    subsettedProperty:
+      - "Element-owner"

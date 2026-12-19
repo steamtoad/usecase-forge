@@ -1,0 +1,9 @@
+kind: "Association"
+id: "A_containedNode_inGroup"
+name: "A_containedNode_inGroup"
+package: "UML::Activities"
+source: "ptc-18-01-01.xml"
+isDerived: true
+memberEnds:
+  - "ActivityGroup-containedNode"
+  - "ActivityNode-inGroup"

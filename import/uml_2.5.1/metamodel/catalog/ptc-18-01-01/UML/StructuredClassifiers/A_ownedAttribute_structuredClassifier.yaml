@@ -1,0 +1,24 @@
+kind: "Association"
+id: "A_ownedAttribute_structuredClassifier"
+name: "A_ownedAttribute_structuredClassifier"
+package: "UML::StructuredClassifiers"
+source: "ptc-18-01-01.xml"
+generalizations:
+  - "A_role_structuredClassifier"
+memberEnds:
+  - "StructuredClassifier-ownedAttribute"
+  - "A_ownedAttribute_structuredClassifier-structuredClassifier"
+ownedEnds:
+  - id: "A_ownedAttribute_structuredClassifier-structuredClassifier"
+    name: "structuredClassifier"
+    type: "StructuredClassifier"
+    lower: 0
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    association: "A_ownedAttribute_structuredClassifier"
+    subsettedProperty:
+      - "A_attribute_classifier-classifier"
+      - "NamedElement-namespace"
+    redefinedProperty:
+      - "A_role_structuredClassifier-structuredClassifier"

@@ -1,0 +1,50 @@
+kind: "Class"
+id: "StartClassifierBehaviorAction"
+name: "StartClassifierBehaviorAction"
+package: "UML::Actions"
+source: "ptc-18-01-01.xml"
+comments:
+  - "A StartClassifierBehaviorAction is an Action that starts the classifierBehavior of the input object."
+generalizations:
+  - "Action"
+properties:
+  - id: "StartClassifierBehaviorAction-object"
+    name: "object"
+    type: "InputPin"
+    lower: 1
+    upper: 1
+    isOrdered: false
+    isUnique: true
+    aggregation: "composite"
+    association: "A_object_startClassifierBehaviorAction"
+    subsettedProperty:
+      - "Action-input"
+    comments:
+      - "The InputPin that holds the object whose classifierBehavior is to be started."
+constraints:
+  - id: "StartClassifierBehaviorAction-multiplicity"
+    name: "multiplicity"
+    constrainedElement:
+      - "StartClassifierBehaviorAction"
+    comments:
+      - "The multiplicity of the object InputPin is 1..1"
+    specification:
+      id: "StartClassifierBehaviorAction-multiplicity-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "object.is(1,1)"
+  - id: "StartClassifierBehaviorAction-type_has_classifier"
+    name: "type_has_classifier"
+    constrainedElement:
+      - "StartClassifierBehaviorAction"
+    comments:
+      - "If the InputPin has a type, then the type or one of its ancestors must have a classifierBehavior."
+    specification:
+      id: "StartClassifierBehaviorAction-type_has_classifier-_specification"
+      kind: "OpaqueExpression"
+      language:
+        - "OCL"
+      body:
+        - "object.type->notEmpty() implies \n   (object.type.oclIsKindOf(BehavioredClassifier) and object.type.oclAsType(BehavioredClassifier).classifierBehavior<>null)"
