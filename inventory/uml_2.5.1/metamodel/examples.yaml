@@ -1,0 +1,3903 @@
+formatVersion: 1
+inventoryVersion: 1.0.0
+profile: uml-dd-v1
+graphSha256: 27ebf97693241730f787b2b6d613b6fe0fafa1233c73c9fe54827d7239c5dc97
+examples:
+- section: constructs
+  group:
+    constructId: 1
+  document: dd/DC.yaml
+  path: /1/2
+  key: dd/DC.yaml#/1/2
+  variant: absent
+- section: constructs
+  group:
+    constructId: 2
+  document: dd/DC.yaml
+  path: /1/1
+  key: dd/DC.yaml#/1/1
+  variant: absent
+- section: constructs
+  group:
+    constructId: 3
+  document: uml/ptc-18-01-02.yaml
+  path: /1/1
+  key: uml/ptc-18-01-02.yaml#/1/1
+  variant: absent
+- section: constructs
+  group:
+    constructId: 4
+  document: uml/ptc-18-01-03.yaml
+  path: /1/1
+  key: uml/ptc-18-01-03.yaml#/1/1
+  variant: absent
+- section: constructs
+  group:
+    constructId: 5
+  document: uml/ptc-18-01-01.yaml
+  path: /1/2/16/25/9/2
+  key: uml/ptc-18-01-01.yaml#/1/2/16/25/9/2
+  variant: absent
+- section: constructs
+  group:
+    constructId: 6
+  document: dd/DG.yaml
+  path: /1/1/38/2/3
+  key: dd/DG.yaml#/1/1/38/2/3
+  variant: absent
+- section: constructs
+  group:
+    constructId: 7
+  document: uml/ptc-18-01-01.yaml
+  path: /1/2/17/10/3/3
+  key: uml/ptc-18-01-01.yaml#/1/2/17/10/3/3
+  variant: absent
+- section: constructs
+  group:
+    constructId: 8
+  document: dd/DC.yaml
+  path: /1/1/4/2/3
+  key: dd/DC.yaml#/1/1/4/2/3
+  variant: absent
+- section: constructs
+  group:
+    constructId: 9
+  document: dd/DI.yaml
+  path: /1/1/6/3/3
+  key: dd/DI.yaml#/1/1/6/3/3
+  variant: absent
+- section: constructs
+  group:
+    constructId: 10
+  document: uml/ptc-18-01-01.yaml
+  path: /1/2/17/15/3/3
+  key: uml/ptc-18-01-01.yaml#/1/2/17/15/3/3
+  variant: absent
+- section: constructs
+  group:
+    constructId: 11
+  document: dd/DG.yaml
+  path: /1/1/3/6/3
+  key: dd/DG.yaml#/1/1/3/6/3
+  variant: absent
+- section: constructs
+  group:
+    constructId: 12
+  document: dd/DG.yaml
+  path: /1/1/3/5
+  key: dd/DG.yaml#/1/1/3/5
+  variant: absent
+- section: constructs
+  group:
+    constructId: 13
+  document: uml/ptc-18-01-03.yaml
+  path: /1/1/38/1
+  key: uml/ptc-18-01-03.yaml#/1/1/38/1
+  variant: absent
+- section: constructs
+  group:
+    constructId: 14
+  document: dd/DG.yaml
+  path: /1/1/7/3/3
+  key: dd/DG.yaml#/1/1/7/3/3
+  variant: absent
+- section: constructs
+  group:
+    constructId: 15
+  document: uml/ptc-18-01-03.yaml
+  path: /1/1/2/1/1
+  key: uml/ptc-18-01-03.yaml#/1/1/2/1/1
+  variant: absent
+- section: constructs
+  group:
+    constructId: 16
+  document: dd/DC.yaml
+  path: /1/1/3/3
+  key: dd/DC.yaml#/1/1/3/3
+  variant: absent
+- section: constructs
+  group:
+    constructId: 17
+  document: uml/ptc-18-01-03.yaml
+  path: /1/1/33/1
+  key: uml/ptc-18-01-03.yaml#/1/1/33/1
+  variant: absent
+- section: constructs
+  group:
+    constructId: 18
+  document: dd/DC.yaml
+  path: /1/1/1
+  key: dd/DC.yaml#/1/1/1
+  variant: absent
+- section: constructs
+  group:
+    constructId: 19
+  document: uml/ptc-18-01-02.yaml
+  path: /1/1/1/1
+  key: uml/ptc-18-01-02.yaml#/1/1/1/1
+  variant: absent
+- section: constructs
+  group:
+    constructId: 20
+  document: dd/DG.yaml
+  path: /1/1/25/1
+  key: dd/DG.yaml#/1/1/25/1
+  variant: absent
+- section: constructs
+  group:
+    constructId: 21
+  document: uml/ptc-18-01-03.yaml
+  path: /1/1/2/1
+  key: uml/ptc-18-01-03.yaml#/1/1/2/1
+  variant: absent
+- section: constructs
+  group:
+    constructId: 22
+  document: dd/DC.yaml
+  path: /1/1/7/2
+  key: dd/DC.yaml#/1/1/7/2
+  variant: absent
+- section: constructs
+  group:
+    constructId: 23
+  document: uml/ptc-18-01-01.yaml
+  path: /1/2/16/4/14
+  key: uml/ptc-18-01-01.yaml#/1/2/16/4/14
+  variant: absent
+- section: constructs
+  group:
+    constructId: 24
+  document: uml/ptc-18-01-01.yaml
+  path: /1/2/16/4/14/3
+  key: uml/ptc-18-01-01.yaml#/1/2/16/4/14/3
+  variant: absent
+- section: constructs
+  group:
+    constructId: 25
+  document: dd/DC.yaml
+  path: /1/1/3/2
+  key: dd/DC.yaml#/1/1/3/2
+  variant: absent
+- section: constructs
+  group:
+    constructId: 26
+  document: dd/DC.yaml
+  path: /1/1/2
+  key: dd/DC.yaml#/1/1/2
+  variant: absent
+- section: constructs
+  group:
+    constructId: 27
+  document: uml/ptc-18-01-03.yaml
+  path: /1/1/1
+  key: uml/ptc-18-01-03.yaml#/1/1/1
+  variant: absent
+- section: constructs
+  group:
+    constructId: 28
+  document: dd/DG.yaml
+  path: /1/1/25
+  key: dd/DG.yaml#/1/1/25
+  variant: absent
+- section: constructs
+  group:
+    constructId: 29
+  document: dd/DG.yaml
+  path: /1/1/3
+  key: dd/DG.yaml#/1/1/3
+  variant: absent
+- section: constructs
+  group:
+    constructId: 30
+  document: dd/DC.yaml
+  path: /1/1/3
+  key: dd/DC.yaml#/1/1/3
+  variant: absent
+- section: constructs
+  group:
+    constructId: 31
+  document: dd/DC.yaml
+  path: /1/1/7
+  key: dd/DC.yaml#/1/1/7
+  variant: absent
+- section: constructs
+  group:
+    constructId: 32
+  document: uml/ptc-18-01-01.yaml
+  path: /1/2/16
+  key: uml/ptc-18-01-01.yaml#/1/2/16
+  variant: absent
+- section: constructs
+  group:
+    constructId: 33
+  document: uml/ptc-18-01-03.yaml
+  path: /1/1/2
+  key: uml/ptc-18-01-03.yaml#/1/1/2
+  variant: absent
+- section: constructs
+  group:
+    constructId: 34
+  document: uml/ptc-18-01-02.yaml
+  path: /1/1/1
+  key: uml/ptc-18-01-02.yaml#/1/1/1
+  variant: absent
+- section: constructs
+  group:
+    constructId: 35
+  document: uml/ptc-18-01-03.yaml
+  path: /1/1/33
+  key: uml/ptc-18-01-03.yaml#/1/1/33
+  variant: absent
+- section: constructs
+  group:
+    constructId: 36
+  document: dd/DC.yaml
+  path: /1/1/3/2/2
+  key: dd/DC.yaml#/1/1/3/2/2
+  variant: absent
+- section: constructs
+  group:
+    constructId: 37
+  document: dd/DG.yaml
+  path: /1/1/7/3/2
+  key: dd/DG.yaml#/1/1/7/3/2
+  variant: absent
+- section: constructs
+  group:
+    constructId: 38
+  document: dd/DC.yaml
+  path: /1
+  variant: absent
+- section: constructs
+  group:
+    constructId: 39
+  document: uml/ptc-18-01-04.yaml
+  path: /1/1/28/3/2/1
+  variant: absent
+- section: constructs
+  group:
+    constructId: 39
+  document: dd/DC.yaml
+  path: /1/1/1/1
+  variant: nonempty
+- section: constructs
+  group:
+    constructId: 40
+  document: uml/ptc-18-01-01.yaml
+  path: /1/1
+  variant: absent
+- section: constructs
+  group:
+    constructId: 41
+  document: uml/ptc-18-01-04.yaml
+  path: /1/1/10/2/2/1
+  variant: absent
+- section: constructs
+  group:
+    constructId: 41
+  document: dd/DC.yaml
+  path: /1/1/3/2/2/1
+  variant: nonempty
+- section: constructs
+  group:
+    constructId: 42
+  document: uml/ptc-18-01-01.yaml
+  path: /1/1/1
+  variant: nonempty
+- section: constructs
+  group:
+    constructId: 43
+  document: uml/ptc-18-01-01.yaml
+  path: /1/2/16/3/1/1
+  variant: absent
+- section: constructs
+  group:
+    constructId: 44
+  document: uml/ptc-18-01-01.yaml
+  path: /1/2/16/3/2/1
+  variant: absent
+- section: constructs
+  group:
+    constructId: 45
+  document: uml/ptc-18-01-04.yaml
+  path: /1/1/20/4/1
+  variant: absent
+- section: constructs
+  group:
+    constructId: 46
+  document: dd/DC.yaml
+  path: /1/1/2/1
+  variant: absent
+- section: constructs
+  group:
+    constructId: 47
+  document: uml/ptc-18-01-01.yaml
+  path: /1/2/16/28/1
+  variant: absent
+- section: constructs
+  group:
+    constructId: 48
+  document: uml/ptc-18-01-01.yaml
+  path: /1/2/17/17/11/1
+  variant: absent
+- section: constructs
+  group:
+    constructId: 49
+  document: uml/ptc-18-01-01.yaml
+  path: /1/2/16/4/14/1
+  variant: absent
+- section: constructs
+  group:
+    constructId: 50
+  document: uml/ptc-18-01-01.yaml
+  path: /1/2/17/3/6/1
+  variant: absent
+- section: constructs
+  group:
+    constructId: 51
+  document: uml/ptc-18-01-01.yaml
+  path: /1/2/16/3/5/1
+  variant: absent
+- section: constructs
+  group:
+    constructId: 52
+  document: dd/DI.yaml
+  path: /1/1/4/2/2
+  variant: absent
+- section: constructs
+  group:
+    constructId: 53
+  document: dd/DG.yaml
+  path: /1/1/4/3/2
+  variant: absent
+- section: constructs
+  group:
+    constructId: 54
+  document: dd/DG.yaml
+  path: /1/1/16/5/2
+  variant: absent
+- section: constructs
+  group:
+    constructId: 55
+  document: dd/DC.yaml
+  path: /1/1/3/3/2
+  variant: absent
+- section: constructs
+  group:
+    constructId: 56
+  document: uml/ptc-18-01-03.yaml
+  path: /1/1/33/1/1
+  variant: absent
+- section: constructs
+  group:
+    constructId: 57
+  document: uml/ptc-18-01-01.yaml
+  path: /1/2/16/3/7/1
+  variant: absent
+- section: attributes
+  group:
+    constructId: 1
+    attribute: '{http://www.omg.org/spec/XMI/20131001}id'
+  document: dd/DC.yaml
+  path: /1/2
+  key: dd/DC.yaml#/1/2
+  attribute: xmi:id
+  variant: id
+- section: attributes
+  group:
+    constructId: 1
+    attribute: '{http://www.omg.org/spec/XMI/20131001}type'
+  document: dd/DC.yaml
+  path: /1/2
+  key: dd/DC.yaml#/1/2
+  attribute: xmi:type
+  variant: qname
+- section: attributes
+  group:
+    constructId: 1
+    attribute: '{}element'
+  document: dd/DC.yaml
+  path: /1/2
+  key: dd/DC.yaml#/1/2
+  attribute: element
+  variant: reference
+- section: attributes
+  group:
+    constructId: 1
+    attribute: '{}name'
+  document: dd/DC.yaml
+  path: /1/2
+  key: dd/DC.yaml#/1/2
+  attribute: name
+  variant: string
+- section: attributes
+  group:
+    constructId: 1
+    attribute: '{}value'
+  document: dd/DC.yaml
+  path: /1/2
+  key: dd/DC.yaml#/1/2
+  attribute: value
+  variant: string
+- section: attributes
+  group:
+    constructId: 2
+    attribute: '{http://www.omg.org/spec/XMI/20131001}id'
+  document: dd/DC.yaml
+  path: /1/1
+  key: dd/DC.yaml#/1/1
+  attribute: xmi:id
+  variant: id
+- section: attributes
+  group:
+    constructId: 2
+    attribute: '{http://www.omg.org/spec/XMI/20131001}type'
+  document: dd/DC.yaml
+  path: /1/1
+  key: dd/DC.yaml#/1/1
+  attribute: xmi:type
+  variant: qname
+- section: attributes
+  group:
+    constructId: 2
+    attribute: '{}URI'
+  document: dd/DC.yaml
+  path: /1/1
+  key: dd/DC.yaml#/1/1
+  attribute: URI
+  variant: string
+- section: attributes
+  group:
+    constructId: 2
+    attribute: '{}name'
+  document: dd/DC.yaml
+  path: /1/1
+  key: dd/DC.yaml#/1/1
+  attribute: name
+  variant: string
+- section: attributes
+  group:
+    constructId: 3
+    attribute: '{http://www.omg.org/spec/XMI/20131001}id'
+  document: uml/ptc-18-01-02.yaml
+  path: /1/1
+  key: uml/ptc-18-01-02.yaml#/1/1
+  attribute: xmi:id
+  variant: id
+- section: attributes
+  group:
+    constructId: 3
+    attribute: '{http://www.omg.org/spec/XMI/20131001}type'
+  document: uml/ptc-18-01-02.yaml
+  path: /1/1
+  key: uml/ptc-18-01-02.yaml#/1/1
+  attribute: xmi:type
+  variant: qname
+- section: attributes
+  group:
+    constructId: 3
+    attribute: '{}URI'
+  document: uml/ptc-18-01-02.yaml
+  path: /1/1
+  key: uml/ptc-18-01-02.yaml#/1/1
+  attribute: URI
+  variant: string
+- section: attributes
+  group:
+    constructId: 3
+    attribute: '{}name'
+  document: uml/ptc-18-01-02.yaml
+  path: /1/1
+  key: uml/ptc-18-01-02.yaml#/1/1
+  attribute: name
+  variant: string
+- section: attributes
+  group:
+    constructId: 4
+    attribute: '{http://www.omg.org/spec/XMI/20131001}id'
+  document: uml/ptc-18-01-03.yaml
+  path: /1/1
+  key: uml/ptc-18-01-03.yaml#/1/1
+  attribute: xmi:id
+  variant: id
+- section: attributes
+  group:
+    constructId: 4
+    attribute: '{http://www.omg.org/spec/XMI/20131001}type'
+  document: uml/ptc-18-01-03.yaml
+  path: /1/1
+  key: uml/ptc-18-01-03.yaml#/1/1
+  attribute: xmi:type
+  variant: qname
+- section: attributes
+  group:
+    constructId: 4
+    attribute: '{}URI'
+  document: uml/ptc-18-01-03.yaml
+  path: /1/1
+  key: uml/ptc-18-01-03.yaml#/1/1
+  attribute: URI
+  variant: string
+- section: attributes
+  group:
+    constructId: 4
+    attribute: '{}metamodelReference'
+  document: uml/ptc-18-01-03.yaml
+  path: /1/1
+  key: uml/ptc-18-01-03.yaml#/1/1
+  attribute: metamodelReference
+  variant: referenceList
+- section: attributes
+  group:
+    constructId: 4
+    attribute: '{}name'
+  document: uml/ptc-18-01-03.yaml
+  path: /1/1
+  key: uml/ptc-18-01-03.yaml#/1/1
+  attribute: name
+  variant: string
+- section: attributes
+  group:
+    constructId: 5
+    attribute: '{http://www.omg.org/spec/XMI/20131001}id'
+  document: uml/ptc-18-01-01.yaml
+  path: /1/2/16/25/9/2
+  key: uml/ptc-18-01-01.yaml#/1/2/16/25/9/2
+  attribute: xmi:id
+  variant: id
+- section: attributes
+  group:
+    constructId: 5
+    attribute: '{http://www.omg.org/spec/XMI/20131001}type'
+  document: uml/ptc-18-01-01.yaml
+  path: /1/2/16/25/9/2
+  key: uml/ptc-18-01-01.yaml#/1/2/16/25/9/2
+  attribute: xmi:type
+  variant: qname
+- section: attributes
+  group:
+    constructId: 5
+    attribute: '{}instance'
+  document: uml/ptc-18-01-01.yaml
+  path: /1/2/16/25/9/2
+  key: uml/ptc-18-01-01.yaml#/1/2/16/25/9/2
+  attribute: instance
+  variant: reference
+- section: attributes
+  group:
+    constructId: 5
+    attribute: '{}name'
+  document: uml/ptc-18-01-04.yaml
+  path: /1/1/7/4/2
+  key: uml/ptc-18-01-04.yaml#/1/1/7/4/2
+  attribute: name
+  variant: string
+- section: attributes
+  group:
+    constructId: 5
+    attribute: '{}type'
+  document: uml/ptc-18-01-01.yaml
+  path: /1/2/16/25/9/2
+  key: uml/ptc-18-01-01.yaml#/1/2/16/25/9/2
+  attribute: type
+  variant: reference
+- section: attributes
+  group:
+    constructId: 6
+    attribute: '{http://www.omg.org/spec/XMI/20131001}id'
+  document: dd/DG.yaml
+  path: /1/1/38/2/3
+  key: dd/DG.yaml#/1/1/38/2/3
+  attribute: xmi:id
+  variant: id
+- section: attributes
+  group:
+    constructId: 6
+    attribute: '{http://www.omg.org/spec/XMI/20131001}type'
+  document: dd/DG.yaml
+  path: /1/1/38/2/3
+  key: dd/DG.yaml#/1/1/38/2/3
+  attribute: xmi:type
+  variant: qname
+- section: attributes
+  group:
+    constructId: 6
+    attribute: '{}value'
+  document: uml/ptc-18-01-01.yaml
+  path: /1/2/16/22/5/3
+  key: uml/ptc-18-01-01.yaml#/1/2/16/22/5/3
+  attribute: value
+  variant: boolean
+- section: attributes
+  group:
+    constructId: 7
+    attribute: '{http://www.omg.org/spec/XMI/20131001}id'
+  document: uml/ptc-18-01-01.yaml
+  path: /1/2/17/10/3/3
+  key: uml/ptc-18-01-01.yaml#/1/2/17/10/3/3
+  attribute: xmi:id
+  variant: id
+- section: attributes
+  group:
+    constructId: 7
+    attribute: '{http://www.omg.org/spec/XMI/20131001}type'
+  document: uml/ptc-18-01-01.yaml
+  path: /1/2/17/10/3/3
+  key: uml/ptc-18-01-01.yaml#/1/2/17/10/3/3
+  attribute: xmi:type
+  variant: qname
+- section: attributes
+  group:
+    constructId: 8
+    attribute: '{http://www.omg.org/spec/XMI/20131001}id'
+  document: dd/DC.yaml
+  path: /1/1/4/2/3
+  key: dd/DC.yaml#/1/1/4/2/3
+  attribute: xmi:id
+  variant: id
+- section: attributes
+  group:
+    constructId: 8
+    attribute: '{http://www.omg.org/spec/XMI/20131001}type'
+  document: dd/DC.yaml
+  path: /1/1/4/2/3
+  key: dd/DC.yaml#/1/1/4/2/3
+  attribute: xmi:type
+  variant: qname
+- section: attributes
+  group:
+    constructId: 8
+    attribute: '{}value'
+  document: dd/DC.yaml
+  path: /1/1/4/2/3
+  key: dd/DC.yaml#/1/1/4/2/3
+  attribute: value
+  variant: integer
+- section: attributes
+  group:
+    constructId: 9
+    attribute: '{http://www.omg.org/spec/XMI/20131001}id'
+  document: dd/DI.yaml
+  path: /1/1/6/3/3
+  key: dd/DI.yaml#/1/1/6/3/3
+  attribute: xmi:id
+  variant: id
+- section: attributes
+  group:
+    constructId: 9
+    attribute: '{http://www.omg.org/spec/XMI/20131001}type'
+  document: dd/DI.yaml
+  path: /1/1/6/3/3
+  key: dd/DI.yaml#/1/1/6/3/3
+  attribute: xmi:type
+  variant: qname
+- section: attributes
+  group:
+    constructId: 9
+    attribute: '{}value'
+  document: dd/DI.yaml
+  path: /1/1/6/3/3
+  key: dd/DI.yaml#/1/1/6/3/3
+  attribute: value
+  variant: empty
+- section: attributes
+  group:
+    constructId: 10
+    attribute: '{http://www.omg.org/spec/XMI/20131001}id'
+  document: uml/ptc-18-01-01.yaml
+  path: /1/2/17/15/3/3
+  key: uml/ptc-18-01-01.yaml#/1/2/17/15/3/3
+  attribute: xmi:id
+  variant: id
+- section: attributes
+  group:
+    constructId: 10
+    attribute: '{http://www.omg.org/spec/XMI/20131001}type'
+  document: uml/ptc-18-01-01.yaml
+  path: /1/2/17/15/3/3
+  key: uml/ptc-18-01-01.yaml#/1/2/17/15/3/3
+  attribute: xmi:type
+  variant: qname
+- section: attributes
+  group:
+    constructId: 11
+    attribute: '{http://www.omg.org/spec/XMI/20131001}id'
+  document: dd/DG.yaml
+  path: /1/1/3/6/3
+  key: dd/DG.yaml#/1/1/3/6/3
+  attribute: xmi:id
+  variant: id
+- section: attributes
+  group:
+    constructId: 11
+    attribute: '{http://www.omg.org/spec/XMI/20131001}type'
+  document: dd/DG.yaml
+  path: /1/1/3/6/3
+  key: dd/DG.yaml#/1/1/3/6/3
+  attribute: xmi:type
+  variant: qname
+- section: attributes
+  group:
+    constructId: 12
+    attribute: '{http://www.omg.org/spec/XMI/20131001}id'
+  document: dd/DG.yaml
+  path: /1/1/3/5
+  key: dd/DG.yaml#/1/1/3/5
+  attribute: xmi:id
+  variant: id
+- section: attributes
+  group:
+    constructId: 12
+    attribute: '{http://www.omg.org/spec/XMI/20131001}type'
+  document: dd/DG.yaml
+  path: /1/1/3/5
+  key: dd/DG.yaml#/1/1/3/5
+  attribute: xmi:type
+  variant: qname
+- section: attributes
+  group:
+    constructId: 12
+    attribute: '{}general'
+  document: dd/DG.yaml
+  path: /1/1/3/5
+  key: dd/DG.yaml#/1/1/3/5
+  attribute: general
+  variant: reference
+- section: attributes
+  group:
+    constructId: 13
+    attribute: '{http://www.omg.org/spec/XMI/20131001}id'
+  document: uml/ptc-18-01-03.yaml
+  path: /1/1/38/1
+  key: uml/ptc-18-01-03.yaml#/1/1/38/1
+  attribute: xmi:id
+  variant: id
+- section: attributes
+  group:
+    constructId: 13
+    attribute: '{http://www.omg.org/spec/XMI/20131001}type'
+  document: uml/ptc-18-01-03.yaml
+  path: /1/1/38/1
+  key: uml/ptc-18-01-03.yaml#/1/1/38/1
+  attribute: xmi:type
+  variant: qname
+- section: attributes
+  group:
+    constructId: 13
+    attribute: '{}general'
+  document: uml/ptc-18-01-03.yaml
+  path: /1/1/38/1
+  key: uml/ptc-18-01-03.yaml#/1/1/38/1
+  attribute: general
+  variant: reference
+- section: attributes
+  group:
+    constructId: 14
+    attribute: '{http://www.omg.org/spec/XMI/20131001}id'
+  document: dd/DG.yaml
+  path: /1/1/7/3/3
+  key: dd/DG.yaml#/1/1/7/3/3
+  attribute: xmi:id
+  variant: id
+- section: attributes
+  group:
+    constructId: 14
+    attribute: '{http://www.omg.org/spec/XMI/20131001}type'
+  document: dd/DG.yaml
+  path: /1/1/7/3/3
+  key: dd/DG.yaml#/1/1/7/3/3
+  attribute: xmi:type
+  variant: qname
+- section: attributes
+  group:
+    constructId: 14
+    attribute: '{}value'
+  document: dd/DG.yaml
+  path: /1/1/7/3/3
+  key: dd/DG.yaml#/1/1/7/3/3
+  attribute: value
+  variant: integer
+- section: attributes
+  group:
+    constructId: 15
+    attribute: '{http://www.omg.org/spec/XMI/20131001}id'
+  document: uml/ptc-18-01-03.yaml
+  path: /1/1/2/1/1
+  key: uml/ptc-18-01-03.yaml#/1/1/2/1/1
+  attribute: xmi:id
+  variant: id
+- section: attributes
+  group:
+    constructId: 15
+    attribute: '{http://www.omg.org/spec/XMI/20131001}type'
+  document: uml/ptc-18-01-03.yaml
+  path: /1/1/2/1/1
+  key: uml/ptc-18-01-03.yaml#/1/1/2/1/1
+  attribute: xmi:type
+  variant: qname
+- section: attributes
+  group:
+    constructId: 16
+    attribute: '{http://www.omg.org/spec/XMI/20131001}id'
+  document: dd/DC.yaml
+  path: /1/1/3/3
+  key: dd/DC.yaml#/1/1/3/3
+  attribute: xmi:id
+  variant: id
+- section: attributes
+  group:
+    constructId: 16
+    attribute: '{http://www.omg.org/spec/XMI/20131001}type'
+  document: dd/DC.yaml
+  path: /1/1/3/3
+  key: dd/DC.yaml#/1/1/3/3
+  attribute: xmi:type
+  variant: qname
+- section: attributes
+  group:
+    constructId: 16
+    attribute: '{}aggregation'
+  document: dd/DG.yaml
+  path: /1/1/4/4
+  key: dd/DG.yaml#/1/1/4/4
+  attribute: aggregation
+  variant: string
+- section: attributes
+  group:
+    constructId: 16
+    attribute: '{}association'
+  document: dd/DG.yaml
+  path: /1/1/4/4
+  key: dd/DG.yaml#/1/1/4/4
+  attribute: association
+  variant: reference
+- section: attributes
+  group:
+    constructId: 16
+    attribute: '{}isDerived'
+  document: dd/DI.yaml
+  path: /1/1/4/2
+  key: dd/DI.yaml#/1/1/4/2
+  attribute: isDerived
+  variant: boolean
+- section: attributes
+  group:
+    constructId: 16
+    attribute: '{}isDerivedUnion'
+  document: dd/DI.yaml
+  path: /1/1/4/2
+  key: dd/DI.yaml#/1/1/4/2
+  attribute: isDerivedUnion
+  variant: boolean
+- section: attributes
+  group:
+    constructId: 16
+    attribute: '{}isOrdered'
+  document: dd/DG.yaml
+  path: /1/1/8/3
+  key: dd/DG.yaml#/1/1/8/3
+  attribute: isOrdered
+  variant: boolean
+- section: attributes
+  group:
+    constructId: 16
+    attribute: '{}isReadOnly'
+  document: dd/DI.yaml
+  path: /1/1/4/2
+  key: dd/DI.yaml#/1/1/4/2
+  attribute: isReadOnly
+  variant: boolean
+- section: attributes
+  group:
+    constructId: 16
+    attribute: '{}isUnique'
+  document: dd/DG.yaml
+  path: /1/1/8/3
+  key: dd/DG.yaml#/1/1/8/3
+  attribute: isUnique
+  variant: boolean
+- section: attributes
+  group:
+    constructId: 16
+    attribute: '{}name'
+  document: dd/DC.yaml
+  path: /1/1/3/3
+  key: dd/DC.yaml#/1/1/3/3
+  attribute: name
+  variant: string
+- section: attributes
+  group:
+    constructId: 16
+    attribute: '{}redefinedProperty'
+  document: uml/ptc-18-01-04.yaml
+  path: /1/1/3/4
+  key: uml/ptc-18-01-04.yaml#/1/1/3/4
+  attribute: redefinedProperty
+  variant: referenceList
+- section: attributes
+  group:
+    constructId: 16
+    attribute: '{}type'
+  document: dd/DG.yaml
+  path: /1/1/4/4
+  key: dd/DG.yaml#/1/1/4/4
+  attribute: type
+  variant: reference
+- section: attributes
+  group:
+    constructId: 16
+    attribute: '{}visibility'
+  document: uml/ptc-18-01-04.yaml
+  path: /1/1/4/8
+  key: uml/ptc-18-01-04.yaml#/1/1/4/8
+  attribute: visibility
+  variant: string
+- section: attributes
+  group:
+    constructId: 17
+    attribute: '{http://www.omg.org/spec/XMI/20131001}id'
+  document: uml/ptc-18-01-03.yaml
+  path: /1/1/33/1
+  key: uml/ptc-18-01-03.yaml#/1/1/33/1
+  attribute: xmi:id
+  variant: id
+- section: attributes
+  group:
+    constructId: 17
+    attribute: '{http://www.omg.org/spec/XMI/20131001}type'
+  document: uml/ptc-18-01-03.yaml
+  path: /1/1/33/1
+  key: uml/ptc-18-01-03.yaml#/1/1/33/1
+  attribute: xmi:type
+  variant: qname
+- section: attributes
+  group:
+    constructId: 17
+    attribute: '{}association'
+  document: uml/ptc-18-01-03.yaml
+  path: /1/1/33/1
+  key: uml/ptc-18-01-03.yaml#/1/1/33/1
+  attribute: association
+  variant: reference
+- section: attributes
+  group:
+    constructId: 17
+    attribute: '{}name'
+  document: uml/ptc-18-01-03.yaml
+  path: /1/1/33/1
+  key: uml/ptc-18-01-03.yaml#/1/1/33/1
+  attribute: name
+  variant: string
+- section: attributes
+  group:
+    constructId: 18
+    attribute: '{http://www.omg.org/spec/XMI/20131001}id'
+  document: dd/DC.yaml
+  path: /1/1/1
+  key: dd/DC.yaml#/1/1/1
+  attribute: xmi:id
+  variant: id
+- section: attributes
+  group:
+    constructId: 18
+    attribute: '{http://www.omg.org/spec/XMI/20131001}type'
+  document: dd/DC.yaml
+  path: /1/1/1
+  key: dd/DC.yaml#/1/1/1
+  attribute: xmi:type
+  variant: qname
+- section: attributes
+  group:
+    constructId: 18
+    attribute: '{}annotatedElement'
+  document: dd/DC.yaml
+  path: /1/1/1
+  key: dd/DC.yaml#/1/1/1
+  attribute: annotatedElement
+  variant: referenceList
+- section: attributes
+  group:
+    constructId: 18
+    attribute: '{}body'
+  document: uml/ptc-18-01-01.yaml
+  path: /1/2/16/3/1
+  key: uml/ptc-18-01-01.yaml#/1/2/16/3/1
+  attribute: body
+  variant: string
+- section: attributes
+  group:
+    constructId: 19
+    attribute: '{http://www.omg.org/spec/XMI/20131001}id'
+  document: uml/ptc-18-01-02.yaml
+  path: /1/1/1/1
+  key: uml/ptc-18-01-02.yaml#/1/1/1/1
+  attribute: xmi:id
+  variant: id
+- section: attributes
+  group:
+    constructId: 19
+    attribute: '{http://www.omg.org/spec/XMI/20131001}type'
+  document: uml/ptc-18-01-02.yaml
+  path: /1/1/1/1
+  key: uml/ptc-18-01-02.yaml#/1/1/1/1
+  attribute: xmi:type
+  variant: qname
+- section: attributes
+  group:
+    constructId: 19
+    attribute: '{}annotatedElement'
+  document: uml/ptc-18-01-02.yaml
+  path: /1/1/1/1
+  key: uml/ptc-18-01-02.yaml#/1/1/1/1
+  attribute: annotatedElement
+  variant: referenceList
+- section: attributes
+  group:
+    constructId: 20
+    attribute: '{http://www.omg.org/spec/XMI/20131001}id'
+  document: dd/DG.yaml
+  path: /1/1/25/1
+  key: dd/DG.yaml#/1/1/25/1
+  attribute: xmi:id
+  variant: id
+- section: attributes
+  group:
+    constructId: 20
+    attribute: '{http://www.omg.org/spec/XMI/20131001}type'
+  document: dd/DG.yaml
+  path: /1/1/25/1
+  key: dd/DG.yaml#/1/1/25/1
+  attribute: xmi:type
+  variant: qname
+- section: attributes
+  group:
+    constructId: 20
+    attribute: '{}association'
+  document: dd/DG.yaml
+  path: /1/1/25/1
+  key: dd/DG.yaml#/1/1/25/1
+  attribute: association
+  variant: reference
+- section: attributes
+  group:
+    constructId: 20
+    attribute: '{}isDerived'
+  document: dd/DI.yaml
+  path: /1/1/9/1
+  key: dd/DI.yaml#/1/1/9/1
+  attribute: isDerived
+  variant: boolean
+- section: attributes
+  group:
+    constructId: 20
+    attribute: '{}isDerivedUnion'
+  document: dd/DI.yaml
+  path: /1/1/9/1
+  key: dd/DI.yaml#/1/1/9/1
+  attribute: isDerivedUnion
+  variant: boolean
+- section: attributes
+  group:
+    constructId: 20
+    attribute: '{}isOrdered'
+  document: uml/ptc-18-01-01.yaml
+  path: /1/2/23/32/3
+  key: uml/ptc-18-01-01.yaml#/1/2/23/32/3
+  attribute: isOrdered
+  variant: boolean
+- section: attributes
+  group:
+    constructId: 20
+    attribute: '{}isReadOnly'
+  document: dd/DI.yaml
+  path: /1/1/9/1
+  key: dd/DI.yaml#/1/1/9/1
+  attribute: isReadOnly
+  variant: boolean
+- section: attributes
+  group:
+    constructId: 20
+    attribute: '{}name'
+  document: dd/DG.yaml
+  path: /1/1/25/1
+  key: dd/DG.yaml#/1/1/25/1
+  attribute: name
+  variant: string
+- section: attributes
+  group:
+    constructId: 20
+    attribute: '{}redefinedProperty'
+  document: uml/ptc-18-01-04.yaml
+  path: /1/1/40/1
+  key: uml/ptc-18-01-04.yaml#/1/1/40/1
+  attribute: redefinedProperty
+  variant: referenceList
+- section: attributes
+  group:
+    constructId: 20
+    attribute: '{}type'
+  document: dd/DG.yaml
+  path: /1/1/25/1
+  key: dd/DG.yaml#/1/1/25/1
+  attribute: type
+  variant: reference
+- section: attributes
+  group:
+    constructId: 21
+    attribute: '{http://www.omg.org/spec/XMI/20131001}id'
+  document: uml/ptc-18-01-03.yaml
+  path: /1/1/2/1
+  key: uml/ptc-18-01-03.yaml#/1/1/2/1
+  attribute: xmi:id
+  variant: id
+- section: attributes
+  group:
+    constructId: 21
+    attribute: '{http://www.omg.org/spec/XMI/20131001}type'
+  document: uml/ptc-18-01-03.yaml
+  path: /1/1/2/1
+  key: uml/ptc-18-01-03.yaml#/1/1/2/1
+  attribute: xmi:type
+  variant: qname
+- section: attributes
+  group:
+    constructId: 21
+    attribute: '{}aggregation'
+  document: uml/ptc-18-01-03.yaml
+  path: /1/1/2/1
+  key: uml/ptc-18-01-03.yaml#/1/1/2/1
+  attribute: aggregation
+  variant: string
+- section: attributes
+  group:
+    constructId: 21
+    attribute: '{}association'
+  document: uml/ptc-18-01-03.yaml
+  path: /1/1/2/1
+  key: uml/ptc-18-01-03.yaml#/1/1/2/1
+  attribute: association
+  variant: reference
+- section: attributes
+  group:
+    constructId: 21
+    attribute: '{}name'
+  document: uml/ptc-18-01-03.yaml
+  path: /1/1/2/1
+  key: uml/ptc-18-01-03.yaml#/1/1/2/1
+  attribute: name
+  variant: string
+- section: attributes
+  group:
+    constructId: 21
+    attribute: '{}type'
+  document: uml/ptc-18-01-03.yaml
+  path: /1/1/2/1
+  key: uml/ptc-18-01-03.yaml#/1/1/2/1
+  attribute: type
+  variant: reference
+- section: attributes
+  group:
+    constructId: 22
+    attribute: '{http://www.omg.org/spec/XMI/20131001}id'
+  document: dd/DC.yaml
+  path: /1/1/7/2
+  key: dd/DC.yaml#/1/1/7/2
+  attribute: xmi:id
+  variant: id
+- section: attributes
+  group:
+    constructId: 22
+    attribute: '{http://www.omg.org/spec/XMI/20131001}type'
+  document: dd/DC.yaml
+  path: /1/1/7/2
+  key: dd/DC.yaml#/1/1/7/2
+  attribute: xmi:type
+  variant: qname
+- section: attributes
+  group:
+    constructId: 22
+    attribute: '{}name'
+  document: dd/DC.yaml
+  path: /1/1/7/2
+  key: dd/DC.yaml#/1/1/7/2
+  attribute: name
+  variant: string
+- section: attributes
+  group:
+    constructId: 23
+    attribute: '{http://www.omg.org/spec/XMI/20131001}id'
+  document: uml/ptc-18-01-01.yaml
+  path: /1/2/16/4/14
+  key: uml/ptc-18-01-01.yaml#/1/2/16/4/14
+  attribute: xmi:id
+  variant: id
+- section: attributes
+  group:
+    constructId: 23
+    attribute: '{http://www.omg.org/spec/XMI/20131001}type'
+  document: uml/ptc-18-01-01.yaml
+  path: /1/2/16/4/14
+  key: uml/ptc-18-01-01.yaml#/1/2/16/4/14
+  attribute: xmi:type
+  variant: qname
+- section: attributes
+  group:
+    constructId: 23
+    attribute: '{}bodyCondition'
+  document: uml/ptc-18-01-01.yaml
+  path: /1/2/16/4/14
+  key: uml/ptc-18-01-01.yaml#/1/2/16/4/14
+  attribute: bodyCondition
+  variant: reference
+- section: attributes
+  group:
+    constructId: 23
+    attribute: '{}isAbstract'
+  document: uml/ptc-18-01-01.yaml
+  path: /1/2/29/19/8
+  key: uml/ptc-18-01-01.yaml#/1/2/29/19/8
+  attribute: isAbstract
+  variant: boolean
+- section: attributes
+  group:
+    constructId: 23
+    attribute: '{}isQuery'
+  document: uml/ptc-18-01-01.yaml
+  path: /1/2/16/4/14
+  key: uml/ptc-18-01-01.yaml#/1/2/16/4/14
+  attribute: isQuery
+  variant: boolean
+- section: attributes
+  group:
+    constructId: 23
+    attribute: '{}name'
+  document: uml/ptc-18-01-01.yaml
+  path: /1/2/16/4/14
+  key: uml/ptc-18-01-01.yaml#/1/2/16/4/14
+  attribute: name
+  variant: string
+- section: attributes
+  group:
+    constructId: 23
+    attribute: '{}visibility'
+  document: uml/ptc-18-01-01.yaml
+  path: /1/2/20/4/8
+  key: uml/ptc-18-01-01.yaml#/1/2/20/4/8
+  attribute: visibility
+  variant: string
+- section: attributes
+  group:
+    constructId: 24
+    attribute: '{http://www.omg.org/spec/XMI/20131001}id'
+  document: uml/ptc-18-01-01.yaml
+  path: /1/2/16/4/14/3
+  key: uml/ptc-18-01-01.yaml#/1/2/16/4/14/3
+  attribute: xmi:id
+  variant: id
+- section: attributes
+  group:
+    constructId: 24
+    attribute: '{http://www.omg.org/spec/XMI/20131001}type'
+  document: uml/ptc-18-01-01.yaml
+  path: /1/2/16/4/14/3
+  key: uml/ptc-18-01-01.yaml#/1/2/16/4/14/3
+  attribute: xmi:type
+  variant: qname
+- section: attributes
+  group:
+    constructId: 24
+    attribute: '{}direction'
+  document: uml/ptc-18-01-01.yaml
+  path: /1/2/16/4/14/3
+  key: uml/ptc-18-01-01.yaml#/1/2/16/4/14/3
+  attribute: direction
+  variant: string
+- section: attributes
+  group:
+    constructId: 24
+    attribute: '{}isOrdered'
+  document: uml/ptc-18-01-01.yaml
+  path: /1/2/19/16/4/3
+  key: uml/ptc-18-01-01.yaml#/1/2/19/16/4/3
+  attribute: isOrdered
+  variant: boolean
+- section: attributes
+  group:
+    constructId: 24
+    attribute: '{}isUnique'
+  document: uml/ptc-18-01-01.yaml
+  path: /1/2/29/37/6/4
+  key: uml/ptc-18-01-01.yaml#/1/2/29/37/6/4
+  attribute: isUnique
+  variant: boolean
+- section: attributes
+  group:
+    constructId: 24
+    attribute: '{}name'
+  document: uml/ptc-18-01-01.yaml
+  path: /1/2/16/4/14/3
+  key: uml/ptc-18-01-01.yaml#/1/2/16/4/14/3
+  attribute: name
+  variant: string
+- section: attributes
+  group:
+    constructId: 24
+    attribute: '{}type'
+  document: uml/ptc-18-01-01.yaml
+  path: /1/2/16/4/14/4
+  key: uml/ptc-18-01-01.yaml#/1/2/16/4/14/4
+  attribute: type
+  variant: reference
+- section: attributes
+  group:
+    constructId: 24
+    attribute: '{}visibility'
+  document: uml/ptc-18-01-01.yaml
+  path: /1/2/20/4/8/6
+  key: uml/ptc-18-01-01.yaml#/1/2/20/4/8/6
+  attribute: visibility
+  variant: string
+- section: attributes
+  group:
+    constructId: 25
+    attribute: '{http://www.omg.org/spec/XMI/20131001}id'
+  document: dd/DC.yaml
+  path: /1/1/3/2
+  key: dd/DC.yaml#/1/1/3/2
+  attribute: xmi:id
+  variant: id
+- section: attributes
+  group:
+    constructId: 25
+    attribute: '{http://www.omg.org/spec/XMI/20131001}type'
+  document: dd/DC.yaml
+  path: /1/1/3/2
+  key: dd/DC.yaml#/1/1/3/2
+  attribute: xmi:type
+  variant: qname
+- section: attributes
+  group:
+    constructId: 25
+    attribute: '{}constrainedElement'
+  document: dd/DC.yaml
+  path: /1/1/3/2
+  key: dd/DC.yaml#/1/1/3/2
+  attribute: constrainedElement
+  variant: referenceList
+- section: attributes
+  group:
+    constructId: 25
+    attribute: '{}name'
+  document: dd/DC.yaml
+  path: /1/1/3/2
+  key: dd/DC.yaml#/1/1/3/2
+  attribute: name
+  variant: string
+- section: attributes
+  group:
+    constructId: 26
+    attribute: '{http://www.omg.org/spec/XMI/20131001}id'
+  document: dd/DC.yaml
+  path: /1/1/2
+  key: dd/DC.yaml#/1/1/2
+  attribute: xmi:id
+  variant: id
+- section: attributes
+  group:
+    constructId: 26
+    attribute: '{http://www.omg.org/spec/XMI/20131001}type'
+  document: dd/DC.yaml
+  path: /1/1/2
+  key: dd/DC.yaml#/1/1/2
+  attribute: xmi:type
+  variant: qname
+- section: attributes
+  group:
+    constructId: 26
+    attribute: '{}importedPackage'
+  document: uml/ptc-18-01-01.yaml
+  path: /1/2/1
+  key: uml/ptc-18-01-01.yaml#/1/2/1
+  attribute: importedPackage
+  variant: reference
+- section: attributes
+  group:
+    constructId: 27
+    attribute: '{http://www.omg.org/spec/XMI/20131001}id'
+  document: uml/ptc-18-01-03.yaml
+  path: /1/1/1
+  key: uml/ptc-18-01-03.yaml#/1/1/1
+  attribute: xmi:id
+  variant: id
+- section: attributes
+  group:
+    constructId: 27
+    attribute: '{http://www.omg.org/spec/XMI/20131001}type'
+  document: uml/ptc-18-01-03.yaml
+  path: /1/1/1
+  key: uml/ptc-18-01-03.yaml#/1/1/1
+  attribute: xmi:type
+  variant: qname
+- section: attributes
+  group:
+    constructId: 28
+    attribute: '{http://www.omg.org/spec/XMI/20131001}id'
+  document: dd/DG.yaml
+  path: /1/1/25
+  key: dd/DG.yaml#/1/1/25
+  attribute: xmi:id
+  variant: id
+- section: attributes
+  group:
+    constructId: 28
+    attribute: '{http://www.omg.org/spec/XMI/20131001}type'
+  document: dd/DG.yaml
+  path: /1/1/25
+  key: dd/DG.yaml#/1/1/25
+  attribute: xmi:type
+  variant: qname
+- section: attributes
+  group:
+    constructId: 28
+    attribute: '{}isDerived'
+  document: uml/ptc-18-01-01.yaml
+  path: /1/2/16/50
+  key: uml/ptc-18-01-01.yaml#/1/2/16/50
+  attribute: isDerived
+  variant: boolean
+- section: attributes
+  group:
+    constructId: 28
+    attribute: '{}memberEnd'
+  document: dd/DG.yaml
+  path: /1/1/25
+  key: dd/DG.yaml#/1/1/25
+  attribute: memberEnd
+  variant: referenceList
+- section: attributes
+  group:
+    constructId: 28
+    attribute: '{}name'
+  document: dd/DG.yaml
+  path: /1/1/25
+  key: dd/DG.yaml#/1/1/25
+  attribute: name
+  variant: string
+- section: attributes
+  group:
+    constructId: 29
+    attribute: '{http://www.omg.org/spec/XMI/20131001}id'
+  document: dd/DG.yaml
+  path: /1/1/3
+  key: dd/DG.yaml#/1/1/3
+  attribute: xmi:id
+  variant: id
+- section: attributes
+  group:
+    constructId: 29
+    attribute: '{http://www.omg.org/spec/XMI/20131001}type'
+  document: dd/DG.yaml
+  path: /1/1/3
+  key: dd/DG.yaml#/1/1/3
+  attribute: xmi:type
+  variant: qname
+- section: attributes
+  group:
+    constructId: 29
+    attribute: '{}isAbstract'
+  document: dd/DG.yaml
+  path: /1/1/7
+  key: dd/DG.yaml#/1/1/7
+  attribute: isAbstract
+  variant: boolean
+- section: attributes
+  group:
+    constructId: 29
+    attribute: '{}name'
+  document: dd/DG.yaml
+  path: /1/1/3
+  key: dd/DG.yaml#/1/1/3
+  attribute: name
+  variant: string
+- section: attributes
+  group:
+    constructId: 30
+    attribute: '{http://www.omg.org/spec/XMI/20131001}id'
+  document: dd/DC.yaml
+  path: /1/1/3
+  key: dd/DC.yaml#/1/1/3
+  attribute: xmi:id
+  variant: id
+- section: attributes
+  group:
+    constructId: 30
+    attribute: '{http://www.omg.org/spec/XMI/20131001}type'
+  document: dd/DC.yaml
+  path: /1/1/3
+  key: dd/DC.yaml#/1/1/3
+  attribute: xmi:type
+  variant: qname
+- section: attributes
+  group:
+    constructId: 30
+    attribute: '{}isAbstract'
+  document: dd/DG.yaml
+  path: /1/1/21
+  key: dd/DG.yaml#/1/1/21
+  attribute: isAbstract
+  variant: boolean
+- section: attributes
+  group:
+    constructId: 30
+    attribute: '{}name'
+  document: dd/DC.yaml
+  path: /1/1/3
+  key: dd/DC.yaml#/1/1/3
+  attribute: name
+  variant: string
+- section: attributes
+  group:
+    constructId: 31
+    attribute: '{http://www.omg.org/spec/XMI/20131001}id'
+  document: dd/DC.yaml
+  path: /1/1/7
+  key: dd/DC.yaml#/1/1/7
+  attribute: xmi:id
+  variant: id
+- section: attributes
+  group:
+    constructId: 31
+    attribute: '{http://www.omg.org/spec/XMI/20131001}type'
+  document: dd/DC.yaml
+  path: /1/1/7
+  key: dd/DC.yaml#/1/1/7
+  attribute: xmi:type
+  variant: qname
+- section: attributes
+  group:
+    constructId: 31
+    attribute: '{}name'
+  document: dd/DC.yaml
+  path: /1/1/7
+  key: dd/DC.yaml#/1/1/7
+  attribute: name
+  variant: string
+- section: attributes
+  group:
+    constructId: 32
+    attribute: '{http://www.omg.org/spec/XMI/20131001}id'
+  document: uml/ptc-18-01-01.yaml
+  path: /1/2/16
+  key: uml/ptc-18-01-01.yaml#/1/2/16
+  attribute: xmi:id
+  variant: id
+- section: attributes
+  group:
+    constructId: 32
+    attribute: '{http://www.omg.org/spec/XMI/20131001}type'
+  document: uml/ptc-18-01-01.yaml
+  path: /1/2/16
+  key: uml/ptc-18-01-01.yaml#/1/2/16
+  attribute: xmi:type
+  variant: qname
+- section: attributes
+  group:
+    constructId: 32
+    attribute: '{}name'
+  document: uml/ptc-18-01-01.yaml
+  path: /1/2/16
+  key: uml/ptc-18-01-01.yaml#/1/2/16
+  attribute: name
+  variant: string
+- section: attributes
+  group:
+    constructId: 33
+    attribute: '{http://www.omg.org/spec/XMI/20131001}id'
+  document: uml/ptc-18-01-03.yaml
+  path: /1/1/2
+  key: uml/ptc-18-01-03.yaml#/1/1/2
+  attribute: xmi:id
+  variant: id
+- section: attributes
+  group:
+    constructId: 33
+    attribute: '{http://www.omg.org/spec/XMI/20131001}type'
+  document: uml/ptc-18-01-03.yaml
+  path: /1/1/2
+  key: uml/ptc-18-01-03.yaml#/1/1/2
+  attribute: xmi:type
+  variant: qname
+- section: attributes
+  group:
+    constructId: 33
+    attribute: '{}memberEnd'
+  document: uml/ptc-18-01-03.yaml
+  path: /1/1/2
+  key: uml/ptc-18-01-03.yaml#/1/1/2
+  attribute: memberEnd
+  variant: referenceList
+- section: attributes
+  group:
+    constructId: 33
+    attribute: '{}name'
+  document: uml/ptc-18-01-03.yaml
+  path: /1/1/2
+  key: uml/ptc-18-01-03.yaml#/1/1/2
+  attribute: name
+  variant: string
+- section: attributes
+  group:
+    constructId: 34
+    attribute: '{http://www.omg.org/spec/XMI/20131001}id'
+  document: uml/ptc-18-01-02.yaml
+  path: /1/1/1
+  key: uml/ptc-18-01-02.yaml#/1/1/1
+  attribute: xmi:id
+  variant: id
+- section: attributes
+  group:
+    constructId: 34
+    attribute: '{http://www.omg.org/spec/XMI/20131001}type'
+  document: uml/ptc-18-01-02.yaml
+  path: /1/1/1
+  key: uml/ptc-18-01-02.yaml#/1/1/1
+  attribute: xmi:type
+  variant: qname
+- section: attributes
+  group:
+    constructId: 34
+    attribute: '{}name'
+  document: uml/ptc-18-01-02.yaml
+  path: /1/1/1
+  key: uml/ptc-18-01-02.yaml#/1/1/1
+  attribute: name
+  variant: string
+- section: attributes
+  group:
+    constructId: 35
+    attribute: '{http://www.omg.org/spec/XMI/20131001}id'
+  document: uml/ptc-18-01-03.yaml
+  path: /1/1/33
+  key: uml/ptc-18-01-03.yaml#/1/1/33
+  attribute: xmi:id
+  variant: id
+- section: attributes
+  group:
+    constructId: 35
+    attribute: '{http://www.omg.org/spec/XMI/20131001}type'
+  document: uml/ptc-18-01-03.yaml
+  path: /1/1/33
+  key: uml/ptc-18-01-03.yaml#/1/1/33
+  attribute: xmi:type
+  variant: qname
+- section: attributes
+  group:
+    constructId: 35
+    attribute: '{}name'
+  document: uml/ptc-18-01-03.yaml
+  path: /1/1/33
+  key: uml/ptc-18-01-03.yaml#/1/1/33
+  attribute: name
+  variant: string
+- section: attributes
+  group:
+    constructId: 36
+    attribute: '{http://www.omg.org/spec/XMI/20131001}id'
+  document: dd/DC.yaml
+  path: /1/1/3/2/2
+  key: dd/DC.yaml#/1/1/3/2/2
+  attribute: xmi:id
+  variant: id
+- section: attributes
+  group:
+    constructId: 36
+    attribute: '{http://www.omg.org/spec/XMI/20131001}type'
+  document: dd/DC.yaml
+  path: /1/1/3/2/2
+  key: dd/DC.yaml#/1/1/3/2/2
+  attribute: xmi:type
+  variant: qname
+- section: attributes
+  group:
+    constructId: 36
+    attribute: '{}language'
+  document: uml/ptc-18-01-04.yaml
+  path: /1/1/28/3/2
+  key: uml/ptc-18-01-04.yaml#/1/1/28/3/2
+  attribute: language
+  variant: empty
+- section: attributes
+  group:
+    constructId: 36
+    attribute: '{}name'
+  document: uml/ptc-18-01-01.yaml
+  path: /1/2/28/19/9/4/2
+  key: uml/ptc-18-01-01.yaml#/1/2/28/19/9/4/2
+  attribute: name
+  variant: string
+- section: attributes
+  group:
+    constructId: 37
+    attribute: '{http://www.omg.org/spec/XMI/20131001}id'
+  document: dd/DG.yaml
+  path: /1/1/7/3/2
+  key: dd/DG.yaml#/1/1/7/3/2
+  attribute: xmi:id
+  variant: id
+- section: attributes
+  group:
+    constructId: 37
+    attribute: '{http://www.omg.org/spec/XMI/20131001}type'
+  document: dd/DG.yaml
+  path: /1/1/7/3/2
+  key: dd/DG.yaml#/1/1/7/3/2
+  attribute: xmi:type
+  variant: qname
+- section: attributes
+  group:
+    constructId: 37
+    attribute: '{}value'
+  document: uml/ptc-18-01-01.yaml
+  path: /1/2/17/3/5/4
+  key: uml/ptc-18-01-01.yaml#/1/2/17/3/5/4
+  attribute: value
+  variant: integer
+- section: attributes
+  group:
+    constructId: 37
+    attribute: '{}value'
+  document: dd/DG.yaml
+  path: /1/1/7/3/2
+  key: dd/DG.yaml#/1/1/7/3/2
+  attribute: value
+  variant: star
+- section: attributes
+  group:
+    constructId: 38
+    attribute: xmlns:mofext
+  document: dd/DC.yaml
+  path: /1
+  attribute: xmlns:mofext
+  variant: namespace
+- section: attributes
+  group:
+    constructId: 38
+    attribute: xmlns:uml
+  document: dd/DC.yaml
+  path: /1
+  attribute: xmlns:uml
+  variant: namespace
+- section: attributes
+  group:
+    constructId: 38
+    attribute: xmlns:xmi
+  document: dd/DC.yaml
+  path: /1
+  attribute: xmlns:xmi
+  variant: namespace
+- section: attributes
+  group:
+    constructId: 43
+    attribute: '{http://www.omg.org/spec/XMI/20131001}idref'
+  document: uml/ptc-18-01-01.yaml
+  path: /1/2/16/3/1/1
+  attribute: xmi:idref
+  variant: reference
+- section: attributes
+  group:
+    constructId: 44
+    attribute: '{http://www.omg.org/spec/XMI/20131001}idref'
+  document: uml/ptc-18-01-01.yaml
+  path: /1/2/16/3/2/1
+  attribute: xmi:idref
+  variant: reference
+- section: attributes
+  group:
+    constructId: 45
+    attribute: '{http://www.omg.org/spec/XMI/20131001}type'
+  document: uml/ptc-18-01-04.yaml
+  path: /1/1/20/4/1
+  attribute: xmi:type
+  variant: qname
+- section: attributes
+  group:
+    constructId: 45
+    attribute: '{}href'
+  document: uml/ptc-18-01-04.yaml
+  path: /1/1/20/4/1
+  attribute: href
+  variant: reference
+- section: attributes
+  group:
+    constructId: 46
+    attribute: '{}href'
+  document: dd/DC.yaml
+  path: /1/1/2/1
+  attribute: href
+  variant: reference
+- section: attributes
+  group:
+    constructId: 47
+    attribute: '{http://www.omg.org/spec/XMI/20131001}idref'
+  document: uml/ptc-18-01-01.yaml
+  path: /1/2/16/28/1
+  attribute: xmi:idref
+  variant: reference
+- section: attributes
+  group:
+    constructId: 48
+    attribute: '{http://www.omg.org/spec/XMI/20131001}idref'
+  document: uml/ptc-18-01-01.yaml
+  path: /1/2/17/17/11/1
+  attribute: xmi:idref
+  variant: reference
+- section: attributes
+  group:
+    constructId: 49
+    attribute: '{http://www.omg.org/spec/XMI/20131001}idref'
+  document: uml/ptc-18-01-01.yaml
+  path: /1/2/16/4/14/1
+  attribute: xmi:idref
+  variant: reference
+- section: attributes
+  group:
+    constructId: 50
+    attribute: '{http://www.omg.org/spec/XMI/20131001}idref'
+  document: uml/ptc-18-01-01.yaml
+  path: /1/2/17/3/6/1
+  attribute: xmi:idref
+  variant: reference
+- section: attributes
+  group:
+    constructId: 50
+    attribute: '{}href'
+  document: uml/ptc-18-01-04.yaml
+  path: /1/1/21/3/5
+  attribute: href
+  variant: reference
+- section: attributes
+  group:
+    constructId: 51
+    attribute: '{http://www.omg.org/spec/XMI/20131001}idref'
+  document: uml/ptc-18-01-01.yaml
+  path: /1/2/16/3/5/1
+  attribute: xmi:idref
+  variant: reference
+- section: attributes
+  group:
+    constructId: 51
+    attribute: '{}href'
+  document: uml/ptc-18-01-04.yaml
+  path: /1/1/18/4/4
+  attribute: href
+  variant: reference
+- section: attributes
+  group:
+    constructId: 52
+    attribute: '{http://www.omg.org/spec/XMI/20131001}type'
+  document: dd/DI.yaml
+  path: /1/1/4/2/2
+  attribute: xmi:type
+  variant: qname
+- section: attributes
+  group:
+    constructId: 52
+    attribute: '{}href'
+  document: dd/DI.yaml
+  path: /1/1/4/2/2
+  attribute: href
+  variant: reference
+- section: attributes
+  group:
+    constructId: 53
+    attribute: '{http://www.omg.org/spec/XMI/20131001}type'
+  document: dd/DG.yaml
+  path: /1/1/4/3/2
+  attribute: xmi:type
+  variant: qname
+- section: attributes
+  group:
+    constructId: 53
+    attribute: '{}href'
+  document: dd/DG.yaml
+  path: /1/1/4/3/2
+  attribute: href
+  variant: reference
+- section: attributes
+  group:
+    constructId: 54
+    attribute: '{http://www.omg.org/spec/XMI/20131001}type'
+  document: dd/DG.yaml
+  path: /1/1/16/5/2
+  attribute: xmi:type
+  variant: qname
+- section: attributes
+  group:
+    constructId: 54
+    attribute: '{}href'
+  document: dd/DG.yaml
+  path: /1/1/16/5/2
+  attribute: href
+  variant: reference
+- section: attributes
+  group:
+    constructId: 55
+    attribute: '{http://www.omg.org/spec/XMI/20131001}type'
+  document: dd/DC.yaml
+  path: /1/1/3/3/2
+  attribute: xmi:type
+  variant: qname
+- section: attributes
+  group:
+    constructId: 55
+    attribute: '{}href'
+  document: dd/DC.yaml
+  path: /1/1/3/3/2
+  attribute: href
+  variant: reference
+- section: attributes
+  group:
+    constructId: 56
+    attribute: '{http://www.omg.org/spec/XMI/20131001}type'
+  document: uml/ptc-18-01-03.yaml
+  path: /1/1/33/1/1
+  attribute: xmi:type
+  variant: qname
+- section: attributes
+  group:
+    constructId: 56
+    attribute: '{}href'
+  document: uml/ptc-18-01-03.yaml
+  path: /1/1/33/1/1
+  attribute: href
+  variant: reference
+- section: attributes
+  group:
+    constructId: 57
+    attribute: '{}href'
+  document: uml/ptc-18-01-01.yaml
+  path: /1/2/16/3/7/1
+  attribute: href
+  variant: reference
+- section: containment
+  group:
+    parentConstructId: 2
+    role: '{}ownedComment'
+    childConstructId: 18
+  document: dd/DC.yaml
+  path: /1/1/1
+  key: dd/DC.yaml#/1/1/1
+  parentPath: /1/1
+  variant: null
+- section: containment
+  group:
+    parentConstructId: 2
+    role: '{}packageImport'
+    childConstructId: 26
+  document: dd/DC.yaml
+  path: /1/1/2
+  key: dd/DC.yaml#/1/1/2
+  parentPath: /1/1
+  variant: null
+- section: containment
+  group:
+    parentConstructId: 2
+    role: '{}packagedElement'
+    childConstructId: 28
+  document: dd/DG.yaml
+  path: /1/1/25
+  key: dd/DG.yaml#/1/1/25
+  parentPath: /1/1
+  variant: null
+- section: containment
+  group:
+    parentConstructId: 2
+    role: '{}packagedElement'
+    childConstructId: 29
+  document: dd/DG.yaml
+  path: /1/1/3
+  key: dd/DG.yaml#/1/1/3
+  parentPath: /1/1
+  variant: null
+- section: containment
+  group:
+    parentConstructId: 2
+    role: '{}packagedElement'
+    childConstructId: 30
+  document: dd/DC.yaml
+  path: /1/1/3
+  key: dd/DC.yaml#/1/1/3
+  parentPath: /1/1
+  variant: null
+- section: containment
+  group:
+    parentConstructId: 2
+    role: '{}packagedElement'
+    childConstructId: 31
+  document: dd/DC.yaml
+  path: /1/1/7
+  key: dd/DC.yaml#/1/1/7
+  parentPath: /1/1
+  variant: null
+- section: containment
+  group:
+    parentConstructId: 2
+    role: '{}packagedElement'
+    childConstructId: 32
+  document: uml/ptc-18-01-01.yaml
+  path: /1/2/16
+  key: uml/ptc-18-01-01.yaml#/1/2/16
+  parentPath: /1/2
+  variant: null
+- section: containment
+  group:
+    parentConstructId: 3
+    role: '{}packagedElement'
+    childConstructId: 34
+  document: uml/ptc-18-01-02.yaml
+  path: /1/1/1
+  key: uml/ptc-18-01-02.yaml#/1/1/1
+  parentPath: /1/1
+  variant: null
+- section: containment
+  group:
+    parentConstructId: 4
+    role: '{}packageImport'
+    childConstructId: 27
+  document: uml/ptc-18-01-03.yaml
+  path: /1/1/1
+  key: uml/ptc-18-01-03.yaml#/1/1/1
+  parentPath: /1/1
+  variant: null
+- section: containment
+  group:
+    parentConstructId: 4
+    role: '{}packagedElement'
+    childConstructId: 33
+  document: uml/ptc-18-01-03.yaml
+  path: /1/1/2
+  key: uml/ptc-18-01-03.yaml#/1/1/2
+  parentPath: /1/1
+  variant: null
+- section: containment
+  group:
+    parentConstructId: 4
+    role: '{}packagedElement'
+    childConstructId: 35
+  document: uml/ptc-18-01-03.yaml
+  path: /1/1/33
+  key: uml/ptc-18-01-03.yaml#/1/1/33
+  parentPath: /1/1
+  variant: null
+- section: containment
+  group:
+    parentConstructId: 6
+    role: '{}type'
+    childConstructId: 55
+  document: dd/DG.yaml
+  path: /1/1/38/2/3/1
+  parentPath: /1/1/38/2/3
+  variant: null
+- section: containment
+  group:
+    parentConstructId: 9
+    role: '{}type'
+    childConstructId: 55
+  document: dd/DI.yaml
+  path: /1/1/6/3/3/1
+  parentPath: /1/1/6/3/3
+  variant: null
+- section: containment
+  group:
+    parentConstructId: 11
+    role: '{}body'
+    childConstructId: 39
+  document: dd/DG.yaml
+  path: /1/1/3/6/3/2
+  parentPath: /1/1/3/6/3
+  variant: null
+- section: containment
+  group:
+    parentConstructId: 11
+    role: '{}type'
+    childConstructId: 55
+  document: dd/DG.yaml
+  path: /1/1/3/6/3/1
+  parentPath: /1/1/3/6/3
+  variant: null
+- section: containment
+  group:
+    parentConstructId: 12
+    role: '{}general'
+    childConstructId: 45
+  document: uml/ptc-18-01-04.yaml
+  path: /1/1/20/4/1
+  parentPath: /1/1/20/4
+  variant: null
+- section: containment
+  group:
+    parentConstructId: 16
+    role: '{}defaultValue'
+    childConstructId: 5
+  document: uml/ptc-18-01-01.yaml
+  path: /1/2/16/25/9/2
+  key: uml/ptc-18-01-01.yaml#/1/2/16/25/9/2
+  parentPath: /1/2/16/25/9
+  variant: null
+- section: containment
+  group:
+    parentConstructId: 16
+    role: '{}defaultValue'
+    childConstructId: 6
+  document: dd/DG.yaml
+  path: /1/1/38/2/3
+  key: dd/DG.yaml#/1/1/38/2/3
+  parentPath: /1/1/38/2
+  variant: null
+- section: containment
+  group:
+    parentConstructId: 16
+    role: '{}defaultValue'
+    childConstructId: 7
+  document: uml/ptc-18-01-01.yaml
+  path: /1/2/17/10/3/3
+  key: uml/ptc-18-01-01.yaml#/1/2/17/10/3/3
+  parentPath: /1/2/17/10/3
+  variant: null
+- section: containment
+  group:
+    parentConstructId: 16
+    role: '{}defaultValue'
+    childConstructId: 8
+  document: dd/DC.yaml
+  path: /1/1/4/2/3
+  key: dd/DC.yaml#/1/1/4/2/3
+  parentPath: /1/1/4/2
+  variant: null
+- section: containment
+  group:
+    parentConstructId: 16
+    role: '{}defaultValue'
+    childConstructId: 9
+  document: dd/DI.yaml
+  path: /1/1/6/3/3
+  key: dd/DI.yaml#/1/1/6/3/3
+  parentPath: /1/1/6/3
+  variant: null
+- section: containment
+  group:
+    parentConstructId: 16
+    role: '{}defaultValue'
+    childConstructId: 10
+  document: uml/ptc-18-01-01.yaml
+  path: /1/2/17/15/3/3
+  key: uml/ptc-18-01-01.yaml#/1/2/17/15/3/3
+  parentPath: /1/2/17/15/3
+  variant: null
+- section: containment
+  group:
+    parentConstructId: 16
+    role: '{}defaultValue'
+    childConstructId: 11
+  document: dd/DG.yaml
+  path: /1/1/3/6/3
+  key: dd/DG.yaml#/1/1/3/6/3
+  parentPath: /1/1/3/6
+  variant: null
+- section: containment
+  group:
+    parentConstructId: 16
+    role: '{}lowerValue'
+    childConstructId: 14
+  document: dd/DG.yaml
+  path: /1/1/7/3/3
+  key: dd/DG.yaml#/1/1/7/3/3
+  parentPath: /1/1/7/3
+  variant: null
+- section: containment
+  group:
+    parentConstructId: 16
+    role: '{}ownedComment'
+    childConstructId: 18
+  document: dd/DC.yaml
+  path: /1/1/3/3/1
+  key: dd/DC.yaml#/1/1/3/3/1
+  parentPath: /1/1/3/3
+  variant: null
+- section: containment
+  group:
+    parentConstructId: 16
+    role: '{}redefinedProperty'
+    childConstructId: 50
+  document: uml/ptc-18-01-01.yaml
+  path: /1/2/17/3/6/1
+  parentPath: /1/2/17/3/6
+  variant: null
+- section: containment
+  group:
+    parentConstructId: 16
+    role: '{}subsettedProperty'
+    childConstructId: 51
+  document: uml/ptc-18-01-01.yaml
+  path: /1/2/16/3/5/1
+  parentPath: /1/2/16/3/5
+  variant: null
+- section: containment
+  group:
+    parentConstructId: 16
+    role: '{}type'
+    childConstructId: 52
+  document: dd/DI.yaml
+  path: /1/1/4/2/2
+  parentPath: /1/1/4/2
+  variant: null
+- section: containment
+  group:
+    parentConstructId: 16
+    role: '{}type'
+    childConstructId: 53
+  document: dd/DG.yaml
+  path: /1/1/4/3/2
+  parentPath: /1/1/4/3
+  variant: null
+- section: containment
+  group:
+    parentConstructId: 16
+    role: '{}type'
+    childConstructId: 54
+  document: dd/DG.yaml
+  path: /1/1/16/5/2
+  parentPath: /1/1/16/5
+  variant: null
+- section: containment
+  group:
+    parentConstructId: 16
+    role: '{}type'
+    childConstructId: 55
+  document: dd/DC.yaml
+  path: /1/1/3/3/2
+  parentPath: /1/1/3/3
+  variant: null
+- section: containment
+  group:
+    parentConstructId: 16
+    role: '{}type'
+    childConstructId: 57
+  document: uml/ptc-18-01-01.yaml
+  path: /1/2/16/3/7/1
+  parentPath: /1/2/16/3/7
+  variant: null
+- section: containment
+  group:
+    parentConstructId: 16
+    role: '{}upperValue'
+    childConstructId: 37
+  document: dd/DG.yaml
+  path: /1/1/7/3/2
+  key: dd/DG.yaml#/1/1/7/3/2
+  parentPath: /1/1/7/3
+  variant: null
+- section: containment
+  group:
+    parentConstructId: 17
+    role: '{}type'
+    childConstructId: 56
+  document: uml/ptc-18-01-03.yaml
+  path: /1/1/33/1/1
+  parentPath: /1/1/33/1
+  variant: null
+- section: containment
+  group:
+    parentConstructId: 18
+    role: '{}annotatedElement'
+    childConstructId: 43
+  document: uml/ptc-18-01-01.yaml
+  path: /1/2/16/3/1/1
+  parentPath: /1/2/16/3/1
+  variant: null
+- section: containment
+  group:
+    parentConstructId: 18
+    role: '{}body'
+    childConstructId: 39
+  document: dd/DC.yaml
+  path: /1/1/1/1
+  parentPath: /1/1/1
+  variant: null
+- section: containment
+  group:
+    parentConstructId: 19
+    role: '{}body'
+    childConstructId: 39
+  document: uml/ptc-18-01-02.yaml
+  path: /1/1/1/1/1
+  parentPath: /1/1/1/1
+  variant: null
+- section: containment
+  group:
+    parentConstructId: 20
+    role: '{}lowerValue'
+    childConstructId: 14
+  document: dd/DG.yaml
+  path: /1/1/25/1/2
+  key: dd/DG.yaml#/1/1/25/1/2
+  parentPath: /1/1/25/1
+  variant: null
+- section: containment
+  group:
+    parentConstructId: 20
+    role: '{}ownedComment'
+    childConstructId: 18
+  document: dd/DI.yaml
+  path: /1/1/9/1/1
+  key: dd/DI.yaml#/1/1/9/1/1
+  parentPath: /1/1/9/1
+  variant: null
+- section: containment
+  group:
+    parentConstructId: 20
+    role: '{}redefinedProperty'
+    childConstructId: 50
+  document: uml/ptc-18-01-01.yaml
+  path: /1/2/17/25/4/1
+  parentPath: /1/2/17/25/4
+  variant: null
+- section: containment
+  group:
+    parentConstructId: 20
+    role: '{}subsettedProperty'
+    childConstructId: 51
+  document: uml/ptc-18-01-01.yaml
+  path: /1/2/16/30/3/1
+  parentPath: /1/2/16/30/3
+  variant: null
+- section: containment
+  group:
+    parentConstructId: 20
+    role: '{}upperValue'
+    childConstructId: 37
+  document: dd/DG.yaml
+  path: /1/1/25/1/1
+  key: dd/DG.yaml#/1/1/25/1/1
+  parentPath: /1/1/25/1
+  variant: null
+- section: containment
+  group:
+    parentConstructId: 21
+    role: '{}lowerValue'
+    childConstructId: 15
+  document: uml/ptc-18-01-03.yaml
+  path: /1/1/2/1/1
+  key: uml/ptc-18-01-03.yaml#/1/1/2/1/1
+  parentPath: /1/1/2/1
+  variant: null
+- section: containment
+  group:
+    parentConstructId: 22
+    role: '{}ownedComment'
+    childConstructId: 18
+  document: dd/DC.yaml
+  path: /1/1/7/2/1
+  key: dd/DC.yaml#/1/1/7/2/1
+  parentPath: /1/1/7/2
+  variant: null
+- section: containment
+  group:
+    parentConstructId: 23
+    role: '{}ownedComment'
+    childConstructId: 18
+  document: uml/ptc-18-01-01.yaml
+  path: /1/2/16/6/10/1
+  key: uml/ptc-18-01-01.yaml#/1/2/16/6/10/1
+  parentPath: /1/2/16/6/10
+  variant: null
+- section: containment
+  group:
+    parentConstructId: 23
+    role: '{}ownedParameter'
+    childConstructId: 24
+  document: uml/ptc-18-01-01.yaml
+  path: /1/2/16/4/14/3
+  key: uml/ptc-18-01-01.yaml#/1/2/16/4/14/3
+  parentPath: /1/2/16/4/14
+  variant: null
+- section: containment
+  group:
+    parentConstructId: 23
+    role: '{}ownedRule'
+    childConstructId: 25
+  document: uml/ptc-18-01-01.yaml
+  path: /1/2/16/4/14/2
+  key: uml/ptc-18-01-01.yaml#/1/2/16/4/14/2
+  parentPath: /1/2/16/4/14
+  variant: null
+- section: containment
+  group:
+    parentConstructId: 23
+    role: '{}precondition'
+    childConstructId: 48
+  document: uml/ptc-18-01-01.yaml
+  path: /1/2/17/17/11/1
+  parentPath: /1/2/17/17/11
+  variant: null
+- section: containment
+  group:
+    parentConstructId: 23
+    role: '{}redefinedOperation'
+    childConstructId: 49
+  document: uml/ptc-18-01-01.yaml
+  path: /1/2/16/4/14/1
+  parentPath: /1/2/16/4/14
+  variant: null
+- section: containment
+  group:
+    parentConstructId: 24
+    role: '{}lowerValue'
+    childConstructId: 14
+  document: uml/ptc-18-01-01.yaml
+  path: /1/2/16/6/10/3/1
+  key: uml/ptc-18-01-01.yaml#/1/2/16/6/10/3/1
+  parentPath: /1/2/16/6/10/3
+  variant: null
+- section: containment
+  group:
+    parentConstructId: 24
+    role: '{}type'
+    childConstructId: 57
+  document: uml/ptc-18-01-01.yaml
+  path: /1/2/16/4/14/3/1
+  parentPath: /1/2/16/4/14/3
+  variant: null
+- section: containment
+  group:
+    parentConstructId: 24
+    role: '{}upperValue'
+    childConstructId: 37
+  document: uml/ptc-18-01-01.yaml
+  path: /1/2/18/7/11/3/2
+  key: uml/ptc-18-01-01.yaml#/1/2/18/7/11/3/2
+  parentPath: /1/2/18/7/11/3
+  variant: null
+- section: containment
+  group:
+    parentConstructId: 25
+    role: '{}constrainedElement'
+    childConstructId: 44
+  document: uml/ptc-18-01-01.yaml
+  path: /1/2/16/3/2/1
+  parentPath: /1/2/16/3/2
+  variant: null
+- section: containment
+  group:
+    parentConstructId: 25
+    role: '{}ownedComment'
+    childConstructId: 18
+  document: dd/DC.yaml
+  path: /1/1/3/2/1
+  key: dd/DC.yaml#/1/1/3/2/1
+  parentPath: /1/1/3/2
+  variant: null
+- section: containment
+  group:
+    parentConstructId: 25
+    role: '{}specification'
+    childConstructId: 36
+  document: dd/DC.yaml
+  path: /1/1/3/2/2
+  key: dd/DC.yaml#/1/1/3/2/2
+  parentPath: /1/1/3/2
+  variant: null
+- section: containment
+  group:
+    parentConstructId: 26
+    role: '{}importedPackage'
+    childConstructId: 46
+  document: dd/DC.yaml
+  path: /1/1/2/1
+  parentPath: /1/1/2
+  variant: null
+- section: containment
+  group:
+    parentConstructId: 27
+    role: '{}importedPackage'
+    childConstructId: 46
+  document: uml/ptc-18-01-03.yaml
+  path: /1/1/1/1
+  parentPath: /1/1/1
+  variant: null
+- section: containment
+  group:
+    parentConstructId: 28
+    role: '{}generalization'
+    childConstructId: 12
+  document: uml/ptc-18-01-01.yaml
+  path: /1/2/17/25/3
+  key: uml/ptc-18-01-01.yaml#/1/2/17/25/3
+  parentPath: /1/2/17/25
+  variant: null
+- section: containment
+  group:
+    parentConstructId: 28
+    role: '{}memberEnd'
+    childConstructId: 47
+  document: uml/ptc-18-01-01.yaml
+  path: /1/2/16/28/1
+  parentPath: /1/2/16/28
+  variant: null
+- section: containment
+  group:
+    parentConstructId: 28
+    role: '{}ownedComment'
+    childConstructId: 18
+  document: uml/ptc-18-01-01.yaml
+  path: /1/2/23/42/3
+  key: uml/ptc-18-01-01.yaml#/1/2/23/42/3
+  parentPath: /1/2/23/42
+  variant: null
+- section: containment
+  group:
+    parentConstructId: 28
+    role: '{}ownedEnd'
+    childConstructId: 20
+  document: dd/DG.yaml
+  path: /1/1/25/1
+  key: dd/DG.yaml#/1/1/25/1
+  parentPath: /1/1/25
+  variant: null
+- section: containment
+  group:
+    parentConstructId: 29
+    role: '{}generalization'
+    childConstructId: 12
+  document: dd/DG.yaml
+  path: /1/1/3/5
+  key: dd/DG.yaml#/1/1/3/5
+  parentPath: /1/1/3
+  variant: null
+- section: containment
+  group:
+    parentConstructId: 29
+    role: '{}ownedAttribute'
+    childConstructId: 16
+  document: dd/DG.yaml
+  path: /1/1/3/6
+  key: dd/DG.yaml#/1/1/3/6
+  parentPath: /1/1/3
+  variant: null
+- section: containment
+  group:
+    parentConstructId: 29
+    role: '{}ownedComment'
+    childConstructId: 18
+  document: dd/DG.yaml
+  path: /1/1/3/1
+  key: dd/DG.yaml#/1/1/3/1
+  parentPath: /1/1/3
+  variant: null
+- section: containment
+  group:
+    parentConstructId: 29
+    role: '{}ownedOperation'
+    childConstructId: 23
+  document: uml/ptc-18-01-01.yaml
+  path: /1/2/16/4/14
+  key: uml/ptc-18-01-01.yaml#/1/2/16/4/14
+  parentPath: /1/2/16/4
+  variant: null
+- section: containment
+  group:
+    parentConstructId: 29
+    role: '{}ownedRule'
+    childConstructId: 25
+  document: dd/DG.yaml
+  path: /1/1/3/2
+  key: dd/DG.yaml#/1/1/3/2
+  parentPath: /1/1/3
+  variant: null
+- section: containment
+  group:
+    parentConstructId: 30
+    role: '{}generalization'
+    childConstructId: 12
+  document: dd/DG.yaml
+  path: /1/1/22/2
+  key: dd/DG.yaml#/1/1/22/2
+  parentPath: /1/1/22
+  variant: null
+- section: containment
+  group:
+    parentConstructId: 30
+    role: '{}ownedAttribute'
+    childConstructId: 16
+  document: dd/DC.yaml
+  path: /1/1/3/3
+  key: dd/DC.yaml#/1/1/3/3
+  parentPath: /1/1/3
+  variant: null
+- section: containment
+  group:
+    parentConstructId: 30
+    role: '{}ownedComment'
+    childConstructId: 18
+  document: dd/DC.yaml
+  path: /1/1/3/1
+  key: dd/DC.yaml#/1/1/3/1
+  parentPath: /1/1/3
+  variant: null
+- section: containment
+  group:
+    parentConstructId: 30
+    role: '{}ownedRule'
+    childConstructId: 25
+  document: dd/DC.yaml
+  path: /1/1/3/2
+  key: dd/DC.yaml#/1/1/3/2
+  parentPath: /1/1/3
+  variant: null
+- section: containment
+  group:
+    parentConstructId: 31
+    role: '{}ownedComment'
+    childConstructId: 18
+  document: dd/DC.yaml
+  path: /1/1/7/1
+  key: dd/DC.yaml#/1/1/7/1
+  parentPath: /1/1/7
+  variant: null
+- section: containment
+  group:
+    parentConstructId: 31
+    role: '{}ownedLiteral'
+    childConstructId: 22
+  document: dd/DC.yaml
+  path: /1/1/7/2
+  key: dd/DC.yaml#/1/1/7/2
+  parentPath: /1/1/7
+  variant: null
+- section: containment
+  group:
+    parentConstructId: 32
+    role: '{}packageImport'
+    childConstructId: 26
+  document: uml/ptc-18-01-01.yaml
+  path: /1/2/16/1
+  key: uml/ptc-18-01-01.yaml#/1/2/16/1
+  parentPath: /1/2/16
+  variant: null
+- section: containment
+  group:
+    parentConstructId: 32
+    role: '{}packagedElement'
+    childConstructId: 28
+  document: uml/ptc-18-01-01.yaml
+  path: /1/2/16/28
+  key: uml/ptc-18-01-01.yaml#/1/2/16/28
+  parentPath: /1/2/16
+  variant: null
+- section: containment
+  group:
+    parentConstructId: 32
+    role: '{}packagedElement'
+    childConstructId: 29
+  document: uml/ptc-18-01-01.yaml
+  path: /1/2/16/3
+  key: uml/ptc-18-01-01.yaml#/1/2/16/3
+  parentPath: /1/2/16
+  variant: null
+- section: containment
+  group:
+    parentConstructId: 32
+    role: '{}packagedElement'
+    childConstructId: 31
+  document: uml/ptc-18-01-01.yaml
+  path: /1/2/16/27
+  key: uml/ptc-18-01-01.yaml#/1/2/16/27
+  parentPath: /1/2/16
+  variant: null
+- section: containment
+  group:
+    parentConstructId: 33
+    role: '{}ownedEnd'
+    childConstructId: 21
+  document: uml/ptc-18-01-03.yaml
+  path: /1/1/2/1
+  key: uml/ptc-18-01-03.yaml#/1/1/2/1
+  parentPath: /1/1/2
+  variant: null
+- section: containment
+  group:
+    parentConstructId: 34
+    role: '{}ownedComment'
+    childConstructId: 19
+  document: uml/ptc-18-01-02.yaml
+  path: /1/1/1/1
+  key: uml/ptc-18-01-02.yaml#/1/1/1/1
+  parentPath: /1/1/1
+  variant: null
+- section: containment
+  group:
+    parentConstructId: 35
+    role: '{}generalization'
+    childConstructId: 13
+  document: uml/ptc-18-01-03.yaml
+  path: /1/1/38/1
+  key: uml/ptc-18-01-03.yaml#/1/1/38/1
+  parentPath: /1/1/38
+  variant: null
+- section: containment
+  group:
+    parentConstructId: 35
+    role: '{}ownedAttribute'
+    childConstructId: 17
+  document: uml/ptc-18-01-03.yaml
+  path: /1/1/33/1
+  key: uml/ptc-18-01-03.yaml#/1/1/33/1
+  parentPath: /1/1/33
+  variant: null
+- section: containment
+  group:
+    parentConstructId: 36
+    role: '{}body'
+    childConstructId: 39
+  document: dd/DC.yaml
+  path: /1/1/3/2/2/2
+  parentPath: /1/1/3/2/2
+  variant: null
+- section: containment
+  group:
+    parentConstructId: 36
+    role: '{}language'
+    childConstructId: 41
+  document: dd/DC.yaml
+  path: /1/1/3/2/2/1
+  parentPath: /1/1/3/2/2
+  variant: null
+- section: containment
+  group:
+    parentConstructId: 36
+    role: '{}ownedComment'
+    childConstructId: 18
+  document: uml/ptc-18-01-01.yaml
+  path: /1/2/28/14/2/2/3
+  key: uml/ptc-18-01-01.yaml#/1/2/28/14/2/2/3
+  parentPath: /1/2/28/14/2/2
+  variant: null
+- section: containment
+  group:
+    parentConstructId: 38
+    role: '{http://www.omg.org/spec/MOF/20131001}Tag'
+    childConstructId: 1
+  document: dd/DC.yaml
+  path: /1/2
+  key: dd/DC.yaml#/1/2
+  parentPath: /1
+  variant: null
+- section: containment
+  group:
+    parentConstructId: 38
+    role: '{http://www.omg.org/spec/UML/20131001}Package'
+    childConstructId: 2
+  document: dd/DC.yaml
+  path: /1/1
+  key: dd/DC.yaml#/1/1
+  parentPath: /1
+  variant: null
+- section: containment
+  group:
+    parentConstructId: 38
+    role: '{http://www.omg.org/spec/UML/20161101}Package'
+    childConstructId: 3
+  document: uml/ptc-18-01-02.yaml
+  path: /1/1
+  key: uml/ptc-18-01-02.yaml#/1/1
+  parentPath: /1
+  variant: null
+- section: containment
+  group:
+    parentConstructId: 38
+    role: '{http://www.omg.org/spec/UML/20161101}Profile'
+    childConstructId: 4
+  document: uml/ptc-18-01-03.yaml
+  path: /1/1
+  key: uml/ptc-18-01-03.yaml#/1/1
+  parentPath: /1
+  variant: null
+- section: containment
+  group:
+    parentConstructId: 38
+    role: '{}documentation'
+    childConstructId: 40
+  document: uml/ptc-18-01-01.yaml
+  path: /1/1
+  parentPath: /1
+  variant: null
+- section: containment
+  group:
+    parentConstructId: 40
+    role: '{}shortDescription'
+    childConstructId: 42
+  document: uml/ptc-18-01-01.yaml
+  path: /1/1/1
+  parentPath: /1/1
+  variant: null
+- section: relationships
+  group:
+    sourceKind: '{http://www.omg.org/spec/MOF/20131001}Tag'
+    role: element
+    targetKind: '{http://www.omg.org/spec/UML/20131001}Package'
+  document: uml/ptc-18-01-01.yaml
+  path: /1/3
+  key: uml/ptc-18-01-01.yaml#/1/3
+  attribute: element
+  position: 1
+  sourceKey: uml/ptc-18-01-01.yaml#/1/3
+  targetKey: uml/ptc-18-01-01.yaml#/1/2
+  variant:
+    method: EXPLICIT_RULE
+    encoding: attribute
+- section: relationships
+  group:
+    sourceKind: '{http://www.omg.org/spec/MOF/20131001}Tag'
+    role: element
+    targetKind: '{http://www.omg.org/spec/UML/20131001}Package'
+  document: dd/DC.yaml
+  path: /1/2
+  key: dd/DC.yaml#/1/2
+  attribute: element
+  position: 1
+  sourceKey: dd/DC.yaml#/1/2
+  targetKey: dd/DC.yaml#/1/1
+  variant:
+    method: LOCAL
+    encoding: attribute
+- section: relationships
+  group:
+    sourceKind: '{http://www.omg.org/spec/MOF/20131001}Tag'
+    role: element
+    targetKind: '{http://www.omg.org/spec/UML/20161101}Package'
+  document: uml/ptc-18-01-02.yaml
+  path: /1/2
+  key: uml/ptc-18-01-02.yaml#/1/2
+  attribute: element
+  position: 1
+  sourceKey: uml/ptc-18-01-02.yaml#/1/2
+  targetKey: uml/ptc-18-01-02.yaml#/1/1
+  variant:
+    method: LOCAL
+    encoding: attribute
+- section: relationships
+  group:
+    sourceKind: '{http://www.omg.org/spec/MOF/20131001}Tag'
+    role: element
+    targetKind: '{http://www.omg.org/spec/UML/20161101}PrimitiveType'
+  document: uml/ptc-18-01-02.yaml
+  path: /1/3
+  key: uml/ptc-18-01-02.yaml#/1/3
+  attribute: element
+  position: 1
+  sourceKey: uml/ptc-18-01-02.yaml#/1/3
+  targetKey: uml/ptc-18-01-02.yaml#/1/1/1
+  variant:
+    method: LOCAL
+    encoding: attribute
+- section: relationships
+  group:
+    sourceKind: '{http://www.omg.org/spec/MOF/20131001}Tag'
+    role: element
+    targetKind: '{http://www.omg.org/spec/UML/20161101}Profile'
+  document: uml/ptc-18-01-03.yaml
+  path: /1/2
+  key: uml/ptc-18-01-03.yaml#/1/2
+  attribute: element
+  position: 1
+  sourceKey: uml/ptc-18-01-03.yaml#/1/2
+  targetKey: uml/ptc-18-01-03.yaml#/1/1
+  variant:
+    method: LOCAL
+    encoding: attribute
+- section: relationships
+  group:
+    sourceKind: '{http://www.omg.org/spec/UML/20131001}Association'
+    role: memberEnd
+    targetKind: '{http://www.omg.org/spec/UML/20131001}Property'
+  document: dd/DG.yaml
+  path: /1/1/25
+  key: dd/DG.yaml#/1/1/25
+  attribute: memberEnd
+  position: 1
+  sourceKey: dd/DG.yaml#/1/1/25
+  targetKey: dd/DG.yaml#/1/1/13/3
+  variant:
+    method: LOCAL
+    encoding: attribute
+- section: relationships
+  group:
+    sourceKind: '{http://www.omg.org/spec/UML/20131001}Association'
+    role: memberEnd
+    targetKind: '{http://www.omg.org/spec/UML/20131001}Property'
+  document: uml/ptc-18-01-01.yaml
+  path: /1/2/16/28/1
+  attribute: xmi:idref
+  position: 1
+  sourceKey: uml/ptc-18-01-01.yaml#/1/2/16/28
+  targetKey: uml/ptc-18-01-01.yaml#/1/2/16/25/10
+  variant:
+    method: LOCAL
+    encoding: idref
+- section: relationships
+  group:
+    sourceKind: '{http://www.omg.org/spec/UML/20131001}Comment'
+    role: annotatedElement
+    targetKind: '{http://www.omg.org/spec/UML/20131001}Association'
+  document: uml/ptc-18-01-04.yaml
+  path: /1/1/55/1
+  key: uml/ptc-18-01-04.yaml#/1/1/55/1
+  attribute: annotatedElement
+  position: 1
+  sourceKey: uml/ptc-18-01-04.yaml#/1/1/55/1
+  targetKey: uml/ptc-18-01-04.yaml#/1/1/55
+  variant:
+    method: LOCAL
+    encoding: attribute
+- section: relationships
+  group:
+    sourceKind: '{http://www.omg.org/spec/UML/20131001}Comment'
+    role: annotatedElement
+    targetKind: '{http://www.omg.org/spec/UML/20131001}Association'
+  document: uml/ptc-18-01-01.yaml
+  path: /1/2/23/42/3/1
+  attribute: xmi:idref
+  position: 1
+  sourceKey: uml/ptc-18-01-01.yaml#/1/2/23/42/3
+  targetKey: uml/ptc-18-01-01.yaml#/1/2/23/42
+  variant:
+    method: LOCAL
+    encoding: idref
+- section: relationships
+  group:
+    sourceKind: '{http://www.omg.org/spec/UML/20131001}Comment'
+    role: annotatedElement
+    targetKind: '{http://www.omg.org/spec/UML/20131001}Class'
+  document: dd/DG.yaml
+  path: /1/1/3/1
+  key: dd/DG.yaml#/1/1/3/1
+  attribute: annotatedElement
+  position: 1
+  sourceKey: dd/DG.yaml#/1/1/3/1
+  targetKey: dd/DG.yaml#/1/1/3
+  variant:
+    method: LOCAL
+    encoding: attribute
+- section: relationships
+  group:
+    sourceKind: '{http://www.omg.org/spec/UML/20131001}Comment'
+    role: annotatedElement
+    targetKind: '{http://www.omg.org/spec/UML/20131001}Class'
+  document: uml/ptc-18-01-01.yaml
+  path: /1/2/16/3/1/1
+  attribute: xmi:idref
+  position: 1
+  sourceKey: uml/ptc-18-01-01.yaml#/1/2/16/3/1
+  targetKey: uml/ptc-18-01-01.yaml#/1/2/16/3
+  variant:
+    method: LOCAL
+    encoding: idref
+- section: relationships
+  group:
+    sourceKind: '{http://www.omg.org/spec/UML/20131001}Comment'
+    role: annotatedElement
+    targetKind: '{http://www.omg.org/spec/UML/20131001}Constraint'
+  document: dd/DC.yaml
+  path: /1/1/3/2/1
+  key: dd/DC.yaml#/1/1/3/2/1
+  attribute: annotatedElement
+  position: 1
+  sourceKey: dd/DC.yaml#/1/1/3/2/1
+  targetKey: dd/DC.yaml#/1/1/3/2
+  variant:
+    method: LOCAL
+    encoding: attribute
+- section: relationships
+  group:
+    sourceKind: '{http://www.omg.org/spec/UML/20131001}Comment'
+    role: annotatedElement
+    targetKind: '{http://www.omg.org/spec/UML/20131001}Constraint'
+  document: uml/ptc-18-01-01.yaml
+  path: /1/2/16/3/2/2/1
+  attribute: xmi:idref
+  position: 1
+  sourceKey: uml/ptc-18-01-01.yaml#/1/2/16/3/2/2
+  targetKey: uml/ptc-18-01-01.yaml#/1/2/16/3/2
+  variant:
+    method: LOCAL
+    encoding: idref
+- section: relationships
+  group:
+    sourceKind: '{http://www.omg.org/spec/UML/20131001}Comment'
+    role: annotatedElement
+    targetKind: '{http://www.omg.org/spec/UML/20131001}DataType'
+  document: dd/DC.yaml
+  path: /1/1/3/1
+  key: dd/DC.yaml#/1/1/3/1
+  attribute: annotatedElement
+  position: 1
+  sourceKey: dd/DC.yaml#/1/1/3/1
+  targetKey: dd/DC.yaml#/1/1/3
+  variant:
+    method: LOCAL
+    encoding: attribute
+- section: relationships
+  group:
+    sourceKind: '{http://www.omg.org/spec/UML/20131001}Comment'
+    role: annotatedElement
+    targetKind: '{http://www.omg.org/spec/UML/20131001}Enumeration'
+  document: dd/DC.yaml
+  path: /1/1/7/1
+  key: dd/DC.yaml#/1/1/7/1
+  attribute: annotatedElement
+  position: 1
+  sourceKey: dd/DC.yaml#/1/1/7/1
+  targetKey: dd/DC.yaml#/1/1/7
+  variant:
+    method: LOCAL
+    encoding: attribute
+- section: relationships
+  group:
+    sourceKind: '{http://www.omg.org/spec/UML/20131001}Comment'
+    role: annotatedElement
+    targetKind: '{http://www.omg.org/spec/UML/20131001}Enumeration'
+  document: uml/ptc-18-01-01.yaml
+  path: /1/2/16/27/1/1
+  attribute: xmi:idref
+  position: 1
+  sourceKey: uml/ptc-18-01-01.yaml#/1/2/16/27/1
+  targetKey: uml/ptc-18-01-01.yaml#/1/2/16/27
+  variant:
+    method: LOCAL
+    encoding: idref
+- section: relationships
+  group:
+    sourceKind: '{http://www.omg.org/spec/UML/20131001}Comment'
+    role: annotatedElement
+    targetKind: '{http://www.omg.org/spec/UML/20131001}EnumerationLiteral'
+  document: dd/DC.yaml
+  path: /1/1/7/2/1
+  key: dd/DC.yaml#/1/1/7/2/1
+  attribute: annotatedElement
+  position: 1
+  sourceKey: dd/DC.yaml#/1/1/7/2/1
+  targetKey: dd/DC.yaml#/1/1/7/2
+  variant:
+    method: LOCAL
+    encoding: attribute
+- section: relationships
+  group:
+    sourceKind: '{http://www.omg.org/spec/UML/20131001}Comment'
+    role: annotatedElement
+    targetKind: '{http://www.omg.org/spec/UML/20131001}EnumerationLiteral'
+  document: uml/ptc-18-01-01.yaml
+  path: /1/2/16/27/2/1/1
+  attribute: xmi:idref
+  position: 1
+  sourceKey: uml/ptc-18-01-01.yaml#/1/2/16/27/2/1
+  targetKey: uml/ptc-18-01-01.yaml#/1/2/16/27/2
+  variant:
+    method: LOCAL
+    encoding: idref
+- section: relationships
+  group:
+    sourceKind: '{http://www.omg.org/spec/UML/20131001}Comment'
+    role: annotatedElement
+    targetKind: '{http://www.omg.org/spec/UML/20131001}OpaqueExpression'
+  document: uml/ptc-18-01-01.yaml
+  path: /1/2/28/14/2/2/3/1
+  attribute: xmi:idref
+  position: 1
+  sourceKey: uml/ptc-18-01-01.yaml#/1/2/28/14/2/2/3
+  targetKey: uml/ptc-18-01-01.yaml#/1/2/28/14/2/2
+  variant:
+    method: LOCAL
+    encoding: idref
+- section: relationships
+  group:
+    sourceKind: '{http://www.omg.org/spec/UML/20131001}Comment'
+    role: annotatedElement
+    targetKind: '{http://www.omg.org/spec/UML/20131001}Operation'
+  document: uml/ptc-18-01-01.yaml
+  path: /1/2/16/6/10/1/1
+  attribute: xmi:idref
+  position: 1
+  sourceKey: uml/ptc-18-01-01.yaml#/1/2/16/6/10/1
+  targetKey: uml/ptc-18-01-01.yaml#/1/2/16/6/10
+  variant:
+    method: LOCAL
+    encoding: idref
+- section: relationships
+  group:
+    sourceKind: '{http://www.omg.org/spec/UML/20131001}Comment'
+    role: annotatedElement
+    targetKind: '{http://www.omg.org/spec/UML/20131001}Operation'
+  document: uml/ptc-18-01-01.yaml
+  path: /1/2/20/11/24/3/1
+  attribute: xmi:idref
+  position: 1
+  sourceKey: uml/ptc-18-01-01.yaml#/1/2/20/11/24/3
+  targetKey: uml/ptc-18-01-01.yaml#/1/2/20/11/24
+  variant:
+    method: OPERATION_SCOPE
+    encoding: idref
+- section: relationships
+  group:
+    sourceKind: '{http://www.omg.org/spec/UML/20131001}Comment'
+    role: annotatedElement
+    targetKind: '{http://www.omg.org/spec/UML/20131001}Package'
+  document: dd/DC.yaml
+  path: /1/1/1
+  key: dd/DC.yaml#/1/1/1
+  attribute: annotatedElement
+  position: 1
+  sourceKey: dd/DC.yaml#/1/1/1
+  targetKey: dd/DC.yaml#/1/1
+  variant:
+    method: LOCAL
+    encoding: attribute
+- section: relationships
+  group:
+    sourceKind: '{http://www.omg.org/spec/UML/20131001}Comment'
+    role: annotatedElement
+    targetKind: '{http://www.omg.org/spec/UML/20131001}Property'
+  document: dd/DC.yaml
+  path: /1/1/3/3/1
+  key: dd/DC.yaml#/1/1/3/3/1
+  attribute: annotatedElement
+  position: 1
+  sourceKey: dd/DC.yaml#/1/1/3/3/1
+  targetKey: dd/DC.yaml#/1/1/3/3
+  variant:
+    method: LOCAL
+    encoding: attribute
+- section: relationships
+  group:
+    sourceKind: '{http://www.omg.org/spec/UML/20131001}Comment'
+    role: annotatedElement
+    targetKind: '{http://www.omg.org/spec/UML/20131001}Property'
+  document: uml/ptc-18-01-01.yaml
+  path: /1/2/16/3/5/2/1
+  attribute: xmi:idref
+  position: 1
+  sourceKey: uml/ptc-18-01-01.yaml#/1/2/16/3/5/2
+  targetKey: uml/ptc-18-01-01.yaml#/1/2/16/3/5
+  variant:
+    method: LOCAL
+    encoding: idref
+- section: relationships
+  group:
+    sourceKind: '{http://www.omg.org/spec/UML/20131001}Constraint'
+    role: constrainedElement
+    targetKind: '{http://www.omg.org/spec/UML/20131001}Class'
+  document: dd/DG.yaml
+  path: /1/1/3/2
+  key: dd/DG.yaml#/1/1/3/2
+  attribute: constrainedElement
+  position: 1
+  sourceKey: dd/DG.yaml#/1/1/3/2
+  targetKey: dd/DG.yaml#/1/1/3
+  variant:
+    method: LOCAL
+    encoding: attribute
+- section: relationships
+  group:
+    sourceKind: '{http://www.omg.org/spec/UML/20131001}Constraint'
+    role: constrainedElement
+    targetKind: '{http://www.omg.org/spec/UML/20131001}Class'
+  document: uml/ptc-18-01-01.yaml
+  path: /1/2/16/3/2/1
+  attribute: xmi:idref
+  position: 1
+  sourceKey: uml/ptc-18-01-01.yaml#/1/2/16/3/2
+  targetKey: uml/ptc-18-01-01.yaml#/1/2/16/3
+  variant:
+    method: LOCAL
+    encoding: idref
+- section: relationships
+  group:
+    sourceKind: '{http://www.omg.org/spec/UML/20131001}Constraint'
+    role: constrainedElement
+    targetKind: '{http://www.omg.org/spec/UML/20131001}DataType'
+  document: dd/DC.yaml
+  path: /1/1/3/2
+  key: dd/DC.yaml#/1/1/3/2
+  attribute: constrainedElement
+  position: 1
+  sourceKey: dd/DC.yaml#/1/1/3/2
+  targetKey: dd/DC.yaml#/1/1/3
+  variant:
+    method: LOCAL
+    encoding: attribute
+- section: relationships
+  group:
+    sourceKind: '{http://www.omg.org/spec/UML/20131001}Constraint'
+    role: constrainedElement
+    targetKind: '{http://www.omg.org/spec/UML/20131001}Operation'
+  document: uml/ptc-18-01-01.yaml
+  path: /1/2/16/4/14/2/1
+  attribute: xmi:idref
+  position: 1
+  sourceKey: uml/ptc-18-01-01.yaml#/1/2/16/4/14/2
+  targetKey: uml/ptc-18-01-01.yaml#/1/2/16/4/14
+  variant:
+    method: LOCAL
+    encoding: idref
+- section: relationships
+  group:
+    sourceKind: '{http://www.omg.org/spec/UML/20131001}Constraint'
+    role: constrainedElement
+    targetKind: '{http://www.omg.org/spec/UML/20131001}Operation'
+  document: uml/ptc-18-01-01.yaml
+  path: /1/2/20/11/24/4/1
+  attribute: xmi:idref
+  position: 1
+  sourceKey: uml/ptc-18-01-01.yaml#/1/2/20/11/24/4
+  targetKey: uml/ptc-18-01-01.yaml#/1/2/20/11/24
+  variant:
+    method: OPERATION_SCOPE
+    encoding: idref
+- section: relationships
+  group:
+    sourceKind: '{http://www.omg.org/spec/UML/20131001}Constraint'
+    role: constrainedElement
+    targetKind: '{http://www.omg.org/spec/UML/20131001}Property'
+  document: uml/ptc-18-01-01.yaml
+  path: /1/2/17/17/13/2/2
+  attribute: xmi:idref
+  position: 1
+  sourceKey: uml/ptc-18-01-01.yaml#/1/2/17/17/13/2
+  targetKey: uml/ptc-18-01-01.yaml#/1/2/17/17/9
+  variant:
+    method: LOCAL
+    encoding: idref
+- section: relationships
+  group:
+    sourceKind: '{http://www.omg.org/spec/UML/20131001}Generalization'
+    role: general
+    targetKind: '{http://www.omg.org/spec/UML/20131001}Association'
+  document: uml/ptc-18-01-01.yaml
+  path: /1/2/17/25/3
+  key: uml/ptc-18-01-01.yaml#/1/2/17/25/3
+  attribute: general
+  position: 1
+  sourceKey: uml/ptc-18-01-01.yaml#/1/2/17/25/3
+  targetKey: uml/ptc-18-01-01.yaml#/1/2/17/34
+  variant:
+    method: LOCAL
+    encoding: attribute
+- section: relationships
+  group:
+    sourceKind: '{http://www.omg.org/spec/UML/20131001}Generalization'
+    role: general
+    targetKind: '{http://www.omg.org/spec/UML/20131001}Class'
+  document: dd/DG.yaml
+  path: /1/1/3/5
+  key: dd/DG.yaml#/1/1/3/5
+  attribute: general
+  position: 1
+  sourceKey: dd/DG.yaml#/1/1/3/5
+  targetKey: dd/DG.yaml#/1/1/7
+  variant:
+    method: LOCAL
+    encoding: attribute
+- section: relationships
+  group:
+    sourceKind: '{http://www.omg.org/spec/UML/20131001}Generalization'
+    role: general
+    targetKind: '{http://www.omg.org/spec/UML/20131001}Class'
+  document: uml/ptc-18-01-04.yaml
+  path: /1/1/20/4/1
+  attribute: href
+  position: 1
+  sourceKey: uml/ptc-18-01-04.yaml#/1/1/20/4
+  targetKey: dd/DI.yaml#/1/1/6
+  variant:
+    method: URI_MAP
+    encoding: href
+- section: relationships
+  group:
+    sourceKind: '{http://www.omg.org/spec/UML/20131001}Generalization'
+    role: general
+    targetKind: '{http://www.omg.org/spec/UML/20131001}DataType'
+  document: dd/DG.yaml
+  path: /1/1/22/2
+  key: dd/DG.yaml#/1/1/22/2
+  attribute: general
+  position: 1
+  sourceKey: dd/DG.yaml#/1/1/22/2
+  targetKey: dd/DG.yaml#/1/1/21
+  variant:
+    method: LOCAL
+    encoding: attribute
+- section: relationships
+  group:
+    sourceKind: '{http://www.omg.org/spec/UML/20131001}InstanceValue'
+    role: instance
+    targetKind: '{http://www.omg.org/spec/UML/20131001}EnumerationLiteral'
+  document: uml/ptc-18-01-01.yaml
+  path: /1/2/16/25/9/2
+  key: uml/ptc-18-01-01.yaml#/1/2/16/25/9/2
+  attribute: instance
+  position: 1
+  sourceKey: uml/ptc-18-01-01.yaml#/1/2/16/25/9/2
+  targetKey: uml/ptc-18-01-01.yaml#/1/2/16/27/5
+  variant:
+    method: LOCAL
+    encoding: attribute
+- section: relationships
+  group:
+    sourceKind: '{http://www.omg.org/spec/UML/20131001}InstanceValue'
+    role: type
+    targetKind: '{http://www.omg.org/spec/UML/20131001}Enumeration'
+  document: uml/ptc-18-01-01.yaml
+  path: /1/2/16/25/9/2
+  key: uml/ptc-18-01-01.yaml#/1/2/16/25/9/2
+  attribute: type
+  position: 1
+  sourceKey: uml/ptc-18-01-01.yaml#/1/2/16/25/9/2
+  targetKey: uml/ptc-18-01-01.yaml#/1/2/16/27
+  variant:
+    method: LOCAL
+    encoding: attribute
+- section: relationships
+  group:
+    sourceKind: '{http://www.omg.org/spec/UML/20131001}LiteralBoolean'
+    role: type
+    targetKind: '{http://www.omg.org/spec/UML/20161101}PrimitiveType'
+  document: dd/DG.yaml
+  path: /1/1/38/2/3/1
+  attribute: href
+  position: 1
+  sourceKey: dd/DG.yaml#/1/1/38/2/3
+  targetKey: uml/ptc-18-01-02.yaml#/1/1/1
+  variant:
+    method: URI_MAP
+    encoding: href
+- section: relationships
+  group:
+    sourceKind: '{http://www.omg.org/spec/UML/20131001}LiteralString'
+    role: type
+    targetKind: '{http://www.omg.org/spec/UML/20161101}PrimitiveType'
+  document: dd/DI.yaml
+  path: /1/1/6/3/3/1
+  attribute: href
+  position: 1
+  sourceKey: dd/DI.yaml#/1/1/6/3/3
+  targetKey: uml/ptc-18-01-02.yaml#/1/1/4
+  variant:
+    method: URI_MAP
+    encoding: href
+- section: relationships
+  group:
+    sourceKind: '{http://www.omg.org/spec/UML/20131001}OpaqueExpression'
+    role: type
+    targetKind: '{http://www.omg.org/spec/UML/20161101}PrimitiveType'
+  document: dd/DG.yaml
+  path: /1/1/3/6/3/1
+  attribute: href
+  position: 1
+  sourceKey: dd/DG.yaml#/1/1/3/6/3
+  targetKey: uml/ptc-18-01-02.yaml#/1/1/3
+  variant:
+    method: URI_MAP
+    encoding: href
+- section: relationships
+  group:
+    sourceKind: '{http://www.omg.org/spec/UML/20131001}Operation'
+    role: bodyCondition
+    targetKind: '{http://www.omg.org/spec/UML/20131001}Constraint'
+  document: uml/ptc-18-01-01.yaml
+  path: /1/2/16/4/14
+  key: uml/ptc-18-01-01.yaml#/1/2/16/4/14
+  attribute: bodyCondition
+  position: 1
+  sourceKey: uml/ptc-18-01-01.yaml#/1/2/16/4/14
+  targetKey: uml/ptc-18-01-01.yaml#/1/2/16/4/14/2
+  variant:
+    method: LOCAL
+    encoding: attribute
+- section: relationships
+  group:
+    sourceKind: '{http://www.omg.org/spec/UML/20131001}Operation'
+    role: bodyCondition
+    targetKind: '{http://www.omg.org/spec/UML/20131001}Constraint'
+  document: uml/ptc-18-01-01.yaml
+  path: /1/2/20/11/24
+  key: uml/ptc-18-01-01.yaml#/1/2/20/11/24
+  attribute: bodyCondition
+  position: 1
+  sourceKey: uml/ptc-18-01-01.yaml#/1/2/20/11/24
+  targetKey: uml/ptc-18-01-01.yaml#/1/2/20/11/24/4
+  variant:
+    method: OPERATION_SCOPE
+    encoding: attribute
+- section: relationships
+  group:
+    sourceKind: '{http://www.omg.org/spec/UML/20131001}Operation'
+    role: precondition
+    targetKind: '{http://www.omg.org/spec/UML/20131001}Constraint'
+  document: uml/ptc-18-01-01.yaml
+  path: /1/2/17/17/11/1
+  attribute: xmi:idref
+  position: 1
+  sourceKey: uml/ptc-18-01-01.yaml#/1/2/17/17/11
+  targetKey: uml/ptc-18-01-01.yaml#/1/2/17/17/11/3
+  variant:
+    method: LOCAL
+    encoding: idref
+- section: relationships
+  group:
+    sourceKind: '{http://www.omg.org/spec/UML/20131001}Operation'
+    role: precondition
+    targetKind: '{http://www.omg.org/spec/UML/20131001}Constraint'
+  document: uml/ptc-18-01-01.yaml
+  path: /1/2/20/11/24/1
+  attribute: xmi:idref
+  position: 1
+  sourceKey: uml/ptc-18-01-01.yaml#/1/2/20/11/24
+  targetKey: uml/ptc-18-01-01.yaml#/1/2/20/11/24/5
+  variant:
+    method: OPERATION_SCOPE
+    encoding: idref
+- section: relationships
+  group:
+    sourceKind: '{http://www.omg.org/spec/UML/20131001}Operation'
+    role: redefinedOperation
+    targetKind: '{http://www.omg.org/spec/UML/20131001}Operation'
+  document: uml/ptc-18-01-01.yaml
+  path: /1/2/16/4/14/1
+  attribute: xmi:idref
+  position: 1
+  sourceKey: uml/ptc-18-01-01.yaml#/1/2/16/4/14
+  targetKey: uml/ptc-18-01-01.yaml#/1/2/28/18/9
+  variant:
+    method: LOCAL
+    encoding: idref
+- section: relationships
+  group:
+    sourceKind: '{http://www.omg.org/spec/UML/20131001}PackageImport'
+    role: importedPackage
+    targetKind: '{http://www.omg.org/spec/UML/20131001}Package'
+  document: uml/ptc-18-01-01.yaml
+  path: /1/2/1
+  key: uml/ptc-18-01-01.yaml#/1/2/1
+  attribute: importedPackage
+  position: 1
+  sourceKey: uml/ptc-18-01-01.yaml#/1/2/1
+  targetKey: uml/ptc-18-01-01.yaml#/1/2
+  variant:
+    method: LOCAL
+    encoding: attribute
+- section: relationships
+  group:
+    sourceKind: '{http://www.omg.org/spec/UML/20131001}PackageImport'
+    role: importedPackage
+    targetKind: '{http://www.omg.org/spec/UML/20131001}Package'
+  document: dd/DG.yaml
+  path: /1/1/2/1
+  attribute: href
+  position: 1
+  sourceKey: dd/DG.yaml#/1/1/2
+  targetKey: dd/DC.yaml#/1/1
+  variant:
+    method: URI_MAP
+    encoding: href
+- section: relationships
+  group:
+    sourceKind: '{http://www.omg.org/spec/UML/20131001}PackageImport'
+    role: importedPackage
+    targetKind: '{http://www.omg.org/spec/UML/20161101}Package'
+  document: dd/DC.yaml
+  path: /1/1/2/1
+  attribute: href
+  position: 1
+  sourceKey: dd/DC.yaml#/1/1/2
+  targetKey: uml/ptc-18-01-02.yaml#/1/1
+  variant:
+    method: URI_MAP
+    encoding: href
+- section: relationships
+  group:
+    sourceKind: '{http://www.omg.org/spec/UML/20131001}Parameter'
+    role: type
+    targetKind: '{http://www.omg.org/spec/UML/20131001}Class'
+  document: uml/ptc-18-01-01.yaml
+  path: /1/2/16/4/14/4
+  key: uml/ptc-18-01-01.yaml#/1/2/16/4/14/4
+  attribute: type
+  position: 1
+  sourceKey: uml/ptc-18-01-01.yaml#/1/2/16/4/14/4
+  targetKey: uml/ptc-18-01-01.yaml#/1/2/28/18
+  variant:
+    method: LOCAL
+    encoding: attribute
+- section: relationships
+  group:
+    sourceKind: '{http://www.omg.org/spec/UML/20131001}Parameter'
+    role: type
+    targetKind: '{http://www.omg.org/spec/UML/20131001}Enumeration'
+  document: uml/ptc-18-01-01.yaml
+  path: /1/2/19/14/10/3
+  key: uml/ptc-18-01-01.yaml#/1/2/19/14/10/3
+  attribute: type
+  position: 1
+  sourceKey: uml/ptc-18-01-01.yaml#/1/2/19/14/10/3
+  targetKey: uml/ptc-18-01-01.yaml#/1/2/19/19
+  variant:
+    method: LOCAL
+    encoding: attribute
+- section: relationships
+  group:
+    sourceKind: '{http://www.omg.org/spec/UML/20131001}Parameter'
+    role: type
+    targetKind: '{http://www.omg.org/spec/UML/20161101}PrimitiveType'
+  document: uml/ptc-18-01-01.yaml
+  path: /1/2/16/4/14/3/1
+  attribute: href
+  position: 1
+  sourceKey: uml/ptc-18-01-01.yaml#/1/2/16/4/14/3
+  targetKey: uml/ptc-18-01-02.yaml#/1/1/1
+  variant:
+    method: URI_MAP
+    encoding: href
+- section: relationships
+  group:
+    sourceKind: '{http://www.omg.org/spec/UML/20131001}Property'
+    role: association
+    targetKind: '{http://www.omg.org/spec/UML/20131001}Association'
+  document: dd/DG.yaml
+  path: /1/1/4/4
+  key: dd/DG.yaml#/1/1/4/4
+  attribute: association
+  position: 1
+  sourceKey: dd/DG.yaml#/1/1/4/4
+  targetKey: dd/DG.yaml#/1/1/49
+  variant:
+    method: LOCAL
+    encoding: attribute
+- section: relationships
+  group:
+    sourceKind: '{http://www.omg.org/spec/UML/20131001}Property'
+    role: redefinedProperty
+    targetKind: '{http://www.omg.org/spec/UML/20131001}Property'
+  document: uml/ptc-18-01-04.yaml
+  path: /1/1/3/4
+  key: uml/ptc-18-01-04.yaml#/1/1/3/4
+  attribute: redefinedProperty
+  position: 1
+  sourceKey: uml/ptc-18-01-04.yaml#/1/1/3/4
+  targetKey: uml/ptc-18-01-04.yaml#/1/1/21/3
+  variant:
+    method: LOCAL
+    encoding: attribute
+- section: relationships
+  group:
+    sourceKind: '{http://www.omg.org/spec/UML/20131001}Property'
+    role: redefinedProperty
+    targetKind: '{http://www.omg.org/spec/UML/20131001}Property'
+  document: uml/ptc-18-01-01.yaml
+  path: /1/2/17/3/6/1
+  attribute: xmi:idref
+  position: 1
+  sourceKey: uml/ptc-18-01-01.yaml#/1/2/17/3/6
+  targetKey: uml/ptc-18-01-01.yaml#/1/2/17/8/3
+  variant:
+    method: LOCAL
+    encoding: idref
+- section: relationships
+  group:
+    sourceKind: '{http://www.omg.org/spec/UML/20131001}Property'
+    role: redefinedProperty
+    targetKind: '{http://www.omg.org/spec/UML/20131001}Property'
+  document: uml/ptc-18-01-04.yaml
+  path: /1/1/21/3/5
+  attribute: href
+  position: 1
+  sourceKey: uml/ptc-18-01-04.yaml#/1/1/21/3
+  targetKey: dd/DI.yaml#/1/1/4/2
+  variant:
+    method: URI_MAP
+    encoding: href
+- section: relationships
+  group:
+    sourceKind: '{http://www.omg.org/spec/UML/20131001}Property'
+    role: subsettedProperty
+    targetKind: '{http://www.omg.org/spec/UML/20131001}Property'
+  document: uml/ptc-18-01-01.yaml
+  path: /1/2/16/3/5/1
+  attribute: xmi:idref
+  position: 1
+  sourceKey: uml/ptc-18-01-01.yaml#/1/2/16/3/5
+  targetKey: uml/ptc-18-01-01.yaml#/1/2/26/7/5
+  variant:
+    method: LOCAL
+    encoding: idref
+- section: relationships
+  group:
+    sourceKind: '{http://www.omg.org/spec/UML/20131001}Property'
+    role: subsettedProperty
+    targetKind: '{http://www.omg.org/spec/UML/20131001}Property'
+  document: uml/ptc-18-01-04.yaml
+  path: /1/1/18/4/4
+  attribute: href
+  position: 1
+  sourceKey: uml/ptc-18-01-04.yaml#/1/1/18/4
+  targetKey: dd/DI.yaml#/1/1/4/4
+  variant:
+    method: URI_MAP
+    encoding: href
+- section: relationships
+  group:
+    sourceKind: '{http://www.omg.org/spec/UML/20131001}Property'
+    role: type
+    targetKind: '{http://www.omg.org/spec/UML/20131001}Class'
+  document: dd/DG.yaml
+  path: /1/1/4/4
+  key: dd/DG.yaml#/1/1/4/4
+  attribute: type
+  position: 1
+  sourceKey: dd/DG.yaml#/1/1/4/4
+  targetKey: dd/DG.yaml#/1/1/9
+  variant:
+    method: LOCAL
+    encoding: attribute
+- section: relationships
+  group:
+    sourceKind: '{http://www.omg.org/spec/UML/20131001}Property'
+    role: type
+    targetKind: '{http://www.omg.org/spec/UML/20131001}Class'
+  document: dd/DI.yaml
+  path: /1/1/4/2/2
+  attribute: href
+  position: 1
+  sourceKey: dd/DI.yaml#/1/1/4/2
+  targetKey: uml/ptc-18-01-01.yaml#/1/2/26/7
+  variant:
+    method: URI_MAP
+    encoding: href
+- section: relationships
+  group:
+    sourceKind: '{http://www.omg.org/spec/UML/20131001}Property'
+    role: type
+    targetKind: '{http://www.omg.org/spec/UML/20131001}DataType'
+  document: dd/DG.yaml
+  path: /1/1/7/3
+  key: dd/DG.yaml#/1/1/7/3
+  attribute: type
+  position: 1
+  sourceKey: dd/DG.yaml#/1/1/7/3
+  targetKey: dd/DG.yaml#/1/1/6
+  variant:
+    method: LOCAL
+    encoding: attribute
+- section: relationships
+  group:
+    sourceKind: '{http://www.omg.org/spec/UML/20131001}Property'
+    role: type
+    targetKind: '{http://www.omg.org/spec/UML/20131001}DataType'
+  document: dd/DG.yaml
+  path: /1/1/4/3/2
+  attribute: href
+  position: 1
+  sourceKey: dd/DG.yaml#/1/1/4/3
+  targetKey: dd/DC.yaml#/1/1/6
+  variant:
+    method: URI_MAP
+    encoding: href
+- section: relationships
+  group:
+    sourceKind: '{http://www.omg.org/spec/UML/20131001}Property'
+    role: type
+    targetKind: '{http://www.omg.org/spec/UML/20131001}Enumeration'
+  document: uml/ptc-18-01-01.yaml
+  path: /1/2/16/25/9
+  key: uml/ptc-18-01-01.yaml#/1/2/16/25/9
+  attribute: type
+  position: 1
+  sourceKey: uml/ptc-18-01-01.yaml#/1/2/16/25/9
+  targetKey: uml/ptc-18-01-01.yaml#/1/2/16/27
+  variant:
+    method: LOCAL
+    encoding: attribute
+- section: relationships
+  group:
+    sourceKind: '{http://www.omg.org/spec/UML/20131001}Property'
+    role: type
+    targetKind: '{http://www.omg.org/spec/UML/20131001}Enumeration'
+  document: dd/DG.yaml
+  path: /1/1/16/5/2
+  attribute: href
+  position: 1
+  sourceKey: dd/DG.yaml#/1/1/16/5
+  targetKey: dd/DC.yaml#/1/1/7
+  variant:
+    method: URI_MAP
+    encoding: href
+- section: relationships
+  group:
+    sourceKind: '{http://www.omg.org/spec/UML/20131001}Property'
+    role: type
+    targetKind: '{http://www.omg.org/spec/UML/20161101}PrimitiveType'
+  document: dd/DC.yaml
+  path: /1/1/3/3/2
+  attribute: href
+  position: 1
+  sourceKey: dd/DC.yaml#/1/1/3/3
+  targetKey: uml/ptc-18-01-02.yaml#/1/1/2
+  variant:
+    method: URI_MAP
+    encoding: href
+- section: relationships
+  group:
+    sourceKind: '{http://www.omg.org/spec/UML/20161101}Comment'
+    role: annotatedElement
+    targetKind: '{http://www.omg.org/spec/UML/20161101}PrimitiveType'
+  document: uml/ptc-18-01-02.yaml
+  path: /1/1/1/1
+  key: uml/ptc-18-01-02.yaml#/1/1/1/1
+  attribute: annotatedElement
+  position: 1
+  sourceKey: uml/ptc-18-01-02.yaml#/1/1/1/1
+  targetKey: uml/ptc-18-01-02.yaml#/1/1/1
+  variant:
+    method: LOCAL
+    encoding: attribute
+- section: relationships
+  group:
+    sourceKind: '{http://www.omg.org/spec/UML/20161101}Extension'
+    role: memberEnd
+    targetKind: '{http://www.omg.org/spec/UML/20161101}ExtensionEnd'
+  document: uml/ptc-18-01-03.yaml
+  path: /1/1/2
+  key: uml/ptc-18-01-03.yaml#/1/1/2
+  attribute: memberEnd
+  position: 1
+  sourceKey: uml/ptc-18-01-03.yaml#/1/1/2
+  targetKey: uml/ptc-18-01-03.yaml#/1/1/2/1
+  variant:
+    method: LOCAL
+    encoding: attribute
+- section: relationships
+  group:
+    sourceKind: '{http://www.omg.org/spec/UML/20161101}Extension'
+    role: memberEnd
+    targetKind: '{http://www.omg.org/spec/UML/20161101}Property'
+  document: uml/ptc-18-01-03.yaml
+  path: /1/1/2
+  key: uml/ptc-18-01-03.yaml#/1/1/2
+  attribute: memberEnd
+  position: 2
+  sourceKey: uml/ptc-18-01-03.yaml#/1/1/2
+  targetKey: uml/ptc-18-01-03.yaml#/1/1/36/1
+  variant:
+    method: LOCAL
+    encoding: attribute
+- section: relationships
+  group:
+    sourceKind: '{http://www.omg.org/spec/UML/20161101}ExtensionEnd'
+    role: association
+    targetKind: '{http://www.omg.org/spec/UML/20161101}Extension'
+  document: uml/ptc-18-01-03.yaml
+  path: /1/1/2/1
+  key: uml/ptc-18-01-03.yaml#/1/1/2/1
+  attribute: association
+  position: 1
+  sourceKey: uml/ptc-18-01-03.yaml#/1/1/2/1
+  targetKey: uml/ptc-18-01-03.yaml#/1/1/2
+  variant:
+    method: LOCAL
+    encoding: attribute
+- section: relationships
+  group:
+    sourceKind: '{http://www.omg.org/spec/UML/20161101}ExtensionEnd'
+    role: type
+    targetKind: '{http://www.omg.org/spec/UML/20161101}Stereotype'
+  document: uml/ptc-18-01-03.yaml
+  path: /1/1/2/1
+  key: uml/ptc-18-01-03.yaml#/1/1/2/1
+  attribute: type
+  position: 1
+  sourceKey: uml/ptc-18-01-03.yaml#/1/1/2/1
+  targetKey: uml/ptc-18-01-03.yaml#/1/1/36
+  variant:
+    method: LOCAL
+    encoding: attribute
+- section: relationships
+  group:
+    sourceKind: '{http://www.omg.org/spec/UML/20161101}Generalization'
+    role: general
+    targetKind: '{http://www.omg.org/spec/UML/20161101}Stereotype'
+  document: uml/ptc-18-01-03.yaml
+  path: /1/1/38/1
+  key: uml/ptc-18-01-03.yaml#/1/1/38/1
+  attribute: general
+  position: 1
+  sourceKey: uml/ptc-18-01-03.yaml#/1/1/38/1
+  targetKey: uml/ptc-18-01-03.yaml#/1/1/41
+  variant:
+    method: LOCAL
+    encoding: attribute
+- section: relationships
+  group:
+    sourceKind: '{http://www.omg.org/spec/UML/20161101}PackageImport'
+    role: importedPackage
+    targetKind: '{http://www.omg.org/spec/UML/20131001}Package'
+  document: uml/ptc-18-01-03.yaml
+  path: /1/1/1/1
+  attribute: href
+  position: 1
+  sourceKey: uml/ptc-18-01-03.yaml#/1/1/1
+  targetKey: uml/ptc-18-01-01.yaml#/1/2
+  variant:
+    method: URI_MAP
+    encoding: href
+- section: relationships
+  group:
+    sourceKind: '{http://www.omg.org/spec/UML/20161101}Profile'
+    role: metamodelReference
+    targetKind: '{http://www.omg.org/spec/UML/20161101}PackageImport'
+  document: uml/ptc-18-01-03.yaml
+  path: /1/1
+  key: uml/ptc-18-01-03.yaml#/1/1
+  attribute: metamodelReference
+  position: 1
+  sourceKey: uml/ptc-18-01-03.yaml#/1/1
+  targetKey: uml/ptc-18-01-03.yaml#/1/1/1
+  variant:
+    method: LOCAL
+    encoding: attribute
+- section: relationships
+  group:
+    sourceKind: '{http://www.omg.org/spec/UML/20161101}Property'
+    role: association
+    targetKind: '{http://www.omg.org/spec/UML/20161101}Extension'
+  document: uml/ptc-18-01-03.yaml
+  path: /1/1/33/1
+  key: uml/ptc-18-01-03.yaml#/1/1/33/1
+  attribute: association
+  position: 1
+  sourceKey: uml/ptc-18-01-03.yaml#/1/1/33/1
+  targetKey: uml/ptc-18-01-03.yaml#/1/1/13
+  variant:
+    method: LOCAL
+    encoding: attribute
+- section: relationships
+  group:
+    sourceKind: '{http://www.omg.org/spec/UML/20161101}Property'
+    role: type
+    targetKind: '{http://www.omg.org/spec/UML/20131001}Class'
+  document: uml/ptc-18-01-03.yaml
+  path: /1/1/33/1/1
+  attribute: href
+  position: 1
+  sourceKey: uml/ptc-18-01-03.yaml#/1/1/33/1
+  targetKey: uml/ptc-18-01-01.yaml#/1/2/19/7
+  variant:
+    method: URI_MAP
+    encoding: href

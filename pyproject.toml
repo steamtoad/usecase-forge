@@ -10,10 +10,11 @@ requires-python = ">=3.10"
 dependencies = ["PyYAML==6.0.3", "jsonschema==4.25.1"]
 
 [project.scripts]
+inventory-uml-metamodel-constructs = "utils.inventory_uml_metamodel_constructs.inventory_uml_metamodel_constructs:main"
 resolve-uml-metamodel-references = "utils.resolve_uml_metamodel_references.resolve_uml_metamodel_references:main"
 
 [tool.setuptools]
-packages = ["utils.resolve_uml_metamodel_references", "utils.import_uml_metamodel"]
+packages = ["utils.inventory_uml_metamodel_constructs", "utils.resolve_uml_metamodel_references", "utils.import_uml_metamodel"]
 
 [tool.setuptools.package-data]
 "utils.import_uml_metamodel" = ["import-manifest.schema.json"]
