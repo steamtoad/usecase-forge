@@ -1,0 +1,32 @@
+attempt: run-01/portable
+call: 74e6e80b61b543539960a303192f2ec1
+label: late-change
+pid: 70619
+started: 1797963622359849000
+finished: 1797963622402288000
+cwd: /private/tmp/forge-external-delivery-l0os7znf/resolve-ecore-metamodel-references
+argv:
+- /private/tmp/uml-import-dhiLMvnJ/resume-venv/bin/python
+- -B
+- /private/tmp/forge-external-delivery-l0os7znf/resolve-ecore-metamodel-references/verify_handoff.py
+- /private/tmp/forge-external-delivery-l0os7znf/resolve-ecore-metamodel-references
+- resolve-ecore-metamodel-references
+- --draft
+- --tree
+- /private/tmp/forge-external-delivery-l0os7znf/changed-tree
+environment:
+  LANG: en_US.UTF-8
+  PATH: /usr/bin:/bin
+  PYTHONDONTWRITEBYTECODE: '1'
+versions:
+  python: 3.13.18
+  pyyaml: 6.0.3
+  readerSha256: 48dc8ad6e2f49028fa98b4f7790d632a04aebd0fe0a5277ef43c6b7bd4af3019
+exitCode: 1
+stdout: '{"status": "FAIL", "reason": "unpacked file differs: external/dmpe/OOAD-UML/LICENSE"}
+
+  '
+stderr: ''
+report:
+  status: FAIL
+  reason: 'unpacked file differs: external/dmpe/OOAD-UML/LICENSE'

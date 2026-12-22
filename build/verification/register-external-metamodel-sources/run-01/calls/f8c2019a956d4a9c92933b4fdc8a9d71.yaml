@@ -1,0 +1,38 @@
+attempt: run-01
+call: f8c2019a956d4a9c92933b4fdc8a9d71
+label: local-doc
+pid: 70096
+started: '2026-12-22T18:14:05.734764+00:00'
+finished: '2026-12-22T18:14:05.816591+00:00'
+argv:
+- /private/tmp/uml-import-dhiLMvnJ/resume-venv/bin/python
+- -B
+- /Users/steamtoad/dev/usecase-forge/tmp/sync-external-recovery/release/UseCase-Forge-Sync-External/utils/sync_external/sync_external.py
+- verify
+- --map
+- /Users/steamtoad/Documents/Codex/2026-12-20/new-chat-3/work/sync.0Y9W01/kit/external/sources.yaml
+- --dest
+- /Users/steamtoad/dev/usecase-forge/tmp/stage5/local-doc/external
+cwd: /Users/steamtoad/dev/usecase-forge/tmp/stage5
+environment:
+  LANG: en_US.UTF-8
+  PATH: /private/tmp/uml-import-dhiLMvnJ/resume-venv/bin:/usr/bin:/bin
+  PYTHONDONTWRITEBYTECODE: '1'
+versions:
+  tool: '1.1'
+  python: 3.13.18
+  pyyaml: 6.0.3
+  jsonschema: 4.25.1
+producer: null
+stdin: null
+exitCode: 1
+stdout: "status: FAIL\nmode: verify\nerror: 'README.md: expected 12428 B / fd38fd0eb4f8fc22ffa1ada4294ea9b338ae1d0744f5066dad181ecd2e2d3804,\
+  \ got 6 B / 25be323556dad377abb57fe7ec8c4b99a6527f488dda28d0c9b686528659c909'\nruntime:\n  python: 3.13.18\n  pyyaml: 6.0.3\n"
+stderr: ''
+report:
+  status: FAIL
+  mode: verify
+  error: 'README.md: expected 12428 B / fd38fd0eb4f8fc22ffa1ada4294ea9b338ae1d0744f5066dad181ecd2e2d3804, got 6 B / 25be323556dad377abb57fe7ec8c4b99a6527f488dda28d0c9b686528659c909'
+  runtime:
+    python: 3.13.18
+    pyyaml: 6.0.3

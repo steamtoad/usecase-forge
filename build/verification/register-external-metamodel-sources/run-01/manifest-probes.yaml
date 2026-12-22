@@ -1,0 +1,32 @@
+missing:
+  set: omg/dd/1.1/metamodel
+  expected:
+  - DC.xml
+  - DG.xml
+  - DI.xml
+  actual:
+  - DC.xml
+  - DG.xml
+  reason: ordered manifest pairs and digests must match registry and bytes
+duplicate:
+  set: omg/dd/1.1/metamodel
+  expected:
+  - DC.xml
+  - DG.xml
+  - DI.xml
+  actual:
+  - DC.xml
+  - DC.xml
+  - DI.xml
+  reason: ordered manifest pairs and digests must match registry and bytes
+foreign:
+  set: omg/dd/1.1/metamodel
+  expected:
+  - DC.xml
+  - DG.xml
+  - DI.xml
+  actual:
+  - ptc-18-01-01.xml
+  - DG.xml
+  - DI.xml
+  reason: ordered manifest pairs and digests must match registry and bytes

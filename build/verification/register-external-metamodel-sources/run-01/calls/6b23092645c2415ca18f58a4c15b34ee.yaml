@@ -1,0 +1,68 @@
+attempt: run-01
+call: 6b23092645c2415ca18f58a4c15b34ee
+label: synchronized-read
+pid: 70245
+started: '2026-12-22T18:15:38.314973+00:00'
+finished: '2026-12-22T18:15:38.438717+00:00'
+argv:
+- /private/tmp/uml-import-dhiLMvnJ/resume-venv/bin/python
+- -B
+- /Users/steamtoad/dev/usecase-forge/tmp/stage5/read-probe-retry/utils/import_uml_metamodel/import_uml_metamodel.py
+- --input-dir
+- external/omg/dd/1.1/metamodel
+cwd: /Users/steamtoad/dev/usecase-forge/tmp/stage5/read-probe-retry
+environment:
+  LANG: en_US.UTF-8
+  PATH: /private/tmp/uml-import-dhiLMvnJ/resume-venv/bin:/usr/bin:/bin
+  PYTHONDONTWRITEBYTECODE: '1'
+  PYTHONPATH: /Users/steamtoad/dev/usecase-forge/tmp/stage5/hooks
+  REGISTER_TRACE: /Users/steamtoad/dev/usecase-forge/tmp/stage5/trace-35c38a7db89d454f86fa4777a928c40b
+  REGISTER_WATCH: /Users/steamtoad/dev/usecase-forge/tmp/stage5/read-probe-retry/external/omg/dd/1.1/metamodel/DC.xml
+  REGISTER_READY: /Users/steamtoad/dev/usecase-forge/tmp/stage5/read-start-2
+  REGISTER_RELEASE: /Users/steamtoad/dev/usecase-forge/tmp/stage5/read-resume-2
+versions:
+  tool: 1.0.0
+  python: 3.13.18
+  pyyaml: 6.0.3
+  jsonschema: 4.25.1
+producer: null
+stdin: null
+exitCode: 0
+stdout: '{"input": "/Users/steamtoad/dev/usecase-forge/tmp/stage5/read-probe-retry/external/omg/dd/1.1/metamodel", "output":
+  "/Users/steamtoad/dev/usecase-forge/tmp/stage5/read-probe-retry/import/omg/dd/1.1/metamodel", "stage": "complete", "files":
+  [{"xml": "DC.xml", "yaml": "DC.yaml", "verify": "PASS", "publish": "CREATED", "warnings": [], "warningCount": 0}, {"xml":
+  "DG.xml", "yaml": "DG.yaml", "verify": "PASS", "publish": "CREATED", "warnings": [], "warningCount": 0}, {"xml": "DI.xml",
+  "yaml": "DI.yaml", "verify": "PASS", "publish": "CREATED", "warnings": [], "warningCount": 0}], "errors": [], "manifest":
+  "PUBLISHED", "documents": 3, "warnings": 0, "errorCount": 0, "status": "PASS"}
+
+  '
+stderr: ''
+report:
+  input: /Users/steamtoad/dev/usecase-forge/tmp/stage5/read-probe-retry/external/omg/dd/1.1/metamodel
+  output: /Users/steamtoad/dev/usecase-forge/tmp/stage5/read-probe-retry/import/omg/dd/1.1/metamodel
+  stage: complete
+  files:
+  - xml: DC.xml
+    yaml: DC.yaml
+    verify: PASS
+    publish: CREATED
+    warnings: []
+    warningCount: 0
+  - xml: DG.xml
+    yaml: DG.yaml
+    verify: PASS
+    publish: CREATED
+    warnings: []
+    warningCount: 0
+  - xml: DI.xml
+    yaml: DI.yaml
+    verify: PASS
+    publish: CREATED
+    warnings: []
+    warningCount: 0
+  errors: []
+  manifest: PUBLISHED
+  documents: 3
+  warnings: 0
+  errorCount: 0
+  status: PASS

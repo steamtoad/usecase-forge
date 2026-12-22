@@ -1,0 +1,65 @@
+prepared: e730b8b1de7e4852b142d9d4eea64bb2
+target: 1189ea5c1d254f9982e355a26389680c
+replay:
+- 1189ea5c1d254f9982e355a26389680c
+- missing successful process report
+- e730b8b1de7e4852b142d9d4eea64bb2
+- 0
+- status: PASS
+  tool: '1.1'
+  mode: verify
+  destination: /Users/steamtoad/dev/usecase-forge/tmp/sync-external-recovery/candidate/external
+  mapSha256: 559d19f05121cfa90e59365e92152390c5d251f125fff4931dd55ff4c3e7a2d0
+  roots:
+  - omg.standard
+  - omg.umldi
+  - omg.dg
+  - ecb
+  - profile.uml2
+  resources: 29
+  xml: 19
+  sets: 9
+  companions: 10
+  edges: 41
+  positions: 3890
+  verified: true
+  runtime:
+    python: 3.13.18
+    pyyaml: 6.0.3
+negativeTrials:
+  missing-ecb-license:
+    call: e13225540bba476285cf98225e969289
+    exactInventory:
+      scope: /Users/steamtoad/dev/usecase-forge/tmp/stage5/missing-ecb-license/external
+      differences:
+        dmpe/OOAD-UML/LICENSE:
+          expected: d9510f7b34ade5435cc13a059c49854887e587e645d05078c33a9918c3a475fb
+          actual: null
+    imports: []
+  changed-notice:
+    call: 5ffd3460f8af4837bf5cb5f110565edc
+    exactInventory:
+      scope: /Users/steamtoad/dev/usecase-forge/tmp/stage5/changed-notice/external
+      differences:
+        eclipse/emf/NOTICE.md:
+          expected: 61da5534f81a07d766d8479d51368ea98d4763e5b10ff70d946470588d887195
+          actual: 11a77f92febd1900da79af6c3d0a3b27ca4ab7f78ca2da7da5e2e123342b8458
+    imports: []
+  local-doc:
+    call: f8c2019a956d4a9c92933b4fdc8a9d71
+    exactInventory:
+      scope: /Users/steamtoad/dev/usecase-forge/tmp/stage5/local-doc/external
+      differences:
+        README.md:
+          expected: fd38fd0eb4f8fc22ffa1ada4294ea9b338ae1d0744f5066dad181ecd2e2d3804
+          actual: 25be323556dad377abb57fe7ec8c4b99a6527f488dda28d0c9b686528659c909
+    imports: []
+  extra-file:
+    call: 197e5ef875e64a4e9418a42681378626
+    exactInventory:
+      scope: /Users/steamtoad/dev/usecase-forge/tmp/stage5/extra-file/external
+      differences:
+        extra.txt:
+          expected: null
+          actual: 25be323556dad377abb57fe7ec8c4b99a6527f488dda28d0c9b686528659c909
+    imports: []

@@ -1,0 +1,30 @@
+call: dba8d363084b41319b3dd3a7729de90a
+events:
+- event: rename
+  pid: 70493
+  ns: 424284435539583
+  source: DC.yaml
+  destination: DC.yaml
+  sourceFd: 5
+  destinationFd: 3
+- event: rename
+  pid: 70493
+  ns: 424284435676875
+  source: DG.yaml
+  destination: DG.yaml
+  sourceFd: 5
+  destinationFd: 3
+- event: rename
+  pid: 70493
+  ns: 424284435768166
+  source: DI.yaml
+  destination: DI.yaml
+  sourceFd: 5
+  destinationFd: 3
+- event: rename
+  pid: 70493
+  ns: 424284436195666
+  source: .import-manifest.json
+  destination: .import-manifest.json
+  sourceFd: 5
+  destinationFd: 3

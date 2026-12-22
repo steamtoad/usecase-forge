@@ -1,0 +1,58 @@
+attempt: retry-after-interrupted-dd
+call: 0100e90e68a94c058e63c6b3cb1defb4
+label: retry-import-eclipse/uml2/libraries
+pid: 70496
+started: '2026-12-22T18:18:57.498034+00:00'
+finished: '2026-12-22T18:18:57.595166+00:00'
+argv:
+- /private/tmp/uml-import-dhiLMvnJ/resume-venv/bin/python
+- -B
+- /Users/steamtoad/dev/usecase-forge/tmp/stage5/retry/utils/import_uml_metamodel/import_uml_metamodel.py
+- --input-dir
+- external/eclipse/uml2/libraries
+cwd: /Users/steamtoad/dev/usecase-forge/tmp/stage5/retry
+environment:
+  LANG: en_US.UTF-8
+  PATH: /private/tmp/uml-import-dhiLMvnJ/resume-venv/bin:/usr/bin:/bin
+  PYTHONDONTWRITEBYTECODE: '1'
+  PYTHONPATH: /Users/steamtoad/dev/usecase-forge/tmp/stage5/hooks
+  REGISTER_TRACE: /Users/steamtoad/dev/usecase-forge/tmp/stage5/trace-73e353d6744243dfb6698c8954208065
+versions:
+  tool: 1.0.0
+  python: 3.13.18
+  pyyaml: 6.0.3
+  jsonschema: 4.25.1
+producer: null
+stdin: null
+exitCode: 0
+stdout: '{"input": "/Users/steamtoad/dev/usecase-forge/tmp/stage5/retry/external/eclipse/uml2/libraries", "output": "/Users/steamtoad/dev/usecase-forge/tmp/stage5/retry/import/eclipse/uml2/libraries",
+  "stage": "complete", "files": [{"xml": "EcorePrimitiveTypes.library.uml.xml", "yaml": "EcorePrimitiveTypes.library.uml.yaml",
+  "verify": "PASS", "publish": "CREATED", "warnings": [], "warningCount": 0}, {"xml": "UMLPrimitiveTypes.library.uml.xml",
+  "yaml": "UMLPrimitiveTypes.library.uml.yaml", "verify": "PASS", "publish": "CREATED", "warnings": [], "warningCount": 0}],
+  "errors": [], "manifest": "PUBLISHED", "documents": 2, "warnings": 0, "errorCount": 0, "status": "PASS"}
+
+  '
+stderr: ''
+report:
+  input: /Users/steamtoad/dev/usecase-forge/tmp/stage5/retry/external/eclipse/uml2/libraries
+  output: /Users/steamtoad/dev/usecase-forge/tmp/stage5/retry/import/eclipse/uml2/libraries
+  stage: complete
+  files:
+  - xml: EcorePrimitiveTypes.library.uml.xml
+    yaml: EcorePrimitiveTypes.library.uml.yaml
+    verify: PASS
+    publish: CREATED
+    warnings: []
+    warningCount: 0
+  - xml: UMLPrimitiveTypes.library.uml.xml
+    yaml: UMLPrimitiveTypes.library.uml.yaml
+    verify: PASS
+    publish: CREATED
+    warnings: []
+    warningCount: 0
+  errors: []
+  manifest: PUBLISHED
+  documents: 2
+  warnings: 0
+  errorCount: 0
+  status: PASS

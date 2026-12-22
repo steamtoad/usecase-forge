@@ -1,0 +1,617 @@
+resources:
+  omg.uml:
+    path: omg/uml/2.5.1/metamodel/ptc-18-01-01.xml
+    originalName: UML.xmi
+    source: https://www.omg.org/spec/UML/20161101/UML.xmi
+    upstreamPath: UML/20161101/UML.xmi
+    download: https://www.omg.org/spec/UML/20161101/UML.xmi
+    sha256: e8166c91f51b8a0c015a90101b83d2249d03252e9f9a500a6511654347804f21
+    bytes: 1901856
+    set: omg/uml/2.5.1/metamodel
+    importDir: omg/uml/2.5.1/metamodel
+    format: XMI/UML
+    role: metamodel
+    project: omg/uml
+    revision: '20161101'
+    authoringTool: null
+    projectVersion: 2.5.1
+    terms: https://www.omg.org/spec/UML/2.5.1/PDF
+    companions: {}
+  omg.primitives:
+    path: omg/uml/2.5.1/metamodel/ptc-18-01-02.xml
+    originalName: PrimitiveTypes.xmi
+    source: https://www.omg.org/spec/UML/20161101/PrimitiveTypes.xmi
+    upstreamPath: UML/20161101/PrimitiveTypes.xmi
+    download: https://www.omg.org/spec/UML/20161101/PrimitiveTypes.xmi
+    sha256: 62d12217fcd26037fc917709e2a896600af574efd6412c110e2a711395a69849
+    bytes: 2880
+    set: omg/uml/2.5.1/metamodel
+    importDir: omg/uml/2.5.1/metamodel
+    format: XMI/UML
+    role: library
+    project: omg/uml
+    revision: '20161101'
+    authoringTool: null
+    projectVersion: 2.5.1
+    terms: https://www.omg.org/spec/UML/2.5.1/PDF
+    companions: {}
+  omg.standard:
+    path: omg/uml/2.5.1/metamodel/ptc-18-01-03.xml
+    originalName: StandardProfile.xmi
+    source: https://www.omg.org/spec/UML/20161101/StandardProfile.xmi
+    upstreamPath: UML/20161101/StandardProfile.xmi
+    download: https://www.omg.org/spec/UML/20161101/StandardProfile.xmi
+    sha256: b505ebdee791f857da838b5be3394ebd9a857fd044a89625cb71f56badb867bc
+    bytes: 29801
+    set: omg/uml/2.5.1/metamodel
+    importDir: omg/uml/2.5.1/metamodel
+    format: XMI/UML
+    role: profile
+    project: omg/uml
+    revision: '20161101'
+    authoringTool: null
+    projectVersion: 2.5.1
+    terms: https://www.omg.org/spec/UML/2.5.1/PDF
+    companions: {}
+  omg.umldi:
+    path: omg/uml/2.5.1/metamodel/ptc-18-01-04.xml
+    originalName: UMLDI.xmi
+    source: https://www.omg.org/spec/UML/20161101/UMLDI.xmi
+    upstreamPath: UML/20161101/UMLDI.xmi
+    download: https://www.omg.org/spec/UML/20161101/UMLDI.xmi
+    sha256: 5ac8d9414ccfdbca156fc33aeb45b5a36502c33fea391a0fa8bf7b8b1529124c
+    bytes: 91173
+    set: omg/uml/2.5.1/metamodel
+    importDir: omg/uml/2.5.1/metamodel
+    format: XMI/UML
+    role: metamodel
+    project: omg/uml
+    revision: '20161101'
+    authoringTool: null
+    projectVersion: 2.5.1
+    terms: https://www.omg.org/spec/UML/2.5.1/PDF
+    companions: {}
+  omg.dc:
+    path: omg/dd/1.1/metamodel/DC.xml
+    originalName: DC.xmi
+    source: https://www.omg.org/spec/DD/20131001/DC.xmi
+    upstreamPath: DD/20131001/DC.xmi
+    download: https://www.omg.org/spec/DD/20131001/DC.xmi
+    sha256: e6fc3b4aed32e8a9b07a4188c14f693fa3e52b01e25619d7741d3fcda7459066
+    bytes: 15648
+    set: omg/dd/1.1/metamodel
+    importDir: omg/dd/1.1/metamodel
+    format: XMI/UML
+    role: metamodel
+    project: omg/dd
+    revision: '20131001'
+    authoringTool: null
+    projectVersion: '1.1'
+    terms: https://www.omg.org/spec/DD/1.1/PDF
+    companions: {}
+  omg.dg:
+    path: omg/dd/1.1/metamodel/DG.xml
+    originalName: DG.xmi
+    source: https://www.omg.org/spec/DD/20131001/DG.xmi
+    upstreamPath: DD/20131001/DG.xmi
+    download: https://www.omg.org/spec/DD/20131001/DG.xmi
+    sha256: 4468bb4e733dd2d184cffbf9dc88b1779535291492abb447d6f1b6c1bc547551
+    bytes: 79158
+    set: omg/dd/1.1/metamodel
+    importDir: omg/dd/1.1/metamodel
+    format: XMI/UML
+    role: metamodel
+    project: omg/dd
+    revision: '20131001'
+    authoringTool: null
+    projectVersion: '1.1'
+    terms: https://www.omg.org/spec/DD/1.1/PDF
+    companions: {}
+  omg.di:
+    path: omg/dd/1.1/metamodel/DI.xml
+    originalName: DI.xmi
+    source: https://www.omg.org/spec/DD/20131001/DI.xmi
+    upstreamPath: DD/20131001/DI.xmi
+    download: https://www.omg.org/spec/DD/20131001/DI.xmi
+    sha256: f421d673d13fcde22781b2f12a8887af98cf5970b9b910aca13d8b20f27812d4
+    bytes: 14439
+    set: omg/dd/1.1/metamodel
+    importDir: omg/dd/1.1/metamodel
+    format: XMI/UML
+    role: metamodel
+    project: omg/dd
+    revision: '20131001'
+    authoringTool: null
+    projectVersion: '1.1'
+    terms: https://www.omg.org/spec/DD/1.1/PDF
+    companions: {}
+  emf.ecore:
+    path: eclipse/emf/ecore/Ecore.ecore.xml
+    originalName: Ecore.ecore
+    source: https://github.com/eclipse-emf/org.eclipse.emf/blob/1db3bbcdba724232e507d05d8457f49a1dd8f773/plugins/org.eclipse.emf.ecore/model/Ecore.ecore
+    upstreamPath: plugins/org.eclipse.emf.ecore/model/Ecore.ecore
+    download: https://raw.githubusercontent.com/eclipse-emf/org.eclipse.emf/1db3bbcdba724232e507d05d8457f49a1dd8f773/plugins/org.eclipse.emf.ecore/model/Ecore.ecore
+    sha256: 4ef00e244eda85b2da8670bb5582eb7c8d762d459e3e2c834b228384733c0aa6
+    bytes: 32025
+    set: eclipse/emf/ecore
+    importDir: eclipse/emf/ecore
+    format: XMI/Ecore
+    role: core
+    project: eclipse/emf
+    revision: 1db3bbcdba724232e507d05d8457f49a1dd8f773
+    authoringTool: null
+    projectVersion: 1db3bbcdba724232e507d05d8457f49a1dd8f773
+    terms: eclipse/emf/LICENSE
+    companions:
+      emf.license:
+        path: eclipse/emf/LICENSE
+        role: license
+        sha256: 721c2da257578bace3332b14d8ea06643d7d26753e7ef25a837b4e904edc0bf5
+      emf.notice:
+        path: eclipse/emf/NOTICE.md
+        role: notice
+        sha256: 61da5534f81a07d766d8479d51368ea98d4763e5b10ff70d946470588d887195
+      emf.about:
+        path: eclipse/emf/notices/org.eclipse.emf.ecore/about.html
+        role: notice
+        sha256: 1479f2c849ea0205bf70cf21939337b98f3b0478b97ebfaed1979ee0a010e1a1
+  ecb:
+    path: dmpe/OOAD-UML/profiles/ECB.profile.xml
+    originalName: ECB.profile.uml
+    source: https://github.com/dmpe/OOAD-UML/blob/6f8e0f92a0c80add32e8f0373fba07fba523e9af/UB_7/ECB.profile.uml
+    upstreamPath: UB_7/ECB.profile.uml
+    download: https://raw.githubusercontent.com/dmpe/OOAD-UML/6f8e0f92a0c80add32e8f0373fba07fba523e9af/UB_7/ECB.profile.uml
+    sha256: d70af5a0029d77ef6796766c3079c93848f914bc1f7c014cb5764a275ce0cf69
+    bytes: 8594
+    set: dmpe/OOAD-UML/profiles
+    importDir: dmpe/OOAD-UML/profiles
+    format: XMI/UML
+    role: robustness
+    project: dmpe/OOAD-UML
+    revision: 6f8e0f92a0c80add32e8f0373fba07fba523e9af
+    authoringTool: Eclipse Papyrus
+    projectVersion: ECB 0.1.0
+    terms: dmpe/OOAD-UML/LICENSE
+    companions:
+      ecb.license:
+        path: dmpe/OOAD-UML/LICENSE
+        role: license
+        sha256: d9510f7b34ade5435cc13a059c49854887e587e645d05078c33a9918c3a475fb
+    profileMetadata:
+      version: 0.1.0
+      versionAnnotation: PapyrusVersion
+      serialization: Eclipse UML2 5.0.0
+      license: MIT
+  lib.ecore:
+    path: eclipse/uml2/libraries/EcorePrimitiveTypes.library.uml.xml
+    originalName: EcorePrimitiveTypes.library.uml
+    source: https://github.com/eclipse-uml2/uml2/blob/94fcae32ce92207a4930b75dbc847b2c88d5d775/plugins/org.eclipse.uml2.uml.resources/libraries/EcorePrimitiveTypes.library.uml
+    upstreamPath: plugins/org.eclipse.uml2.uml.resources/libraries/EcorePrimitiveTypes.library.uml
+    download: https://raw.githubusercontent.com/eclipse-uml2/uml2/94fcae32ce92207a4930b75dbc847b2c88d5d775/plugins/org.eclipse.uml2.uml.resources/libraries/EcorePrimitiveTypes.library.uml
+    sha256: 788b295e17c7609431280dff321fb4aa215480be476df15ee8e3440c2540b88d
+    bytes: 7045
+    set: eclipse/uml2/libraries
+    importDir: eclipse/uml2/libraries
+    format: XMI/UML
+    role: native
+    project: eclipse/uml2
+    revision: 94fcae32ce92207a4930b75dbc847b2c88d5d775
+    authoringTool: null
+    projectVersion: 94fcae32ce92207a4930b75dbc847b2c88d5d775
+    terms: eclipse/uml2/LICENSE
+    companions:
+      uml2.license:
+        path: eclipse/uml2/LICENSE
+        role: license
+        sha256: 0becf16567beb77fa252b7664631dd177c8f9a1889e48995b45379c7130e5303
+      uml2.notice:
+        path: eclipse/uml2/NOTICE.md
+        role: notice
+        sha256: 11a77f92febd1900da79af6c3d0a3b27ca4ab7f78ca2da7da5e2e123342b8458
+      uml2.types.about:
+        path: eclipse/uml2/notices/org.eclipse.uml2.types/about.html
+        role: notice
+        sha256: 46b9d15a60724e54d90a3dcec2b2b01b22cd31d935d3081db7a644269eef31df
+      uml2.standard.about:
+        path: eclipse/uml2/notices/org.eclipse.uml2.uml.profile.standard/about.html
+        role: notice
+        sha256: 46b9d15a60724e54d90a3dcec2b2b01b22cd31d935d3081db7a644269eef31df
+      uml2.resources.about:
+        path: eclipse/uml2/notices/org.eclipse.uml2.uml.resources/about.html
+        role: notice
+        sha256: 46b9d15a60724e54d90a3dcec2b2b01b22cd31d935d3081db7a644269eef31df
+      uml2.uml.about:
+        path: eclipse/uml2/notices/org.eclipse.uml2.uml/about.html
+        role: notice
+        sha256: 46b9d15a60724e54d90a3dcec2b2b01b22cd31d935d3081db7a644269eef31df
+  lib.uml:
+    path: eclipse/uml2/libraries/UMLPrimitiveTypes.library.uml.xml
+    originalName: UMLPrimitiveTypes.library.uml
+    source: https://github.com/eclipse-uml2/uml2/blob/94fcae32ce92207a4930b75dbc847b2c88d5d775/plugins/org.eclipse.uml2.uml.resources/libraries/UMLPrimitiveTypes.library.uml
+    upstreamPath: plugins/org.eclipse.uml2.uml.resources/libraries/UMLPrimitiveTypes.library.uml
+    download: https://raw.githubusercontent.com/eclipse-uml2/uml2/94fcae32ce92207a4930b75dbc847b2c88d5d775/plugins/org.eclipse.uml2.uml.resources/libraries/UMLPrimitiveTypes.library.uml
+    sha256: b0ef5a2c04e118a25120e7f64fc9a0efe25754de10f702f3cb91e873154509d0
+    bytes: 4024
+    set: eclipse/uml2/libraries
+    importDir: eclipse/uml2/libraries
+    format: XMI/UML
+    role: native
+    project: eclipse/uml2
+    revision: 94fcae32ce92207a4930b75dbc847b2c88d5d775
+    authoringTool: null
+    projectVersion: 94fcae32ce92207a4930b75dbc847b2c88d5d775
+    terms: eclipse/uml2/LICENSE
+    companions:
+      uml2.license:
+        path: eclipse/uml2/LICENSE
+        role: license
+        sha256: 0becf16567beb77fa252b7664631dd177c8f9a1889e48995b45379c7130e5303
+      uml2.notice:
+        path: eclipse/uml2/NOTICE.md
+        role: notice
+        sha256: 11a77f92febd1900da79af6c3d0a3b27ca4ab7f78ca2da7da5e2e123342b8458
+      uml2.types.about:
+        path: eclipse/uml2/notices/org.eclipse.uml2.types/about.html
+        role: notice
+        sha256: 46b9d15a60724e54d90a3dcec2b2b01b22cd31d935d3081db7a644269eef31df
+      uml2.standard.about:
+        path: eclipse/uml2/notices/org.eclipse.uml2.uml.profile.standard/about.html
+        role: notice
+        sha256: 46b9d15a60724e54d90a3dcec2b2b01b22cd31d935d3081db7a644269eef31df
+      uml2.resources.about:
+        path: eclipse/uml2/notices/org.eclipse.uml2.uml.resources/about.html
+        role: notice
+        sha256: 46b9d15a60724e54d90a3dcec2b2b01b22cd31d935d3081db7a644269eef31df
+      uml2.uml.about:
+        path: eclipse/uml2/notices/org.eclipse.uml2.uml/about.html
+        role: notice
+        sha256: 46b9d15a60724e54d90a3dcec2b2b01b22cd31d935d3081db7a644269eef31df
+  meta.ecore:
+    path: eclipse/uml2/metamodels/Ecore.metamodel.uml.xml
+    originalName: Ecore.metamodel.uml
+    source: https://github.com/eclipse-uml2/uml2/blob/94fcae32ce92207a4930b75dbc847b2c88d5d775/plugins/org.eclipse.uml2.uml.resources/metamodels/Ecore.metamodel.uml
+    upstreamPath: plugins/org.eclipse.uml2.uml.resources/metamodels/Ecore.metamodel.uml
+    download: https://raw.githubusercontent.com/eclipse-uml2/uml2/94fcae32ce92207a4930b75dbc847b2c88d5d775/plugins/org.eclipse.uml2.uml.resources/metamodels/Ecore.metamodel.uml
+    sha256: a303c8833c716948202a35fda0ca5f1135e10f7f81fcb23013ba1941620f6ac4
+    bytes: 100007
+    set: eclipse/uml2/metamodels
+    importDir: eclipse/uml2/metamodels
+    format: XMI/UML
+    role: native
+    project: eclipse/uml2
+    revision: 94fcae32ce92207a4930b75dbc847b2c88d5d775
+    authoringTool: null
+    projectVersion: 94fcae32ce92207a4930b75dbc847b2c88d5d775
+    terms: eclipse/uml2/LICENSE
+    companions:
+      uml2.license:
+        path: eclipse/uml2/LICENSE
+        role: license
+        sha256: 0becf16567beb77fa252b7664631dd177c8f9a1889e48995b45379c7130e5303
+      uml2.notice:
+        path: eclipse/uml2/NOTICE.md
+        role: notice
+        sha256: 11a77f92febd1900da79af6c3d0a3b27ca4ab7f78ca2da7da5e2e123342b8458
+      uml2.types.about:
+        path: eclipse/uml2/notices/org.eclipse.uml2.types/about.html
+        role: notice
+        sha256: 46b9d15a60724e54d90a3dcec2b2b01b22cd31d935d3081db7a644269eef31df
+      uml2.standard.about:
+        path: eclipse/uml2/notices/org.eclipse.uml2.uml.profile.standard/about.html
+        role: notice
+        sha256: 46b9d15a60724e54d90a3dcec2b2b01b22cd31d935d3081db7a644269eef31df
+      uml2.resources.about:
+        path: eclipse/uml2/notices/org.eclipse.uml2.uml.resources/about.html
+        role: notice
+        sha256: 46b9d15a60724e54d90a3dcec2b2b01b22cd31d935d3081db7a644269eef31df
+      uml2.uml.about:
+        path: eclipse/uml2/notices/org.eclipse.uml2.uml/about.html
+        role: notice
+        sha256: 46b9d15a60724e54d90a3dcec2b2b01b22cd31d935d3081db7a644269eef31df
+  meta.uml:
+    path: eclipse/uml2/metamodels/UML.metamodel.uml.xml
+    originalName: UML.metamodel.uml
+    source: https://github.com/eclipse-uml2/uml2/blob/94fcae32ce92207a4930b75dbc847b2c88d5d775/plugins/org.eclipse.uml2.uml.resources/metamodels/UML.metamodel.uml
+    upstreamPath: plugins/org.eclipse.uml2.uml.resources/metamodels/UML.metamodel.uml
+    download: https://raw.githubusercontent.com/eclipse-uml2/uml2/94fcae32ce92207a4930b75dbc847b2c88d5d775/plugins/org.eclipse.uml2.uml.resources/metamodels/UML.metamodel.uml
+    sha256: b6bdb65bc091e48b62c65eb582d80e09919beaf6184390d0beeaaead8ccbf790
+    bytes: 1645097
+    set: eclipse/uml2/metamodels
+    importDir: eclipse/uml2/metamodels
+    format: XMI/UML
+    role: native
+    project: eclipse/uml2
+    revision: 94fcae32ce92207a4930b75dbc847b2c88d5d775
+    authoringTool: null
+    projectVersion: 94fcae32ce92207a4930b75dbc847b2c88d5d775
+    terms: eclipse/uml2/LICENSE
+    companions:
+      uml2.license:
+        path: eclipse/uml2/LICENSE
+        role: license
+        sha256: 0becf16567beb77fa252b7664631dd177c8f9a1889e48995b45379c7130e5303
+      uml2.notice:
+        path: eclipse/uml2/NOTICE.md
+        role: notice
+        sha256: 11a77f92febd1900da79af6c3d0a3b27ca4ab7f78ca2da7da5e2e123342b8458
+      uml2.types.about:
+        path: eclipse/uml2/notices/org.eclipse.uml2.types/about.html
+        role: notice
+        sha256: 46b9d15a60724e54d90a3dcec2b2b01b22cd31d935d3081db7a644269eef31df
+      uml2.standard.about:
+        path: eclipse/uml2/notices/org.eclipse.uml2.uml.profile.standard/about.html
+        role: notice
+        sha256: 46b9d15a60724e54d90a3dcec2b2b01b22cd31d935d3081db7a644269eef31df
+      uml2.resources.about:
+        path: eclipse/uml2/notices/org.eclipse.uml2.uml.resources/about.html
+        role: notice
+        sha256: 46b9d15a60724e54d90a3dcec2b2b01b22cd31d935d3081db7a644269eef31df
+      uml2.uml.about:
+        path: eclipse/uml2/notices/org.eclipse.uml2.uml/about.html
+        role: notice
+        sha256: 46b9d15a60724e54d90a3dcec2b2b01b22cd31d935d3081db7a644269eef31df
+  uml2.types:
+    path: eclipse/uml2/model/Types.ecore.xml
+    originalName: Types.ecore
+    source: https://github.com/eclipse-uml2/uml2/blob/94fcae32ce92207a4930b75dbc847b2c88d5d775/plugins/org.eclipse.uml2.types/model/Types.ecore
+    upstreamPath: plugins/org.eclipse.uml2.types/model/Types.ecore
+    download: https://raw.githubusercontent.com/eclipse-uml2/uml2/94fcae32ce92207a4930b75dbc847b2c88d5d775/plugins/org.eclipse.uml2.types/model/Types.ecore
+    sha256: 9be649cf32f3257d2373ce564d85a24924a6d1268da849b10bdb0e6461888ac8
+    bytes: 2117
+    set: eclipse/uml2/model
+    importDir: eclipse/uml2/model
+    format: XMI/Ecore
+    role: core
+    project: eclipse/uml2
+    revision: 94fcae32ce92207a4930b75dbc847b2c88d5d775
+    authoringTool: null
+    projectVersion: 94fcae32ce92207a4930b75dbc847b2c88d5d775
+    terms: eclipse/uml2/LICENSE
+    companions:
+      uml2.license:
+        path: eclipse/uml2/LICENSE
+        role: license
+        sha256: 0becf16567beb77fa252b7664631dd177c8f9a1889e48995b45379c7130e5303
+      uml2.notice:
+        path: eclipse/uml2/NOTICE.md
+        role: notice
+        sha256: 11a77f92febd1900da79af6c3d0a3b27ca4ab7f78ca2da7da5e2e123342b8458
+      uml2.types.about:
+        path: eclipse/uml2/notices/org.eclipse.uml2.types/about.html
+        role: notice
+        sha256: 46b9d15a60724e54d90a3dcec2b2b01b22cd31d935d3081db7a644269eef31df
+      uml2.standard.about:
+        path: eclipse/uml2/notices/org.eclipse.uml2.uml.profile.standard/about.html
+        role: notice
+        sha256: 46b9d15a60724e54d90a3dcec2b2b01b22cd31d935d3081db7a644269eef31df
+      uml2.resources.about:
+        path: eclipse/uml2/notices/org.eclipse.uml2.uml.resources/about.html
+        role: notice
+        sha256: 46b9d15a60724e54d90a3dcec2b2b01b22cd31d935d3081db7a644269eef31df
+      uml2.uml.about:
+        path: eclipse/uml2/notices/org.eclipse.uml2.uml/about.html
+        role: notice
+        sha256: 46b9d15a60724e54d90a3dcec2b2b01b22cd31d935d3081db7a644269eef31df
+  uml2.uml:
+    path: eclipse/uml2/model/UML.ecore.xml
+    originalName: UML.ecore
+    source: https://github.com/eclipse-uml2/uml2/blob/94fcae32ce92207a4930b75dbc847b2c88d5d775/plugins/org.eclipse.uml2.uml/model/UML.ecore
+    upstreamPath: plugins/org.eclipse.uml2.uml/model/UML.ecore
+    download: https://raw.githubusercontent.com/eclipse-uml2/uml2/94fcae32ce92207a4930b75dbc847b2c88d5d775/plugins/org.eclipse.uml2.uml/model/UML.ecore
+    sha256: 828319314971aacb608a5cd0a276ebd19e5805d3bdfbaf75b7c20eaab44e76e2
+    bytes: 1402476
+    set: eclipse/uml2/model
+    importDir: eclipse/uml2/model
+    format: XMI/Ecore
+    role: core
+    project: eclipse/uml2
+    revision: 94fcae32ce92207a4930b75dbc847b2c88d5d775
+    authoringTool: null
+    projectVersion: 94fcae32ce92207a4930b75dbc847b2c88d5d775
+    terms: eclipse/uml2/LICENSE
+    companions:
+      uml2.license:
+        path: eclipse/uml2/LICENSE
+        role: license
+        sha256: 0becf16567beb77fa252b7664631dd177c8f9a1889e48995b45379c7130e5303
+      uml2.notice:
+        path: eclipse/uml2/NOTICE.md
+        role: notice
+        sha256: 11a77f92febd1900da79af6c3d0a3b27ca4ab7f78ca2da7da5e2e123342b8458
+      uml2.types.about:
+        path: eclipse/uml2/notices/org.eclipse.uml2.types/about.html
+        role: notice
+        sha256: 46b9d15a60724e54d90a3dcec2b2b01b22cd31d935d3081db7a644269eef31df
+      uml2.standard.about:
+        path: eclipse/uml2/notices/org.eclipse.uml2.uml.profile.standard/about.html
+        role: notice
+        sha256: 46b9d15a60724e54d90a3dcec2b2b01b22cd31d935d3081db7a644269eef31df
+      uml2.resources.about:
+        path: eclipse/uml2/notices/org.eclipse.uml2.uml.resources/about.html
+        role: notice
+        sha256: 46b9d15a60724e54d90a3dcec2b2b01b22cd31d935d3081db7a644269eef31df
+      uml2.uml.about:
+        path: eclipse/uml2/notices/org.eclipse.uml2.uml/about.html
+        role: notice
+        sha256: 46b9d15a60724e54d90a3dcec2b2b01b22cd31d935d3081db7a644269eef31df
+  uml2.standard:
+    path: eclipse/uml2/model/standard/Standard.ecore.xml
+    originalName: Standard.ecore
+    source: https://github.com/eclipse-uml2/uml2/blob/94fcae32ce92207a4930b75dbc847b2c88d5d775/plugins/org.eclipse.uml2.uml.profile.standard/model/Standard.ecore
+    upstreamPath: plugins/org.eclipse.uml2.uml.profile.standard/model/Standard.ecore
+    download: https://raw.githubusercontent.com/eclipse-uml2/uml2/94fcae32ce92207a4930b75dbc847b2c88d5d775/plugins/org.eclipse.uml2.uml.profile.standard/model/Standard.ecore
+    sha256: e77a3d0d161137cd590797875c05f95f5a0a40d1ea80a9f03275d53fb99b49de
+    bytes: 49684
+    set: eclipse/uml2/model/standard
+    importDir: eclipse/uml2/model/standard
+    format: XMI/Ecore
+    role: native
+    project: eclipse/uml2
+    revision: 94fcae32ce92207a4930b75dbc847b2c88d5d775
+    authoringTool: null
+    projectVersion: 94fcae32ce92207a4930b75dbc847b2c88d5d775
+    terms: eclipse/uml2/LICENSE
+    companions:
+      uml2.license:
+        path: eclipse/uml2/LICENSE
+        role: license
+        sha256: 0becf16567beb77fa252b7664631dd177c8f9a1889e48995b45379c7130e5303
+      uml2.notice:
+        path: eclipse/uml2/NOTICE.md
+        role: notice
+        sha256: 11a77f92febd1900da79af6c3d0a3b27ca4ab7f78ca2da7da5e2e123342b8458
+      uml2.types.about:
+        path: eclipse/uml2/notices/org.eclipse.uml2.types/about.html
+        role: notice
+        sha256: 46b9d15a60724e54d90a3dcec2b2b01b22cd31d935d3081db7a644269eef31df
+      uml2.standard.about:
+        path: eclipse/uml2/notices/org.eclipse.uml2.uml.profile.standard/about.html
+        role: notice
+        sha256: 46b9d15a60724e54d90a3dcec2b2b01b22cd31d935d3081db7a644269eef31df
+      uml2.resources.about:
+        path: eclipse/uml2/notices/org.eclipse.uml2.uml.resources/about.html
+        role: notice
+        sha256: 46b9d15a60724e54d90a3dcec2b2b01b22cd31d935d3081db7a644269eef31df
+      uml2.uml.about:
+        path: eclipse/uml2/notices/org.eclipse.uml2.uml/about.html
+        role: notice
+        sha256: 46b9d15a60724e54d90a3dcec2b2b01b22cd31d935d3081db7a644269eef31df
+  profile.ecore:
+    path: eclipse/uml2/profiles/Ecore.profile.uml.xml
+    originalName: Ecore.profile.uml
+    source: https://github.com/eclipse-uml2/uml2/blob/94fcae32ce92207a4930b75dbc847b2c88d5d775/plugins/org.eclipse.uml2.uml.resources/profiles/Ecore.profile.uml
+    upstreamPath: plugins/org.eclipse.uml2.uml.resources/profiles/Ecore.profile.uml
+    download: https://raw.githubusercontent.com/eclipse-uml2/uml2/94fcae32ce92207a4930b75dbc847b2c88d5d775/plugins/org.eclipse.uml2.uml.resources/profiles/Ecore.profile.uml
+    sha256: 327c2c73e07a1ddeff172e0ad167c2224accb46d5b16942a57e329ae8c171ac9
+    bytes: 133988
+    set: eclipse/uml2/profiles
+    importDir: eclipse/uml2/profiles
+    format: XMI/UML
+    role: native
+    project: eclipse/uml2
+    revision: 94fcae32ce92207a4930b75dbc847b2c88d5d775
+    authoringTool: null
+    projectVersion: 94fcae32ce92207a4930b75dbc847b2c88d5d775
+    terms: eclipse/uml2/LICENSE
+    companions:
+      uml2.license:
+        path: eclipse/uml2/LICENSE
+        role: license
+        sha256: 0becf16567beb77fa252b7664631dd177c8f9a1889e48995b45379c7130e5303
+      uml2.notice:
+        path: eclipse/uml2/NOTICE.md
+        role: notice
+        sha256: 11a77f92febd1900da79af6c3d0a3b27ca4ab7f78ca2da7da5e2e123342b8458
+      uml2.types.about:
+        path: eclipse/uml2/notices/org.eclipse.uml2.types/about.html
+        role: notice
+        sha256: 46b9d15a60724e54d90a3dcec2b2b01b22cd31d935d3081db7a644269eef31df
+      uml2.standard.about:
+        path: eclipse/uml2/notices/org.eclipse.uml2.uml.profile.standard/about.html
+        role: notice
+        sha256: 46b9d15a60724e54d90a3dcec2b2b01b22cd31d935d3081db7a644269eef31df
+      uml2.resources.about:
+        path: eclipse/uml2/notices/org.eclipse.uml2.uml.resources/about.html
+        role: notice
+        sha256: 46b9d15a60724e54d90a3dcec2b2b01b22cd31d935d3081db7a644269eef31df
+      uml2.uml.about:
+        path: eclipse/uml2/notices/org.eclipse.uml2.uml/about.html
+        role: notice
+        sha256: 46b9d15a60724e54d90a3dcec2b2b01b22cd31d935d3081db7a644269eef31df
+  profile.standard:
+    path: eclipse/uml2/profiles/Standard.profile.uml.xml
+    originalName: Standard.profile.uml
+    source: https://github.com/eclipse-uml2/uml2/blob/94fcae32ce92207a4930b75dbc847b2c88d5d775/plugins/org.eclipse.uml2.uml.resources/profiles/Standard.profile.uml
+    upstreamPath: plugins/org.eclipse.uml2.uml.resources/profiles/Standard.profile.uml
+    download: https://raw.githubusercontent.com/eclipse-uml2/uml2/94fcae32ce92207a4930b75dbc847b2c88d5d775/plugins/org.eclipse.uml2.uml.resources/profiles/Standard.profile.uml
+    sha256: 85825e72ee2ff95c48ebb1eb6adbf2fb51b03521d69cac39c64a752acad234f7
+    bytes: 51293
+    set: eclipse/uml2/profiles
+    importDir: eclipse/uml2/profiles
+    format: XMI/UML
+    role: native
+    project: eclipse/uml2
+    revision: 94fcae32ce92207a4930b75dbc847b2c88d5d775
+    authoringTool: null
+    projectVersion: 94fcae32ce92207a4930b75dbc847b2c88d5d775
+    terms: eclipse/uml2/LICENSE
+    companions:
+      uml2.license:
+        path: eclipse/uml2/LICENSE
+        role: license
+        sha256: 0becf16567beb77fa252b7664631dd177c8f9a1889e48995b45379c7130e5303
+      uml2.notice:
+        path: eclipse/uml2/NOTICE.md
+        role: notice
+        sha256: 11a77f92febd1900da79af6c3d0a3b27ca4ab7f78ca2da7da5e2e123342b8458
+      uml2.types.about:
+        path: eclipse/uml2/notices/org.eclipse.uml2.types/about.html
+        role: notice
+        sha256: 46b9d15a60724e54d90a3dcec2b2b01b22cd31d935d3081db7a644269eef31df
+      uml2.standard.about:
+        path: eclipse/uml2/notices/org.eclipse.uml2.uml.profile.standard/about.html
+        role: notice
+        sha256: 46b9d15a60724e54d90a3dcec2b2b01b22cd31d935d3081db7a644269eef31df
+      uml2.resources.about:
+        path: eclipse/uml2/notices/org.eclipse.uml2.uml.resources/about.html
+        role: notice
+        sha256: 46b9d15a60724e54d90a3dcec2b2b01b22cd31d935d3081db7a644269eef31df
+      uml2.uml.about:
+        path: eclipse/uml2/notices/org.eclipse.uml2.uml/about.html
+        role: notice
+        sha256: 46b9d15a60724e54d90a3dcec2b2b01b22cd31d935d3081db7a644269eef31df
+  profile.uml2:
+    path: eclipse/uml2/profiles/UML2.profile.uml.xml
+    originalName: UML2.profile.uml
+    source: https://github.com/eclipse-uml2/uml2/blob/94fcae32ce92207a4930b75dbc847b2c88d5d775/plugins/org.eclipse.uml2.uml.resources/profiles/UML2.profile.uml
+    upstreamPath: plugins/org.eclipse.uml2.uml.resources/profiles/UML2.profile.uml
+    download: https://raw.githubusercontent.com/eclipse-uml2/uml2/94fcae32ce92207a4930b75dbc847b2c88d5d775/plugins/org.eclipse.uml2.uml.resources/profiles/UML2.profile.uml
+    sha256: e5a094dcb2e037099fb156f46ae80923bb6aa38f36ef8a4294fd8d4ebfd4704f
+    bytes: 46141
+    set: eclipse/uml2/profiles
+    importDir: eclipse/uml2/profiles
+    format: XMI/UML
+    role: optional
+    project: eclipse/uml2
+    revision: 94fcae32ce92207a4930b75dbc847b2c88d5d775
+    authoringTool: null
+    projectVersion: 94fcae32ce92207a4930b75dbc847b2c88d5d775
+    terms: eclipse/uml2/LICENSE
+    companions:
+      uml2.license:
+        path: eclipse/uml2/LICENSE
+        role: license
+        sha256: 0becf16567beb77fa252b7664631dd177c8f9a1889e48995b45379c7130e5303
+      uml2.notice:
+        path: eclipse/uml2/NOTICE.md
+        role: notice
+        sha256: 11a77f92febd1900da79af6c3d0a3b27ca4ab7f78ca2da7da5e2e123342b8458
+      uml2.types.about:
+        path: eclipse/uml2/notices/org.eclipse.uml2.types/about.html
+        role: notice
+        sha256: 46b9d15a60724e54d90a3dcec2b2b01b22cd31d935d3081db7a644269eef31df
+      uml2.standard.about:
+        path: eclipse/uml2/notices/org.eclipse.uml2.uml.profile.standard/about.html
+        role: notice
+        sha256: 46b9d15a60724e54d90a3dcec2b2b01b22cd31d935d3081db7a644269eef31df
+      uml2.resources.about:
+        path: eclipse/uml2/notices/org.eclipse.uml2.uml.resources/about.html
+        role: notice
+        sha256: 46b9d15a60724e54d90a3dcec2b2b01b22cd31d935d3081db7a644269eef31df
+      uml2.uml.about:
+        path: eclipse/uml2/notices/org.eclipse.uml2.uml/about.html
+        role: notice
+        sha256: 46b9d15a60724e54d90a3dcec2b2b01b22cd31d935d3081db7a644269eef31df
+localFiles:
+  README.md:
+    sha256: fd38fd0eb4f8fc22ffa1ada4294ea9b338ae1d0744f5066dad181ecd2e2d3804
+    bytes: 12428
+  LICENSES.md:
+    sha256: f28701f8915e374df4e94ae1100f5199c3b35f8996be4e4607534d0afdfed05e
+    bytes: 8040
+  dmpe/OOAD-UML/README.md:
+    sha256: 26a9a986d598dc8ac17ce27627f2012ee92d9b3ff4fc1a1ff31c10b36c35d0aa
+    bytes: 5046
+readmeNote: Закреплённый README ссылается на прежнюю работу support-eclipse-uml2-profiles и profiles.yaml. Этап 5 передаёт
+  структурный импорт двум работам по разрешению ссылок.
+readmeSha256: fd38fd0eb4f8fc22ffa1ada4294ea9b338ae1d0744f5066dad181ecd2e2d3804

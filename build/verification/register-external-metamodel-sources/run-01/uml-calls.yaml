@@ -1,0 +1,5 @@
+resolver: 1a7df009fd4a4adf89eaf8a7ba876c7a
+inventory: 801da7d3f7574ecbbf940a37dd7bd6b6
+config: utils/resolve_uml_metamodel_references/uml-2.5.1.yaml
+graph: resolved/omg/uml/2.5.1/metamodel/references.yaml
+statistics: inventory/omg/uml/2.5.1/metamodel/statistics.yaml

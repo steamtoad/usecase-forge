@@ -1,0 +1,16 @@
+call: d14a86af39b24a08982ae9c36b20e2ba
+events:
+- event: rename
+  pid: 70286
+  ns: 424089891440708
+  source: DC.yaml
+  destination: DC.yaml
+  sourceFd: 5
+  destinationFd: 3
+- event: rename
+  pid: 70286
+  ns: 424089891571250
+  source: DG.yaml
+  destination: DG.yaml
+  sourceFd: 5
+  destinationFd: 3

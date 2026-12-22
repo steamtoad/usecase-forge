@@ -1,0 +1,39 @@
+rejectedCall: 734385da310c4e3294df051585d1ffaa
+cause: read observer did not pass through integer file descriptors used for staging
+preservedTree: /Users/steamtoad/dev/usecase-forge/tmp/stage5/read-probe
+retryTree: /Users/steamtoad/dev/usecase-forge/tmp/stage5/read-probe-retry
+inputs:
+  LICENSES.md: f28701f8915e374df4e94ae1100f5199c3b35f8996be4e4607534d0afdfed05e
+  README.md: fd38fd0eb4f8fc22ffa1ada4294ea9b338ae1d0744f5066dad181ecd2e2d3804
+  dmpe/OOAD-UML/LICENSE: d9510f7b34ade5435cc13a059c49854887e587e645d05078c33a9918c3a475fb
+  dmpe/OOAD-UML/README.md: 26a9a986d598dc8ac17ce27627f2012ee92d9b3ff4fc1a1ff31c10b36c35d0aa
+  dmpe/OOAD-UML/profiles/ECB.profile.xml: d70af5a0029d77ef6796766c3079c93848f914bc1f7c014cb5764a275ce0cf69
+  eclipse/emf/LICENSE: 721c2da257578bace3332b14d8ea06643d7d26753e7ef25a837b4e904edc0bf5
+  eclipse/emf/NOTICE.md: 61da5534f81a07d766d8479d51368ea98d4763e5b10ff70d946470588d887195
+  eclipse/emf/ecore/Ecore.ecore.xml: 4ef00e244eda85b2da8670bb5582eb7c8d762d459e3e2c834b228384733c0aa6
+  eclipse/emf/notices/org.eclipse.emf.ecore/about.html: 1479f2c849ea0205bf70cf21939337b98f3b0478b97ebfaed1979ee0a010e1a1
+  eclipse/uml2/LICENSE: 0becf16567beb77fa252b7664631dd177c8f9a1889e48995b45379c7130e5303
+  eclipse/uml2/NOTICE.md: 11a77f92febd1900da79af6c3d0a3b27ca4ab7f78ca2da7da5e2e123342b8458
+  eclipse/uml2/libraries/EcorePrimitiveTypes.library.uml.xml: 788b295e17c7609431280dff321fb4aa215480be476df15ee8e3440c2540b88d
+  eclipse/uml2/libraries/UMLPrimitiveTypes.library.uml.xml: b0ef5a2c04e118a25120e7f64fc9a0efe25754de10f702f3cb91e873154509d0
+  eclipse/uml2/metamodels/Ecore.metamodel.uml.xml: a303c8833c716948202a35fda0ca5f1135e10f7f81fcb23013ba1941620f6ac4
+  eclipse/uml2/metamodels/UML.metamodel.uml.xml: b6bdb65bc091e48b62c65eb582d80e09919beaf6184390d0beeaaead8ccbf790
+  eclipse/uml2/model/Types.ecore.xml: 9be649cf32f3257d2373ce564d85a24924a6d1268da849b10bdb0e6461888ac8
+  eclipse/uml2/model/UML.ecore.xml: 828319314971aacb608a5cd0a276ebd19e5805d3bdfbaf75b7c20eaab44e76e2
+  eclipse/uml2/model/standard/Standard.ecore.xml: e77a3d0d161137cd590797875c05f95f5a0a40d1ea80a9f03275d53fb99b49de
+  eclipse/uml2/notices/org.eclipse.uml2.types/about.html: 46b9d15a60724e54d90a3dcec2b2b01b22cd31d935d3081db7a644269eef31df
+  eclipse/uml2/notices/org.eclipse.uml2.uml/about.html: 46b9d15a60724e54d90a3dcec2b2b01b22cd31d935d3081db7a644269eef31df
+  eclipse/uml2/notices/org.eclipse.uml2.uml.profile.standard/about.html: 46b9d15a60724e54d90a3dcec2b2b01b22cd31d935d3081db7a644269eef31df
+  eclipse/uml2/notices/org.eclipse.uml2.uml.resources/about.html: 46b9d15a60724e54d90a3dcec2b2b01b22cd31d935d3081db7a644269eef31df
+  eclipse/uml2/profiles/Ecore.profile.uml.xml: 327c2c73e07a1ddeff172e0ad167c2224accb46d5b16942a57e329ae8c171ac9
+  eclipse/uml2/profiles/Standard.profile.uml.xml: 85825e72ee2ff95c48ebb1eb6adbf2fb51b03521d69cac39c64a752acad234f7
+  eclipse/uml2/profiles/UML2.profile.uml.xml: e5a094dcb2e037099fb156f46ae80923bb6aa38f36ef8a4294fd8d4ebfd4704f
+  omg/dd/1.1/metamodel/DC.xml: e6fc3b4aed32e8a9b07a4188c14f693fa3e52b01e25619d7741d3fcda7459066
+  omg/dd/1.1/metamodel/DG.xml: 4468bb4e733dd2d184cffbf9dc88b1779535291492abb447d6f1b6c1bc547551
+  omg/dd/1.1/metamodel/DI.xml: f421d673d13fcde22781b2f12a8887af98cf5970b9b910aca13d8b20f27812d4
+  omg/uml/2.5.1/metamodel/ptc-18-01-01.xml: e8166c91f51b8a0c015a90101b83d2249d03252e9f9a500a6511654347804f21
+  omg/uml/2.5.1/metamodel/ptc-18-01-02.xml: 62d12217fcd26037fc917709e2a896600af574efd6412c110e2a711395a69849
+  omg/uml/2.5.1/metamodel/ptc-18-01-03.xml: b505ebdee791f857da838b5be3394ebd9a857fd044a89625cb71f56badb867bc
+  omg/uml/2.5.1/metamodel/ptc-18-01-04.xml: 5ac8d9414ccfdbca156fc33aeb45b5a36502c33fea391a0fa8bf7b8b1529124c
+  sources.yaml: 559d19f05121cfa90e59365e92152390c5d251f125fff4931dd55ff4c3e7a2d0
+reusedResults: []

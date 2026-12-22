@@ -1,0 +1,22 @@
+reordered:
+  doc: external/dmpe/OOAD-UML/profiles/ECB.profile.xml
+  path: /1/1
+  expected:
+    element: eAnnotations
+    attributes:
+      xmi:type: ecore:EAnnotation
+      xmi:id: _XwnngTzGEd-vmJlgQOiTwg
+      source: http://www.eclipse.org/uml2/2.0.0/UML
+  actual:
+    element: elementImport
+    attributes:
+      xmi:type: uml:ElementImport
+      xmi:id: _PginsDzGEd-vmJlgQOiTwg
+manifestSha256: 6b180d187d771921ed7b1c4dd80ff4fff8c06c56a6219d1c100f82ba3b4542ed
+unsupported: 3cd7cbb051b7456d90cbe18619f9dc95
+interrupted: d14a86af39b24a08982ae9c36b20e2ba
+failedAttempt: interrupted-dd
+partialFiles:
+  omg/dd/1.1/metamodel/DC.yaml: 047c033a1e42bc07d1177fb2206f54e999e0d5b804d950d520e923ea44f1f5f6
+decision: REJECT
+dependentCalls: []

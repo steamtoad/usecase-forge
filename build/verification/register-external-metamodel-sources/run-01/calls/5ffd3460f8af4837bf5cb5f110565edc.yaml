@@ -1,0 +1,40 @@
+attempt: run-01
+call: 5ffd3460f8af4837bf5cb5f110565edc
+label: changed-notice
+pid: 70095
+started: '2026-12-22T18:14:05.580352+00:00'
+finished: '2026-12-22T18:14:05.721918+00:00'
+argv:
+- /private/tmp/uml-import-dhiLMvnJ/resume-venv/bin/python
+- -B
+- /Users/steamtoad/dev/usecase-forge/tmp/sync-external-recovery/release/UseCase-Forge-Sync-External/utils/sync_external/sync_external.py
+- verify
+- --map
+- /Users/steamtoad/Documents/Codex/2026-12-20/new-chat-3/work/sync.0Y9W01/kit/external/sources.yaml
+- --dest
+- /Users/steamtoad/dev/usecase-forge/tmp/stage5/changed-notice/external
+cwd: /Users/steamtoad/dev/usecase-forge/tmp/stage5
+environment:
+  LANG: en_US.UTF-8
+  PATH: /private/tmp/uml-import-dhiLMvnJ/resume-venv/bin:/usr/bin:/bin
+  PYTHONDONTWRITEBYTECODE: '1'
+versions:
+  tool: '1.1'
+  python: 3.13.18
+  pyyaml: 6.0.3
+  jsonschema: 4.25.1
+producer: null
+stdin: null
+exitCode: 1
+stdout: "status: FAIL\nmode: verify\nerror: 'profile.uml2 -> emf.ecore -> emf.notice: eclipse/emf/NOTICE.md: expected 1331\
+  \ B / 61da5534f81a07d766d8479d51368ea98d4763e5b10ff70d946470588d887195,\n  got 1628 B / 11a77f92febd1900da79af6c3d0a3b27ca4ab7f78ca2da7da5e2e123342b8458'\n\
+  runtime:\n  python: 3.13.18\n  pyyaml: 6.0.3\n"
+stderr: ''
+report:
+  status: FAIL
+  mode: verify
+  error: 'profile.uml2 -> emf.ecore -> emf.notice: eclipse/emf/NOTICE.md: expected 1331 B / 61da5534f81a07d766d8479d51368ea98d4763e5b10ff70d946470588d887195,
+    got 1628 B / 11a77f92febd1900da79af6c3d0a3b27ca4ab7f78ca2da7da5e2e123342b8458'
+  runtime:
+    python: 3.13.18
+    pyyaml: 6.0.3

@@ -1,0 +1,38 @@
+attempt: run-01
+call: e13225540bba476285cf98225e969289
+label: missing-ecb-license
+pid: 70090
+started: '2026-12-22T18:14:05.406177+00:00'
+finished: '2026-12-22T18:14:05.564191+00:00'
+argv:
+- /private/tmp/uml-import-dhiLMvnJ/resume-venv/bin/python
+- -B
+- /Users/steamtoad/dev/usecase-forge/tmp/sync-external-recovery/release/UseCase-Forge-Sync-External/utils/sync_external/sync_external.py
+- verify
+- --map
+- /Users/steamtoad/Documents/Codex/2026-12-20/new-chat-3/work/sync.0Y9W01/kit/external/sources.yaml
+- --dest
+- /Users/steamtoad/dev/usecase-forge/tmp/stage5/missing-ecb-license/external
+cwd: /Users/steamtoad/dev/usecase-forge/tmp/stage5
+environment:
+  LANG: en_US.UTF-8
+  PATH: /private/tmp/uml-import-dhiLMvnJ/resume-venv/bin:/usr/bin:/bin
+  PYTHONDONTWRITEBYTECODE: '1'
+versions:
+  tool: '1.1'
+  python: 3.13.18
+  pyyaml: 6.0.3
+  jsonschema: 4.25.1
+producer: null
+stdin: null
+exitCode: 1
+stdout: "status: FAIL\nmode: verify\nerror: 'ecb -> ecb.license: Missing or invalid file: /Users/steamtoad/dev/usecase-forge/tmp/stage5/missing-ecb-license/external/dmpe/OOAD-UML/LICENSE'\n\
+  runtime:\n  python: 3.13.18\n  pyyaml: 6.0.3\n"
+stderr: ''
+report:
+  status: FAIL
+  mode: verify
+  error: 'ecb -> ecb.license: Missing or invalid file: /Users/steamtoad/dev/usecase-forge/tmp/stage5/missing-ecb-license/external/dmpe/OOAD-UML/LICENSE'
+  runtime:
+    python: 3.13.18
+    pyyaml: 6.0.3

@@ -1,0 +1,51 @@
+attempt: retry-after-interrupted-dd
+call: 3961e676be5440159d3359ce1d5d851a
+label: retry-import-eclipse/uml2/model/standard
+pid: 70499
+started: '2026-12-22T18:18:58.632303+00:00'
+finished: '2026-12-22T18:18:58.741887+00:00'
+argv:
+- /private/tmp/uml-import-dhiLMvnJ/resume-venv/bin/python
+- -B
+- /Users/steamtoad/dev/usecase-forge/tmp/stage5/retry/utils/import_uml_metamodel/import_uml_metamodel.py
+- --input-dir
+- external/eclipse/uml2/model/standard
+cwd: /Users/steamtoad/dev/usecase-forge/tmp/stage5/retry
+environment:
+  LANG: en_US.UTF-8
+  PATH: /private/tmp/uml-import-dhiLMvnJ/resume-venv/bin:/usr/bin:/bin
+  PYTHONDONTWRITEBYTECODE: '1'
+  PYTHONPATH: /Users/steamtoad/dev/usecase-forge/tmp/stage5/hooks
+  REGISTER_TRACE: /Users/steamtoad/dev/usecase-forge/tmp/stage5/trace-ecfdced1dccb4a67a29aa41eab67b5c2
+versions:
+  tool: 1.0.0
+  python: 3.13.18
+  pyyaml: 6.0.3
+  jsonschema: 4.25.1
+producer: null
+stdin: null
+exitCode: 0
+stdout: '{"input": "/Users/steamtoad/dev/usecase-forge/tmp/stage5/retry/external/eclipse/uml2/model/standard", "output": "/Users/steamtoad/dev/usecase-forge/tmp/stage5/retry/import/eclipse/uml2/model/standard",
+  "stage": "complete", "files": [{"xml": "Standard.ecore.xml", "yaml": "Standard.ecore.yaml", "verify": "PASS", "publish":
+  "CREATED", "warnings": [], "warningCount": 0}], "errors": [], "manifest": "PUBLISHED", "documents": 1, "warnings": 0, "errorCount":
+  0, "status": "PASS"}
+
+  '
+stderr: ''
+report:
+  input: /Users/steamtoad/dev/usecase-forge/tmp/stage5/retry/external/eclipse/uml2/model/standard
+  output: /Users/steamtoad/dev/usecase-forge/tmp/stage5/retry/import/eclipse/uml2/model/standard
+  stage: complete
+  files:
+  - xml: Standard.ecore.xml
+    yaml: Standard.ecore.yaml
+    verify: PASS
+    publish: CREATED
+    warnings: []
+    warningCount: 0
+  errors: []
+  manifest: PUBLISHED
+  documents: 1
+  warnings: 0
+  errorCount: 0
+  status: PASS

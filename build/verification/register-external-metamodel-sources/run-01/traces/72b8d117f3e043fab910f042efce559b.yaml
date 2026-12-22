@@ -1,0 +1,23 @@
+call: 72b8d117f3e043fab910f042efce559b
+events:
+- event: rename
+  pid: 70257
+  ns: 424087344980208
+  source: Ecore.metamodel.uml.yaml
+  destination: Ecore.metamodel.uml.yaml
+  sourceFd: 5
+  destinationFd: 4
+- event: rename
+  pid: 70257
+  ns: 424087345142708
+  source: UML.metamodel.uml.yaml
+  destination: UML.metamodel.uml.yaml
+  sourceFd: 5
+  destinationFd: 4
+- event: rename
+  pid: 70257
+  ns: 424087347013458
+  source: .import-manifest.json
+  destination: .import-manifest.json
+  sourceFd: 5
+  destinationFd: 4

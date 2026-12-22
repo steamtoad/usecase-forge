@@ -1,0 +1,291 @@
+pairs:
+  omg.uml:
+    omg.primitives: 200
+  omg.primitives: {}
+  omg.standard:
+    omg.uml: 35
+  omg.umldi:
+    omg.di: 22
+    omg.uml: 16
+    omg.primitives: 29
+  omg.dc:
+    omg.primitives: 12
+  omg.dg:
+    omg.dc: 30
+    omg.primitives: 49
+  omg.di:
+    omg.dc: 3
+    omg.uml: 2
+    omg.primitives: 5
+  emf.ecore: {}
+  ecb:
+    uml2.uml: 6
+    meta.uml: 4
+  lib.ecore:
+    uml2.standard: 1
+    profile.standard: 1
+  lib.uml:
+    profile.ecore: 3
+    uml2.standard: 1
+    profile.standard: 1
+  meta.ecore:
+    profile.ecore: 3
+    uml2.standard: 1
+    profile.standard: 1
+  meta.uml:
+    profile.ecore: 3
+    meta.ecore: 34
+    lib.uml: 331
+    uml2.standard: 1
+    profile.standard: 1
+  uml2.types: {}
+  uml2.uml:
+    emf.ecore: 2269
+    uml2.types: 330
+  uml2.standard:
+    uml2.uml: 35
+    emf.ecore: 50
+  profile.ecore:
+    uml2.uml: 84
+    emf.ecore: 131
+    lib.ecore: 28
+    meta.uml: 22
+  profile.standard:
+    profile.ecore: 3
+    meta.uml: 36
+  profile.uml2:
+    uml2.uml: 57
+    uml2.types: 6
+    emf.ecore: 12
+    lib.uml: 7
+    meta.uml: 25
+addresses:
+  omg.uml:
+    http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi:
+      local: omg/uml/2.5.1/metamodel/ptc-18-01-02.xml
+      resource: omg.primitives
+      revision: '20161101'
+      alias: http://www.omg.org/spec/UML/20161101/PrimitiveTypes.xmi
+  omg.standard:
+    http://www.omg.org/spec/UML/20161101/UML.xmi:
+      local: omg/uml/2.5.1/metamodel/ptc-18-01-01.xml
+      resource: omg.uml
+      revision: '20161101'
+      alias: null
+  omg.umldi:
+    http://www.omg.org/spec/DD/20131001/DI.xmi:
+      local: omg/dd/1.1/metamodel/DI.xml
+      resource: omg.di
+      revision: '20131001'
+      alias: null
+    http://www.omg.org/spec/UML/20161101/UML.xmi:
+      local: omg/uml/2.5.1/metamodel/ptc-18-01-01.xml
+      resource: omg.uml
+      revision: '20161101'
+      alias: null
+    http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi:
+      local: omg/uml/2.5.1/metamodel/ptc-18-01-02.xml
+      resource: omg.primitives
+      revision: '20161101'
+      alias: http://www.omg.org/spec/UML/20161101/PrimitiveTypes.xmi
+  omg.dc:
+    http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi:
+      local: omg/uml/2.5.1/metamodel/ptc-18-01-02.xml
+      resource: omg.primitives
+      revision: '20161101'
+      alias: http://www.omg.org/spec/UML/20161101/PrimitiveTypes.xmi
+  omg.dg:
+    http://www.omg.org/spec/DD/20131001/DC.xmi:
+      local: omg/dd/1.1/metamodel/DC.xml
+      resource: omg.dc
+      revision: '20131001'
+      alias: null
+    http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi:
+      local: omg/uml/2.5.1/metamodel/ptc-18-01-02.xml
+      resource: omg.primitives
+      revision: '20161101'
+      alias: http://www.omg.org/spec/UML/20161101/PrimitiveTypes.xmi
+  omg.di:
+    http://www.omg.org/spec/DD/20131001/DC.xmi:
+      local: omg/dd/1.1/metamodel/DC.xml
+      resource: omg.dc
+      revision: '20131001'
+      alias: null
+    http://www.omg.org/spec/UML/20131001/UML.xmi:
+      local: omg/uml/2.5.1/metamodel/ptc-18-01-01.xml
+      resource: omg.uml
+      revision: '20161101'
+      alias: http://www.omg.org/spec/UML/20161101/UML.xmi
+    http://www.omg.org/spec/UML/20131001/PrimitiveTypes.xmi:
+      local: omg/uml/2.5.1/metamodel/ptc-18-01-02.xml
+      resource: omg.primitives
+      revision: '20161101'
+      alias: http://www.omg.org/spec/UML/20161101/PrimitiveTypes.xmi
+  ecb:
+    http://www.eclipse.org/uml2/5.0.0/UML:
+      local: eclipse/uml2/model/UML.ecore.xml
+      resource: uml2.uml
+      revision: 94fcae32ce92207a4930b75dbc847b2c88d5d775
+      alias: null
+    pathmap://UML_METAMODELS/UML.metamodel.uml:
+      local: eclipse/uml2/metamodels/UML.metamodel.uml.xml
+      resource: meta.uml
+      revision: 94fcae32ce92207a4930b75dbc847b2c88d5d775
+      alias: null
+  lib.ecore:
+    http://www.eclipse.org/uml2/5.0.0/UML/Profile/Standard:
+      local: eclipse/uml2/model/standard/Standard.ecore.xml
+      resource: uml2.standard
+      revision: 94fcae32ce92207a4930b75dbc847b2c88d5d775
+      alias: null
+    pathmap://UML_PROFILES/Standard.profile.uml:
+      local: eclipse/uml2/profiles/Standard.profile.uml.xml
+      resource: profile.standard
+      revision: 94fcae32ce92207a4930b75dbc847b2c88d5d775
+      alias: null
+  lib.uml:
+    pathmap://UML_PROFILES/Ecore.profile.uml:
+      local: eclipse/uml2/profiles/Ecore.profile.uml.xml
+      resource: profile.ecore
+      revision: 94fcae32ce92207a4930b75dbc847b2c88d5d775
+      alias: null
+    http://www.eclipse.org/uml2/5.0.0/UML/Profile/Standard:
+      local: eclipse/uml2/model/standard/Standard.ecore.xml
+      resource: uml2.standard
+      revision: 94fcae32ce92207a4930b75dbc847b2c88d5d775
+      alias: null
+    pathmap://UML_PROFILES/Standard.profile.uml:
+      local: eclipse/uml2/profiles/Standard.profile.uml.xml
+      resource: profile.standard
+      revision: 94fcae32ce92207a4930b75dbc847b2c88d5d775
+      alias: null
+  meta.ecore:
+    pathmap://UML_PROFILES/Ecore.profile.uml:
+      local: eclipse/uml2/profiles/Ecore.profile.uml.xml
+      resource: profile.ecore
+      revision: 94fcae32ce92207a4930b75dbc847b2c88d5d775
+      alias: null
+    http://www.eclipse.org/uml2/5.0.0/UML/Profile/Standard:
+      local: eclipse/uml2/model/standard/Standard.ecore.xml
+      resource: uml2.standard
+      revision: 94fcae32ce92207a4930b75dbc847b2c88d5d775
+      alias: null
+    pathmap://UML_PROFILES/Standard.profile.uml:
+      local: eclipse/uml2/profiles/Standard.profile.uml.xml
+      resource: profile.standard
+      revision: 94fcae32ce92207a4930b75dbc847b2c88d5d775
+      alias: null
+  meta.uml:
+    pathmap://UML_PROFILES/Ecore.profile.uml:
+      local: eclipse/uml2/profiles/Ecore.profile.uml.xml
+      resource: profile.ecore
+      revision: 94fcae32ce92207a4930b75dbc847b2c88d5d775
+      alias: null
+    Ecore.metamodel.uml:
+      local: eclipse/uml2/metamodels/Ecore.metamodel.uml.xml
+      resource: meta.ecore
+      revision: 94fcae32ce92207a4930b75dbc847b2c88d5d775
+      alias: null
+    pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml:
+      local: eclipse/uml2/libraries/UMLPrimitiveTypes.library.uml.xml
+      resource: lib.uml
+      revision: 94fcae32ce92207a4930b75dbc847b2c88d5d775
+      alias: null
+    http://www.eclipse.org/uml2/5.0.0/UML/Profile/Standard:
+      local: eclipse/uml2/model/standard/Standard.ecore.xml
+      resource: uml2.standard
+      revision: 94fcae32ce92207a4930b75dbc847b2c88d5d775
+      alias: null
+    pathmap://UML_PROFILES/Standard.profile.uml:
+      local: eclipse/uml2/profiles/Standard.profile.uml.xml
+      resource: profile.standard
+      revision: 94fcae32ce92207a4930b75dbc847b2c88d5d775
+      alias: null
+  uml2.uml:
+    http://www.eclipse.org/emf/2002/Ecore:
+      local: eclipse/emf/ecore/Ecore.ecore.xml
+      resource: emf.ecore
+      revision: 1db3bbcdba724232e507d05d8457f49a1dd8f773
+      alias: null
+    platform:/plugin/org.eclipse.uml2.types/model/Types.ecore:
+      local: eclipse/uml2/model/Types.ecore.xml
+      resource: uml2.types
+      revision: 94fcae32ce92207a4930b75dbc847b2c88d5d775
+      alias: null
+    platform:/plugin/org.eclipse.emf.ecore/model/Ecore.ecore:
+      local: eclipse/emf/ecore/Ecore.ecore.xml
+      resource: emf.ecore
+      revision: 1db3bbcdba724232e507d05d8457f49a1dd8f773
+      alias: null
+  uml2.standard:
+    platform:/plugin/org.eclipse.uml2.uml/model/UML.ecore:
+      local: eclipse/uml2/model/UML.ecore.xml
+      resource: uml2.uml
+      revision: 94fcae32ce92207a4930b75dbc847b2c88d5d775
+      alias: null
+    http://www.eclipse.org/emf/2002/Ecore:
+      local: eclipse/emf/ecore/Ecore.ecore.xml
+      resource: emf.ecore
+      revision: 1db3bbcdba724232e507d05d8457f49a1dd8f773
+      alias: null
+  profile.ecore:
+    http://www.eclipse.org/uml2/5.0.0/UML:
+      local: eclipse/uml2/model/UML.ecore.xml
+      resource: uml2.uml
+      revision: 94fcae32ce92207a4930b75dbc847b2c88d5d775
+      alias: null
+    http://www.eclipse.org/emf/2002/Ecore:
+      local: eclipse/emf/ecore/Ecore.ecore.xml
+      resource: emf.ecore
+      revision: 1db3bbcdba724232e507d05d8457f49a1dd8f773
+      alias: null
+    pathmap://UML_LIBRARIES/EcorePrimitiveTypes.library.uml:
+      local: eclipse/uml2/libraries/EcorePrimitiveTypes.library.uml.xml
+      resource: lib.ecore
+      revision: 94fcae32ce92207a4930b75dbc847b2c88d5d775
+      alias: null
+    pathmap://UML_METAMODELS/UML.metamodel.uml:
+      local: eclipse/uml2/metamodels/UML.metamodel.uml.xml
+      resource: meta.uml
+      revision: 94fcae32ce92207a4930b75dbc847b2c88d5d775
+      alias: null
+  profile.standard:
+    pathmap://UML_PROFILES/Ecore.profile.uml:
+      local: eclipse/uml2/profiles/Ecore.profile.uml.xml
+      resource: profile.ecore
+      revision: 94fcae32ce92207a4930b75dbc847b2c88d5d775
+      alias: null
+    pathmap://UML_METAMODELS/UML.metamodel.uml:
+      local: eclipse/uml2/metamodels/UML.metamodel.uml.xml
+      resource: meta.uml
+      revision: 94fcae32ce92207a4930b75dbc847b2c88d5d775
+      alias: null
+  profile.uml2:
+    http://www.eclipse.org/uml2/5.0.0/UML:
+      local: eclipse/uml2/model/UML.ecore.xml
+      resource: uml2.uml
+      revision: 94fcae32ce92207a4930b75dbc847b2c88d5d775
+      alias: null
+    http://www.eclipse.org/uml2/4.0.0/Types:
+      local: eclipse/uml2/model/Types.ecore.xml
+      resource: uml2.types
+      revision: 94fcae32ce92207a4930b75dbc847b2c88d5d775
+      alias: http://www.eclipse.org/uml2/5.0.0/Types
+    http://www.eclipse.org/emf/2002/Ecore:
+      local: eclipse/emf/ecore/Ecore.ecore.xml
+      resource: emf.ecore
+      revision: 1db3bbcdba724232e507d05d8457f49a1dd8f773
+      alias: null
+    pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml:
+      local: eclipse/uml2/libraries/UMLPrimitiveTypes.library.uml.xml
+      resource: lib.uml
+      revision: 94fcae32ce92207a4930b75dbc847b2c88d5d775
+      alias: null
+    pathmap://UML_METAMODELS/UML.metamodel.uml:
+      local: eclipse/uml2/metamodels/UML.metamodel.uml.xml
+      resource: meta.uml
+      revision: 94fcae32ce92207a4930b75dbc847b2c88d5d775
+      alias: null
+edges: 41
+positions: 3890
+differences: []

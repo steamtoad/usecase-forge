@@ -1,0 +1,12 @@
+call: e730b8b1de7e4852b142d9d4eea64bb2
+missingMaterials: 'AP-08 material missing: /Users/steamtoad/dev/usecase-forge/tmp/stage5/absent, /Users/steamtoad/Documents/Codex/2026-12-20/new-chat-3/work/sync.0Y9W01/kit/external/sources.yaml,
+  /Users/steamtoad/dev/usecase-forge/tmp/sync-external-recovery/release/UseCase-Forge-Sync-External/utils/sync_external/sync_external.py'
+map: /Users/steamtoad/Documents/Codex/2026-12-20/new-chat-3/work/sync.0Y9W01/kit/external/sources.yaml
+sha256: 559d19f05121cfa90e59365e92152390c5d251f125fff4931dd55ff4c3e7a2d0
+tool: /Users/steamtoad/dev/usecase-forge/tmp/sync-external-recovery/release/UseCase-Forge-Sync-External/utils/sync_external/sync_external.py
+toolSha256: 07da879c94c3802cd2d86f2c5c3ef0f1b8a2db9f10c3b5add0414e4409174ed2
+scopeProbes:
+- call: 040f2e2805bb49dc8766192ed07d676d
+  rejection: full invocation, independent map and destination required
+- call: 01fa2076a514457ba68865cc669b8889
+  rejection: full invocation, independent map and destination required

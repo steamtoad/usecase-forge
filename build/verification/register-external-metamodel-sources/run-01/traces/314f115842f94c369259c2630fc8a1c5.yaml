@@ -1,0 +1,23 @@
+call: 314f115842f94c369259c2630fc8a1c5
+events:
+- event: rename
+  pid: 70256
+  ns: 424086829137000
+  source: EcorePrimitiveTypes.library.uml.yaml
+  destination: EcorePrimitiveTypes.library.uml.yaml
+  sourceFd: 5
+  destinationFd: 4
+- event: rename
+  pid: 70256
+  ns: 424086829276166
+  source: UMLPrimitiveTypes.library.uml.yaml
+  destination: UMLPrimitiveTypes.library.uml.yaml
+  sourceFd: 5
+  destinationFd: 4
+- event: rename
+  pid: 70256
+  ns: 424086829602958
+  source: .import-manifest.json
+  destination: .import-manifest.json
+  sourceFd: 5
+  destinationFd: 4

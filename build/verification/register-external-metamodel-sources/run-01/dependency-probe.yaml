@@ -1,0 +1,16 @@
+mapSha256: 2055e090299505a59f8bfd85f9763c7bc6f011762b138e6b9b5e8d1c6abeada2
+call: a2f5103fd1434161b2ffdf1940dfb28b
+integrity: PASS
+resolution: PASS
+edges: 41
+positions: 3890
+differences:
+- source: ecb
+  target: meta.uml
+  expected: 4
+  actual: 5
+- source: ecb
+  target: uml2.uml
+  expected: 6
+  actual: 5
+decision: REJECT

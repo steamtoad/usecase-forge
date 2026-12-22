@@ -1,0 +1,161 @@
+summary:
+  documents: 7
+  elements: 7997
+  references: 7590
+  duplicateGroups: 8
+  byMethod:
+    LOCAL: 7176
+    OPERATION_SCOPE: 10
+    URI_MAP: 403
+    EXPLICIT_RULE: 1
+independentAudit:
+  groups: 376
+  occurrences: 65958
+  examples: 400
+  packageQueries: 2
+  navigationRoutes: 5
+coverage:
+  nodes:
+    expected: 14004
+    accounted: 14004
+    missing: 0
+    extra: 0
+    duplicates: 0
+  attributes:
+    expected: 30367
+    accounted: 30367
+    missing: 0
+    extra: 0
+    duplicates: 0
+  texts:
+    expected: 1709
+    accounted: 1709
+    missing: 0
+    extra: 0
+    duplicates: 0
+  containments:
+    expected: 13997
+    accounted: 13997
+    missing: 0
+    extra: 0
+    duplicates: 0
+  elements:
+    expected: 7997
+    accounted: 7997
+    missing: 0
+    extra: 0
+    duplicates: 0
+  references:
+    expected: 7590
+    accounted: 7590
+    missing: 0
+    extra: 0
+    duplicates: 0
+probe:
+  synthetic: true
+  inventoryCall: 9a1d5f1a1e03433ab00901fd42668118
+  hashChain:
+    inputs:
+    - set: dd
+      manifestSha256: 25e9a3d4a7d05489f939de98bdabbb86a5f96994cfa3dcb4afc141ff8826727c
+    - set: uml
+      manifestSha256: 8aa7fd1781f381de1d5819a8abc4b9231327ef23058133b2c130641cb0b36d46
+    documents:
+    - document: dd/DC.yaml
+      xml: DC.xml
+      yaml: DC.yaml
+      xmlSha256: e6fc3b4aed32e8a9b07a4188c14f693fa3e52b01e25619d7741d3fcda7459066
+      yamlSha256: 047c033a1e42bc07d1177fb2206f54e999e0d5b804d950d520e923ea44f1f5f6
+    - document: dd/DG.yaml
+      xml: DG.xml
+      yaml: DG.yaml
+      xmlSha256: 4468bb4e733dd2d184cffbf9dc88b1779535291492abb447d6f1b6c1bc547551
+      yamlSha256: 1764fb698399fa04596770bda2ad0e5cb449d19fb0847507d8dfd53e6083e0b6
+    - document: dd/DI.yaml
+      xml: DI.xml
+      yaml: DI.yaml
+      xmlSha256: f421d673d13fcde22781b2f12a8887af98cf5970b9b910aca13d8b20f27812d4
+      yamlSha256: 19e764bd7d6fa224912d1e734e6674f249cac9e99a58fc91e8cfa4fb0e5ac3cb
+    - document: uml/ptc-18-01-01.yaml
+      xml: ptc-18-01-01.xml
+      yaml: ptc-18-01-01.yaml
+      xmlSha256: e8166c91f51b8a0c015a90101b83d2249d03252e9f9a500a6511654347804f21
+      yamlSha256: be2fd5f51043e33ae2cd79b98fd4fd1db6d289c05920e9da4e46b02b5a36d392
+    - document: uml/ptc-18-01-02.yaml
+      xml: ptc-18-01-02.xml
+      yaml: ptc-18-01-02.yaml
+      xmlSha256: 62d12217fcd26037fc917709e2a896600af574efd6412c110e2a711395a69849
+      yamlSha256: 4f99c87b1e252316b4bb732398be7afffa23720bb9bf05fc19aa865f766bc450
+    - document: uml/ptc-18-01-03.yaml
+      xml: ptc-18-01-03.xml
+      yaml: ptc-18-01-03.yaml
+      xmlSha256: b505ebdee791f857da838b5be3394ebd9a857fd044a89625cb71f56badb867bc
+      yamlSha256: a82c73d9e80444a21ae16a1f452e73f06a39c05b26fb4457f5a4a921be4eaf55
+    - document: uml/ptc-18-01-04.yaml
+      xml: ptc-18-01-04.xml
+      yaml: ptc-18-01-04.yaml
+      xmlSha256: 5ac8d9414ccfdbca156fc33aeb45b5a36502c33fea391a0fa8bf7b8b1529124c
+      yamlSha256: 620391f6978ce71160e55169649548463787969c1796af7c9799db996cb14b34
+    configSha256: 4a00963345ee5d87ae97dac12412a395e27bc83074216cabdca5b27749033ece
+    graphSha256: 18401ddd922e7b91f73391f502a9776980515ad45fa80d8f8100c10a5cadee9b
+    files:
+      constructs.yaml: 9d150428ef9e881bfd96d83b1a73aa0695a480196c8fa35e84accf61c63c2f8a
+      examples.yaml: 4c3e70e5346cbe755acda8eccde0c1a59f329ecae1587b85db881b85a58c3d4e
+      relationships.yaml: 0ca37da7773939a9d4f8d96b34067815a50f06e5fcd3dda1341008b1022f4bc3
+      attributes.yaml: 81caf93295d58f7e11b3b0259bb87af39ff93ca37d7d075fabf9a17e1ba55c3d
+      containment.yaml: 9b6861d40badef013612862ce8cd9a1d1944706f60a03af4b8bc4cb615a45cea
+    statisticsSha256: 7620106bdd7bfa5cf06bec2c117b1b80521c26f184b580d37c1eb4a06f795fa0
+    totals:
+      nodes: 14004
+      attributes: 30367
+      texts: 1709
+      containments: 13997
+      elements: 7997
+      references: 7590
+    coverage:
+      nodes:
+        expected: 14004
+        accounted: 14004
+        missing: 0
+        extra: 0
+        duplicates: 0
+      attributes:
+        expected: 30367
+        accounted: 30367
+        missing: 0
+        extra: 0
+        duplicates: 0
+      texts:
+        expected: 1709
+        accounted: 1709
+        missing: 0
+        extra: 0
+        duplicates: 0
+      containments:
+        expected: 13997
+        accounted: 13997
+        missing: 0
+        extra: 0
+        duplicates: 0
+      elements:
+        expected: 7997
+        accounted: 7997
+        missing: 0
+        extra: 0
+        duplicates: 0
+      references:
+        expected: 7590
+        accounted: 7590
+        missing: 0
+        extra: 0
+        duplicates: 0
+  mismatch:
+    section: references
+    index: 85
+    source: dd/DG.yaml#/1/1/4/3
+    position: /1/1/4/3/2
+    role: type
+    field: targetKey
+    expected: dd/DC.yaml#/1/1/6
+    actual: dd/DC.yaml#/1/1/3
+  decision: REJECT

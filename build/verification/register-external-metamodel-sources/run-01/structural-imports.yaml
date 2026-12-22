@@ -1,0 +1,259 @@
+omg.uml:
+  revision: '20161101'
+  xml: external/omg/uml/2.5.1/metamodel/ptc-18-01-01.xml
+  yaml: import/omg/uml/2.5.1/metamodel/ptc-18-01-01.yaml
+  xmlSha256: e8166c91f51b8a0c015a90101b83d2249d03252e9f9a500a6511654347804f21
+  yamlSha256: be2fd5f51043e33ae2cd79b98fd4fd1db6d289c05920e9da4e46b02b5a36d392
+  manifest: import/omg/uml/2.5.1/metamodel/.import-manifest.json
+  manifestSha256: 8aa7fd1781f381de1d5819a8abc4b9231327ef23058133b2c130641cb0b36d46
+  call: bf6fad03a03c4c4db2bcc49841d66192
+  comparison:
+    root: xmi:XMI
+    nodes: 12171
+    status: PASS
+omg.primitives:
+  revision: '20161101'
+  xml: external/omg/uml/2.5.1/metamodel/ptc-18-01-02.xml
+  yaml: import/omg/uml/2.5.1/metamodel/ptc-18-01-02.yaml
+  xmlSha256: 62d12217fcd26037fc917709e2a896600af574efd6412c110e2a711395a69849
+  yamlSha256: 4f99c87b1e252316b4bb732398be7afffa23720bb9bf05fc19aa865f766bc450
+  manifest: import/omg/uml/2.5.1/metamodel/.import-manifest.json
+  manifestSha256: 8aa7fd1781f381de1d5819a8abc4b9231327ef23058133b2c130641cb0b36d46
+  call: bf6fad03a03c4c4db2bcc49841d66192
+  comparison:
+    root: xmi:XMI
+    nodes: 23
+    status: PASS
+omg.standard:
+  revision: '20161101'
+  xml: external/omg/uml/2.5.1/metamodel/ptc-18-01-03.xml
+  yaml: import/omg/uml/2.5.1/metamodel/ptc-18-01-03.yaml
+  xmlSha256: b505ebdee791f857da838b5be3394ebd9a857fd044a89625cb71f56badb867bc
+  yamlSha256: a82c73d9e80444a21ae16a1f452e73f06a39c05b26fb4457f5a4a921be4eaf55
+  manifest: import/omg/uml/2.5.1/metamodel/.import-manifest.json
+  manifestSha256: 8aa7fd1781f381de1d5819a8abc4b9231327ef23058133b2c130641cb0b36d46
+  call: bf6fad03a03c4c4db2bcc49841d66192
+  comparison:
+    root: xmi:XMI
+    nodes: 213
+    status: PASS
+omg.umldi:
+  revision: '20161101'
+  xml: external/omg/uml/2.5.1/metamodel/ptc-18-01-04.xml
+  yaml: import/omg/uml/2.5.1/metamodel/ptc-18-01-04.yaml
+  xmlSha256: 5ac8d9414ccfdbca156fc33aeb45b5a36502c33fea391a0fa8bf7b8b1529124c
+  yamlSha256: 620391f6978ce71160e55169649548463787969c1796af7c9799db996cb14b34
+  manifest: import/omg/uml/2.5.1/metamodel/.import-manifest.json
+  manifestSha256: 8aa7fd1781f381de1d5819a8abc4b9231327ef23058133b2c130641cb0b36d46
+  call: bf6fad03a03c4c4db2bcc49841d66192
+  comparison:
+    root: xmi:XMI
+    nodes: 662
+    status: PASS
+omg.dc:
+  revision: '20131001'
+  xml: external/omg/dd/1.1/metamodel/DC.xml
+  yaml: import/omg/dd/1.1/metamodel/DC.yaml
+  xmlSha256: e6fc3b4aed32e8a9b07a4188c14f693fa3e52b01e25619d7741d3fcda7459066
+  yamlSha256: 047c033a1e42bc07d1177fb2206f54e999e0d5b804d950d520e923ea44f1f5f6
+  manifest: import/omg/dd/1.1/metamodel/.import-manifest.json
+  manifestSha256: 25e9a3d4a7d05489f939de98bdabbb86a5f96994cfa3dcb4afc141ff8826727c
+  call: 37d034e031bb45a7bab82228786c6a34
+  comparison:
+    root: xmi:XMI
+    nodes: 151
+    status: PASS
+omg.dg:
+  revision: '20131001'
+  xml: external/omg/dd/1.1/metamodel/DG.xml
+  yaml: import/omg/dd/1.1/metamodel/DG.yaml
+  xmlSha256: 4468bb4e733dd2d184cffbf9dc88b1779535291492abb447d6f1b6c1bc547551
+  yamlSha256: 1764fb698399fa04596770bda2ad0e5cb449d19fb0847507d8dfd53e6083e0b6
+  manifest: import/omg/dd/1.1/metamodel/.import-manifest.json
+  manifestSha256: 25e9a3d4a7d05489f939de98bdabbb86a5f96994cfa3dcb4afc141ff8826727c
+  call: 37d034e031bb45a7bab82228786c6a34
+  comparison:
+    root: xmi:XMI
+    nodes: 676
+    status: PASS
+omg.di:
+  revision: '20131001'
+  xml: external/omg/dd/1.1/metamodel/DI.xml
+  yaml: import/omg/dd/1.1/metamodel/DI.yaml
+  xmlSha256: f421d673d13fcde22781b2f12a8887af98cf5970b9b910aca13d8b20f27812d4
+  yamlSha256: 19e764bd7d6fa224912d1e734e6674f249cac9e99a58fc91e8cfa4fb0e5ac3cb
+  manifest: import/omg/dd/1.1/metamodel/.import-manifest.json
+  manifestSha256: 25e9a3d4a7d05489f939de98bdabbb86a5f96994cfa3dcb4afc141ff8826727c
+  call: 37d034e031bb45a7bab82228786c6a34
+  comparison:
+    root: xmi:XMI
+    nodes: 108
+    status: PASS
+emf.ecore:
+  revision: 1db3bbcdba724232e507d05d8457f49a1dd8f773
+  xml: external/eclipse/emf/ecore/Ecore.ecore.xml
+  yaml: import/eclipse/emf/ecore/Ecore.ecore.yaml
+  xmlSha256: 4ef00e244eda85b2da8670bb5582eb7c8d762d459e3e2c834b228384733c0aa6
+  yamlSha256: f43a1e8705addf34743518a090f325d7514f59a71f3d543c833da65cc84ae823
+  manifest: import/eclipse/emf/ecore/.import-manifest.json
+  manifestSha256: 72945d236e872b2a752f5f64015b24330a4bb4c0cdae0f03c68ddaeab2102fcb
+  call: bf5cfe0ca0704693a2bfa33d2ca9a87e
+  comparison:
+    root: ecore:EPackage
+    nodes: 316
+    status: PASS
+ecb:
+  revision: 6f8e0f92a0c80add32e8f0373fba07fba523e9af
+  xml: external/dmpe/OOAD-UML/profiles/ECB.profile.xml
+  yaml: import/dmpe/OOAD-UML/profiles/ECB.profile.yaml
+  xmlSha256: d70af5a0029d77ef6796766c3079c93848f914bc1f7c014cb5764a275ce0cf69
+  yamlSha256: 13a5bcf5206743df8e39ae76d29a9a114fcf1899b7c896d456b5fd593f585f06
+  manifest: import/dmpe/OOAD-UML/profiles/.import-manifest.json
+  manifestSha256: 9ff435e0ee7a91a4cf3f86d1b0e0f879aabaedfe1bb58174ce52525132bc04ff
+  call: 287ef98b9ee0443692f1513915773dc0
+  comparison:
+    root: uml:Profile
+    nodes: 60
+    status: PASS
+    nsURIs:
+    - http:///schemas/ECBProfile/_D6DyUP2CEeWSMb7RB6o2zw/2
+    - http:///schemas/ECBProfile/_bqp0IDzGEd-vmJlgQOiTwg/1
+    - http:///schemas/ECBProfile/_XwnngDzGEd-vmJlgQOiTwg/0
+    uml:Stereotype:
+    - Boundary
+    - Control
+    - Entity
+    uml:Extension:
+    - Class_Boundary
+    - Class_Control
+    - Class_Entity
+lib.ecore:
+  revision: 94fcae32ce92207a4930b75dbc847b2c88d5d775
+  xml: external/eclipse/uml2/libraries/EcorePrimitiveTypes.library.uml.xml
+  yaml: import/eclipse/uml2/libraries/EcorePrimitiveTypes.library.uml.yaml
+  xmlSha256: 788b295e17c7609431280dff321fb4aa215480be476df15ee8e3440c2540b88d
+  yamlSha256: 7705184aca4f449c4ebae8e48169d070903155ace321625e88eaad9509aee795
+  manifest: import/eclipse/uml2/libraries/.import-manifest.json
+  manifestSha256: 24ba3263585d241e103367e768910113051e1f20ab4d4d0d0336aca84b9c588f
+  call: 314f115842f94c369259c2630fc8a1c5
+  comparison:
+    root: xmi:XMI
+    nodes: 54
+    status: PASS
+lib.uml:
+  revision: 94fcae32ce92207a4930b75dbc847b2c88d5d775
+  xml: external/eclipse/uml2/libraries/UMLPrimitiveTypes.library.uml.xml
+  yaml: import/eclipse/uml2/libraries/UMLPrimitiveTypes.library.uml.yaml
+  xmlSha256: b0ef5a2c04e118a25120e7f64fc9a0efe25754de10f702f3cb91e873154509d0
+  yamlSha256: 2ee6c5250edd08928508270c405f837b40891cda67d0a76a98d61cb49632a3cb
+  manifest: import/eclipse/uml2/libraries/.import-manifest.json
+  manifestSha256: 24ba3263585d241e103367e768910113051e1f20ab4d4d0d0336aca84b9c588f
+  call: 314f115842f94c369259c2630fc8a1c5
+  comparison:
+    root: xmi:XMI
+    nodes: 32
+    status: PASS
+meta.ecore:
+  revision: 94fcae32ce92207a4930b75dbc847b2c88d5d775
+  xml: external/eclipse/uml2/metamodels/Ecore.metamodel.uml.xml
+  yaml: import/eclipse/uml2/metamodels/Ecore.metamodel.uml.yaml
+  xmlSha256: a303c8833c716948202a35fda0ca5f1135e10f7f81fcb23013ba1941620f6ac4
+  yamlSha256: d5c1efd622bd10a55e9b1ae0b3ed483c42592c2420c8806f7242c7ec9d383875
+  manifest: import/eclipse/uml2/metamodels/.import-manifest.json
+  manifestSha256: 7236da8a3edf5bf0207e19b16ae6f359ef0193b305e799e305aa4aa6defa2e38
+  call: 72b8d117f3e043fab910f042efce559b
+  comparison:
+    root: xmi:XMI
+    nodes: 716
+    status: PASS
+meta.uml:
+  revision: 94fcae32ce92207a4930b75dbc847b2c88d5d775
+  xml: external/eclipse/uml2/metamodels/UML.metamodel.uml.xml
+  yaml: import/eclipse/uml2/metamodels/UML.metamodel.uml.yaml
+  xmlSha256: b6bdb65bc091e48b62c65eb582d80e09919beaf6184390d0beeaaead8ccbf790
+  yamlSha256: a332ec3a673e72dd684cd050899e0dbed4047c15eb2f7d540eda766fa7aac1e1
+  manifest: import/eclipse/uml2/metamodels/.import-manifest.json
+  manifestSha256: 7236da8a3edf5bf0207e19b16ae6f359ef0193b305e799e305aa4aa6defa2e38
+  call: 72b8d117f3e043fab910f042efce559b
+  comparison:
+    root: xmi:XMI
+    nodes: 11554
+    status: PASS
+uml2.types:
+  revision: 94fcae32ce92207a4930b75dbc847b2c88d5d775
+  xml: external/eclipse/uml2/model/Types.ecore.xml
+  yaml: import/eclipse/uml2/model/Types.ecore.yaml
+  xmlSha256: 9be649cf32f3257d2373ce564d85a24924a6d1268da849b10bdb0e6461888ac8
+  yamlSha256: 3cb33f6a0eb3db88f30a26615b5848291a4f1194462a7e22af08e7ad19164625
+  manifest: import/eclipse/uml2/model/.import-manifest.json
+  manifestSha256: 699deb7d828e80693be04b299896f12d2b28ddb6c34b38fdbe3ce9b1114c8e3d
+  call: 38ecf526963748ce9b8563bf078fdace
+  comparison:
+    root: ecore:EPackage
+    nodes: 18
+    status: PASS
+uml2.uml:
+  revision: 94fcae32ce92207a4930b75dbc847b2c88d5d775
+  xml: external/eclipse/uml2/model/UML.ecore.xml
+  yaml: import/eclipse/uml2/model/UML.ecore.yaml
+  xmlSha256: 828319314971aacb608a5cd0a276ebd19e5805d3bdfbaf75b7c20eaab44e76e2
+  yamlSha256: dc7043700c4d59e79d815f9d72747a0e878b3e40a95d5400ffe08b8efba5e2fc
+  manifest: import/eclipse/uml2/model/.import-manifest.json
+  manifestSha256: 699deb7d828e80693be04b299896f12d2b28ddb6c34b38fdbe3ce9b1114c8e3d
+  call: 38ecf526963748ce9b8563bf078fdace
+  comparison:
+    root: ecore:EPackage
+    nodes: 10468
+    status: PASS
+uml2.standard:
+  revision: 94fcae32ce92207a4930b75dbc847b2c88d5d775
+  xml: external/eclipse/uml2/model/standard/Standard.ecore.xml
+  yaml: import/eclipse/uml2/model/standard/Standard.ecore.yaml
+  xmlSha256: e77a3d0d161137cd590797875c05f95f5a0a40d1ea80a9f03275d53fb99b49de
+  yamlSha256: 0aedbcc4c312f0d3863d8137ee5cdd91ceda96c438acf08d4bc0202b8b94e028
+  manifest: import/eclipse/uml2/model/standard/.import-manifest.json
+  manifestSha256: e51407d8bc0b05818007b36a9a67b348807300540bcb58f8ba0420dfdf97f33e
+  call: 13934027047a435587a4c016ca335a98
+  comparison:
+    root: ecore:EPackage
+    nodes: 337
+    status: PASS
+profile.ecore:
+  revision: 94fcae32ce92207a4930b75dbc847b2c88d5d775
+  xml: external/eclipse/uml2/profiles/Ecore.profile.uml.xml
+  yaml: import/eclipse/uml2/profiles/Ecore.profile.uml.yaml
+  xmlSha256: 327c2c73e07a1ddeff172e0ad167c2224accb46d5b16942a57e329ae8c171ac9
+  yamlSha256: 087bfe750dbdfef3f294b696ecdce3360d2041635cc37dd456c447b4a6bcdf23
+  manifest: import/eclipse/uml2/profiles/.import-manifest.json
+  manifestSha256: 35819fb28eeb114e60651dad124f4702fc2944499f63fa121f595ed5e0746b55
+  call: 24ffa5a8b6e1444a98b1d5c8c7c757e8
+  comparison:
+    root: xmi:XMI
+    nodes: 1056
+    status: PASS
+profile.standard:
+  revision: 94fcae32ce92207a4930b75dbc847b2c88d5d775
+  xml: external/eclipse/uml2/profiles/Standard.profile.uml.xml
+  yaml: import/eclipse/uml2/profiles/Standard.profile.uml.yaml
+  xmlSha256: 85825e72ee2ff95c48ebb1eb6adbf2fb51b03521d69cac39c64a752acad234f7
+  yamlSha256: 42d7bc1ac6a9b4e94c44d1d2c75243429137669c3e0b0a2d0293c9aa136cdcac
+  manifest: import/eclipse/uml2/profiles/.import-manifest.json
+  manifestSha256: 35819fb28eeb114e60651dad124f4702fc2944499f63fa121f595ed5e0746b55
+  call: 24ffa5a8b6e1444a98b1d5c8c7c757e8
+  comparison:
+    root: xmi:XMI
+    nodes: 334
+    status: PASS
+profile.uml2:
+  revision: 94fcae32ce92207a4930b75dbc847b2c88d5d775
+  xml: external/eclipse/uml2/profiles/UML2.profile.uml.xml
+  yaml: import/eclipse/uml2/profiles/UML2.profile.uml.yaml
+  xmlSha256: e5a094dcb2e037099fb156f46ae80923bb6aa38f36ef8a4294fd8d4ebfd4704f
+  yamlSha256: a9fddaf10e41095665ce59a62c62261e3fbb35e64beb9af3ab9376b557b7d94a
+  manifest: import/eclipse/uml2/profiles/.import-manifest.json
+  manifestSha256: 35819fb28eeb114e60651dad124f4702fc2944499f63fa121f595ed5e0746b55
+  call: 24ffa5a8b6e1444a98b1d5c8c7c757e8
+  comparison:
+    root: uml:Profile
+    nodes: 353
+    status: PASS

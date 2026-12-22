@@ -1,0 +1,39 @@
+attempt: run-01
+call: a2f5103fd1434161b2ffdf1940dfb28b
+label: redistributed-ecb
+pid: 70103
+started: '2026-12-22T18:14:06.373610+00:00'
+finished: '2026-12-22T18:14:06.511982+00:00'
+argv:
+- /private/tmp/uml-import-dhiLMvnJ/resume-venv/bin/python
+- -B
+- /Users/steamtoad/dev/usecase-forge/tmp/sync-external-recovery/release/UseCase-Forge-Sync-External/utils/sync_external/sync_external.py
+- verify
+- --map
+- /Users/steamtoad/dev/usecase-forge/tmp/stage5/redistribution/map/sources.yaml
+- --dest
+- /Users/steamtoad/dev/usecase-forge/tmp/stage5/redistribution/external
+cwd: /Users/steamtoad/dev/usecase-forge/tmp/stage5
+environment:
+  LANG: en_US.UTF-8
+  PATH: /private/tmp/uml-import-dhiLMvnJ/resume-venv/bin:/usr/bin:/bin
+  PYTHONDONTWRITEBYTECODE: '1'
+versions:
+  tool: '1.1'
+  python: 3.13.18
+  pyyaml: 6.0.3
+  jsonschema: 4.25.1
+producer: null
+stdin: null
+exitCode: 1
+stdout: "status: FAIL\nmode: verify\nerror: 'dmpe/OOAD-UML/profiles/ECB.profile.xml: declared {''meta.uml'': 4, ''uml2.uml'':\
+  \ 6}, found {''meta.uml'': 5, ''uml2.uml'':\n  5}'\nruntime:\n  python: 3.13.18\n  pyyaml: 6.0.3\n"
+stderr: ''
+report:
+  status: FAIL
+  mode: verify
+  error: 'dmpe/OOAD-UML/profiles/ECB.profile.xml: declared {''meta.uml'': 4, ''uml2.uml'': 6}, found {''meta.uml'': 5, ''uml2.uml'':
+    5}'
+  runtime:
+    python: 3.13.18
+    pyyaml: 6.0.3

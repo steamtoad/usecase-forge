@@ -1,0 +1,40 @@
+attempt: run-01/portable
+call: 813f2253a1714b2d9915d230278d75a4
+label: draft-check
+pid: 70618
+started: 1797963622235873000
+finished: 1797963622329417000
+cwd: /private/tmp/forge-external-delivery-l0os7znf/resolve-ecore-metamodel-references
+argv:
+- /private/tmp/uml-import-dhiLMvnJ/resume-venv/bin/python
+- -B
+- /private/tmp/forge-external-delivery-l0os7znf/resolve-ecore-metamodel-references/verify_handoff.py
+- /private/tmp/forge-external-delivery-l0os7znf/resolve-ecore-metamodel-references
+- resolve-ecore-metamodel-references
+- --draft
+- --tree
+- /private/tmp/forge-external-delivery-l0os7znf/resolve-ecore-metamodel-references-tree
+environment:
+  LANG: en_US.UTF-8
+  PATH: /usr/bin:/bin
+  PYTHONDONTWRITEBYTECODE: '1'
+versions:
+  python: 3.13.18
+  pyyaml: 6.0.3
+  readerSha256: 48dc8ad6e2f49028fa98b4f7790d632a04aebd0fe0a5277ef43c6b7bd4af3019
+exitCode: 0
+stdout: '{"status": "PASS", "recipient": "resolve-ecore-metamodel-references", "decision":
+  "PENDING", "snapshot": "2c60afe9720365d1eb22be5f9e44b663793cd7724404ab37828fe1aed5d491e7",
+  "files": 119, "xmlYamlPairs": 19, "manifests": 9, "umlDdOutputs": 16}
+
+  '
+stderr: ''
+report:
+  status: PASS
+  recipient: resolve-ecore-metamodel-references
+  decision: PENDING
+  snapshot: 2c60afe9720365d1eb22be5f9e44b663793cd7724404ab37828fe1aed5d491e7
+  files: 119
+  xmlYamlPairs: 19
+  manifests: 9
+  umlDdOutputs: 16

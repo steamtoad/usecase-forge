@@ -1,0 +1,67 @@
+attempt: interrupted-dd
+call: d14a86af39b24a08982ae9c36b20e2ba
+label: interrupted-dd
+pid: 70286
+started: '2026-12-22T18:15:42.626440+00:00'
+finished: '2026-12-22T18:15:42.749188+00:00'
+argv:
+- /private/tmp/uml-import-dhiLMvnJ/resume-venv/bin/python
+- -B
+- /Users/steamtoad/dev/usecase-forge/tmp/stage5/interrupted/utils/import_uml_metamodel/import_uml_metamodel.py
+- --input-dir
+- external/omg/dd/1.1/metamodel
+cwd: /Users/steamtoad/dev/usecase-forge/tmp/stage5/interrupted
+environment:
+  LANG: en_US.UTF-8
+  PATH: /private/tmp/uml-import-dhiLMvnJ/resume-venv/bin:/usr/bin:/bin
+  PYTHONDONTWRITEBYTECODE: '1'
+  PYTHONPATH: /Users/steamtoad/dev/usecase-forge/tmp/stage5/hooks
+  REGISTER_TRACE: /Users/steamtoad/dev/usecase-forge/tmp/stage5/trace-d72c7dce64724001927c9b5e1b8f64e3
+  REGISTER_INTERRUPT: DG.yaml
+versions:
+  tool: 1.0.0
+  python: 3.13.18
+  pyyaml: 6.0.3
+  jsonschema: 4.25.1
+producer: null
+stdin: null
+exitCode: 1
+stdout: '{"input": "/Users/steamtoad/dev/usecase-forge/tmp/stage5/interrupted/external/omg/dd/1.1/metamodel", "output": "/Users/steamtoad/dev/usecase-forge/tmp/stage5/interrupted/import/omg/dd/1.1/metamodel",
+  "stage": "publish /Users/steamtoad/dev/usecase-forge/tmp/stage5/interrupted/import/omg/dd/1.1/metamodel/DG.yaml", "files":
+  [{"xml": "DC.xml", "yaml": "DC.yaml", "verify": "PASS", "publish": "CREATED", "warnings": [], "warningCount": 0}, {"xml":
+  "DG.xml", "yaml": "DG.yaml", "verify": "PASS", "publish": "SKIPPED", "warnings": [], "warningCount": 0}, {"xml": "DI.xml",
+  "yaml": "DI.yaml", "verify": "PASS", "publish": "SKIPPED", "warnings": [], "warningCount": 0}], "errors": ["KeyboardInterrupt:
+  "], "manifest": "ABSENT", "documents": 3, "warnings": 0, "errorCount": 1, "status": "FAIL"}
+
+  '
+stderr: ''
+report:
+  input: /Users/steamtoad/dev/usecase-forge/tmp/stage5/interrupted/external/omg/dd/1.1/metamodel
+  output: /Users/steamtoad/dev/usecase-forge/tmp/stage5/interrupted/import/omg/dd/1.1/metamodel
+  stage: publish /Users/steamtoad/dev/usecase-forge/tmp/stage5/interrupted/import/omg/dd/1.1/metamodel/DG.yaml
+  files:
+  - xml: DC.xml
+    yaml: DC.yaml
+    verify: PASS
+    publish: CREATED
+    warnings: []
+    warningCount: 0
+  - xml: DG.xml
+    yaml: DG.yaml
+    verify: PASS
+    publish: SKIPPED
+    warnings: []
+    warningCount: 0
+  - xml: DI.xml
+    yaml: DI.yaml
+    verify: PASS
+    publish: SKIPPED
+    warnings: []
+    warningCount: 0
+  errors:
+  - 'KeyboardInterrupt: '
+  manifest: ABSENT
+  documents: 3
+  warnings: 0
+  errorCount: 1
+  status: FAIL

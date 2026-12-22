@@ -1,0 +1,21 @@
+pins:
+- path: build/verification/migrate-metamodel-source-layout/run-01/handoff.yaml
+  revision: 5e74f15029591060237b8a7fd6356ea444da440c
+  sha256: 09bbbdd4d55d805e5778dd71259e2faece9bd009643d8ccd7067a3e82c390b0b
+  alternative:
+    path: build/verification/migrate-metamodel-source-layout/run-01/handoff.yaml
+    expected: 09bbbdd4d55d805e5778dd71259e2faece9bd009643d8ccd7067a3e82c390b0b
+    actual: a91d5545fa17d22477bec0a63f6053141e8c476be3a8384d95f5a763b19ca6c7
+- path: build/verification/fix-sync-external-recovery/verify.yaml
+  revision: 71d0dd4cf71c64514eb1df3a1948842bc273fdb0
+  sha256: f3c4bbe59f10b40136406484094788e35199fd8febd76258c80dbab9de9a1866
+  alternative:
+    path: build/verification/fix-sync-external-recovery/verify.yaml
+    expected: f3c4bbe59f10b40136406484094788e35199fd8febd76258c80dbab9de9a1866
+    actual: 9861c2025559259cb98a8d31d17e856f35ac99caa2549b8d6d592a8e6cb6ecd4
+archiveSha256: 4cbbac651d30fb357432eeae2b339a9a8e44849e16874cefbd23bee90d83f0af
+acceptedFiles: 75
+evidenceCount: 115
+restoration: restoration.yaml
+comparison: byte-comparison.yaml
+decision: PASS

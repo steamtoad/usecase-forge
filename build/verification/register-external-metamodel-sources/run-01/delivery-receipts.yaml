@@ -1,0 +1,79 @@
+handoffSha256: 6dfe34d57d2f8b952c9c6aeca5b2463c11782cf6d02296728cea9b5b34b42242
+snapshotSha256: 2c60afe9720365d1eb22be5f9e44b663793cd7724404ab37828fe1aed5d491e7
+receipts:
+- attempt: run-01/portable
+  call: 27778eaa33b149a2b16eaa01730a42f5
+  label: accepted-resolve-ecore-metamodel-references
+  pid: 70710
+  started: 1797963652629314000
+  finished: 1797963652721279000
+  cwd: /private/tmp/forge-external-delivery-l0os7znf/resolve-ecore-metamodel-references
+  argv:
+  - /private/tmp/uml-import-dhiLMvnJ/resume-venv/bin/python
+  - -B
+  - /private/tmp/forge-external-delivery-l0os7znf/resolve-ecore-metamodel-references/verify_handoff.py
+  - /private/tmp/forge-external-delivery-l0os7znf/resolve-ecore-metamodel-references
+  - resolve-ecore-metamodel-references
+  - --tree
+  - /private/tmp/forge-external-delivery-l0os7znf/resolve-ecore-metamodel-references-tree
+  environment:
+    LANG: en_US.UTF-8
+    PATH: /usr/bin:/bin
+    PYTHONDONTWRITEBYTECODE: '1'
+  versions:
+    python: 3.13.18
+    pyyaml: 6.0.3
+    readerSha256: 48dc8ad6e2f49028fa98b4f7790d632a04aebd0fe0a5277ef43c6b7bd4af3019
+  exitCode: 0
+  stdout: '{"status": "PASS", "recipient": "resolve-ecore-metamodel-references", "decision": "PASS", "snapshot": "2c60afe9720365d1eb22be5f9e44b663793cd7724404ab37828fe1aed5d491e7",
+    "files": 119, "xmlYamlPairs": 19, "manifests": 9, "umlDdOutputs": 16}
+
+    '
+  stderr: ''
+  report:
+    status: PASS
+    recipient: resolve-ecore-metamodel-references
+    decision: PASS
+    snapshot: 2c60afe9720365d1eb22be5f9e44b663793cd7724404ab37828fe1aed5d491e7
+    files: 119
+    xmlYamlPairs: 19
+    manifests: 9
+    umlDdOutputs: 16
+- attempt: run-01/portable
+  call: e42c35ebba8047c293a1010428e2f3f5
+  label: accepted-resolve-eclipse-uml2-profile-references
+  pid: 70711
+  started: 1797963652722483000
+  finished: 1797963652813406000
+  cwd: /private/tmp/forge-external-delivery-l0os7znf/resolve-eclipse-uml2-profile-references
+  argv:
+  - /private/tmp/uml-import-dhiLMvnJ/resume-venv/bin/python
+  - -B
+  - /private/tmp/forge-external-delivery-l0os7znf/resolve-eclipse-uml2-profile-references/verify_handoff.py
+  - /private/tmp/forge-external-delivery-l0os7znf/resolve-eclipse-uml2-profile-references
+  - resolve-eclipse-uml2-profile-references
+  - --tree
+  - /private/tmp/forge-external-delivery-l0os7znf/resolve-eclipse-uml2-profile-references-tree
+  environment:
+    LANG: en_US.UTF-8
+    PATH: /usr/bin:/bin
+    PYTHONDONTWRITEBYTECODE: '1'
+  versions:
+    python: 3.13.18
+    pyyaml: 6.0.3
+    readerSha256: 48dc8ad6e2f49028fa98b4f7790d632a04aebd0fe0a5277ef43c6b7bd4af3019
+  exitCode: 0
+  stdout: '{"status": "PASS", "recipient": "resolve-eclipse-uml2-profile-references", "decision": "PASS", "snapshot": "2c60afe9720365d1eb22be5f9e44b663793cd7724404ab37828fe1aed5d491e7",
+    "files": 119, "xmlYamlPairs": 19, "manifests": 9, "umlDdOutputs": 16}
+
+    '
+  stderr: ''
+  report:
+    status: PASS
+    recipient: resolve-eclipse-uml2-profile-references
+    decision: PASS
+    snapshot: 2c60afe9720365d1eb22be5f9e44b663793cd7724404ab37828fe1aed5d491e7
+    files: 119
+    xmlYamlPairs: 19
+    manifests: 9
+    umlDdOutputs: 16

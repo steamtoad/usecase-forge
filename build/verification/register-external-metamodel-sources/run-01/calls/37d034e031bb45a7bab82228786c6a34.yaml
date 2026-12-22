@@ -1,0 +1,64 @@
+attempt: run-01
+call: 37d034e031bb45a7bab82228786c6a34
+label: import-omg/dd/1.1/metamodel
+pid: 70250
+started: '2026-12-22T18:15:39.260887+00:00'
+finished: '2026-12-22T18:15:39.382943+00:00'
+argv:
+- /private/tmp/uml-import-dhiLMvnJ/resume-venv/bin/python
+- -B
+- /Users/steamtoad/dev/usecase-forge/tmp/stage5/expanded/utils/import_uml_metamodel/import_uml_metamodel.py
+- --input-dir
+- external/omg/dd/1.1/metamodel
+cwd: /Users/steamtoad/dev/usecase-forge/tmp/stage5/expanded
+environment:
+  LANG: en_US.UTF-8
+  PATH: /private/tmp/uml-import-dhiLMvnJ/resume-venv/bin:/usr/bin:/bin
+  PYTHONDONTWRITEBYTECODE: '1'
+  PYTHONPATH: /Users/steamtoad/dev/usecase-forge/tmp/stage5/hooks
+  REGISTER_TRACE: /Users/steamtoad/dev/usecase-forge/tmp/stage5/trace-828755108067412987e1fda5e06ca324
+versions:
+  tool: 1.0.0
+  python: 3.13.18
+  pyyaml: 6.0.3
+  jsonschema: 4.25.1
+producer: null
+stdin: null
+exitCode: 0
+stdout: '{"input": "/Users/steamtoad/dev/usecase-forge/tmp/stage5/expanded/external/omg/dd/1.1/metamodel", "output": "/Users/steamtoad/dev/usecase-forge/tmp/stage5/expanded/import/omg/dd/1.1/metamodel",
+  "stage": "complete", "files": [{"xml": "DC.xml", "yaml": "DC.yaml", "verify": "PASS", "publish": "CREATED", "warnings":
+  [], "warningCount": 0}, {"xml": "DG.xml", "yaml": "DG.yaml", "verify": "PASS", "publish": "CREATED", "warnings": [], "warningCount":
+  0}, {"xml": "DI.xml", "yaml": "DI.yaml", "verify": "PASS", "publish": "CREATED", "warnings": [], "warningCount": 0}], "errors":
+  [], "manifest": "PUBLISHED", "documents": 3, "warnings": 0, "errorCount": 0, "status": "PASS"}
+
+  '
+stderr: ''
+report:
+  input: /Users/steamtoad/dev/usecase-forge/tmp/stage5/expanded/external/omg/dd/1.1/metamodel
+  output: /Users/steamtoad/dev/usecase-forge/tmp/stage5/expanded/import/omg/dd/1.1/metamodel
+  stage: complete
+  files:
+  - xml: DC.xml
+    yaml: DC.yaml
+    verify: PASS
+    publish: CREATED
+    warnings: []
+    warningCount: 0
+  - xml: DG.xml
+    yaml: DG.yaml
+    verify: PASS
+    publish: CREATED
+    warnings: []
+    warningCount: 0
+  - xml: DI.xml
+    yaml: DI.yaml
+    verify: PASS
+    publish: CREATED
+    warnings: []
+    warningCount: 0
+  errors: []
+  manifest: PUBLISHED
+  documents: 3
+  warnings: 0
+  errorCount: 0
+  status: PASS

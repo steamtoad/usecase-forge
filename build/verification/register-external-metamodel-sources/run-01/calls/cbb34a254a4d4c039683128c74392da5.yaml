@@ -1,0 +1,34 @@
+attempt: verify-interruption
+call: cbb34a254a4d4c039683128c74392da5
+label: interrupted-verify
+pid: 70067
+started: '2026-12-22T18:14:03.931591+00:00'
+finished: '2026-12-22T18:14:04.001936+00:00'
+argv:
+- /private/tmp/uml-import-dhiLMvnJ/resume-venv/bin/python
+- -B
+- -c
+- "import os,runpy,signal,sys\ndef stop(e,a):\n if e=='open' and str(a[0]).endswith('.xml'): os.kill(os.getpid(),signal.SIGTERM)\n\
+  sys.addaudithook(stop)\nsys.argv=sys.argv[1:]\nrunpy.run_path(sys.argv[0],run_name='__main__')"
+- /Users/steamtoad/dev/usecase-forge/tmp/sync-external-recovery/release/UseCase-Forge-Sync-External/utils/sync_external/sync_external.py
+- verify
+- --map
+- /Users/steamtoad/Documents/Codex/2026-12-20/new-chat-3/work/sync.0Y9W01/kit/external/sources.yaml
+- --dest
+- /Users/steamtoad/dev/usecase-forge/tmp/sync-external-recovery/candidate/external
+cwd: /Users/steamtoad/dev/usecase-forge/tmp/stage5
+environment:
+  LANG: en_US.UTF-8
+  PATH: /private/tmp/uml-import-dhiLMvnJ/resume-venv/bin:/usr/bin:/bin
+  PYTHONDONTWRITEBYTECODE: '1'
+versions:
+  tool: '1.1'
+  python: 3.13.18
+  pyyaml: 6.0.3
+  jsonschema: 4.25.1
+producer: null
+stdin: null
+exitCode: -15
+stdout: ''
+stderr: ''
+report: null

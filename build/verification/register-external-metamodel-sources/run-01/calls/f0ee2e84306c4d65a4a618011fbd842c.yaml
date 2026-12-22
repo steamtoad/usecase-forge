@@ -1,0 +1,51 @@
+attempt: retry-after-interrupted-dd
+call: f0ee2e84306c4d65a4a618011fbd842c
+label: retry-import-eclipse/emf/ecore
+pid: 70494
+started: '2026-12-22T18:18:57.296437+00:00'
+finished: '2026-12-22T18:18:57.400430+00:00'
+argv:
+- /private/tmp/uml-import-dhiLMvnJ/resume-venv/bin/python
+- -B
+- /Users/steamtoad/dev/usecase-forge/tmp/stage5/retry/utils/import_uml_metamodel/import_uml_metamodel.py
+- --input-dir
+- external/eclipse/emf/ecore
+cwd: /Users/steamtoad/dev/usecase-forge/tmp/stage5/retry
+environment:
+  LANG: en_US.UTF-8
+  PATH: /private/tmp/uml-import-dhiLMvnJ/resume-venv/bin:/usr/bin:/bin
+  PYTHONDONTWRITEBYTECODE: '1'
+  PYTHONPATH: /Users/steamtoad/dev/usecase-forge/tmp/stage5/hooks
+  REGISTER_TRACE: /Users/steamtoad/dev/usecase-forge/tmp/stage5/trace-4d3c324c70644e229ada1d7fe599fef1
+versions:
+  tool: 1.0.0
+  python: 3.13.18
+  pyyaml: 6.0.3
+  jsonschema: 4.25.1
+producer: null
+stdin: null
+exitCode: 0
+stdout: '{"input": "/Users/steamtoad/dev/usecase-forge/tmp/stage5/retry/external/eclipse/emf/ecore", "output": "/Users/steamtoad/dev/usecase-forge/tmp/stage5/retry/import/eclipse/emf/ecore",
+  "stage": "complete", "files": [{"xml": "Ecore.ecore.xml", "yaml": "Ecore.ecore.yaml", "verify": "PASS", "publish": "CREATED",
+  "warnings": [], "warningCount": 0}], "errors": [], "manifest": "PUBLISHED", "documents": 1, "warnings": 0, "errorCount":
+  0, "status": "PASS"}
+
+  '
+stderr: ''
+report:
+  input: /Users/steamtoad/dev/usecase-forge/tmp/stage5/retry/external/eclipse/emf/ecore
+  output: /Users/steamtoad/dev/usecase-forge/tmp/stage5/retry/import/eclipse/emf/ecore
+  stage: complete
+  files:
+  - xml: Ecore.ecore.xml
+    yaml: Ecore.ecore.yaml
+    verify: PASS
+    publish: CREATED
+    warnings: []
+    warningCount: 0
+  errors: []
+  manifest: PUBLISHED
+  documents: 1
+  warnings: 0
+  errorCount: 0
+  status: PASS

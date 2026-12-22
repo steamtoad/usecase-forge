@@ -1,0 +1,16 @@
+call: 5c6d17e2c33e42dbb570bdb10369255c
+events:
+- event: rename
+  pid: 70495
+  ns: 424284638609416
+  source: ECB.profile.yaml
+  destination: ECB.profile.yaml
+  sourceFd: 5
+  destinationFd: 4
+- event: rename
+  pid: 70495
+  ns: 424284638873458
+  source: .import-manifest.json
+  destination: .import-manifest.json
+  sourceFd: 5
+  destinationFd: 4

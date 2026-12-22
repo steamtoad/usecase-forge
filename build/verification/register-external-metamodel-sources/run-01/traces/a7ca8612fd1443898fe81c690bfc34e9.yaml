@@ -1,0 +1,30 @@
+call: a7ca8612fd1443898fe81c690bfc34e9
+events:
+- event: rename
+  pid: 70500
+  ns: 424286045547083
+  source: Ecore.profile.uml.yaml
+  destination: Ecore.profile.uml.yaml
+  sourceFd: 5
+  destinationFd: 4
+- event: rename
+  pid: 70500
+  ns: 424286045698958
+  source: Standard.profile.uml.yaml
+  destination: Standard.profile.uml.yaml
+  sourceFd: 5
+  destinationFd: 4
+- event: rename
+  pid: 70500
+  ns: 424286045801000
+  source: UML2.profile.uml.yaml
+  destination: UML2.profile.uml.yaml
+  sourceFd: 5
+  destinationFd: 4
+- event: rename
+  pid: 70500
+  ns: 424286046390291
+  source: .import-manifest.json
+  destination: .import-manifest.json
+  sourceFd: 5
+  destinationFd: 4

@@ -1,0 +1,61 @@
+independentReaderSha256: 1abb1e9ad7c041407c4ca67d7bdb4825df56701af62439a596a10d5bb4fe1739
+snapshots:
+  baseline:
+    groups: 376
+    occurrences: 65958
+    examples: 400
+    packageQueries: 2
+    navigationRoutes: 5
+  candidate:
+    groups: 376
+    occurrences: 65958
+    examples: 400
+    packageQueries: 2
+    navigationRoutes: 5
+coverage:
+  nodes:
+    expected: 14004
+    accounted: 14004
+    missing: 0
+    extra: 0
+    duplicates: 0
+  attributes:
+    expected: 30367
+    accounted: 30367
+    missing: 0
+    extra: 0
+    duplicates: 0
+  texts:
+    expected: 1709
+    accounted: 1709
+    missing: 0
+    extra: 0
+    duplicates: 0
+  containments:
+    expected: 13997
+    accounted: 13997
+    missing: 0
+    extra: 0
+    duplicates: 0
+  elements:
+    expected: 7997
+    accounted: 7997
+    missing: 0
+    extra: 0
+    duplicates: 0
+  references:
+    expected: 7590
+    accounted: 7590
+    missing: 0
+    extra: 0
+    duplicates: 0
+graphSummary:
+  documents: 7
+  elements: 7997
+  references: 7590
+  duplicateGroups: 8
+  byMethod:
+    LOCAL: 7176
+    OPERATION_SCOPE: 10
+    URI_MAP: 403
+    EXPLICIT_RULE: 1

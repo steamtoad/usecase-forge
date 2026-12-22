@@ -1,0 +1,58 @@
+attempt: run-01
+call: 72b8d117f3e043fab910f042efce559b
+label: import-eclipse/uml2/metamodels
+pid: 70257
+started: '2026-12-22T18:15:39.690196+00:00'
+finished: '2026-12-22T18:15:40.210948+00:00'
+argv:
+- /private/tmp/uml-import-dhiLMvnJ/resume-venv/bin/python
+- -B
+- /Users/steamtoad/dev/usecase-forge/tmp/stage5/expanded/utils/import_uml_metamodel/import_uml_metamodel.py
+- --input-dir
+- external/eclipse/uml2/metamodels
+cwd: /Users/steamtoad/dev/usecase-forge/tmp/stage5/expanded
+environment:
+  LANG: en_US.UTF-8
+  PATH: /private/tmp/uml-import-dhiLMvnJ/resume-venv/bin:/usr/bin:/bin
+  PYTHONDONTWRITEBYTECODE: '1'
+  PYTHONPATH: /Users/steamtoad/dev/usecase-forge/tmp/stage5/hooks
+  REGISTER_TRACE: /Users/steamtoad/dev/usecase-forge/tmp/stage5/trace-8bc8ac9726a045d9920b2a286a838194
+versions:
+  tool: 1.0.0
+  python: 3.13.18
+  pyyaml: 6.0.3
+  jsonschema: 4.25.1
+producer: null
+stdin: null
+exitCode: 0
+stdout: '{"input": "/Users/steamtoad/dev/usecase-forge/tmp/stage5/expanded/external/eclipse/uml2/metamodels", "output": "/Users/steamtoad/dev/usecase-forge/tmp/stage5/expanded/import/eclipse/uml2/metamodels",
+  "stage": "complete", "files": [{"xml": "Ecore.metamodel.uml.xml", "yaml": "Ecore.metamodel.uml.yaml", "verify": "PASS",
+  "publish": "CREATED", "warnings": [], "warningCount": 0}, {"xml": "UML.metamodel.uml.xml", "yaml": "UML.metamodel.uml.yaml",
+  "verify": "PASS", "publish": "CREATED", "warnings": [], "warningCount": 0}], "errors": [], "manifest": "PUBLISHED", "documents":
+  2, "warnings": 0, "errorCount": 0, "status": "PASS"}
+
+  '
+stderr: ''
+report:
+  input: /Users/steamtoad/dev/usecase-forge/tmp/stage5/expanded/external/eclipse/uml2/metamodels
+  output: /Users/steamtoad/dev/usecase-forge/tmp/stage5/expanded/import/eclipse/uml2/metamodels
+  stage: complete
+  files:
+  - xml: Ecore.metamodel.uml.xml
+    yaml: Ecore.metamodel.uml.yaml
+    verify: PASS
+    publish: CREATED
+    warnings: []
+    warningCount: 0
+  - xml: UML.metamodel.uml.xml
+    yaml: UML.metamodel.uml.yaml
+    verify: PASS
+    publish: CREATED
+    warnings: []
+    warningCount: 0
+  errors: []
+  manifest: PUBLISHED
+  documents: 2
+  warnings: 0
+  errorCount: 0
+  status: PASS

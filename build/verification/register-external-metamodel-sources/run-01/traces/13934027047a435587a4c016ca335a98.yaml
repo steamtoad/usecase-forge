@@ -1,0 +1,16 @@
+call: 13934027047a435587a4c016ca335a98
+events:
+- event: rename
+  pid: 70259
+  ns: 424087871787458
+  source: Standard.ecore.yaml
+  destination: Standard.ecore.yaml
+  sourceFd: 5
+  destinationFd: 3
+- event: rename
+  pid: 70259
+  ns: 424087872087541
+  source: .import-manifest.json
+  destination: .import-manifest.json
+  sourceFd: 5
+  destinationFd: 3

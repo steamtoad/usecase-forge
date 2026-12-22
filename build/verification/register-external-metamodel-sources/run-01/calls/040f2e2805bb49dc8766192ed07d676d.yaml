@@ -1,0 +1,52 @@
+attempt: run-01
+call: 040f2e2805bb49dc8766192ed07d676d
+label: ecb-selection
+pid: 70070
+started: '2026-12-22T18:14:04.259095+00:00'
+finished: '2026-12-22T18:14:04.392610+00:00'
+argv:
+- /private/tmp/uml-import-dhiLMvnJ/resume-venv/bin/python
+- -B
+- /Users/steamtoad/dev/usecase-forge/tmp/sync-external-recovery/release/UseCase-Forge-Sync-External/utils/sync_external/sync_external.py
+- verify
+- --map
+- /Users/steamtoad/Documents/Codex/2026-12-20/new-chat-3/work/sync.0Y9W01/kit/external/sources.yaml
+- --dest
+- /Users/steamtoad/dev/usecase-forge/tmp/sync-external-recovery/candidate/external
+- --root
+- ecb
+cwd: /Users/steamtoad/dev/usecase-forge/tmp/stage5
+environment:
+  LANG: en_US.UTF-8
+  PATH: /private/tmp/uml-import-dhiLMvnJ/resume-venv/bin:/usr/bin:/bin
+  PYTHONDONTWRITEBYTECODE: '1'
+versions:
+  tool: '1.1'
+  python: 3.13.18
+  pyyaml: 6.0.3
+  jsonschema: 4.25.1
+producer: null
+stdin: null
+exitCode: 0
+stdout: "status: PASS\ntool: '1.1'\nmode: verify\ndestination: /Users/steamtoad/dev/usecase-forge/tmp/sync-external-recovery/candidate/external\n\
+  mapSha256: 559d19f05121cfa90e59365e92152390c5d251f125fff4931dd55ff4c3e7a2d0\nroots:\n- ecb\nresources: 21\nxml: 11\nsets:\
+  \ 7\ncompanions: 10\nedges: 25\npositions: 3380\nverified: true\nruntime:\n  python: 3.13.18\n  pyyaml: 6.0.3\n"
+stderr: ''
+report:
+  status: PASS
+  tool: '1.1'
+  mode: verify
+  destination: /Users/steamtoad/dev/usecase-forge/tmp/sync-external-recovery/candidate/external
+  mapSha256: 559d19f05121cfa90e59365e92152390c5d251f125fff4931dd55ff4c3e7a2d0
+  roots:
+  - ecb
+  resources: 21
+  xml: 11
+  sets: 7
+  companions: 10
+  edges: 25
+  positions: 3380
+  verified: true
+  runtime:
+    python: 3.13.18
+    pyyaml: 6.0.3

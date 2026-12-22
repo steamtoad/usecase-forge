@@ -1,0 +1,16 @@
+call: bf5cfe0ca0704693a2bfa33d2ca9a87e
+events:
+- event: rename
+  pid: 70254
+  ns: 424086631367666
+  source: Ecore.ecore.yaml
+  destination: Ecore.ecore.yaml
+  sourceFd: 5
+  destinationFd: 4
+- event: rename
+  pid: 70254
+  ns: 424086631661166
+  source: .import-manifest.json
+  destination: .import-manifest.json
+  sourceFd: 5
+  destinationFd: 4

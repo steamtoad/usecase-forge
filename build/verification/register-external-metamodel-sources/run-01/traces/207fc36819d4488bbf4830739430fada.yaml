@@ -1,0 +1,37 @@
+call: 207fc36819d4488bbf4830739430fada
+events:
+- event: rename
+  pid: 70492
+  ns: 424284297668416
+  source: ptc-18-01-01.yaml
+  destination: ptc-18-01-01.yaml
+  sourceFd: 5
+  destinationFd: 3
+- event: rename
+  pid: 70492
+  ns: 424284297832916
+  source: ptc-18-01-02.yaml
+  destination: ptc-18-01-02.yaml
+  sourceFd: 5
+  destinationFd: 3
+- event: rename
+  pid: 70492
+  ns: 424284297929500
+  source: ptc-18-01-03.yaml
+  destination: ptc-18-01-03.yaml
+  sourceFd: 5
+  destinationFd: 3
+- event: rename
+  pid: 70492
+  ns: 424284298013000
+  source: ptc-18-01-04.yaml
+  destination: ptc-18-01-04.yaml
+  sourceFd: 5
+  destinationFd: 3
+- event: rename
+  pid: 70492
+  ns: 424284300125333
+  source: .import-manifest.json
+  destination: .import-manifest.json
+  sourceFd: 5
+  destinationFd: 3

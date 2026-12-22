@@ -1,0 +1,17 @@
+stdout: '✓ spec/external-resource-recovery
+
+  ✓ spec/forge-metamodel
+
+  ✓ change/register-external-metamodel-sources
+
+  ✓ spec/uml-metamodel-construct-inventory
+
+  ✓ spec/uml-metamodel-import
+
+  ✓ spec/uml-metamodel-reference-resolution
+
+  Totals: 6 passed, 0 failed (6 items)
+
+  '
+stderr: ''
+exitCode: 0

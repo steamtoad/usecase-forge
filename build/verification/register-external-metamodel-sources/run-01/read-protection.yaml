@@ -1,0 +1,87 @@
+policy: '(version 1)
+
+  (allow default)
+
+  (deny network*)
+
+  (deny file-write* (subpath "/Users/steamtoad/dev/usecase-forge/build/verification/migrate-metamodel-source-layout/run-01"))
+
+  (deny file-write* (subpath "/Users/steamtoad/dev/usecase-forge/build/verification/fix-sync-external-recovery"))
+
+  (deny file-write* (subpath "/Users/steamtoad/dev/usecase-forge/tmp/stage5/predecessor"))
+
+  (deny file-write* (subpath "/Users/steamtoad/dev/usecase-forge/external"))
+
+  (deny file-write* (subpath "/Users/steamtoad/dev/usecase-forge/import"))
+
+  (deny file-write* (subpath "/Users/steamtoad/dev/usecase-forge/resolved"))
+
+  (deny file-write* (subpath "/Users/steamtoad/dev/usecase-forge/inventory"))
+
+  (deny file-write* (subpath "/Users/steamtoad/dev/usecase-forge/test"))
+
+  (deny file-write* (subpath "/Users/steamtoad/dev/usecase-forge/utils"))
+
+  (deny file-write* (subpath "/Users/steamtoad/dev/usecase-forge/pyproject.toml"))
+
+  (deny file-write* (subpath "/Users/steamtoad/dev/usecase-forge/tmp/stage5/expanded/test"))
+
+  (deny file-write* (subpath "/Users/steamtoad/dev/usecase-forge/tmp/sync-external-recovery/candidate/external"))
+
+  (deny file-write* (subpath "/Users/steamtoad/Documents/Codex/2026-12-20/new-chat-3/work/sync.0Y9W01/kit/external"))
+
+  (deny file-write* (subpath "/Users/steamtoad/dev/usecase-forge/tmp/stage5/expanded/external"))
+
+  (deny file-write* (subpath "/Users/steamtoad/dev/usecase-forge/tmp/stage5/read-probe/external"))
+
+  (deny file-write* (subpath "/Users/steamtoad/dev/usecase-forge/tmp/stage5/read-probe/test"))
+
+  (deny file-write* (subpath "/Users/steamtoad/dev/usecase-forge/tmp/stage5/retry/external"))
+
+  (deny file-write* (subpath "/Users/steamtoad/dev/usecase-forge/tmp/stage5/retry/test"))
+
+  (deny file-write* (subpath "/Users/steamtoad/dev/usecase-forge/tmp/stage5/interrupted/external"))
+
+  (deny file-write* (subpath "/Users/steamtoad/dev/usecase-forge/tmp/stage5/interrupted/test"))
+
+  (deny file-write* (subpath "/Users/steamtoad/dev/usecase-forge/tmp/stage5/read-probe-retry/external"))
+
+  (deny file-write* (subpath "/Users/steamtoad/dev/usecase-forge/tmp/stage5/read-probe-retry/test"))
+
+  '
+call: 6b23092645c2415ca18f58a4c15b34ee
+readStart: 424085544925625
+readEnd: 424085551320166
+writer:
+  pid: 70244
+  events:
+  - action: open-write
+    path: /Users/steamtoad/dev/usecase-forge/tmp/stage5/read-probe-retry/external/omg/dd/1.1/metamodel/DC.xml
+    errno: 1
+    ns: 424085548962375
+    denied: true
+  - action: rename
+    path: /Users/steamtoad/dev/usecase-forge/tmp/stage5/read-probe-retry/external/omg/dd/1.1/metamodel/DC.xml
+    errno: 1
+    ns: 424085549017333
+    denied: true
+argv:
+- /private/tmp/uml-import-dhiLMvnJ/resume-venv/bin/python
+- -B
+- /Users/steamtoad/dev/usecase-forge/tmp/stage5/writer.py
+- /Users/steamtoad/dev/usecase-forge/tmp/stage5/read-probe-retry/external/omg/dd/1.1/metamodel/DC.xml
+- /Users/steamtoad/dev/usecase-forge/tmp/stage5/read-start-2
+- /Users/steamtoad/dev/usecase-forge/tmp/stage5/read-resume-2
+exitCode: 0
+extraXmlRejected:
+  scope: /Users/steamtoad/dev/usecase-forge/tmp/stage5/extra-input-retry/external/omg/dd/1.1/metamodel
+  differences:
+    extra.xml:
+      expected: null
+      actual: 91d46985387facfd4696a47f2467ac2b909196d5c979ff265cd239f8ff0e09e1
+modelSets:
+  eclipse/uml2/model:
+  - eclipse/uml2/model/Types.ecore.xml
+  - eclipse/uml2/model/UML.ecore.xml
+  eclipse/uml2/model/standard:
+  - eclipse/uml2/model/standard/Standard.ecore.xml

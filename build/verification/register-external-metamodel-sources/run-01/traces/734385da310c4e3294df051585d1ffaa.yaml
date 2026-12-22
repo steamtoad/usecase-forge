@@ -1,0 +1,12 @@
+call: 734385da310c4e3294df051585d1ffaa
+events:
+- event: read-start
+  pid: 70206
+  ns: 424068777400166
+  path: /Users/steamtoad/dev/usecase-forge/tmp/stage5/read-probe/external/omg/dd/1.1/metamodel/DC.xml
+  fd: 6
+- event: read-finished
+  pid: 70206
+  ns: 424068783883541
+  path: /Users/steamtoad/dev/usecase-forge/tmp/stage5/read-probe/external/omg/dd/1.1/metamodel/DC.xml
+  bytes: 15648

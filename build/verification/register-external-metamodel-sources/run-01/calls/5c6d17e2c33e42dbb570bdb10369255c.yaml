@@ -1,0 +1,51 @@
+attempt: retry-after-interrupted-dd
+call: 5c6d17e2c33e42dbb570bdb10369255c
+label: retry-import-dmpe/OOAD-UML/profiles
+pid: 70495
+started: '2026-12-22T18:18:57.402426+00:00'
+finished: '2026-12-22T18:18:57.496090+00:00'
+argv:
+- /private/tmp/uml-import-dhiLMvnJ/resume-venv/bin/python
+- -B
+- /Users/steamtoad/dev/usecase-forge/tmp/stage5/retry/utils/import_uml_metamodel/import_uml_metamodel.py
+- --input-dir
+- external/dmpe/OOAD-UML/profiles
+cwd: /Users/steamtoad/dev/usecase-forge/tmp/stage5/retry
+environment:
+  LANG: en_US.UTF-8
+  PATH: /private/tmp/uml-import-dhiLMvnJ/resume-venv/bin:/usr/bin:/bin
+  PYTHONDONTWRITEBYTECODE: '1'
+  PYTHONPATH: /Users/steamtoad/dev/usecase-forge/tmp/stage5/hooks
+  REGISTER_TRACE: /Users/steamtoad/dev/usecase-forge/tmp/stage5/trace-e38bcfcce2404f3e8bd1a673b254a072
+versions:
+  tool: 1.0.0
+  python: 3.13.18
+  pyyaml: 6.0.3
+  jsonschema: 4.25.1
+producer: null
+stdin: null
+exitCode: 0
+stdout: '{"input": "/Users/steamtoad/dev/usecase-forge/tmp/stage5/retry/external/dmpe/OOAD-UML/profiles", "output": "/Users/steamtoad/dev/usecase-forge/tmp/stage5/retry/import/dmpe/OOAD-UML/profiles",
+  "stage": "complete", "files": [{"xml": "ECB.profile.xml", "yaml": "ECB.profile.yaml", "verify": "PASS", "publish": "CREATED",
+  "warnings": [], "warningCount": 0}], "errors": [], "manifest": "PUBLISHED", "documents": 1, "warnings": 0, "errorCount":
+  0, "status": "PASS"}
+
+  '
+stderr: ''
+report:
+  input: /Users/steamtoad/dev/usecase-forge/tmp/stage5/retry/external/dmpe/OOAD-UML/profiles
+  output: /Users/steamtoad/dev/usecase-forge/tmp/stage5/retry/import/dmpe/OOAD-UML/profiles
+  stage: complete
+  files:
+  - xml: ECB.profile.xml
+    yaml: ECB.profile.yaml
+    verify: PASS
+    publish: CREATED
+    warnings: []
+    warningCount: 0
+  errors: []
+  manifest: PUBLISHED
+  documents: 1
+  warnings: 0
+  errorCount: 0
+  status: PASS

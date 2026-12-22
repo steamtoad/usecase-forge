@@ -1,0 +1,249 @@
+change: register-external-metamodel-sources
+stage: 5
+attempt: run-01
+recipients:
+- resolve-ecore-metamodel-references
+- resolve-eclipse-uml2-profile-references
+predecessor:
+  file: inputs/stage4/handoff.yaml
+  path: build/verification/migrate-metamodel-source-layout/run-01/handoff.yaml
+  revision: 5e74f15029591060237b8a7fd6356ea444da440c
+  sha256: 09bbbdd4d55d805e5778dd71259e2faece9bd009643d8ccd7067a3e82c390b0b
+  snapshot: 4cbbac651d30fb357432eeae2b339a9a8e44849e16874cefbd23bee90d83f0af
+  checks:
+  - chains-verified.yaml
+  - semantic-comparison.yaml
+  - restoration.yaml
+  - byte-comparison.yaml
+ap08:
+  file: inputs/ap08/verify.yaml
+  path: build/verification/fix-sync-external-recovery/verify.yaml
+  revision: 71d0dd4cf71c64514eb1df3a1948842bc273fdb0
+  sha256: f3c4bbe59f10b40136406484094788e35199fd8febd76258c80dbab9de9a1866
+map:
+  path: external/sources.yaml
+  formatVersion: 3
+  sha256: 559d19f05121cfa90e59365e92152390c5d251f125fff4931dd55ff4c3e7a2d0
+difference: external-difference.yaml
+supplyChecks: expanded-verify.yaml
+dependencies: dependencies.yaml
+provenance: provenance.yaml
+imports: structural-imports.yaml
+umlDD: uml-equivalence.yaml
+umlDDCalls: uml-calls.yaml
+goldens: uml-goldens.yaml
+semanticComparison: graph-audit.yaml
+retry: retry.yaml
+snapshot:
+  archive: candidate.tar.gz
+  sha256: 2c60afe9720365d1eb22be5f9e44b663793cd7724404ab37828fe1aed5d491e7
+  files:
+    external/LICENSES.md: f28701f8915e374df4e94ae1100f5199c3b35f8996be4e4607534d0afdfed05e
+    external/README.md: fd38fd0eb4f8fc22ffa1ada4294ea9b338ae1d0744f5066dad181ecd2e2d3804
+    external/dmpe/OOAD-UML/LICENSE: d9510f7b34ade5435cc13a059c49854887e587e645d05078c33a9918c3a475fb
+    external/dmpe/OOAD-UML/README.md: 26a9a986d598dc8ac17ce27627f2012ee92d9b3ff4fc1a1ff31c10b36c35d0aa
+    external/dmpe/OOAD-UML/profiles/ECB.profile.xml: d70af5a0029d77ef6796766c3079c93848f914bc1f7c014cb5764a275ce0cf69
+    external/eclipse/emf/LICENSE: 721c2da257578bace3332b14d8ea06643d7d26753e7ef25a837b4e904edc0bf5
+    external/eclipse/emf/NOTICE.md: 61da5534f81a07d766d8479d51368ea98d4763e5b10ff70d946470588d887195
+    external/eclipse/emf/ecore/Ecore.ecore.xml: 4ef00e244eda85b2da8670bb5582eb7c8d762d459e3e2c834b228384733c0aa6
+    external/eclipse/emf/notices/org.eclipse.emf.ecore/about.html: 1479f2c849ea0205bf70cf21939337b98f3b0478b97ebfaed1979ee0a010e1a1
+    external/eclipse/uml2/LICENSE: 0becf16567beb77fa252b7664631dd177c8f9a1889e48995b45379c7130e5303
+    external/eclipse/uml2/NOTICE.md: 11a77f92febd1900da79af6c3d0a3b27ca4ab7f78ca2da7da5e2e123342b8458
+    external/eclipse/uml2/libraries/EcorePrimitiveTypes.library.uml.xml: 788b295e17c7609431280dff321fb4aa215480be476df15ee8e3440c2540b88d
+    external/eclipse/uml2/libraries/UMLPrimitiveTypes.library.uml.xml: b0ef5a2c04e118a25120e7f64fc9a0efe25754de10f702f3cb91e873154509d0
+    external/eclipse/uml2/metamodels/Ecore.metamodel.uml.xml: a303c8833c716948202a35fda0ca5f1135e10f7f81fcb23013ba1941620f6ac4
+    external/eclipse/uml2/metamodels/UML.metamodel.uml.xml: b6bdb65bc091e48b62c65eb582d80e09919beaf6184390d0beeaaead8ccbf790
+    external/eclipse/uml2/model/Types.ecore.xml: 9be649cf32f3257d2373ce564d85a24924a6d1268da849b10bdb0e6461888ac8
+    external/eclipse/uml2/model/UML.ecore.xml: 828319314971aacb608a5cd0a276ebd19e5805d3bdfbaf75b7c20eaab44e76e2
+    external/eclipse/uml2/model/standard/Standard.ecore.xml: e77a3d0d161137cd590797875c05f95f5a0a40d1ea80a9f03275d53fb99b49de
+    external/eclipse/uml2/notices/org.eclipse.uml2.types/about.html: 46b9d15a60724e54d90a3dcec2b2b01b22cd31d935d3081db7a644269eef31df
+    external/eclipse/uml2/notices/org.eclipse.uml2.uml/about.html: 46b9d15a60724e54d90a3dcec2b2b01b22cd31d935d3081db7a644269eef31df
+    external/eclipse/uml2/notices/org.eclipse.uml2.uml.profile.standard/about.html: 46b9d15a60724e54d90a3dcec2b2b01b22cd31d935d3081db7a644269eef31df
+    external/eclipse/uml2/notices/org.eclipse.uml2.uml.resources/about.html: 46b9d15a60724e54d90a3dcec2b2b01b22cd31d935d3081db7a644269eef31df
+    external/eclipse/uml2/profiles/Ecore.profile.uml.xml: 327c2c73e07a1ddeff172e0ad167c2224accb46d5b16942a57e329ae8c171ac9
+    external/eclipse/uml2/profiles/Standard.profile.uml.xml: 85825e72ee2ff95c48ebb1eb6adbf2fb51b03521d69cac39c64a752acad234f7
+    external/eclipse/uml2/profiles/UML2.profile.uml.xml: e5a094dcb2e037099fb156f46ae80923bb6aa38f36ef8a4294fd8d4ebfd4704f
+    external/omg/dd/1.1/metamodel/DC.xml: e6fc3b4aed32e8a9b07a4188c14f693fa3e52b01e25619d7741d3fcda7459066
+    external/omg/dd/1.1/metamodel/DG.xml: 4468bb4e733dd2d184cffbf9dc88b1779535291492abb447d6f1b6c1bc547551
+    external/omg/dd/1.1/metamodel/DI.xml: f421d673d13fcde22781b2f12a8887af98cf5970b9b910aca13d8b20f27812d4
+    external/omg/uml/2.5.1/metamodel/ptc-18-01-01.xml: e8166c91f51b8a0c015a90101b83d2249d03252e9f9a500a6511654347804f21
+    external/omg/uml/2.5.1/metamodel/ptc-18-01-02.xml: 62d12217fcd26037fc917709e2a896600af574efd6412c110e2a711395a69849
+    external/omg/uml/2.5.1/metamodel/ptc-18-01-03.xml: b505ebdee791f857da838b5be3394ebd9a857fd044a89625cb71f56badb867bc
+    external/omg/uml/2.5.1/metamodel/ptc-18-01-04.xml: 5ac8d9414ccfdbca156fc33aeb45b5a36502c33fea391a0fa8bf7b8b1529124c
+    external/sources.yaml: 559d19f05121cfa90e59365e92152390c5d251f125fff4931dd55ff4c3e7a2d0
+    import/dmpe/OOAD-UML/profiles/.import-manifest.json: 9ff435e0ee7a91a4cf3f86d1b0e0f879aabaedfe1bb58174ce52525132bc04ff
+    import/dmpe/OOAD-UML/profiles/ECB.profile.yaml: 13a5bcf5206743df8e39ae76d29a9a114fcf1899b7c896d456b5fd593f585f06
+    import/eclipse/emf/ecore/.import-manifest.json: 72945d236e872b2a752f5f64015b24330a4bb4c0cdae0f03c68ddaeab2102fcb
+    import/eclipse/emf/ecore/Ecore.ecore.yaml: f43a1e8705addf34743518a090f325d7514f59a71f3d543c833da65cc84ae823
+    import/eclipse/uml2/libraries/.import-manifest.json: 24ba3263585d241e103367e768910113051e1f20ab4d4d0d0336aca84b9c588f
+    import/eclipse/uml2/libraries/EcorePrimitiveTypes.library.uml.yaml: 7705184aca4f449c4ebae8e48169d070903155ace321625e88eaad9509aee795
+    import/eclipse/uml2/libraries/UMLPrimitiveTypes.library.uml.yaml: 2ee6c5250edd08928508270c405f837b40891cda67d0a76a98d61cb49632a3cb
+    import/eclipse/uml2/metamodels/.import-manifest.json: 7236da8a3edf5bf0207e19b16ae6f359ef0193b305e799e305aa4aa6defa2e38
+    import/eclipse/uml2/metamodels/Ecore.metamodel.uml.yaml: d5c1efd622bd10a55e9b1ae0b3ed483c42592c2420c8806f7242c7ec9d383875
+    import/eclipse/uml2/metamodels/UML.metamodel.uml.yaml: a332ec3a673e72dd684cd050899e0dbed4047c15eb2f7d540eda766fa7aac1e1
+    import/eclipse/uml2/model/.import-manifest.json: 699deb7d828e80693be04b299896f12d2b28ddb6c34b38fdbe3ce9b1114c8e3d
+    import/eclipse/uml2/model/Types.ecore.yaml: 3cb33f6a0eb3db88f30a26615b5848291a4f1194462a7e22af08e7ad19164625
+    import/eclipse/uml2/model/UML.ecore.yaml: dc7043700c4d59e79d815f9d72747a0e878b3e40a95d5400ffe08b8efba5e2fc
+    import/eclipse/uml2/model/standard/.import-manifest.json: e51407d8bc0b05818007b36a9a67b348807300540bcb58f8ba0420dfdf97f33e
+    import/eclipse/uml2/model/standard/Standard.ecore.yaml: 0aedbcc4c312f0d3863d8137ee5cdd91ceda96c438acf08d4bc0202b8b94e028
+    import/eclipse/uml2/profiles/.import-manifest.json: 35819fb28eeb114e60651dad124f4702fc2944499f63fa121f595ed5e0746b55
+    import/eclipse/uml2/profiles/Ecore.profile.uml.yaml: 087bfe750dbdfef3f294b696ecdce3360d2041635cc37dd456c447b4a6bcdf23
+    import/eclipse/uml2/profiles/Standard.profile.uml.yaml: 42d7bc1ac6a9b4e94c44d1d2c75243429137669c3e0b0a2d0293c9aa136cdcac
+    import/eclipse/uml2/profiles/UML2.profile.uml.yaml: a9fddaf10e41095665ce59a62c62261e3fbb35e64beb9af3ab9376b557b7d94a
+    import/omg/dd/1.1/metamodel/.import-manifest.json: 25e9a3d4a7d05489f939de98bdabbb86a5f96994cfa3dcb4afc141ff8826727c
+    import/omg/dd/1.1/metamodel/DC.yaml: 047c033a1e42bc07d1177fb2206f54e999e0d5b804d950d520e923ea44f1f5f6
+    import/omg/dd/1.1/metamodel/DG.yaml: 1764fb698399fa04596770bda2ad0e5cb449d19fb0847507d8dfd53e6083e0b6
+    import/omg/dd/1.1/metamodel/DI.yaml: 19e764bd7d6fa224912d1e734e6674f249cac9e99a58fc91e8cfa4fb0e5ac3cb
+    import/omg/uml/2.5.1/metamodel/.import-manifest.json: 8aa7fd1781f381de1d5819a8abc4b9231327ef23058133b2c130641cb0b36d46
+    import/omg/uml/2.5.1/metamodel/ptc-18-01-01.yaml: be2fd5f51043e33ae2cd79b98fd4fd1db6d289c05920e9da4e46b02b5a36d392
+    import/omg/uml/2.5.1/metamodel/ptc-18-01-02.yaml: 4f99c87b1e252316b4bb732398be7afffa23720bb9bf05fc19aa865f766bc450
+    import/omg/uml/2.5.1/metamodel/ptc-18-01-03.yaml: a82c73d9e80444a21ae16a1f452e73f06a39c05b26fb4457f5a4a921be4eaf55
+    import/omg/uml/2.5.1/metamodel/ptc-18-01-04.yaml: 620391f6978ce71160e55169649548463787969c1796af7c9799db996cb14b34
+    inventory/omg/uml/2.5.1/metamodel/attributes.yaml: adbb43e5e5e6ad953c22b471aae232740da11eacf38c42f7a990ed629b7b1f56
+    inventory/omg/uml/2.5.1/metamodel/constructs.yaml: 2ad2fec8ff7f4e4d2615ec8b4da2d87527406844a3a5f411585a486be20fb8ee
+    inventory/omg/uml/2.5.1/metamodel/containment.yaml: 5debf168cce8a13133eac5fdc4cd4f172e7f2b19571274d5483e4ce3b698520d
+    inventory/omg/uml/2.5.1/metamodel/examples.yaml: 5f8e0a4cf3bfaecb1e3c0653fe80df46b7c0727204b835035f57d5b4b6e11dbd
+    inventory/omg/uml/2.5.1/metamodel/relationships.yaml: 439455808492bd22bdf2ef66d0b7ad9380f74ec6474c5d70c88403ab8a748f9a
+    inventory/omg/uml/2.5.1/metamodel/statistics.yaml: c6f0799e633704c6733581c5f246f968c1bf90e1f5aa5ad78466ea760ed040d6
+    pyproject.toml: daf5dc46dc4c06ed59870b61d60f943bd00b1d0c048a2aa1d06c3ef68145bc29
+    resolved/omg/uml/2.5.1/metamodel/references.yaml: a04d2a1c037be129b3808d45211e3e2e6c9a45d5657695c29528a04cf9846b8c
+    test/import/omg/uml/2.5.1/metamodel/ptc-18-01-01.yaml: 428aee00e2d2636ab5d20f960b4a3bb0f2e3b0595720e6ed779b13ba2c88a257
+    test/import/omg/uml/2.5.1/metamodel/ptc-18-01-02.yaml: 4f99c87b1e252316b4bb732398be7afffa23720bb9bf05fc19aa865f766bc450
+    test/import/omg/uml/2.5.1/metamodel/ptc-18-01-03.yaml: a82c73d9e80444a21ae16a1f452e73f06a39c05b26fb4457f5a4a921be4eaf55
+    test/import/omg/uml/2.5.1/metamodel/ptc-18-01-04.yaml: 620391f6978ce71160e55169649548463787969c1796af7c9799db996cb14b34
+    utils/import_uml_metamodel/README.md: db171d78d9cd1c20d0fab431ca88ed997a7637980f732df3f1ef26ce460f93a4
+    utils/import_uml_metamodel/import-manifest.schema.json: 95452f566f9275050a961fe1811c3a1894b0424050969c82fa49bdcfee880515
+    utils/import_uml_metamodel/import_uml_metamodel.py: b9fd94fd2e10d886804e5f452d9d1c2fe80fb83423414e004cf9863aeaf7ab09
+    utils/import_uml_metamodel/requirements.txt: a25155d17c235bf2cb3eaf9394b2aeef3e888cd47b542ee66f42a8e53b45a336
+    utils/import_uml_metamodel/tests/test_dd_import.py: bca8384c9cbfcab7b37495a5e44279384041cdf5b57022cb4277b8edd0b325fa
+    utils/import_uml_metamodel/tests/test_document.py: b0295516b6da9230c652c0e2377983c0fc6bcf853fd30d52356492eb7e2e82d5
+    utils/import_uml_metamodel/tests/test_manifest.py: 96b89c43951408af5cd89b6f93f75c271c481bae119324e86fdb2cf4ef98b65c
+    utils/import_uml_metamodel/tests/test_paths.py: eb303ab3498f887cccd29dd05b2377599120f09918f7070f3f6b479c9ce51249
+    utils/import_uml_metamodel/tests/test_publication.py: 59fdb33e0a2ac8c24d7b64ad95f467403a10f3785466393a79fc971f86efdd7a
+    utils/import_uml_metamodel/uml_document.py: 420878383ce01ccd5b4b46dde0e250377a9fb13b5534085560ac86ff9d4fea00
+    utils/import_uml_metamodel/uml_manifest.py: 44d66dd31352dd4bb38758a63ab3b4ca3a3af1643a369686d1b76a84e932120b
+    utils/import_uml_metamodel/uml_paths.py: 788177ae19aada8b1eba54364d297d6e1c3934a7f899e291e54a19d37dcb26cc
+    utils/inventory_uml_metamodel_constructs/README.md: 5b2547d7f9de11990a30031139fc531594e5bf04ab8909e0c8f564ee58a351da
+    utils/inventory_uml_metamodel_constructs/catalogs.py: d01ab3bd80d33f01dc1f5318461b09af9c5ef2e80207d8e185ae9b3c7ee8ada3
+    utils/inventory_uml_metamodel_constructs/inputs.py: 58fe570e80096785155ec8d761e0d42462dc31d694e1f33c0ac91b3b33a55078
+    utils/inventory_uml_metamodel_constructs/inventory_uml_metamodel_constructs.py: 11975b4fc5f39f2086f25bb48157d29a3d7196970de4cccb4dc73fe68cdb6194
+    utils/inventory_uml_metamodel_constructs/publication.py: bb1d9a0dfdd9cddbbe2b217bf6516d1b8d48b2c6afae42898ec44240728cb09b
+    utils/inventory_uml_metamodel_constructs/tests/consumer.py: eee26c7e789bdc8d29deaf859365f15f70f4826d6f2f7d9e0057fd0843c4f3a1
+    utils/inventory_uml_metamodel_constructs/tests/stock_audit.py: 1abb1e9ad7c041407c4ca67d7bdb4825df56701af62439a596a10d5bb4fe1739
+    utils/inventory_uml_metamodel_constructs/tests/support.py: 9f2dfb7a59195d6e24a2a4570539deeb60d182213f558d26b6b2e2900ebf63d3
+    utils/inventory_uml_metamodel_constructs/tests/test_catalogs.py: ff6135773b4432cdcc8854fb1bc60e808df6e3153c877eb5b00a0e7f36f3bba0
+    utils/inventory_uml_metamodel_constructs/tests/test_concurrent_sources.py: 3d3590d94f56f50538c08c9ea21e37fa0119a366a462a32ce128cf8a760a7433
+    utils/inventory_uml_metamodel_constructs/tests/test_consumer.py: 0ecfcc6ca9305914950d5680474a44ca47dd509324284d6b9108af95caa614e9
+    utils/inventory_uml_metamodel_constructs/tests/test_inputs.py: b4b3844fcfd22cce8ce1d1111aa62200882cb713bccd4c8d238f4ec2e35e67de
+    utils/inventory_uml_metamodel_constructs/tests/test_publication.py: 0f6bf2b2421a53b5e915222843387f81e97d66a5e2db280c7ba7913b7db9afd1
+    utils/inventory_uml_metamodel_constructs/tests/test_stock_inventory.py: 0fb385f69ce47fdc9ae532fe75282636b402bb33fe14d4907cc865175f9050ca
+    utils/inventory_uml_metamodel_constructs/verification.py: 5b671bccc078ba8d2341349e085f62575f8e0bf1d58a0e2b0710619ccb5211e3
+    utils/resolve_uml_metamodel_references/README.md: 8d5829bcf782ff1ed4ae9b3bb2fbabf1dd7990b7462f9babdf662078f474f1f4
+    utils/resolve_uml_metamodel_references/common.py: 1139194f689cd5be1780aa8264c113926981ca77a3a500f815d7fe17ca2948ca
+    utils/resolve_uml_metamodel_references/profile.py: 19943e01768b4da46a2f95c38e469cc7b1dd93c73a49ecf489425a852b50451f
+    utils/resolve_uml_metamodel_references/publication.py: dc25d3717b20e6b961140f3c5244db525daffdd219241799c9e8ec917ef4b52b
+    utils/resolve_uml_metamodel_references/resolution.py: 16b6f1edcb0fb561b0b38d6d23c939f63ee78101aebde4a40f8971609252a6ba
+    utils/resolve_uml_metamodel_references/resolve_uml_metamodel_references.py: 9144689707851a5eb8345dfe4779afe9b58fc55e110dcb5c3945d9c76345a080
+    utils/resolve_uml_metamodel_references/rules.py: 81435e9b202711b28e29054ad95124156fd2f68dff67ab175b8daa6d47cb0011
+    utils/resolve_uml_metamodel_references/snapshot.py: 58d77f1ece4f2ac4397abc6072149f3227812b7d39f0f1815ad7cfc1d2331465
+    utils/resolve_uml_metamodel_references/tests/consumer.py: 0934f11c1f79a9bf3b4104734cb02f4a856043b4a925d1414349c6732b81d6b8
+    utils/resolve_uml_metamodel_references/tests/fixtures.py: 94693c25a2ae785a04b825de132580337e422b656975db4e6df50bae63deef4e
+    utils/resolve_uml_metamodel_references/tests/test_concurrency.py: 91c1b901f01499d3cb2abb5454ff3156a7b1672e24ec871f2c6659d5074ce128
+    utils/resolve_uml_metamodel_references/tests/test_failure_boundaries.py: 0768e1de6f6a5cfa6f103fa5fe1570e35e99696a85d03aa04252b45990b6bd11
+    utils/resolve_uml_metamodel_references/tests/test_inputs.py: a8e63a89af0644997678eb8aefe4f18841985fa00f643101b7c6d21c0b8e137d
+    utils/resolve_uml_metamodel_references/tests/test_profile.py: 52917686066851b2fdea2e4d43e774efbf8245855b26d9cc9345a6223c3b2410
+    utils/resolve_uml_metamodel_references/tests/test_publication_and_consumer.py: 167381033ad5249897369f900e08233656404c5d6ed726241b71191ba9552dea
+    utils/resolve_uml_metamodel_references/tests/test_resolution.py: be2fb857703d70f9c9fb11405e57997bcd95d06563df90fb6ebcd8704bece536
+    utils/resolve_uml_metamodel_references/tests/test_stock.py: a1c5f9d57e31e432ad29e0649f9dac3f74d1f4702a8e280544f8956880f670a5
+    utils/resolve_uml_metamodel_references/uml-2.5.1.yaml: 4a00963345ee5d87ae97dac12412a395e27bc83074216cabdca5b27749033ece
+    utils/resolve_uml_metamodel_references/verification.py: 670bca6af9b4b1d83146c6da7089d37e1ddc08704b36ebeea1d2a87ed222c3a9
+decision: PENDING
+evidenceSha256:
+  calls/0100e90e68a94c058e63c6b3cb1defb4.yaml: 0293cbab8a763e9d90f200786d29e331dd75139176eb068c99c06db172641dfd
+  calls/01fa2076a514457ba68865cc669b8889.yaml: 25173379a08bdaef626cd0935628c9aca3af075de0449c3048d5d0a2a9bfb1b9
+  calls/040f2e2805bb49dc8766192ed07d676d.yaml: 6b394be46a67c111f32ef27ad42e657ea8692aae65c64a2ec3059534518b7cda
+  calls/1189ea5c1d254f9982e355a26389680c.yaml: b7d7187b0e9194cc38ef4c240ec70844cfd9d5a275cf57ed1897ecba7945e509
+  calls/13934027047a435587a4c016ca335a98.yaml: ed30484116c897c2feafd431f69701adade7ac40e657866bdd0939cb54362c71
+  calls/197e5ef875e64a4e9418a42681378626.yaml: 073215640d74fa7b2c0ad040f4683c1d8c8ac64c45243266157f834dfb718095
+  calls/1a7df009fd4a4adf89eaf8a7ba876c7a.yaml: c999a9891f9ba26672df64582a7a5a6f9e82dc7a8f416ab5d2452bc67cd818c1
+  calls/207fc36819d4488bbf4830739430fada.yaml: e855c88e81017c5d21b20a75c0f623881205f39cc86c6e37cd700e3e76035d3f
+  calls/24ffa5a8b6e1444a98b1d5c8c7c757e8.yaml: 4ddb116e701274fbc175bdf4b74aa651f3be478d91e5f2dff1e73fe5bed6020c
+  calls/287ef98b9ee0443692f1513915773dc0.yaml: 52131f0cb43ddadfcb1a8de563f945100bebcf77b29b9f9e3edbabb0bc2dca64
+  calls/314f115842f94c369259c2630fc8a1c5.yaml: c0720262b9c5edd6ddc25f8fddbbfb94e126caa999dd8e9f1e43af057b88025d
+  calls/37d034e031bb45a7bab82228786c6a34.yaml: 2c7ee909451abcd2b2e80dc37ac22dacea6941f1869ab4ee5dbf65d66810a8b0
+  calls/38ecf526963748ce9b8563bf078fdace.yaml: 4022bdcd0179ccee5baf5322714f32ebcc4b4f061accf1eb92486c2a4d6a0d84
+  calls/3961e676be5440159d3359ce1d5d851a.yaml: 15a8720c534b164ee7e10e414808bafd6df0835a8034d76eb58dc3bf4a7ab6e6
+  calls/3cd7cbb051b7456d90cbe18619f9dc95.yaml: f9bb8f0cea73cc5efcb38050998d91f5786bed0b99b1143e8a0c6ac719024f77
+  calls/47e4003d26a04facab7cc7714f5dad83.yaml: cd6934e39b82ecd165bb958f42cdf74c592b565d35d7a7263884bf92ab0c8dce
+  calls/5b8d17c8cabb4247900e97bddd256d40.yaml: 4c2f59accfd89cbcc22bcaebd0ff9cba9f09360750f4a95f3f192c028997f96a
+  calls/5c6d17e2c33e42dbb570bdb10369255c.yaml: 6429817612590366228b2bfc0970228d394998169bc1fe515c7871c4664a2f0a
+  calls/5ffd3460f8af4837bf5cb5f110565edc.yaml: fc2ef467835a60a6107a63a69178691eab8883723c139b82c7090a489437b8cc
+  calls/6b23092645c2415ca18f58a4c15b34ee.yaml: df0bfb7478c6aa4f936f49a79c6e79e9e57f3a101ae0e6e7723a04e184e4c281
+  calls/72b8d117f3e043fab910f042efce559b.yaml: baf707c6d06ecc9638a71edb6b9ef70757b2b7a9f15eeafb72959f16ba59bb7a
+  calls/734385da310c4e3294df051585d1ffaa.yaml: 582153b69967ca0b154ce2062b3398beef3207a8bcfe03e4c80d63cb7ef12c2a
+  calls/767313115fd04ca78c3c1fa883073cb7.yaml: 240210d107695a946a4ad6b0782c8978dbb3d3485c7238a51790821026a9088e
+  calls/801da7d3f7574ecbbf940a37dd7bd6b6.yaml: 595954c3a9d8affc1f3852e983517b0a25975a246f9b6b6e2a0510fe0aa6cad8
+  calls/934611725dbf4061b237b1ed4273620d.yaml: 4b8e344df684210bbc53a242dc26e7ca65bbb5aedb308034868eca57e3e78a9a
+  calls/9a1d5f1a1e03433ab00901fd42668118.yaml: 664185b7b390c817ce36e41ac4dfafbb406286f3d4fd0471fdecb57cd7e4ec66
+  calls/a2f5103fd1434161b2ffdf1940dfb28b.yaml: 2e26b02024c0bbb13f34ed20dc8b71cbea4fc45e7e4152cc091357e0e3e9b8ba
+  calls/a7ca8612fd1443898fe81c690bfc34e9.yaml: e7bf9c802f9649ccd916ed85bc9d9525f0c84139a267c954b0115206e7fcf775
+  calls/bf5cfe0ca0704693a2bfa33d2ca9a87e.yaml: 19d3bd59d1f53976e639d5af39513e970cb09b65e4de9be57e84327a54cb1c9e
+  calls/bf6fad03a03c4c4db2bcc49841d66192.yaml: c679ee36cd3c39491758c76e7bc6dede977b5885e50c31c4dd481a7da8671595
+  calls/cbb34a254a4d4c039683128c74392da5.yaml: 4bfb45acd34f8ad531cdbe4b6f683565e6cc677b20d0393c0ba76a629571961b
+  calls/d14a86af39b24a08982ae9c36b20e2ba.yaml: bfa351f0e3977657bac8d2fe1239e2996d6add4a9f043046c182f34efc3070c0
+  calls/dba8d363084b41319b3dd3a7729de90a.yaml: b9992b78bebb1c2c02eceb17fec383f2650504216fa73bf3211cea4fe2d4da9a
+  calls/e13225540bba476285cf98225e969289.yaml: 122bbba7a391d3e965f7f563619716b989a9c92f1139ea8518d0acd206a52107
+  calls/e6f82da0bac74e2091e43fb40aa03b93.yaml: e8714f67a6e0c177f9a58237d0887648c32aa0b021f2530bea39547bc5cd1636
+  calls/e730b8b1de7e4852b142d9d4eea64bb2.yaml: 298ff7e5411f7a65f342326d6274d606910cb57d31668b88c6f1ccdd0eba68f2
+  calls/f0a465c1051f4199a20303ab8784e2c2.yaml: 411419ca17ddc07a7dcb85aa22306fb1914550630d7ee7427b9f3ebfcee90c75
+  calls/f0ee2e84306c4d65a4a618011fbd842c.yaml: e130ed1870f10e48ee6a3843b30c1f5b4b1e9965f24f95176788e4160a9ea32e
+  calls/f8c2019a956d4a9c92933b4fdc8a9d71.yaml: 1c44d7f53d1459c72829d03cabd8a60e9aaade1abbe2cecbe7cd591dbb6b9483
+  dependencies.yaml: 9d1300a63269ae81db392d905953cc348bc02d08b210c053f0d8d569ea3d9d97
+  dependency-probe.yaml: 353c7753341fdb6a44e1b33ef530fea5c0aff38fa18c9ddf8c534d1a51fdaeb1
+  entry.yaml: 060da3bf2f9abd82546dbf5bd0f56ed64a817fd9c884d83f33eba1061933a5d4
+  expanded-verify.yaml: a0e1c2f66bec48c0d9c2dad033e0eb8102b16890be054836c94788ddcfc47069
+  external-difference.yaml: df3e31012eefb46b8c2635b38117c67b53308d1cddf3790851d6db8b5e354f2b
+  graph-audit.yaml: 2a4e85a1e29f9ef7f5eea44ded978103b062d9681216f35e127933f75f085e1d
+  imports.yaml: e7274a2187b9fd8cf7815eb89a980ebff063d65ee429ca3719079ae96c6be0ae
+  inputs/ap08/verify.yaml: f3c4bbe59f10b40136406484094788e35199fd8febd76258c80dbab9de9a1866
+  inputs/stage4/byte-comparison.yaml: a43e155f112f4abc5e93e1782c03d2ddb2e561413bd4faa383ee5191565c8276
+  inputs/stage4/chains-verified.yaml: 6797a0c3155a49cdd7f9986f973e2f61763f30dedd3f8ce869d1f0187fbbc799
+  inputs/stage4/handoff.yaml: 09bbbdd4d55d805e5778dd71259e2faece9bd009643d8ccd7067a3e82c390b0b
+  inputs/stage4/restoration.yaml: 2bcfdd25b3385f832dc4857fa41e4e82cd88f9cdd3f5a35557dc523da31664a7
+  inputs/stage4/semantic-comparison.yaml: 7f12642a985e3da5e3f8ca6c3bc6e02d1400aca98631f3295957c4359b275609
+  interrupted-receipt.yaml: 87bf0c01cd6aee32f8ffc5f675201bafe1389c926d2832ed406ed2900d31987c
+  isolated-inputs.yaml: 83fa61bed054da6c11808bf231e1d782b9ac7ac1040f96b47bc418ae05afb74d
+  manifest-pairs.yaml: a1a5eb1e81f92b1e074cbaf68c01cbf93c18223833b9c6b511049efbc7842995
+  manifest-probes.yaml: 89ba41615f436b2de9a60c72e45b3b7ccc60a94f0614897d84a9c9a8b68b7e23
+  prepared-verify.yaml: 74aefb035afe2cd003102b460fd2f849d29fdcf4cc5292e7023e2f3248e86bf1
+  provenance.yaml: dbd16cfc688e49e92fc28dc84db64a830f139104700aa5fb3e6b014f4542a539
+  read-probe-retry.yaml: 6fc8a24f0713b18879da0ac7e9e1e177c8f539e233c3125d9552421dc85950b1
+  read-protection.yaml: c8d5a0e173165982be032e2d95c4618cfcd0a4a5bb30bdc5805f8089e43f16b2
+  rejected-imports.yaml: 03c2ed1609035df4ccb8de333e5de986fbee9b67750397e6388711f7f33514e1
+  retry.yaml: 9275eaead39286d81609d4f0e72e5ae0c8246a291cb7eb1c88b56462a5964ecf
+  structural-imports.yaml: c4666f607d49a1c14aebe41f8b232dcd753d6f0a6dc64e57246dac8e4b829bb2
+  traces/0100e90e68a94c058e63c6b3cb1defb4.yaml: f1dfa5e9a44121738dc7f62b9cb6ae5a96dabdb7c6e1459b0375f2ad982c4564
+  traces/13934027047a435587a4c016ca335a98.yaml: e2d37c68febb1ccd1ee384799f0d01dbea0f39efa36c6cb6ef759d29a105d165
+  traces/207fc36819d4488bbf4830739430fada.yaml: caca090bb64fd1fdbd619f787ecbcd22ee163981694590a3b4e7bca3cc064f49
+  traces/24ffa5a8b6e1444a98b1d5c8c7c757e8.yaml: 821d44bb25c19f6a65215c4c99dabdb94f165fb14b061cfc0f74fa090f512a10
+  traces/287ef98b9ee0443692f1513915773dc0.yaml: a82a65455db072369cc46fae8a1024ba64a63798e48b0e859e6396bf95512d28
+  traces/314f115842f94c369259c2630fc8a1c5.yaml: 98da557337e5faad1c341d85d76899415d61fcabec56994e4f8ecb6385f4dbf1
+  traces/37d034e031bb45a7bab82228786c6a34.yaml: 1e395ec09f95cb564203ad4ff63291c5fbbdb895e90a1fc575414b1975aaa040
+  traces/38ecf526963748ce9b8563bf078fdace.yaml: 7be5142f72022d61d96db44fb99b2b4717144af29f8032108d8a062c5269dac8
+  traces/3961e676be5440159d3359ce1d5d851a.yaml: 06b9c752902c043640e0c29d23cd899634d343dab708acde897d05bcc45302df
+  traces/5c6d17e2c33e42dbb570bdb10369255c.yaml: a5aff209ce4c67c909b7fe148b3885f9602005ad754a82d4bb63ab51a68ac9fa
+  traces/6b23092645c2415ca18f58a4c15b34ee.yaml: 3d8d4c0147461b4705beadd7c570da690b33054dcc800289826e336869c4f7af
+  traces/72b8d117f3e043fab910f042efce559b.yaml: 7cc07d9e3f6d193397555b6748334dc5ee1a2c7027f7377c362f611ca28be65b
+  traces/734385da310c4e3294df051585d1ffaa.yaml: 88d14d54f20f88a4fbf2c3bd287e785b9dac6a6e024b580d4a072168727c0cd4
+  traces/767313115fd04ca78c3c1fa883073cb7.yaml: 1c5af3865ebf8cfeac3233fa9e8dc60897fe6da28d72c5f298fa7a7619786478
+  traces/a7ca8612fd1443898fe81c690bfc34e9.yaml: 8efed3194ff68f317fa115e7560c0ffc725bd9ff9ad7eaadcfaad8780eedd51a
+  traces/bf5cfe0ca0704693a2bfa33d2ca9a87e.yaml: 7a929e077712f00ea2e1efb7bcdb2d07913ec28426ae2c6fa1a7909ad5ce9e1f
+  traces/bf6fad03a03c4c4db2bcc49841d66192.yaml: 2a335e492e76ec941d144347f46adc1a2ca087815db665966232d69d84070c0a
+  traces/d14a86af39b24a08982ae9c36b20e2ba.yaml: aa2d113332a6da954310ff633e33a63783872a61f7f615b911169d40888f2ed7
+  traces/dba8d363084b41319b3dd3a7729de90a.yaml: 76a0130814bf4cc61a9212f4464a29366060c297e897cc279e87b3d693e6f220
+  traces/f0a465c1051f4199a20303ab8784e2c2.yaml: f2da1e8f1baf136f64e6fb2ff5616bfc9796c8c0c25be8777ea763ab27db3b25
+  traces/f0ee2e84306c4d65a4a618011fbd842c.yaml: 8f530e17e99882613cf6178a78f79323add4ffd8822d6485363cdcda10c4698c
+  uml-calls.yaml: de636594f3db30f5f9e06235519ff4b2dd96fcf2c34e2a52a3e156a95da25e3b
+  uml-equivalence.yaml: f9a1efb96463b050c0af8142a046abf6db6a35929f7f88e756867c73e45618af
+  uml-goldens.yaml: 23dc7d1e7248099019cc6965215a36ba0e6bfa7f02462d28e9524be46e2287ac
+  verify_handoff.py: 48dc8ad6e2f49028fa98b4f7790d632a04aebd0fe0a5277ef43c6b7bd4af3019

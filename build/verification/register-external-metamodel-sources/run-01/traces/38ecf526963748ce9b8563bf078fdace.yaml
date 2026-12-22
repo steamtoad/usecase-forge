@@ -1,0 +1,23 @@
+call: 38ecf526963748ce9b8563bf078fdace
+events:
+- event: rename
+  pid: 70258
+  ns: 424087760428166
+  source: Types.ecore.yaml
+  destination: Types.ecore.yaml
+  sourceFd: 5
+  destinationFd: 4
+- event: rename
+  pid: 70258
+  ns: 424087760595291
+  source: UML.ecore.yaml
+  destination: UML.ecore.yaml
+  sourceFd: 5
+  destinationFd: 4
+- event: rename
+  pid: 70258
+  ns: 424087762180708
+  source: .import-manifest.json
+  destination: .import-manifest.json
+  sourceFd: 5
+  destinationFd: 4

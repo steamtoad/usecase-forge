@@ -1,0 +1,65 @@
+attempt: run-01
+call: 24ffa5a8b6e1444a98b1d5c8c7c757e8
+label: import-eclipse/uml2/profiles
+pid: 70260
+started: '2026-12-22T18:15:40.731176+00:00'
+finished: '2026-12-22T18:15:40.877205+00:00'
+argv:
+- /private/tmp/uml-import-dhiLMvnJ/resume-venv/bin/python
+- -B
+- /Users/steamtoad/dev/usecase-forge/tmp/stage5/expanded/utils/import_uml_metamodel/import_uml_metamodel.py
+- --input-dir
+- external/eclipse/uml2/profiles
+cwd: /Users/steamtoad/dev/usecase-forge/tmp/stage5/expanded
+environment:
+  LANG: en_US.UTF-8
+  PATH: /private/tmp/uml-import-dhiLMvnJ/resume-venv/bin:/usr/bin:/bin
+  PYTHONDONTWRITEBYTECODE: '1'
+  PYTHONPATH: /Users/steamtoad/dev/usecase-forge/tmp/stage5/hooks
+  REGISTER_TRACE: /Users/steamtoad/dev/usecase-forge/tmp/stage5/trace-6c6ed554f5744dcb9cfc86280bb0d5cb
+versions:
+  tool: 1.0.0
+  python: 3.13.18
+  pyyaml: 6.0.3
+  jsonschema: 4.25.1
+producer: null
+stdin: null
+exitCode: 0
+stdout: '{"input": "/Users/steamtoad/dev/usecase-forge/tmp/stage5/expanded/external/eclipse/uml2/profiles", "output": "/Users/steamtoad/dev/usecase-forge/tmp/stage5/expanded/import/eclipse/uml2/profiles",
+  "stage": "complete", "files": [{"xml": "Ecore.profile.uml.xml", "yaml": "Ecore.profile.uml.yaml", "verify": "PASS", "publish":
+  "CREATED", "warnings": [], "warningCount": 0}, {"xml": "Standard.profile.uml.xml", "yaml": "Standard.profile.uml.yaml",
+  "verify": "PASS", "publish": "CREATED", "warnings": [], "warningCount": 0}, {"xml": "UML2.profile.uml.xml", "yaml": "UML2.profile.uml.yaml",
+  "verify": "PASS", "publish": "CREATED", "warnings": [], "warningCount": 0}], "errors": [], "manifest": "PUBLISHED", "documents":
+  3, "warnings": 0, "errorCount": 0, "status": "PASS"}
+
+  '
+stderr: ''
+report:
+  input: /Users/steamtoad/dev/usecase-forge/tmp/stage5/expanded/external/eclipse/uml2/profiles
+  output: /Users/steamtoad/dev/usecase-forge/tmp/stage5/expanded/import/eclipse/uml2/profiles
+  stage: complete
+  files:
+  - xml: Ecore.profile.uml.xml
+    yaml: Ecore.profile.uml.yaml
+    verify: PASS
+    publish: CREATED
+    warnings: []
+    warningCount: 0
+  - xml: Standard.profile.uml.xml
+    yaml: Standard.profile.uml.yaml
+    verify: PASS
+    publish: CREATED
+    warnings: []
+    warningCount: 0
+  - xml: UML2.profile.uml.xml
+    yaml: UML2.profile.uml.yaml
+    verify: PASS
+    publish: CREATED
+    warnings: []
+    warningCount: 0
+  errors: []
+  manifest: PUBLISHED
+  documents: 3
+  warnings: 0
+  errorCount: 0
+  status: PASS

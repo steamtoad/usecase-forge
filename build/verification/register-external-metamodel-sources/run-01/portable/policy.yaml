@@ -1,0 +1,14 @@
+profile: '(version 1)
+
+  (allow default)
+
+  (deny network*)
+
+  (deny file-read* file-write* (subpath "/Users/steamtoad/dev/usecase-forge"))
+
+  (deny file-read* file-write* (subpath "/Users/steamtoad/Documents/Codex/2026-12-20/new-chat-3/work/sync.0Y9W01/kit/external"))
+
+  '
+recipients:
+- resolve-ecore-metamodel-references
+- resolve-eclipse-uml2-profile-references
