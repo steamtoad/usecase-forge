@@ -1,0 +1,80 @@
+runId: 48beebb652bb4929a28dce19c5604ca6
+startedAt: '2026-12-22T16:35:10.834980+00:00'
+finishedAt: '2026-12-22T16:35:17.984160+00:00'
+cwd: /Users/steamtoad/dev/usecase-forge/tmp/sync-external-recovery/release/UseCase-Forge-Sync-External
+argv:
+- /private/tmp/uml-import-dhiLMvnJ/resume-venv/bin/python
+- -B
+- -m
+- unittest
+- discover
+- -s
+- utils/sync_external/tests
+- -v
+pid: 31627
+exitCode: 0
+archive: UseCase-Forge-Sync-External-v1.1.zip
+archiveSha256: 57d47c787bae9682498bfa426425a7f185f6b7b779d16fb1b3e9a93511497a93
+patchSha256: ba4f4f78af61c67176853209725f91cbd67a1b711e1e6b2da98ba7c35c560094
+patchFilesCompared: 5
+stdout: ''
+stderr: 'test_actual_edges_checked (test_sync_external.SyncTest.test_actual_edges_checked)
+  ... ok
+
+  test_bad_map (test_sync_external.SyncTest.test_bad_map) ... ok
+
+  test_catalog_update_requires_new_revision_and_preserves_backup (test_sync_external.SyncTest.test_catalog_update_requires_new_revision_and_preserves_backup)
+  ... ok
+
+  test_exchange_record_failure_keeps_original (test_sync_external.SyncTest.test_exchange_record_failure_keeps_original)
+  ... ok
+
+  test_explicit_legacy_seed (test_sync_external.SyncTest.test_explicit_legacy_seed)
+  ... ok
+
+  test_failed_fetch_preserves_previous_directory (test_sync_external.SyncTest.test_failed_fetch_preserves_previous_directory)
+  ... ok
+
+  test_g12_1_sync (test_sync_external.SyncTest.test_g12_1_sync) ... ok
+
+  test_g12_1_update (test_sync_external.SyncTest.test_g12_1_update) ... ok
+
+  test_g12_2_sync_rejects_both_damaged_versions (test_sync_external.SyncTest.test_g12_2_sync_rejects_both_damaged_versions)
+  ... ok
+
+  test_g12_2_sync_restores_selection_but_blocks_full_transfer (test_sync_external.SyncTest.test_g12_2_sync_restores_selection_but_blocks_full_transfer)
+  ... ok
+
+  test_g12_2_update_rejects_both_damaged_versions (test_sync_external.SyncTest.test_g12_2_update_rejects_both_damaged_versions)
+  ... ok
+
+  test_g12_2_update_restores_verified_a (test_sync_external.SyncTest.test_g12_2_update_restores_verified_a)
+  ... ok
+
+  test_graph_cycle_and_readonly_plan (test_sync_external.SyncTest.test_graph_cycle_and_readonly_plan)
+  ... ok
+
+  test_https_transport_uses_pinned_files (test_sync_external.SyncTest.test_https_transport_uses_pinned_files)
+  ... ok
+
+  test_interrupted_publication (test_sync_external.SyncTest.test_interrupted_publication)
+  ... ok
+
+  test_local_drift_does_not_get_overwritten (test_sync_external.SyncTest.test_local_drift_does_not_get_overwritten)
+  ... ok
+
+  test_mirror_partial_full_and_noop (test_sync_external.SyncTest.test_mirror_partial_full_and_noop)
+  ... ok
+
+  test_refuse_symlink_and_unregistered_xml (test_sync_external.SyncTest.test_refuse_symlink_and_unregistered_xml)
+  ... ok
+
+
+  ----------------------------------------------------------------------
+
+  Ran 18 tests in 7.006s
+
+
+  OK
+
+  '

@@ -1,0 +1,59 @@
+scope: Проверены позиции и связи в XML контрольной редакции. Выбор вложенного пакета относится только к пробе.
+ecb:
+  packages:
+    http:///schemas/ECBProfile/_D6DyUP2CEeWSMb7RB6o2zw/2: 3
+    http:///schemas/ECBProfile/_bqp0IDzGEd-vmJlgQOiTwg/1: 3
+    http:///schemas/ECBProfile/_XwnngDzGEd-vmJlgQOiTwg/0: 0
+  controlSelection: http:///schemas/ECBProfile/_D6DyUP2CEeWSMb7RB6o2zw/2
+  umlPositions: 19
+  metadataPositions: 15
+  probe:
+    omitted:
+    - /1/1/1/4/2/1
+    - href
+    - 1
+    - http://www.eclipse.org/uml2/5.0.0/UML#//Class
+    repeated:
+    - /1/1/1/3/2/1
+    - href
+    - 1
+    - http://www.eclipse.org/uml2/5.0.0/UML#//Class
+    distinct: 33
+  extensions:
+    Entity:
+      classifier: _D6DyVP2CEeWSMb7RB6o2zw
+      stereotype: _LP3ctTzGEd-vmJlgQOiTwg
+      property: _ZMHVJjzGEd-vmJlgQOiTwg
+      extension: _ZMHVJDzGEd-vmJlgQOiTwg
+      end: _ZMHVJTzGEd-vmJlgQOiTwg
+    Control:
+      classifier: _D6DyWP2CEeWSMb7RB6o2zw
+      stereotype: _MMgrJTzGEd-vmJlgQOiTwg
+      property: _YwZCdzzGEd-vmJlgQOiTwg
+      extension: _YwZCdTzGEd-vmJlgQOiTwg
+      end: _YwZCdjzGEd-vmJlgQOiTwg
+    Boundary:
+      classifier: _D6DyXP2CEeWSMb7RB6o2zw
+      stereotype: _M88ChTzGEd-vmJlgQOiTwg
+      property: _Zk_vNjzGEd-vmJlgQOiTwg
+      extension: _Zk_vNDzGEd-vmJlgQOiTwg
+      end: _Zk_vNTzGEd-vmJlgQOiTwg
+useCase:
+  uml2: eclipse/uml2/model/UML.ecore.xml
+  supertype: BehavioredClassifier
+  direct: Namespace-ownedMember
+  inverse:
+  - UseCase.include
+  - Include.includingCase
+  - DirectedRelationship.source
+  - A_source_directedRelationship-directedRelationship
+  normative:
+  - A_source_directedRelationship-directedRelationship
+  - Namespace-ownedMember
+ecore:
+  inheritance:
+  - EClass
+  - EClassifier
+  - ENamedElement
+  - EModelElement
+  feature: eAnnotations

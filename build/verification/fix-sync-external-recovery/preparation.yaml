@@ -1,0 +1,1163 @@
+plan:
+  runId: ce5bd340012c4266b913c3363be0a168
+  pid: 31692
+  startedAt: '2026-12-22T16:35:40.645710+00:00'
+  finishedAt: '2026-12-22T16:35:40.726007+00:00'
+  cwd: /Users/steamtoad/dev/usecase-forge
+  argv:
+  - /private/tmp/uml-import-dhiLMvnJ/resume-venv/bin/python
+  - -I
+  - -B
+  - -c
+  - |
+    import sys, runpy
+    def offline(event, args):
+        if event.startswith(('socket.', 'urllib.Request', 'http.client.connect', 'subprocess.Popen', 'os.system')):
+            raise RuntimeError('Offline run: denied '+event)
+    sys.addaudithook(offline)
+    sys.argv = sys.argv[1:]
+    runpy.run_path(sys.argv[0], run_name='__main__')
+  - /Users/steamtoad/dev/usecase-forge/tmp/sync-external-recovery/release/UseCase-Forge-Sync-External/utils/sync_external/sync_external.py
+  - plan
+  - --map
+  - /Users/steamtoad/Documents/Codex/2026-12-20/new-chat-3/work/sync.0Y9W01/kit/external/sources.yaml
+  - --dest
+  - /Users/steamtoad/dev/usecase-forge/tmp/sync-external-recovery/candidate/external
+  exitCode: 0
+  stdoutSha256: e5bbd54ac7d0ce236f05dabffdbb9f03e236bc269c084f254ed7c20ade9fa83f
+  stdout: |
+    status: PASS
+    tool: '1.1'
+    mode: plan
+    destination: /Users/steamtoad/dev/usecase-forge/tmp/sync-external-recovery/candidate/external
+    mapSha256: 559d19f05121cfa90e59365e92152390c5d251f125fff4931dd55ff4c3e7a2d0
+    roots:
+    - omg.standard
+    - omg.umldi
+    - omg.dg
+    - ecb
+    - profile.uml2
+    resources: 29
+    installedMapSha256: null
+    files:
+    - id: omg.standard
+      action: fetch
+      path: omg/uml/2.5.1/metamodel/ptc-18-01-03.xml
+      revision: '20161101'
+      download: https://www.omg.org/spec/UML/20161101/StandardProfile.xmi
+      sha256: b505ebdee791f857da838b5be3394ebd9a857fd044a89625cb71f56badb867bc
+      requires:
+      - omg.uml
+      via:
+      - omg.standard
+    - id: omg.umldi
+      action: fetch
+      path: omg/uml/2.5.1/metamodel/ptc-18-01-04.xml
+      revision: '20161101'
+      download: https://www.omg.org/spec/UML/20161101/UMLDI.xmi
+      sha256: 5ac8d9414ccfdbca156fc33aeb45b5a36502c33fea391a0fa8bf7b8b1529124c
+      requires:
+      - omg.di
+      - omg.uml
+      - omg.primitives
+      via:
+      - omg.umldi
+    - id: omg.dg
+      action: fetch
+      path: omg/dd/1.1/metamodel/DG.xml
+      revision: '20131001'
+      download: https://www.omg.org/spec/DD/20131001/DG.xmi
+      sha256: 4468bb4e733dd2d184cffbf9dc88b1779535291492abb447d6f1b6c1bc547551
+      requires:
+      - omg.dc
+      - omg.primitives
+      via:
+      - omg.dg
+    - id: ecb
+      action: fetch
+      path: dmpe/OOAD-UML/profiles/ECB.profile.xml
+      revision: 6f8e0f92a0c80add32e8f0373fba07fba523e9af
+      download: https://raw.githubusercontent.com/dmpe/OOAD-UML/6f8e0f92a0c80add32e8f0373fba07fba523e9af/UB_7/ECB.profile.uml
+      sha256: d70af5a0029d77ef6796766c3079c93848f914bc1f7c014cb5764a275ce0cf69
+      requires:
+      - meta.uml
+      - uml2.uml
+      - ecb.license
+      via:
+      - ecb
+    - id: profile.uml2
+      action: fetch
+      path: eclipse/uml2/profiles/UML2.profile.uml.xml
+      revision: 94fcae32ce92207a4930b75dbc847b2c88d5d775
+      download: https://raw.githubusercontent.com/eclipse-uml2/uml2/94fcae32ce92207a4930b75dbc847b2c88d5d775/plugins/org.eclipse.uml2.uml.resources/profiles/UML2.profile.uml
+      sha256: e5a094dcb2e037099fb156f46ae80923bb6aa38f36ef8a4294fd8d4ebfd4704f
+      requires:
+      - emf.ecore
+      - lib.uml
+      - meta.uml
+      - uml2.types
+      - uml2.uml
+      - uml2.license
+      - uml2.notice
+      - uml2.types.about
+      - uml2.standard.about
+      - uml2.resources.about
+      - uml2.uml.about
+      via:
+      - profile.uml2
+    - id: omg.uml
+      action: fetch
+      path: omg/uml/2.5.1/metamodel/ptc-18-01-01.xml
+      revision: '20161101'
+      download: https://www.omg.org/spec/UML/20161101/UML.xmi
+      sha256: e8166c91f51b8a0c015a90101b83d2249d03252e9f9a500a6511654347804f21
+      requires:
+      - omg.primitives
+      via:
+      - omg.standard
+      - omg.uml
+    - id: omg.di
+      action: fetch
+      path: omg/dd/1.1/metamodel/DI.xml
+      revision: '20131001'
+      download: https://www.omg.org/spec/DD/20131001/DI.xmi
+      sha256: f421d673d13fcde22781b2f12a8887af98cf5970b9b910aca13d8b20f27812d4
+      requires:
+      - omg.dc
+      - omg.uml
+      - omg.primitives
+      via:
+      - omg.umldi
+      - omg.di
+    - id: omg.primitives
+      action: fetch
+      path: omg/uml/2.5.1/metamodel/ptc-18-01-02.xml
+      revision: '20161101'
+      download: https://www.omg.org/spec/UML/20161101/PrimitiveTypes.xmi
+      sha256: 62d12217fcd26037fc917709e2a896600af574efd6412c110e2a711395a69849
+      requires: []
+      via:
+      - omg.umldi
+      - omg.primitives
+    - id: omg.dc
+      action: fetch
+      path: omg/dd/1.1/metamodel/DC.xml
+      revision: '20131001'
+      download: https://www.omg.org/spec/DD/20131001/DC.xmi
+      sha256: e6fc3b4aed32e8a9b07a4188c14f693fa3e52b01e25619d7741d3fcda7459066
+      requires:
+      - omg.primitives
+      via:
+      - omg.dg
+      - omg.dc
+    - id: meta.uml
+      action: fetch
+      path: eclipse/uml2/metamodels/UML.metamodel.uml.xml
+      revision: 94fcae32ce92207a4930b75dbc847b2c88d5d775
+      download: https://raw.githubusercontent.com/eclipse-uml2/uml2/94fcae32ce92207a4930b75dbc847b2c88d5d775/plugins/org.eclipse.uml2.uml.resources/metamodels/UML.metamodel.uml
+      sha256: b6bdb65bc091e48b62c65eb582d80e09919beaf6184390d0beeaaead8ccbf790
+      requires:
+      - lib.uml
+      - meta.ecore
+      - uml2.standard
+      - profile.ecore
+      - profile.standard
+      - uml2.license
+      - uml2.notice
+      - uml2.types.about
+      - uml2.standard.about
+      - uml2.resources.about
+      - uml2.uml.about
+      via:
+      - ecb
+      - meta.uml
+    - id: uml2.uml
+      action: fetch
+      path: eclipse/uml2/model/UML.ecore.xml
+      revision: 94fcae32ce92207a4930b75dbc847b2c88d5d775
+      download: https://raw.githubusercontent.com/eclipse-uml2/uml2/94fcae32ce92207a4930b75dbc847b2c88d5d775/plugins/org.eclipse.uml2.uml/model/UML.ecore
+      sha256: 828319314971aacb608a5cd0a276ebd19e5805d3bdfbaf75b7c20eaab44e76e2
+      requires:
+      - emf.ecore
+      - uml2.types
+      - uml2.license
+      - uml2.notice
+      - uml2.types.about
+      - uml2.standard.about
+      - uml2.resources.about
+      - uml2.uml.about
+      via:
+      - ecb
+      - uml2.uml
+    - id: ecb.license
+      action: fetch
+      path: dmpe/OOAD-UML/LICENSE
+      revision: 6f8e0f92a0c80add32e8f0373fba07fba523e9af
+      download: https://raw.githubusercontent.com/dmpe/OOAD-UML/6f8e0f92a0c80add32e8f0373fba07fba523e9af/License
+      sha256: d9510f7b34ade5435cc13a059c49854887e587e645d05078c33a9918c3a475fb
+      requires: []
+      via:
+      - ecb
+      - ecb.license
+    - id: emf.ecore
+      action: fetch
+      path: eclipse/emf/ecore/Ecore.ecore.xml
+      revision: 1db3bbcdba724232e507d05d8457f49a1dd8f773
+      download: https://raw.githubusercontent.com/eclipse-emf/org.eclipse.emf/1db3bbcdba724232e507d05d8457f49a1dd8f773/plugins/org.eclipse.emf.ecore/model/Ecore.ecore
+      sha256: 4ef00e244eda85b2da8670bb5582eb7c8d762d459e3e2c834b228384733c0aa6
+      requires:
+      - emf.license
+      - emf.notice
+      - emf.about
+      via:
+      - profile.uml2
+      - emf.ecore
+    - id: lib.uml
+      action: fetch
+      path: eclipse/uml2/libraries/UMLPrimitiveTypes.library.uml.xml
+      revision: 94fcae32ce92207a4930b75dbc847b2c88d5d775
+      download: https://raw.githubusercontent.com/eclipse-uml2/uml2/94fcae32ce92207a4930b75dbc847b2c88d5d775/plugins/org.eclipse.uml2.uml.resources/libraries/UMLPrimitiveTypes.library.uml
+      sha256: b0ef5a2c04e118a25120e7f64fc9a0efe25754de10f702f3cb91e873154509d0
+      requires:
+      - uml2.standard
+      - profile.ecore
+      - profile.standard
+      - uml2.license
+      - uml2.notice
+      - uml2.types.about
+      - uml2.standard.about
+      - uml2.resources.about
+      - uml2.uml.about
+      via:
+      - profile.uml2
+      - lib.uml
+    - id: uml2.types
+      action: fetch
+      path: eclipse/uml2/model/Types.ecore.xml
+      revision: 94fcae32ce92207a4930b75dbc847b2c88d5d775
+      download: https://raw.githubusercontent.com/eclipse-uml2/uml2/94fcae32ce92207a4930b75dbc847b2c88d5d775/plugins/org.eclipse.uml2.types/model/Types.ecore
+      sha256: 9be649cf32f3257d2373ce564d85a24924a6d1268da849b10bdb0e6461888ac8
+      requires:
+      - uml2.license
+      - uml2.notice
+      - uml2.types.about
+      - uml2.standard.about
+      - uml2.resources.about
+      - uml2.uml.about
+      via:
+      - profile.uml2
+      - uml2.types
+    - id: uml2.license
+      action: fetch
+      path: eclipse/uml2/LICENSE
+      revision: 94fcae32ce92207a4930b75dbc847b2c88d5d775
+      download: https://raw.githubusercontent.com/eclipse-uml2/uml2/94fcae32ce92207a4930b75dbc847b2c88d5d775/LICENSE
+      sha256: 0becf16567beb77fa252b7664631dd177c8f9a1889e48995b45379c7130e5303
+      requires: []
+      via:
+      - profile.uml2
+      - uml2.license
+    - id: uml2.notice
+      action: fetch
+      path: eclipse/uml2/NOTICE.md
+      revision: 94fcae32ce92207a4930b75dbc847b2c88d5d775
+      download: https://raw.githubusercontent.com/eclipse-uml2/uml2/94fcae32ce92207a4930b75dbc847b2c88d5d775/NOTICE.md
+      sha256: 11a77f92febd1900da79af6c3d0a3b27ca4ab7f78ca2da7da5e2e123342b8458
+      requires: []
+      via:
+      - profile.uml2
+      - uml2.notice
+    - id: uml2.types.about
+      action: fetch
+      path: eclipse/uml2/notices/org.eclipse.uml2.types/about.html
+      revision: 94fcae32ce92207a4930b75dbc847b2c88d5d775
+      download: https://raw.githubusercontent.com/eclipse-uml2/uml2/94fcae32ce92207a4930b75dbc847b2c88d5d775/plugins/org.eclipse.uml2.types/about.html
+      sha256: 46b9d15a60724e54d90a3dcec2b2b01b22cd31d935d3081db7a644269eef31df
+      requires: []
+      via:
+      - profile.uml2
+      - uml2.types.about
+    - id: uml2.standard.about
+      action: fetch
+      path: eclipse/uml2/notices/org.eclipse.uml2.uml.profile.standard/about.html
+      revision: 94fcae32ce92207a4930b75dbc847b2c88d5d775
+      download: https://raw.githubusercontent.com/eclipse-uml2/uml2/94fcae32ce92207a4930b75dbc847b2c88d5d775/plugins/org.eclipse.uml2.uml.profile.standard/about.html
+      sha256: 46b9d15a60724e54d90a3dcec2b2b01b22cd31d935d3081db7a644269eef31df
+      requires: []
+      via:
+      - profile.uml2
+      - uml2.standard.about
+    - id: uml2.resources.about
+      action: fetch
+      path: eclipse/uml2/notices/org.eclipse.uml2.uml.resources/about.html
+      revision: 94fcae32ce92207a4930b75dbc847b2c88d5d775
+      download: https://raw.githubusercontent.com/eclipse-uml2/uml2/94fcae32ce92207a4930b75dbc847b2c88d5d775/plugins/org.eclipse.uml2.uml.resources/about.html
+      sha256: 46b9d15a60724e54d90a3dcec2b2b01b22cd31d935d3081db7a644269eef31df
+      requires: []
+      via:
+      - profile.uml2
+      - uml2.resources.about
+    - id: uml2.uml.about
+      action: fetch
+      path: eclipse/uml2/notices/org.eclipse.uml2.uml/about.html
+      revision: 94fcae32ce92207a4930b75dbc847b2c88d5d775
+      download: https://raw.githubusercontent.com/eclipse-uml2/uml2/94fcae32ce92207a4930b75dbc847b2c88d5d775/plugins/org.eclipse.uml2.uml/about.html
+      sha256: 46b9d15a60724e54d90a3dcec2b2b01b22cd31d935d3081db7a644269eef31df
+      requires: []
+      via:
+      - profile.uml2
+      - uml2.uml.about
+    - id: meta.ecore
+      action: fetch
+      path: eclipse/uml2/metamodels/Ecore.metamodel.uml.xml
+      revision: 94fcae32ce92207a4930b75dbc847b2c88d5d775
+      download: https://raw.githubusercontent.com/eclipse-uml2/uml2/94fcae32ce92207a4930b75dbc847b2c88d5d775/plugins/org.eclipse.uml2.uml.resources/metamodels/Ecore.metamodel.uml
+      sha256: a303c8833c716948202a35fda0ca5f1135e10f7f81fcb23013ba1941620f6ac4
+      requires:
+      - uml2.standard
+      - profile.ecore
+      - profile.standard
+      - uml2.license
+      - uml2.notice
+      - uml2.types.about
+      - uml2.standard.about
+      - uml2.resources.about
+      - uml2.uml.about
+      via:
+      - ecb
+      - meta.uml
+      - meta.ecore
+    - id: uml2.standard
+      action: fetch
+      path: eclipse/uml2/model/standard/Standard.ecore.xml
+      revision: 94fcae32ce92207a4930b75dbc847b2c88d5d775
+      download: https://raw.githubusercontent.com/eclipse-uml2/uml2/94fcae32ce92207a4930b75dbc847b2c88d5d775/plugins/org.eclipse.uml2.uml.profile.standard/model/Standard.ecore
+      sha256: e77a3d0d161137cd590797875c05f95f5a0a40d1ea80a9f03275d53fb99b49de
+      requires:
+      - emf.ecore
+      - uml2.uml
+      - uml2.license
+      - uml2.notice
+      - uml2.types.about
+      - uml2.standard.about
+      - uml2.resources.about
+      - uml2.uml.about
+      via:
+      - ecb
+      - meta.uml
+      - uml2.standard
+    - id: profile.ecore
+      action: fetch
+      path: eclipse/uml2/profiles/Ecore.profile.uml.xml
+      revision: 94fcae32ce92207a4930b75dbc847b2c88d5d775
+      download: https://raw.githubusercontent.com/eclipse-uml2/uml2/94fcae32ce92207a4930b75dbc847b2c88d5d775/plugins/org.eclipse.uml2.uml.resources/profiles/Ecore.profile.uml
+      sha256: 327c2c73e07a1ddeff172e0ad167c2224accb46d5b16942a57e329ae8c171ac9
+      requires:
+      - emf.ecore
+      - lib.ecore
+      - meta.uml
+      - uml2.uml
+      - uml2.license
+      - uml2.notice
+      - uml2.types.about
+      - uml2.standard.about
+      - uml2.resources.about
+      - uml2.uml.about
+      via:
+      - ecb
+      - meta.uml
+      - profile.ecore
+    - id: profile.standard
+      action: fetch
+      path: eclipse/uml2/profiles/Standard.profile.uml.xml
+      revision: 94fcae32ce92207a4930b75dbc847b2c88d5d775
+      download: https://raw.githubusercontent.com/eclipse-uml2/uml2/94fcae32ce92207a4930b75dbc847b2c88d5d775/plugins/org.eclipse.uml2.uml.resources/profiles/Standard.profile.uml
+      sha256: 85825e72ee2ff95c48ebb1eb6adbf2fb51b03521d69cac39c64a752acad234f7
+      requires:
+      - meta.uml
+      - profile.ecore
+      - uml2.license
+      - uml2.notice
+      - uml2.types.about
+      - uml2.standard.about
+      - uml2.resources.about
+      - uml2.uml.about
+      via:
+      - ecb
+      - meta.uml
+      - profile.standard
+    - id: emf.license
+      action: fetch
+      path: eclipse/emf/LICENSE
+      revision: 1db3bbcdba724232e507d05d8457f49a1dd8f773
+      download: https://raw.githubusercontent.com/eclipse-emf/org.eclipse.emf/1db3bbcdba724232e507d05d8457f49a1dd8f773/LICENSE
+      sha256: 721c2da257578bace3332b14d8ea06643d7d26753e7ef25a837b4e904edc0bf5
+      requires: []
+      via:
+      - profile.uml2
+      - emf.ecore
+      - emf.license
+    - id: emf.notice
+      action: fetch
+      path: eclipse/emf/NOTICE.md
+      revision: 1db3bbcdba724232e507d05d8457f49a1dd8f773
+      download: https://raw.githubusercontent.com/eclipse-emf/org.eclipse.emf/1db3bbcdba724232e507d05d8457f49a1dd8f773/NOTICE.md
+      sha256: 61da5534f81a07d766d8479d51368ea98d4763e5b10ff70d946470588d887195
+      requires: []
+      via:
+      - profile.uml2
+      - emf.ecore
+      - emf.notice
+    - id: emf.about
+      action: fetch
+      path: eclipse/emf/notices/org.eclipse.emf.ecore/about.html
+      revision: 1db3bbcdba724232e507d05d8457f49a1dd8f773
+      download: https://raw.githubusercontent.com/eclipse-emf/org.eclipse.emf/1db3bbcdba724232e507d05d8457f49a1dd8f773/plugins/org.eclipse.emf.ecore/about.html
+      sha256: 1479f2c849ea0205bf70cf21939337b98f3b0478b97ebfaed1979ee0a010e1a1
+      requires: []
+      via:
+      - profile.uml2
+      - emf.ecore
+      - emf.about
+    - id: lib.ecore
+      action: fetch
+      path: eclipse/uml2/libraries/EcorePrimitiveTypes.library.uml.xml
+      revision: 94fcae32ce92207a4930b75dbc847b2c88d5d775
+      download: https://raw.githubusercontent.com/eclipse-uml2/uml2/94fcae32ce92207a4930b75dbc847b2c88d5d775/plugins/org.eclipse.uml2.uml.resources/libraries/EcorePrimitiveTypes.library.uml
+      sha256: 788b295e17c7609431280dff321fb4aa215480be476df15ee8e3440c2540b88d
+      requires:
+      - uml2.standard
+      - profile.standard
+      - uml2.license
+      - uml2.notice
+      - uml2.types.about
+      - uml2.standard.about
+      - uml2.resources.about
+      - uml2.uml.about
+      via:
+      - ecb
+      - meta.uml
+      - profile.ecore
+      - lib.ecore
+    actions:
+      fetch: 29
+    runtime:
+      python: 3.13.18
+      pyyaml: 6.0.3
+  stderr: ''
+  report:
+    status: PASS
+    tool: '1.1'
+    mode: plan
+    destination: /Users/steamtoad/dev/usecase-forge/tmp/sync-external-recovery/candidate/external
+    mapSha256: 559d19f05121cfa90e59365e92152390c5d251f125fff4931dd55ff4c3e7a2d0
+    roots:
+    - omg.standard
+    - omg.umldi
+    - omg.dg
+    - ecb
+    - profile.uml2
+    resources: 29
+    installedMapSha256: null
+    files:
+    - id: omg.standard
+      action: fetch
+      path: omg/uml/2.5.1/metamodel/ptc-18-01-03.xml
+      revision: '20161101'
+      download: https://www.omg.org/spec/UML/20161101/StandardProfile.xmi
+      sha256: b505ebdee791f857da838b5be3394ebd9a857fd044a89625cb71f56badb867bc
+      requires:
+      - omg.uml
+      via:
+      - omg.standard
+    - id: omg.umldi
+      action: fetch
+      path: omg/uml/2.5.1/metamodel/ptc-18-01-04.xml
+      revision: '20161101'
+      download: https://www.omg.org/spec/UML/20161101/UMLDI.xmi
+      sha256: 5ac8d9414ccfdbca156fc33aeb45b5a36502c33fea391a0fa8bf7b8b1529124c
+      requires:
+      - omg.di
+      - omg.uml
+      - omg.primitives
+      via:
+      - omg.umldi
+    - id: omg.dg
+      action: fetch
+      path: omg/dd/1.1/metamodel/DG.xml
+      revision: '20131001'
+      download: https://www.omg.org/spec/DD/20131001/DG.xmi
+      sha256: 4468bb4e733dd2d184cffbf9dc88b1779535291492abb447d6f1b6c1bc547551
+      requires:
+      - omg.dc
+      - omg.primitives
+      via:
+      - omg.dg
+    - id: ecb
+      action: fetch
+      path: dmpe/OOAD-UML/profiles/ECB.profile.xml
+      revision: 6f8e0f92a0c80add32e8f0373fba07fba523e9af
+      download: https://raw.githubusercontent.com/dmpe/OOAD-UML/6f8e0f92a0c80add32e8f0373fba07fba523e9af/UB_7/ECB.profile.uml
+      sha256: d70af5a0029d77ef6796766c3079c93848f914bc1f7c014cb5764a275ce0cf69
+      requires:
+      - meta.uml
+      - uml2.uml
+      - ecb.license
+      via:
+      - ecb
+    - id: profile.uml2
+      action: fetch
+      path: eclipse/uml2/profiles/UML2.profile.uml.xml
+      revision: 94fcae32ce92207a4930b75dbc847b2c88d5d775
+      download: https://raw.githubusercontent.com/eclipse-uml2/uml2/94fcae32ce92207a4930b75dbc847b2c88d5d775/plugins/org.eclipse.uml2.uml.resources/profiles/UML2.profile.uml
+      sha256: e5a094dcb2e037099fb156f46ae80923bb6aa38f36ef8a4294fd8d4ebfd4704f
+      requires:
+      - emf.ecore
+      - lib.uml
+      - meta.uml
+      - uml2.types
+      - uml2.uml
+      - uml2.license
+      - uml2.notice
+      - uml2.types.about
+      - uml2.standard.about
+      - uml2.resources.about
+      - uml2.uml.about
+      via:
+      - profile.uml2
+    - id: omg.uml
+      action: fetch
+      path: omg/uml/2.5.1/metamodel/ptc-18-01-01.xml
+      revision: '20161101'
+      download: https://www.omg.org/spec/UML/20161101/UML.xmi
+      sha256: e8166c91f51b8a0c015a90101b83d2249d03252e9f9a500a6511654347804f21
+      requires:
+      - omg.primitives
+      via:
+      - omg.standard
+      - omg.uml
+    - id: omg.di
+      action: fetch
+      path: omg/dd/1.1/metamodel/DI.xml
+      revision: '20131001'
+      download: https://www.omg.org/spec/DD/20131001/DI.xmi
+      sha256: f421d673d13fcde22781b2f12a8887af98cf5970b9b910aca13d8b20f27812d4
+      requires:
+      - omg.dc
+      - omg.uml
+      - omg.primitives
+      via:
+      - omg.umldi
+      - omg.di
+    - id: omg.primitives
+      action: fetch
+      path: omg/uml/2.5.1/metamodel/ptc-18-01-02.xml
+      revision: '20161101'
+      download: https://www.omg.org/spec/UML/20161101/PrimitiveTypes.xmi
+      sha256: 62d12217fcd26037fc917709e2a896600af574efd6412c110e2a711395a69849
+      requires: []
+      via:
+      - omg.umldi
+      - omg.primitives
+    - id: omg.dc
+      action: fetch
+      path: omg/dd/1.1/metamodel/DC.xml
+      revision: '20131001'
+      download: https://www.omg.org/spec/DD/20131001/DC.xmi
+      sha256: e6fc3b4aed32e8a9b07a4188c14f693fa3e52b01e25619d7741d3fcda7459066
+      requires:
+      - omg.primitives
+      via:
+      - omg.dg
+      - omg.dc
+    - id: meta.uml
+      action: fetch
+      path: eclipse/uml2/metamodels/UML.metamodel.uml.xml
+      revision: 94fcae32ce92207a4930b75dbc847b2c88d5d775
+      download: https://raw.githubusercontent.com/eclipse-uml2/uml2/94fcae32ce92207a4930b75dbc847b2c88d5d775/plugins/org.eclipse.uml2.uml.resources/metamodels/UML.metamodel.uml
+      sha256: b6bdb65bc091e48b62c65eb582d80e09919beaf6184390d0beeaaead8ccbf790
+      requires:
+      - lib.uml
+      - meta.ecore
+      - uml2.standard
+      - profile.ecore
+      - profile.standard
+      - uml2.license
+      - uml2.notice
+      - uml2.types.about
+      - uml2.standard.about
+      - uml2.resources.about
+      - uml2.uml.about
+      via:
+      - ecb
+      - meta.uml
+    - id: uml2.uml
+      action: fetch
+      path: eclipse/uml2/model/UML.ecore.xml
+      revision: 94fcae32ce92207a4930b75dbc847b2c88d5d775
+      download: https://raw.githubusercontent.com/eclipse-uml2/uml2/94fcae32ce92207a4930b75dbc847b2c88d5d775/plugins/org.eclipse.uml2.uml/model/UML.ecore
+      sha256: 828319314971aacb608a5cd0a276ebd19e5805d3bdfbaf75b7c20eaab44e76e2
+      requires:
+      - emf.ecore
+      - uml2.types
+      - uml2.license
+      - uml2.notice
+      - uml2.types.about
+      - uml2.standard.about
+      - uml2.resources.about
+      - uml2.uml.about
+      via:
+      - ecb
+      - uml2.uml
+    - id: ecb.license
+      action: fetch
+      path: dmpe/OOAD-UML/LICENSE
+      revision: 6f8e0f92a0c80add32e8f0373fba07fba523e9af
+      download: https://raw.githubusercontent.com/dmpe/OOAD-UML/6f8e0f92a0c80add32e8f0373fba07fba523e9af/License
+      sha256: d9510f7b34ade5435cc13a059c49854887e587e645d05078c33a9918c3a475fb
+      requires: []
+      via:
+      - ecb
+      - ecb.license
+    - id: emf.ecore
+      action: fetch
+      path: eclipse/emf/ecore/Ecore.ecore.xml
+      revision: 1db3bbcdba724232e507d05d8457f49a1dd8f773
+      download: https://raw.githubusercontent.com/eclipse-emf/org.eclipse.emf/1db3bbcdba724232e507d05d8457f49a1dd8f773/plugins/org.eclipse.emf.ecore/model/Ecore.ecore
+      sha256: 4ef00e244eda85b2da8670bb5582eb7c8d762d459e3e2c834b228384733c0aa6
+      requires:
+      - emf.license
+      - emf.notice
+      - emf.about
+      via:
+      - profile.uml2
+      - emf.ecore
+    - id: lib.uml
+      action: fetch
+      path: eclipse/uml2/libraries/UMLPrimitiveTypes.library.uml.xml
+      revision: 94fcae32ce92207a4930b75dbc847b2c88d5d775
+      download: https://raw.githubusercontent.com/eclipse-uml2/uml2/94fcae32ce92207a4930b75dbc847b2c88d5d775/plugins/org.eclipse.uml2.uml.resources/libraries/UMLPrimitiveTypes.library.uml
+      sha256: b0ef5a2c04e118a25120e7f64fc9a0efe25754de10f702f3cb91e873154509d0
+      requires:
+      - uml2.standard
+      - profile.ecore
+      - profile.standard
+      - uml2.license
+      - uml2.notice
+      - uml2.types.about
+      - uml2.standard.about
+      - uml2.resources.about
+      - uml2.uml.about
+      via:
+      - profile.uml2
+      - lib.uml
+    - id: uml2.types
+      action: fetch
+      path: eclipse/uml2/model/Types.ecore.xml
+      revision: 94fcae32ce92207a4930b75dbc847b2c88d5d775
+      download: https://raw.githubusercontent.com/eclipse-uml2/uml2/94fcae32ce92207a4930b75dbc847b2c88d5d775/plugins/org.eclipse.uml2.types/model/Types.ecore
+      sha256: 9be649cf32f3257d2373ce564d85a24924a6d1268da849b10bdb0e6461888ac8
+      requires:
+      - uml2.license
+      - uml2.notice
+      - uml2.types.about
+      - uml2.standard.about
+      - uml2.resources.about
+      - uml2.uml.about
+      via:
+      - profile.uml2
+      - uml2.types
+    - id: uml2.license
+      action: fetch
+      path: eclipse/uml2/LICENSE
+      revision: 94fcae32ce92207a4930b75dbc847b2c88d5d775
+      download: https://raw.githubusercontent.com/eclipse-uml2/uml2/94fcae32ce92207a4930b75dbc847b2c88d5d775/LICENSE
+      sha256: 0becf16567beb77fa252b7664631dd177c8f9a1889e48995b45379c7130e5303
+      requires: []
+      via:
+      - profile.uml2
+      - uml2.license
+    - id: uml2.notice
+      action: fetch
+      path: eclipse/uml2/NOTICE.md
+      revision: 94fcae32ce92207a4930b75dbc847b2c88d5d775
+      download: https://raw.githubusercontent.com/eclipse-uml2/uml2/94fcae32ce92207a4930b75dbc847b2c88d5d775/NOTICE.md
+      sha256: 11a77f92febd1900da79af6c3d0a3b27ca4ab7f78ca2da7da5e2e123342b8458
+      requires: []
+      via:
+      - profile.uml2
+      - uml2.notice
+    - id: uml2.types.about
+      action: fetch
+      path: eclipse/uml2/notices/org.eclipse.uml2.types/about.html
+      revision: 94fcae32ce92207a4930b75dbc847b2c88d5d775
+      download: https://raw.githubusercontent.com/eclipse-uml2/uml2/94fcae32ce92207a4930b75dbc847b2c88d5d775/plugins/org.eclipse.uml2.types/about.html
+      sha256: 46b9d15a60724e54d90a3dcec2b2b01b22cd31d935d3081db7a644269eef31df
+      requires: []
+      via:
+      - profile.uml2
+      - uml2.types.about
+    - id: uml2.standard.about
+      action: fetch
+      path: eclipse/uml2/notices/org.eclipse.uml2.uml.profile.standard/about.html
+      revision: 94fcae32ce92207a4930b75dbc847b2c88d5d775
+      download: https://raw.githubusercontent.com/eclipse-uml2/uml2/94fcae32ce92207a4930b75dbc847b2c88d5d775/plugins/org.eclipse.uml2.uml.profile.standard/about.html
+      sha256: 46b9d15a60724e54d90a3dcec2b2b01b22cd31d935d3081db7a644269eef31df
+      requires: []
+      via:
+      - profile.uml2
+      - uml2.standard.about
+    - id: uml2.resources.about
+      action: fetch
+      path: eclipse/uml2/notices/org.eclipse.uml2.uml.resources/about.html
+      revision: 94fcae32ce92207a4930b75dbc847b2c88d5d775
+      download: https://raw.githubusercontent.com/eclipse-uml2/uml2/94fcae32ce92207a4930b75dbc847b2c88d5d775/plugins/org.eclipse.uml2.uml.resources/about.html
+      sha256: 46b9d15a60724e54d90a3dcec2b2b01b22cd31d935d3081db7a644269eef31df
+      requires: []
+      via:
+      - profile.uml2
+      - uml2.resources.about
+    - id: uml2.uml.about
+      action: fetch
+      path: eclipse/uml2/notices/org.eclipse.uml2.uml/about.html
+      revision: 94fcae32ce92207a4930b75dbc847b2c88d5d775
+      download: https://raw.githubusercontent.com/eclipse-uml2/uml2/94fcae32ce92207a4930b75dbc847b2c88d5d775/plugins/org.eclipse.uml2.uml/about.html
+      sha256: 46b9d15a60724e54d90a3dcec2b2b01b22cd31d935d3081db7a644269eef31df
+      requires: []
+      via:
+      - profile.uml2
+      - uml2.uml.about
+    - id: meta.ecore
+      action: fetch
+      path: eclipse/uml2/metamodels/Ecore.metamodel.uml.xml
+      revision: 94fcae32ce92207a4930b75dbc847b2c88d5d775
+      download: https://raw.githubusercontent.com/eclipse-uml2/uml2/94fcae32ce92207a4930b75dbc847b2c88d5d775/plugins/org.eclipse.uml2.uml.resources/metamodels/Ecore.metamodel.uml
+      sha256: a303c8833c716948202a35fda0ca5f1135e10f7f81fcb23013ba1941620f6ac4
+      requires:
+      - uml2.standard
+      - profile.ecore
+      - profile.standard
+      - uml2.license
+      - uml2.notice
+      - uml2.types.about
+      - uml2.standard.about
+      - uml2.resources.about
+      - uml2.uml.about
+      via:
+      - ecb
+      - meta.uml
+      - meta.ecore
+    - id: uml2.standard
+      action: fetch
+      path: eclipse/uml2/model/standard/Standard.ecore.xml
+      revision: 94fcae32ce92207a4930b75dbc847b2c88d5d775
+      download: https://raw.githubusercontent.com/eclipse-uml2/uml2/94fcae32ce92207a4930b75dbc847b2c88d5d775/plugins/org.eclipse.uml2.uml.profile.standard/model/Standard.ecore
+      sha256: e77a3d0d161137cd590797875c05f95f5a0a40d1ea80a9f03275d53fb99b49de
+      requires:
+      - emf.ecore
+      - uml2.uml
+      - uml2.license
+      - uml2.notice
+      - uml2.types.about
+      - uml2.standard.about
+      - uml2.resources.about
+      - uml2.uml.about
+      via:
+      - ecb
+      - meta.uml
+      - uml2.standard
+    - id: profile.ecore
+      action: fetch
+      path: eclipse/uml2/profiles/Ecore.profile.uml.xml
+      revision: 94fcae32ce92207a4930b75dbc847b2c88d5d775
+      download: https://raw.githubusercontent.com/eclipse-uml2/uml2/94fcae32ce92207a4930b75dbc847b2c88d5d775/plugins/org.eclipse.uml2.uml.resources/profiles/Ecore.profile.uml
+      sha256: 327c2c73e07a1ddeff172e0ad167c2224accb46d5b16942a57e329ae8c171ac9
+      requires:
+      - emf.ecore
+      - lib.ecore
+      - meta.uml
+      - uml2.uml
+      - uml2.license
+      - uml2.notice
+      - uml2.types.about
+      - uml2.standard.about
+      - uml2.resources.about
+      - uml2.uml.about
+      via:
+      - ecb
+      - meta.uml
+      - profile.ecore
+    - id: profile.standard
+      action: fetch
+      path: eclipse/uml2/profiles/Standard.profile.uml.xml
+      revision: 94fcae32ce92207a4930b75dbc847b2c88d5d775
+      download: https://raw.githubusercontent.com/eclipse-uml2/uml2/94fcae32ce92207a4930b75dbc847b2c88d5d775/plugins/org.eclipse.uml2.uml.resources/profiles/Standard.profile.uml
+      sha256: 85825e72ee2ff95c48ebb1eb6adbf2fb51b03521d69cac39c64a752acad234f7
+      requires:
+      - meta.uml
+      - profile.ecore
+      - uml2.license
+      - uml2.notice
+      - uml2.types.about
+      - uml2.standard.about
+      - uml2.resources.about
+      - uml2.uml.about
+      via:
+      - ecb
+      - meta.uml
+      - profile.standard
+    - id: emf.license
+      action: fetch
+      path: eclipse/emf/LICENSE
+      revision: 1db3bbcdba724232e507d05d8457f49a1dd8f773
+      download: https://raw.githubusercontent.com/eclipse-emf/org.eclipse.emf/1db3bbcdba724232e507d05d8457f49a1dd8f773/LICENSE
+      sha256: 721c2da257578bace3332b14d8ea06643d7d26753e7ef25a837b4e904edc0bf5
+      requires: []
+      via:
+      - profile.uml2
+      - emf.ecore
+      - emf.license
+    - id: emf.notice
+      action: fetch
+      path: eclipse/emf/NOTICE.md
+      revision: 1db3bbcdba724232e507d05d8457f49a1dd8f773
+      download: https://raw.githubusercontent.com/eclipse-emf/org.eclipse.emf/1db3bbcdba724232e507d05d8457f49a1dd8f773/NOTICE.md
+      sha256: 61da5534f81a07d766d8479d51368ea98d4763e5b10ff70d946470588d887195
+      requires: []
+      via:
+      - profile.uml2
+      - emf.ecore
+      - emf.notice
+    - id: emf.about
+      action: fetch
+      path: eclipse/emf/notices/org.eclipse.emf.ecore/about.html
+      revision: 1db3bbcdba724232e507d05d8457f49a1dd8f773
+      download: https://raw.githubusercontent.com/eclipse-emf/org.eclipse.emf/1db3bbcdba724232e507d05d8457f49a1dd8f773/plugins/org.eclipse.emf.ecore/about.html
+      sha256: 1479f2c849ea0205bf70cf21939337b98f3b0478b97ebfaed1979ee0a010e1a1
+      requires: []
+      via:
+      - profile.uml2
+      - emf.ecore
+      - emf.about
+    - id: lib.ecore
+      action: fetch
+      path: eclipse/uml2/libraries/EcorePrimitiveTypes.library.uml.xml
+      revision: 94fcae32ce92207a4930b75dbc847b2c88d5d775
+      download: https://raw.githubusercontent.com/eclipse-uml2/uml2/94fcae32ce92207a4930b75dbc847b2c88d5d775/plugins/org.eclipse.uml2.uml.resources/libraries/EcorePrimitiveTypes.library.uml
+      sha256: 788b295e17c7609431280dff321fb4aa215480be476df15ee8e3440c2540b88d
+      requires:
+      - uml2.standard
+      - profile.standard
+      - uml2.license
+      - uml2.notice
+      - uml2.types.about
+      - uml2.standard.about
+      - uml2.resources.about
+      - uml2.uml.about
+      via:
+      - ecb
+      - meta.uml
+      - profile.ecore
+      - lib.ecore
+    actions:
+      fetch: 29
+    runtime:
+      python: 3.13.18
+      pyyaml: 6.0.3
+sync:
+  runId: ef012956510f46d0a51b31acea6e1f5e
+  pid: 31693
+  startedAt: '2026-12-22T16:35:40.733350+00:00'
+  finishedAt: '2026-12-22T16:35:40.897208+00:00'
+  cwd: /Users/steamtoad/dev/usecase-forge
+  argv:
+  - /private/tmp/uml-import-dhiLMvnJ/resume-venv/bin/python
+  - -I
+  - -B
+  - -c
+  - |
+    import sys, runpy
+    def offline(event, args):
+        if event.startswith(('socket.', 'urllib.Request', 'http.client.connect', 'subprocess.Popen', 'os.system')):
+            raise RuntimeError('Offline run: denied '+event)
+    sys.addaudithook(offline)
+    sys.argv = sys.argv[1:]
+    runpy.run_path(sys.argv[0], run_name='__main__')
+  - /Users/steamtoad/dev/usecase-forge/tmp/sync-external-recovery/release/UseCase-Forge-Sync-External/utils/sync_external/sync_external.py
+  - sync
+  - --map
+  - /Users/steamtoad/Documents/Codex/2026-12-20/new-chat-3/work/sync.0Y9W01/kit/external/sources.yaml
+  - --dest
+  - /Users/steamtoad/dev/usecase-forge/tmp/sync-external-recovery/candidate/external
+  - --seed
+  - /Users/steamtoad/dev/usecase-forge/external
+  - --mirror
+  - /Users/steamtoad/dev/usecase-forge/tmp/sync-external-recovery/release/UseCase-Forge-Sync-External/external
+  exitCode: 0
+  stdoutSha256: 57d54b3b7c5a21fb3090938104536bf6d18bfc43fa2b47f1b75097b202db381f
+  stdout: |
+    status: PASS
+    tool: '1.1'
+    mode: sync
+    destination: /Users/steamtoad/dev/usecase-forge/tmp/sync-external-recovery/candidate/external
+    mapSha256: 559d19f05121cfa90e59365e92152390c5d251f125fff4931dd55ff4c3e7a2d0
+    roots:
+    - omg.standard
+    - omg.umldi
+    - omg.dg
+    - ecb
+    - profile.uml2
+    resources: 29
+    xml: 19
+    sets: 9
+    companions: 10
+    edges: 41
+    positions: 3890
+    changed:
+    - LICENSES.md
+    - README.md
+    - dmpe/OOAD-UML/LICENSE
+    - dmpe/OOAD-UML/README.md
+    - dmpe/OOAD-UML/profiles/ECB.profile.xml
+    - eclipse/emf/LICENSE
+    - eclipse/emf/NOTICE.md
+    - eclipse/emf/ecore/Ecore.ecore.xml
+    - eclipse/emf/notices/org.eclipse.emf.ecore/about.html
+    - eclipse/uml2/LICENSE
+    - eclipse/uml2/NOTICE.md
+    - eclipse/uml2/libraries/EcorePrimitiveTypes.library.uml.xml
+    - eclipse/uml2/libraries/UMLPrimitiveTypes.library.uml.xml
+    - eclipse/uml2/metamodels/Ecore.metamodel.uml.xml
+    - eclipse/uml2/metamodels/UML.metamodel.uml.xml
+    - eclipse/uml2/model/Types.ecore.xml
+    - eclipse/uml2/model/UML.ecore.xml
+    - eclipse/uml2/model/standard/Standard.ecore.xml
+    - eclipse/uml2/notices/org.eclipse.uml2.types/about.html
+    - eclipse/uml2/notices/org.eclipse.uml2.uml.profile.standard/about.html
+    - eclipse/uml2/notices/org.eclipse.uml2.uml.resources/about.html
+    - eclipse/uml2/notices/org.eclipse.uml2.uml/about.html
+    - eclipse/uml2/profiles/Ecore.profile.uml.xml
+    - eclipse/uml2/profiles/Standard.profile.uml.xml
+    - eclipse/uml2/profiles/UML2.profile.uml.xml
+    - omg/dd/1.1/metamodel/DC.xml
+    - omg/dd/1.1/metamodel/DG.xml
+    - omg/dd/1.1/metamodel/DI.xml
+    - omg/uml/2.5.1/metamodel/ptc-18-01-01.xml
+    - omg/uml/2.5.1/metamodel/ptc-18-01-02.xml
+    - omg/uml/2.5.1/metamodel/ptc-18-01-03.xml
+    - omg/uml/2.5.1/metamodel/ptc-18-01-04.xml
+    - sources.yaml
+    backup: null
+    runtime:
+      python: 3.13.18
+      pyyaml: 6.0.3
+  stderr: ''
+  report:
+    status: PASS
+    tool: '1.1'
+    mode: sync
+    destination: /Users/steamtoad/dev/usecase-forge/tmp/sync-external-recovery/candidate/external
+    mapSha256: 559d19f05121cfa90e59365e92152390c5d251f125fff4931dd55ff4c3e7a2d0
+    roots:
+    - omg.standard
+    - omg.umldi
+    - omg.dg
+    - ecb
+    - profile.uml2
+    resources: 29
+    xml: 19
+    sets: 9
+    companions: 10
+    edges: 41
+    positions: 3890
+    changed:
+    - LICENSES.md
+    - README.md
+    - dmpe/OOAD-UML/LICENSE
+    - dmpe/OOAD-UML/README.md
+    - dmpe/OOAD-UML/profiles/ECB.profile.xml
+    - eclipse/emf/LICENSE
+    - eclipse/emf/NOTICE.md
+    - eclipse/emf/ecore/Ecore.ecore.xml
+    - eclipse/emf/notices/org.eclipse.emf.ecore/about.html
+    - eclipse/uml2/LICENSE
+    - eclipse/uml2/NOTICE.md
+    - eclipse/uml2/libraries/EcorePrimitiveTypes.library.uml.xml
+    - eclipse/uml2/libraries/UMLPrimitiveTypes.library.uml.xml
+    - eclipse/uml2/metamodels/Ecore.metamodel.uml.xml
+    - eclipse/uml2/metamodels/UML.metamodel.uml.xml
+    - eclipse/uml2/model/Types.ecore.xml
+    - eclipse/uml2/model/UML.ecore.xml
+    - eclipse/uml2/model/standard/Standard.ecore.xml
+    - eclipse/uml2/notices/org.eclipse.uml2.types/about.html
+    - eclipse/uml2/notices/org.eclipse.uml2.uml.profile.standard/about.html
+    - eclipse/uml2/notices/org.eclipse.uml2.uml.resources/about.html
+    - eclipse/uml2/notices/org.eclipse.uml2.uml/about.html
+    - eclipse/uml2/profiles/Ecore.profile.uml.xml
+    - eclipse/uml2/profiles/Standard.profile.uml.xml
+    - eclipse/uml2/profiles/UML2.profile.uml.xml
+    - omg/dd/1.1/metamodel/DC.xml
+    - omg/dd/1.1/metamodel/DG.xml
+    - omg/dd/1.1/metamodel/DI.xml
+    - omg/uml/2.5.1/metamodel/ptc-18-01-01.xml
+    - omg/uml/2.5.1/metamodel/ptc-18-01-02.xml
+    - omg/uml/2.5.1/metamodel/ptc-18-01-03.xml
+    - omg/uml/2.5.1/metamodel/ptc-18-01-04.xml
+    - sources.yaml
+    backup: null
+    runtime:
+      python: 3.13.18
+      pyyaml: 6.0.3
+repeatedSync:
+  runId: 265655169b85430395f1e73fceacd05c
+  pid: 31694
+  startedAt: '2026-12-22T16:35:40.902772+00:00'
+  finishedAt: '2026-12-22T16:35:41.065693+00:00'
+  cwd: /Users/steamtoad/dev/usecase-forge
+  argv:
+  - /private/tmp/uml-import-dhiLMvnJ/resume-venv/bin/python
+  - -I
+  - -B
+  - -c
+  - |
+    import sys, runpy
+    def offline(event, args):
+        if event.startswith(('socket.', 'urllib.Request', 'http.client.connect', 'subprocess.Popen', 'os.system')):
+            raise RuntimeError('Offline run: denied '+event)
+    sys.addaudithook(offline)
+    sys.argv = sys.argv[1:]
+    runpy.run_path(sys.argv[0], run_name='__main__')
+  - /Users/steamtoad/dev/usecase-forge/tmp/sync-external-recovery/release/UseCase-Forge-Sync-External/utils/sync_external/sync_external.py
+  - sync
+  - --map
+  - /Users/steamtoad/Documents/Codex/2026-12-20/new-chat-3/work/sync.0Y9W01/kit/external/sources.yaml
+  - --dest
+  - /Users/steamtoad/dev/usecase-forge/tmp/sync-external-recovery/candidate/external
+  - --seed
+  - /Users/steamtoad/dev/usecase-forge/external
+  - --mirror
+  - /Users/steamtoad/dev/usecase-forge/tmp/sync-external-recovery/release/UseCase-Forge-Sync-External/external
+  exitCode: 0
+  stdoutSha256: c3755212c4e3296a93a24334086b150afd4b46aae875a6995b0d84b920957c1b
+  stdout: |
+    status: PASS
+    tool: '1.1'
+    mode: sync
+    destination: /Users/steamtoad/dev/usecase-forge/tmp/sync-external-recovery/candidate/external
+    mapSha256: 559d19f05121cfa90e59365e92152390c5d251f125fff4931dd55ff4c3e7a2d0
+    roots:
+    - omg.standard
+    - omg.umldi
+    - omg.dg
+    - ecb
+    - profile.uml2
+    resources: 29
+    xml: 19
+    sets: 9
+    companions: 10
+    edges: 41
+    positions: 3890
+    changed: []
+    backup: null
+    runtime:
+      python: 3.13.18
+      pyyaml: 6.0.3
+  stderr: ''
+  report:
+    status: PASS
+    tool: '1.1'
+    mode: sync
+    destination: /Users/steamtoad/dev/usecase-forge/tmp/sync-external-recovery/candidate/external
+    mapSha256: 559d19f05121cfa90e59365e92152390c5d251f125fff4931dd55ff4c3e7a2d0
+    roots:
+    - omg.standard
+    - omg.umldi
+    - omg.dg
+    - ecb
+    - profile.uml2
+    resources: 29
+    xml: 19
+    sets: 9
+    companions: 10
+    edges: 41
+    positions: 3890
+    changed: []
+    backup: null
+    runtime:
+      python: 3.13.18
+      pyyaml: 6.0.3
+ecb:
+  runId: 2fbafebede7f4b89abaa54c0ec6476d5
+  pid: 31695
+  startedAt: '2026-12-22T16:35:41.066284+00:00'
+  finishedAt: '2026-12-22T16:35:41.192183+00:00'
+  cwd: /Users/steamtoad/dev/usecase-forge
+  argv:
+  - /private/tmp/uml-import-dhiLMvnJ/resume-venv/bin/python
+  - -I
+  - -B
+  - -c
+  - |
+    import sys, runpy
+    def offline(event, args):
+        if event.startswith(('socket.', 'urllib.Request', 'http.client.connect', 'subprocess.Popen', 'os.system')):
+            raise RuntimeError('Offline run: denied '+event)
+    sys.addaudithook(offline)
+    sys.argv = sys.argv[1:]
+    runpy.run_path(sys.argv[0], run_name='__main__')
+  - /Users/steamtoad/dev/usecase-forge/tmp/sync-external-recovery/release/UseCase-Forge-Sync-External/utils/sync_external/sync_external.py
+  - verify
+  - --map
+  - /Users/steamtoad/Documents/Codex/2026-12-20/new-chat-3/work/sync.0Y9W01/kit/external/sources.yaml
+  - --dest
+  - /Users/steamtoad/dev/usecase-forge/tmp/sync-external-recovery/candidate/external
+  - --root
+  - ecb
+  exitCode: 0
+  stdoutSha256: 2333d1fcc7920e03a00cd2e097359530f4424658c78f0367093bfcc38079cd11
+  stdout: |
+    status: PASS
+    tool: '1.1'
+    mode: verify
+    destination: /Users/steamtoad/dev/usecase-forge/tmp/sync-external-recovery/candidate/external
+    mapSha256: 559d19f05121cfa90e59365e92152390c5d251f125fff4931dd55ff4c3e7a2d0
+    roots:
+    - ecb
+    resources: 21
+    xml: 11
+    sets: 7
+    companions: 10
+    edges: 25
+    positions: 3380
+    verified: true
+    runtime:
+      python: 3.13.18
+      pyyaml: 6.0.3
+  stderr: ''
+  report:
+    status: PASS
+    tool: '1.1'
+    mode: verify
+    destination: /Users/steamtoad/dev/usecase-forge/tmp/sync-external-recovery/candidate/external
+    mapSha256: 559d19f05121cfa90e59365e92152390c5d251f125fff4931dd55ff4c3e7a2d0
+    roots:
+    - ecb
+    resources: 21
+    xml: 11
+    sets: 7
+    companions: 10
+    edges: 25
+    positions: 3380
+    verified: true
+    runtime:
+      python: 3.13.18
+      pyyaml: 6.0.3
+legacyPaths:
+  omg/uml/2.5.1/metamodel/ptc-18-01-01.xml: uml_2.5.1/metamodel/ptc-18-01-01.xml
+  omg/uml/2.5.1/metamodel/ptc-18-01-02.xml: uml_2.5.1/metamodel/ptc-18-01-02.xml
+  omg/uml/2.5.1/metamodel/ptc-18-01-03.xml: uml_2.5.1/metamodel/ptc-18-01-03.xml
+  omg/uml/2.5.1/metamodel/ptc-18-01-04.xml: uml_2.5.1/metamodel/ptc-18-01-04.xml
+  omg/dd/1.1/metamodel/DC.xml: uml_2.5.1/dd_1.1/DC.xml
+  omg/dd/1.1/metamodel/DG.xml: uml_2.5.1/dd_1.1/DG.xml
+  omg/dd/1.1/metamodel/DI.xml: uml_2.5.1/dd_1.1/DI.xml
+  dmpe/OOAD-UML/profiles/ECB.profile.xml: eclipse/papyrus/uml_2/ECB.profile.xml

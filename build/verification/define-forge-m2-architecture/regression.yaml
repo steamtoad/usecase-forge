@@ -1,0 +1,77 @@
+scope: Сверка опубликованных данных и пробы в памяти. Без публикации изменённого графа и манифестов.
+graphSha256: 27ebf97693241730f787b2b6d613b6fe0fafa1233c73c9fe54827d7239c5dc97
+configSha256: 74c3087a5641044dfa3446842dd1bcb514922344e15eb33df219809274077ae3
+statisticsSha256: 766da4038d544b84539106dc7568959eb57feb2905b066f06532e751785ff15a
+totals:
+  nodes: 14004
+  attributes: 30367
+  texts: 1709
+  containments: 13997
+  elements: 7997
+  references: 7590
+coverage:
+  nodes:
+    expected: 14004
+    accounted: 14004
+    missing: 0
+    extra: 0
+    duplicates: 0
+  attributes:
+    expected: 30367
+    accounted: 30367
+    missing: 0
+    extra: 0
+    duplicates: 0
+  texts:
+    expected: 1709
+    accounted: 1709
+    missing: 0
+    extra: 0
+    duplicates: 0
+  containments:
+    expected: 13997
+    accounted: 13997
+    missing: 0
+    extra: 0
+    duplicates: 0
+  elements:
+    expected: 7997
+    accounted: 7997
+    missing: 0
+    extra: 0
+    duplicates: 0
+  references:
+    expected: 7590
+    accounted: 7590
+    missing: 0
+    extra: 0
+    duplicates: 0
+targetProbe:
+  expected:
+    sourceKey: dd/DG.yaml#/1/1/4/3
+    role: type
+    sitePath: /1/1/4/3/2
+    attribute: href
+    raw: http://www.omg.org/spec/DD/20131001/DC.xmi#Bounds
+    position: 1
+    token: http://www.omg.org/spec/DD/20131001/DC.xmi#Bounds
+    targetKey: dd/DC.yaml#/1/1/6
+    method: URI_MAP
+    declaredType: '{http://www.omg.org/spec/UML/20131001}DataType'
+    targetType: '{http://www.omg.org/spec/UML/20131001}DataType'
+  substituted: dd/DC.yaml#/1/1/3
+  probeSha256: cadeddc80a24c85bd00d1556a007e43d023d72630e7db4a376195763472fe831
+  changedSections:
+  - relationships
+  - examples
+  totalsEqual: true
+  comparison: REJECT
+versionProbe:
+  manifests:
+    dd:
+      approved: 25e9a3d4a7d05489f939de98bdabbb86a5f96994cfa3dcb4afc141ff8826727c
+      probe: 5756017a0e1c5e1405f6acaa2c71b43d527c886da6a1de1390092f2657c415dc
+    uml:
+      approved: 8aa7fd1781f381de1d5819a8abc4b9231327ef23058133b2c130641cb0b36d46
+      probe: 2f6de8d27d21fa73cc35632e64c2a6f43aec9dc4263fb131e30ba7b593860f21
+  comparison: REJECT
