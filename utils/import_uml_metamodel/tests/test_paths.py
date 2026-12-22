@@ -50,6 +50,19 @@ class Isolated(unittest.TestCase):
 
 
 class Paths(Isolated):
+    def test_missing_stock_input_with_legacy_copy(self):
+        script = self.copied_tool()
+        project = script.parents[2]
+        legacy = project / "external/uml_2.5.1/metamodel"
+        legacy.mkdir(parents=True)
+        (legacy / "model.xml").write_text("<model/>")
+
+        report = self.cli(script=script, good=False)
+
+        self.assertEqual(report["input"], str(project / "external/omg/uml/2.5.1/metamodel"))
+        self.assertEqual(report["status"], "FAIL")
+        self.assertFalse((project / "import").exists())
+
     def test_relocated_entry_point(self):
         from hashlib import sha256
         from jsonschema import Draft202012Validator
@@ -59,8 +72,8 @@ class Paths(Isolated):
         script = self.copied_tool()
         entry = Path("utils/import_uml_metamodel/import_uml_metamodel.py")
         self.assertEqual(script, project / entry)
-        src = project / "external/uml_2.5.1/metamodel"
-        out = project / "import/uml_2.5.1/metamodel"
+        src = project / "external/omg/uml/2.5.1/metamodel"
+        out = project / "import/omg/uml/2.5.1/metamodel"
         src.mkdir(parents=True)
         xml = src / "model.xml"
         xml.write_bytes(b'<model name="example"><leaf>text</leaf></model>')

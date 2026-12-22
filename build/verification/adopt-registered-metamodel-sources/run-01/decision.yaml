@@ -1,0 +1,320 @@
+change: adopt-registered-metamodel-sources
+decision: PASS
+scope: development-tree
+sourceRevision: 45aaf8084ac2e441c48c09cb97ba39ed270d6c59
+deliveryRevision: 320fed7f1ff5195b79ffdc28c6bd69b753130530
+stage5: 2c60afe9720365d1eb22be5f9e44b663793cd7724404ab37828fe1aed5d491e7
+mapSha256: 559d19f05121cfa90e59365e92152390c5d251f125fff4931dd55ff4c3e7a2d0
+evidenceSha256:
+  adoption.yaml: 399e9408f735c5c2a9c8b4909196a6f314b1ba832837489f8cb17eb58cdd3ac1
+  ap08.yaml: 1476219758d0528dabf42f7fc1e6570cf33a46e8199058eee7fd34a323b1b21a
+  backup.yaml: f5e5f98d2bad1c3c478f0f6e0ed4c8ae329828849aa184d064744275e263dc05
+  clean-comparison.yaml: 7308766c602438904df71ffeb3971d60011ee14753937c07c68a1201a1e38fd6
+  clean-extraction.yaml: 7f2e56795330b7a7d513fe81637c7001105e29d2eb7a21ef2c26e4a49d8530b3
+  delivery.yaml: 2c4f9c193990e6fcbc9fbe5d239d8a322d4b320dfd3c0bb5baf2b2f00a8ef723
+  extraction-checks.yaml: c542878131f289f47fe82e70a6e30c9590c8726921624b61c1d8e0c05ad3b12f
+  fresh-checkout.yaml: bfcadab19606386f96c7f702e8306ce8e3c72d170e191e30a1680e695fd6e7b0
+  index-check.yaml: 59a07754027b04745216492f732ba75679bf655b1ea018dd7504286fce0bcfcb
+  legacy.yaml: a6aa1e2ed08f91da02e7c7da9e27e231cf108953a36a5361765da59afe1f3065
+  live-extraction.yaml: eb4d08c667296eca63fb9a7c83017d435225c98d54619b06b49749342073a66e
+  local-recheck.yaml: 9185da8bc558fdd28b89c885a5c6bfc7f57a47de187f149fea7ac79577ccdacc
+  paths.yaml: c8413e3865461de0491d72afacf24df8c73d3b4e52518f53ac215af1f47ef07b
+  previous.tar.gz: 56296de3f467d11400cab72408219e0558873a5b36da3d31c93c1ce1a8114c12
+  restoration.yaml: 905dc69b7496605e6eaa329e2a25fc0b0370e2c3d29fcb49522f06fe37fe6207
+  source.yaml: b0e0e3ed615a7a95a64478d6ef11b8ab04f463815e369df9a72e5ffd9dd65088
+  supply.yaml: bd296910c3146bef213393fd29b0ecfb67231aec8170b70faf7dcf6d46a644c6
+  tool.yaml: 37fe7e647b9c1c4b56f6fa54b3a17c99ed7203cf0dd5dd2ec29fa9a46ee90e40
+  transition.yaml: 4b0076b95ef9755f8c49b486cf27c0d4d72791c47a3954755a2adc5bc7409195
+procedureSha256: bc2a2ffc5f97a7beefc5765d99fd5ba6ab12adc2a8e9d1a7dd2dbca43b25cb74
+sourceFiles: 80
+candidateFiles: 131
+changes:
+  relocations:
+    external/eclipse/papyrus/uml_2/ECB.profile.xml: external/dmpe/OOAD-UML/profiles/ECB.profile.xml
+    external/uml_2.5.1/dd_1.1/DC.xml: external/omg/dd/1.1/metamodel/DC.xml
+    external/uml_2.5.1/dd_1.1/DG.xml: external/omg/dd/1.1/metamodel/DG.xml
+    external/uml_2.5.1/dd_1.1/DI.xml: external/omg/dd/1.1/metamodel/DI.xml
+    external/uml_2.5.1/metamodel/ptc-18-01-01.xml: external/omg/uml/2.5.1/metamodel/ptc-18-01-01.xml
+    external/uml_2.5.1/metamodel/ptc-18-01-02.xml: external/omg/uml/2.5.1/metamodel/ptc-18-01-02.xml
+    external/uml_2.5.1/metamodel/ptc-18-01-03.xml: external/omg/uml/2.5.1/metamodel/ptc-18-01-03.xml
+    external/uml_2.5.1/metamodel/ptc-18-01-04.xml: external/omg/uml/2.5.1/metamodel/ptc-18-01-04.xml
+    import/uml_2.5.1/dd_1.1/.import-manifest.json: import/omg/dd/1.1/metamodel/.import-manifest.json
+    import/uml_2.5.1/dd_1.1/DC.yaml: import/omg/dd/1.1/metamodel/DC.yaml
+    import/uml_2.5.1/dd_1.1/DG.yaml: import/omg/dd/1.1/metamodel/DG.yaml
+    import/uml_2.5.1/dd_1.1/DI.yaml: import/omg/dd/1.1/metamodel/DI.yaml
+    import/uml_2.5.1/metamodel/.import-manifest.json: import/omg/uml/2.5.1/metamodel/.import-manifest.json
+    import/uml_2.5.1/metamodel/ptc-18-01-01.yaml: import/omg/uml/2.5.1/metamodel/ptc-18-01-01.yaml
+    import/uml_2.5.1/metamodel/ptc-18-01-02.yaml: import/omg/uml/2.5.1/metamodel/ptc-18-01-02.yaml
+    import/uml_2.5.1/metamodel/ptc-18-01-03.yaml: import/omg/uml/2.5.1/metamodel/ptc-18-01-03.yaml
+    import/uml_2.5.1/metamodel/ptc-18-01-04.yaml: import/omg/uml/2.5.1/metamodel/ptc-18-01-04.yaml
+    test/import/uml_2.5.1/metamodel/ptc-18-01-01.yaml: test/import/omg/uml/2.5.1/metamodel/ptc-18-01-01.yaml
+    test/import/uml_2.5.1/metamodel/ptc-18-01-02.yaml: test/import/omg/uml/2.5.1/metamodel/ptc-18-01-02.yaml
+    test/import/uml_2.5.1/metamodel/ptc-18-01-03.yaml: test/import/omg/uml/2.5.1/metamodel/ptc-18-01-03.yaml
+    test/import/uml_2.5.1/metamodel/ptc-18-01-04.yaml: test/import/omg/uml/2.5.1/metamodel/ptc-18-01-04.yaml
+    resolved/uml_2.5.1/metamodel/references.yaml: resolved/omg/uml/2.5.1/metamodel/references.yaml
+    inventory/uml_2.5.1/metamodel/attributes.yaml: inventory/omg/uml/2.5.1/metamodel/attributes.yaml
+    inventory/uml_2.5.1/metamodel/constructs.yaml: inventory/omg/uml/2.5.1/metamodel/constructs.yaml
+    inventory/uml_2.5.1/metamodel/containment.yaml: inventory/omg/uml/2.5.1/metamodel/containment.yaml
+    inventory/uml_2.5.1/metamodel/examples.yaml: inventory/omg/uml/2.5.1/metamodel/examples.yaml
+    inventory/uml_2.5.1/metamodel/relationships.yaml: inventory/omg/uml/2.5.1/metamodel/relationships.yaml
+    inventory/uml_2.5.1/metamodel/statistics.yaml: inventory/omg/uml/2.5.1/metamodel/statistics.yaml
+  added:
+    external/LICENSES.md: f28701f8915e374df4e94ae1100f5199c3b35f8996be4e4607534d0afdfed05e
+    external/README.md: fd38fd0eb4f8fc22ffa1ada4294ea9b338ae1d0744f5066dad181ecd2e2d3804
+    external/dmpe/OOAD-UML/LICENSE: d9510f7b34ade5435cc13a059c49854887e587e645d05078c33a9918c3a475fb
+    external/dmpe/OOAD-UML/README.md: 26a9a986d598dc8ac17ce27627f2012ee92d9b3ff4fc1a1ff31c10b36c35d0aa
+    external/dmpe/OOAD-UML/profiles/ECB.profile.xml: d70af5a0029d77ef6796766c3079c93848f914bc1f7c014cb5764a275ce0cf69
+    external/eclipse/emf/LICENSE: 721c2da257578bace3332b14d8ea06643d7d26753e7ef25a837b4e904edc0bf5
+    external/eclipse/emf/NOTICE.md: 61da5534f81a07d766d8479d51368ea98d4763e5b10ff70d946470588d887195
+    external/eclipse/emf/ecore/Ecore.ecore.xml: 4ef00e244eda85b2da8670bb5582eb7c8d762d459e3e2c834b228384733c0aa6
+    external/eclipse/emf/notices/org.eclipse.emf.ecore/about.html: 1479f2c849ea0205bf70cf21939337b98f3b0478b97ebfaed1979ee0a010e1a1
+    external/eclipse/uml2/LICENSE: 0becf16567beb77fa252b7664631dd177c8f9a1889e48995b45379c7130e5303
+    external/eclipse/uml2/NOTICE.md: 11a77f92febd1900da79af6c3d0a3b27ca4ab7f78ca2da7da5e2e123342b8458
+    external/eclipse/uml2/libraries/EcorePrimitiveTypes.library.uml.xml: 788b295e17c7609431280dff321fb4aa215480be476df15ee8e3440c2540b88d
+    external/eclipse/uml2/libraries/UMLPrimitiveTypes.library.uml.xml: b0ef5a2c04e118a25120e7f64fc9a0efe25754de10f702f3cb91e873154509d0
+    external/eclipse/uml2/metamodels/Ecore.metamodel.uml.xml: a303c8833c716948202a35fda0ca5f1135e10f7f81fcb23013ba1941620f6ac4
+    external/eclipse/uml2/metamodels/UML.metamodel.uml.xml: b6bdb65bc091e48b62c65eb582d80e09919beaf6184390d0beeaaead8ccbf790
+    external/eclipse/uml2/model/Types.ecore.xml: 9be649cf32f3257d2373ce564d85a24924a6d1268da849b10bdb0e6461888ac8
+    external/eclipse/uml2/model/UML.ecore.xml: 828319314971aacb608a5cd0a276ebd19e5805d3bdfbaf75b7c20eaab44e76e2
+    external/eclipse/uml2/model/standard/Standard.ecore.xml: e77a3d0d161137cd590797875c05f95f5a0a40d1ea80a9f03275d53fb99b49de
+    external/eclipse/uml2/notices/org.eclipse.uml2.types/about.html: 46b9d15a60724e54d90a3dcec2b2b01b22cd31d935d3081db7a644269eef31df
+    external/eclipse/uml2/notices/org.eclipse.uml2.uml/about.html: 46b9d15a60724e54d90a3dcec2b2b01b22cd31d935d3081db7a644269eef31df
+    external/eclipse/uml2/notices/org.eclipse.uml2.uml.profile.standard/about.html: 46b9d15a60724e54d90a3dcec2b2b01b22cd31d935d3081db7a644269eef31df
+    external/eclipse/uml2/notices/org.eclipse.uml2.uml.resources/about.html: 46b9d15a60724e54d90a3dcec2b2b01b22cd31d935d3081db7a644269eef31df
+    external/eclipse/uml2/profiles/Ecore.profile.uml.xml: 327c2c73e07a1ddeff172e0ad167c2224accb46d5b16942a57e329ae8c171ac9
+    external/eclipse/uml2/profiles/Standard.profile.uml.xml: 85825e72ee2ff95c48ebb1eb6adbf2fb51b03521d69cac39c64a752acad234f7
+    external/eclipse/uml2/profiles/UML2.profile.uml.xml: e5a094dcb2e037099fb156f46ae80923bb6aa38f36ef8a4294fd8d4ebfd4704f
+    external/omg/dd/1.1/metamodel/DC.xml: e6fc3b4aed32e8a9b07a4188c14f693fa3e52b01e25619d7741d3fcda7459066
+    external/omg/dd/1.1/metamodel/DG.xml: 4468bb4e733dd2d184cffbf9dc88b1779535291492abb447d6f1b6c1bc547551
+    external/omg/dd/1.1/metamodel/DI.xml: f421d673d13fcde22781b2f12a8887af98cf5970b9b910aca13d8b20f27812d4
+    external/omg/uml/2.5.1/metamodel/ptc-18-01-01.xml: e8166c91f51b8a0c015a90101b83d2249d03252e9f9a500a6511654347804f21
+    external/omg/uml/2.5.1/metamodel/ptc-18-01-02.xml: 62d12217fcd26037fc917709e2a896600af574efd6412c110e2a711395a69849
+    external/omg/uml/2.5.1/metamodel/ptc-18-01-03.xml: b505ebdee791f857da838b5be3394ebd9a857fd044a89625cb71f56badb867bc
+    external/omg/uml/2.5.1/metamodel/ptc-18-01-04.xml: 5ac8d9414ccfdbca156fc33aeb45b5a36502c33fea391a0fa8bf7b8b1529124c
+    external/sources.yaml: 559d19f05121cfa90e59365e92152390c5d251f125fff4931dd55ff4c3e7a2d0
+    import/dmpe/OOAD-UML/profiles/.import-manifest.json: 9ff435e0ee7a91a4cf3f86d1b0e0f879aabaedfe1bb58174ce52525132bc04ff
+    import/dmpe/OOAD-UML/profiles/ECB.profile.yaml: 13a5bcf5206743df8e39ae76d29a9a114fcf1899b7c896d456b5fd593f585f06
+    import/eclipse/emf/ecore/.import-manifest.json: 72945d236e872b2a752f5f64015b24330a4bb4c0cdae0f03c68ddaeab2102fcb
+    import/eclipse/emf/ecore/Ecore.ecore.yaml: f43a1e8705addf34743518a090f325d7514f59a71f3d543c833da65cc84ae823
+    import/eclipse/uml2/libraries/.import-manifest.json: 24ba3263585d241e103367e768910113051e1f20ab4d4d0d0336aca84b9c588f
+    import/eclipse/uml2/libraries/EcorePrimitiveTypes.library.uml.yaml: 7705184aca4f449c4ebae8e48169d070903155ace321625e88eaad9509aee795
+    import/eclipse/uml2/libraries/UMLPrimitiveTypes.library.uml.yaml: 2ee6c5250edd08928508270c405f837b40891cda67d0a76a98d61cb49632a3cb
+    import/eclipse/uml2/metamodels/.import-manifest.json: 7236da8a3edf5bf0207e19b16ae6f359ef0193b305e799e305aa4aa6defa2e38
+    import/eclipse/uml2/metamodels/Ecore.metamodel.uml.yaml: d5c1efd622bd10a55e9b1ae0b3ed483c42592c2420c8806f7242c7ec9d383875
+    import/eclipse/uml2/metamodels/UML.metamodel.uml.yaml: a332ec3a673e72dd684cd050899e0dbed4047c15eb2f7d540eda766fa7aac1e1
+    import/eclipse/uml2/model/.import-manifest.json: 699deb7d828e80693be04b299896f12d2b28ddb6c34b38fdbe3ce9b1114c8e3d
+    import/eclipse/uml2/model/Types.ecore.yaml: 3cb33f6a0eb3db88f30a26615b5848291a4f1194462a7e22af08e7ad19164625
+    import/eclipse/uml2/model/UML.ecore.yaml: dc7043700c4d59e79d815f9d72747a0e878b3e40a95d5400ffe08b8efba5e2fc
+    import/eclipse/uml2/model/standard/.import-manifest.json: e51407d8bc0b05818007b36a9a67b348807300540bcb58f8ba0420dfdf97f33e
+    import/eclipse/uml2/model/standard/Standard.ecore.yaml: 0aedbcc4c312f0d3863d8137ee5cdd91ceda96c438acf08d4bc0202b8b94e028
+    import/eclipse/uml2/profiles/.import-manifest.json: 35819fb28eeb114e60651dad124f4702fc2944499f63fa121f595ed5e0746b55
+    import/eclipse/uml2/profiles/Ecore.profile.uml.yaml: 087bfe750dbdfef3f294b696ecdce3360d2041635cc37dd456c447b4a6bcdf23
+    import/eclipse/uml2/profiles/Standard.profile.uml.yaml: 42d7bc1ac6a9b4e94c44d1d2c75243429137669c3e0b0a2d0293c9aa136cdcac
+    import/eclipse/uml2/profiles/UML2.profile.uml.yaml: a9fddaf10e41095665ce59a62c62261e3fbb35e64beb9af3ab9376b557b7d94a
+    import/omg/dd/1.1/metamodel/.import-manifest.json: 25e9a3d4a7d05489f939de98bdabbb86a5f96994cfa3dcb4afc141ff8826727c
+    import/omg/dd/1.1/metamodel/DC.yaml: 047c033a1e42bc07d1177fb2206f54e999e0d5b804d950d520e923ea44f1f5f6
+    import/omg/dd/1.1/metamodel/DG.yaml: 1764fb698399fa04596770bda2ad0e5cb449d19fb0847507d8dfd53e6083e0b6
+    import/omg/dd/1.1/metamodel/DI.yaml: 19e764bd7d6fa224912d1e734e6674f249cac9e99a58fc91e8cfa4fb0e5ac3cb
+    import/omg/uml/2.5.1/metamodel/.import-manifest.json: 8aa7fd1781f381de1d5819a8abc4b9231327ef23058133b2c130641cb0b36d46
+    import/omg/uml/2.5.1/metamodel/ptc-18-01-01.yaml: be2fd5f51043e33ae2cd79b98fd4fd1db6d289c05920e9da4e46b02b5a36d392
+    import/omg/uml/2.5.1/metamodel/ptc-18-01-02.yaml: 4f99c87b1e252316b4bb732398be7afffa23720bb9bf05fc19aa865f766bc450
+    import/omg/uml/2.5.1/metamodel/ptc-18-01-03.yaml: a82c73d9e80444a21ae16a1f452e73f06a39c05b26fb4457f5a4a921be4eaf55
+    import/omg/uml/2.5.1/metamodel/ptc-18-01-04.yaml: 620391f6978ce71160e55169649548463787969c1796af7c9799db996cb14b34
+    resolved/omg/uml/2.5.1/metamodel/references.yaml: a04d2a1c037be129b3808d45211e3e2e6c9a45d5657695c29528a04cf9846b8c
+    inventory/omg/uml/2.5.1/metamodel/attributes.yaml: adbb43e5e5e6ad953c22b471aae232740da11eacf38c42f7a990ed629b7b1f56
+    inventory/omg/uml/2.5.1/metamodel/constructs.yaml: 2ad2fec8ff7f4e4d2615ec8b4da2d87527406844a3a5f411585a486be20fb8ee
+    inventory/omg/uml/2.5.1/metamodel/containment.yaml: 5debf168cce8a13133eac5fdc4cd4f172e7f2b19571274d5483e4ce3b698520d
+    inventory/omg/uml/2.5.1/metamodel/examples.yaml: 5f8e0a4cf3bfaecb1e3c0653fe80df46b7c0727204b835035f57d5b4b6e11dbd
+    inventory/omg/uml/2.5.1/metamodel/relationships.yaml: 439455808492bd22bdf2ef66d0b7ad9380f74ec6474c5d70c88403ab8a748f9a
+    inventory/omg/uml/2.5.1/metamodel/statistics.yaml: c6f0799e633704c6733581c5f246f968c1bf90e1f5aa5ad78466ea760ed040d6
+    test/import/omg/uml/2.5.1/metamodel/ptc-18-01-01.yaml: 428aee00e2d2636ab5d20f960b4a3bb0f2e3b0595720e6ed779b13ba2c88a257
+    test/import/omg/uml/2.5.1/metamodel/ptc-18-01-02.yaml: 4f99c87b1e252316b4bb732398be7afffa23720bb9bf05fc19aa865f766bc450
+    test/import/omg/uml/2.5.1/metamodel/ptc-18-01-03.yaml: a82c73d9e80444a21ae16a1f452e73f06a39c05b26fb4457f5a4a921be4eaf55
+    test/import/omg/uml/2.5.1/metamodel/ptc-18-01-04.yaml: 620391f6978ce71160e55169649548463787969c1796af7c9799db996cb14b34
+    utils/extract_metamodels/README.md: 66fa0162984162fa0180734274e18e81130ea90825f5d6ff20f87a0067e062a0
+    utils/extract_metamodels/__main__.py: ef6277d703d77a7e29d09a740cf8a6bbf31b921323bc2144677d581e72619972
+    utils/extract_metamodels/import_call.py: 608cfa5f4877f779a83e4a526cb5cd3f66966c3484dc3e37b169278fea6464e3
+    utils/extract_metamodels/inputs.py: da069f8743fa1ade4dc8780e6326ad2f149e5f8247d57b744823e605c1ce1d2a
+    utils/extract_metamodels/process.py: 688056e9295e2542180888e453bf758c83696fe16b2616fa35f1ddc9c6a5c21a
+    utils/extract_metamodels/publication.py: dce7cdb8a78e314f4975d2a80dab006e11dd0528673e59ee4559496342a1d5ce
+    utils/extract_metamodels/tests/test_extraction.py: bba668f62e993ae39137d658567fc1a72a3d75c77979d3a70d49a4c3bab0908f
+    utils/sync_external/DEPENDENCIES.md: cfb3bdcee9fbc6279a4e7423fe3d1c447c944dd7af89deaf245d00ccbc8b0438
+    utils/sync_external/README.md: c2242c2b49801ab84556f62fb5e2b15070395078038f533e15c47ebc2bc31c38
+    utils/sync_external/requirements.txt: 0969da99a0bc2a1b71ed50584560f4588a37567ac63af3ddbaf3c4617ca5621a
+    utils/sync_external/sync_external.py: 07da879c94c3802cd2d86f2c5c3ef0f1b8a2db9f10c3b5add0414e4409174ed2
+    utils/sync_external/tests/test_sync_external.py: e73a92ec112a21a761f521508a47b6aeab76f4c05c23ea664d90eb163fe79c54
+  edited:
+    pyproject.toml:
+      previous: daf5dc46dc4c06ed59870b61d60f943bd00b1d0c048a2aa1d06c3ef68145bc29
+      candidate: c939b508db9dbce783cfd109da553f6db01cfc46fb27476161bbf09b6db50a45
+    utils/import_uml_metamodel/README.md:
+      previous: 32ba9a11c28f9f8ba5029d065211864378244a56a225dad69e5c56ce4828fdc0
+      candidate: db171d78d9cd1c20d0fab431ca88ed997a7637980f732df3f1ef26ce460f93a4
+    utils/import_uml_metamodel/tests/test_dd_import.py:
+      previous: 77c07adf78d765e1e41727791f79ee9b3030ae0ff7c8b9720fd3877beb38b383
+      candidate: bca8384c9cbfcab7b37495a5e44279384041cdf5b57022cb4277b8edd0b325fa
+    utils/import_uml_metamodel/tests/test_paths.py:
+      previous: 78956f0a7dcaddc7274afea9a0f2e63ba19680360f051b76298f16f8a2e31cff
+      candidate: eb303ab3498f887cccd29dd05b2377599120f09918f7070f3f6b479c9ce51249
+    utils/import_uml_metamodel/uml_paths.py:
+      previous: 981c8278f2031b26fb107ec9f43b4ed442621ac3e66781602031e427bb95382a
+      candidate: 788177ae19aada8b1eba54364d297d6e1c3934a7f899e291e54a19d37dcb26cc
+    utils/inventory_uml_metamodel_constructs/README.md:
+      previous: 3561c7de2b35242654d1223291a32f907c21015d3069ab464cd126ef4871cadd
+      candidate: 5b2547d7f9de11990a30031139fc531594e5bf04ab8909e0c8f564ee58a351da
+    utils/inventory_uml_metamodel_constructs/tests/test_stock_inventory.py:
+      previous: 0181b2c9348c8af3fbd445b17d1c57fba066da225ab3b3dda20119fccf17d3cb
+      candidate: 0fb385f69ce47fdc9ae532fe75282636b402bb33fe14d4907cc865175f9050ca
+    utils/resolve_uml_metamodel_references/README.md:
+      previous: 11451cd7517b8a5963ac43b9bc63944b429eec8757281307cdeeedd96510ddcb
+      candidate: 8d5829bcf782ff1ed4ae9b3bb2fbabf1dd7990b7462f9babdf662078f474f1f4
+    utils/resolve_uml_metamodel_references/tests/test_stock.py:
+      previous: 21340a53e738fc478b4e5d6f5f8b5367d4ff3e9826eeb842301fb374c4231ad1
+      candidate: a1c5f9d57e31e432ad29e0649f9dac3f74d1f4702a8e280544f8956880f670a5
+    utils/resolve_uml_metamodel_references/uml-2.5.1.yaml:
+      previous: 74c3087a5641044dfa3446842dd1bcb514922344e15eb33df219809274077ae3
+      candidate: 4a00963345ee5d87ae97dac12412a395e27bc83074216cabdca5b27749033ece
+  removed:
+    external/eclipse/papyrus/uml_2/ECB.profile.xml: d70af5a0029d77ef6796766c3079c93848f914bc1f7c014cb5764a275ce0cf69
+    external/uml_2.5.1/dd_1.1/DC.xml: e6fc3b4aed32e8a9b07a4188c14f693fa3e52b01e25619d7741d3fcda7459066
+    external/uml_2.5.1/dd_1.1/DG.xml: 4468bb4e733dd2d184cffbf9dc88b1779535291492abb447d6f1b6c1bc547551
+    external/uml_2.5.1/dd_1.1/DI.xml: f421d673d13fcde22781b2f12a8887af98cf5970b9b910aca13d8b20f27812d4
+    external/uml_2.5.1/metamodel/ptc-18-01-01.xml: e8166c91f51b8a0c015a90101b83d2249d03252e9f9a500a6511654347804f21
+    external/uml_2.5.1/metamodel/ptc-18-01-02.xml: 62d12217fcd26037fc917709e2a896600af574efd6412c110e2a711395a69849
+    external/uml_2.5.1/metamodel/ptc-18-01-03.xml: b505ebdee791f857da838b5be3394ebd9a857fd044a89625cb71f56badb867bc
+    external/uml_2.5.1/metamodel/ptc-18-01-04.xml: 5ac8d9414ccfdbca156fc33aeb45b5a36502c33fea391a0fa8bf7b8b1529124c
+    import/uml_2.5.1/dd_1.1/.import-manifest.json: 25e9a3d4a7d05489f939de98bdabbb86a5f96994cfa3dcb4afc141ff8826727c
+    import/uml_2.5.1/dd_1.1/DC.yaml: 047c033a1e42bc07d1177fb2206f54e999e0d5b804d950d520e923ea44f1f5f6
+    import/uml_2.5.1/dd_1.1/DG.yaml: 1764fb698399fa04596770bda2ad0e5cb449d19fb0847507d8dfd53e6083e0b6
+    import/uml_2.5.1/dd_1.1/DI.yaml: 19e764bd7d6fa224912d1e734e6674f249cac9e99a58fc91e8cfa4fb0e5ac3cb
+    import/uml_2.5.1/metamodel/.import-manifest.json: 8aa7fd1781f381de1d5819a8abc4b9231327ef23058133b2c130641cb0b36d46
+    import/uml_2.5.1/metamodel/ptc-18-01-01.yaml: be2fd5f51043e33ae2cd79b98fd4fd1db6d289c05920e9da4e46b02b5a36d392
+    import/uml_2.5.1/metamodel/ptc-18-01-02.yaml: 4f99c87b1e252316b4bb732398be7afffa23720bb9bf05fc19aa865f766bc450
+    import/uml_2.5.1/metamodel/ptc-18-01-03.yaml: a82c73d9e80444a21ae16a1f452e73f06a39c05b26fb4457f5a4a921be4eaf55
+    import/uml_2.5.1/metamodel/ptc-18-01-04.yaml: 620391f6978ce71160e55169649548463787969c1796af7c9799db996cb14b34
+    test/import/uml_2.5.1/metamodel/ptc-18-01-01.yaml: 428aee00e2d2636ab5d20f960b4a3bb0f2e3b0595720e6ed779b13ba2c88a257
+    test/import/uml_2.5.1/metamodel/ptc-18-01-02.yaml: 4f99c87b1e252316b4bb732398be7afffa23720bb9bf05fc19aa865f766bc450
+    test/import/uml_2.5.1/metamodel/ptc-18-01-03.yaml: a82c73d9e80444a21ae16a1f452e73f06a39c05b26fb4457f5a4a921be4eaf55
+    test/import/uml_2.5.1/metamodel/ptc-18-01-04.yaml: 620391f6978ce71160e55169649548463787969c1796af7c9799db996cb14b34
+    resolved/uml_2.5.1/metamodel/references.yaml: 27ebf97693241730f787b2b6d613b6fe0fafa1233c73c9fe54827d7239c5dc97
+    inventory/uml_2.5.1/metamodel/attributes.yaml: d97b144cf181d4bddff6d00f5750799d437991a4859c3f010c5ad02ad7686d43
+    inventory/uml_2.5.1/metamodel/constructs.yaml: a0fd861647d5c5da5f317fdbf1c414cfa7481e81e794c9a5f0b2d63f25ec9efa
+    inventory/uml_2.5.1/metamodel/containment.yaml: 5c7b3a70e82f613f15c7a53f497426d528793e0e69ded7efcc8609081f3d5ad3
+    inventory/uml_2.5.1/metamodel/examples.yaml: 5a00b797c6e4e80cd2aad964d5f7a75b631db3890d0e90c0a1f683575fb82f5a
+    inventory/uml_2.5.1/metamodel/relationships.yaml: 69981d38dbc9a3c94aa8cbd977322ba732bf21b52f4b723cfc5ca340dacf9bdd
+    inventory/uml_2.5.1/metamodel/statistics.yaml: 766da4038d544b84539106dc7568959eb57feb2905b066f06532e751785ff15a
+    external/.DS_Store: 4cec8c37211a40a2a695ac7eae706078a7c3ae184e15ae4ba897168ad1d3a7e9
+    external/eclipse/.DS_Store: 76eb8ebd32bec560b41a8d92836f77d4332d9672ff69cacd469724532cde299d
+    external/eclipse/papyrus/.DS_Store: 17b82d3705894e758e2261a010dc8d68cc8d3c8d52882993769e9f82e6cb5fc1
+    import/.DS_Store: d6078300ad50932ca3014bd15fbb0d39c8a8ffe6434373876a429579b9dc902e
+    utils/.DS_Store: 46d972f256d94967c5bf48a67e5e76211db5f5b7792f3f2ebe761346e34a168c
+protectedLocal:
+  external/.DS_Store: 4cec8c37211a40a2a695ac7eae706078a7c3ae184e15ae4ba897168ad1d3a7e9
+  external/eclipse/.DS_Store: 76eb8ebd32bec560b41a8d92836f77d4332d9672ff69cacd469724532cde299d
+  external/eclipse/papyrus/.DS_Store: 17b82d3705894e758e2261a010dc8d68cc8d3c8d52882993769e9f82e6cb5fc1
+  import/.DS_Store: d6078300ad50932ca3014bd15fbb0d39c8a8ffe6434373876a429579b9dc902e
+  utils/.DS_Store: 46d972f256d94967c5bf48a67e5e76211db5f5b7792f3f2ebe761346e34a168c
+reproduced:
+  outputs:
+    import/dmpe/OOAD-UML/profiles/.import-manifest.json: 9ff435e0ee7a91a4cf3f86d1b0e0f879aabaedfe1bb58174ce52525132bc04ff
+    import/dmpe/OOAD-UML/profiles/ECB.profile.yaml: 13a5bcf5206743df8e39ae76d29a9a114fcf1899b7c896d456b5fd593f585f06
+    import/eclipse/emf/ecore/.import-manifest.json: 72945d236e872b2a752f5f64015b24330a4bb4c0cdae0f03c68ddaeab2102fcb
+    import/eclipse/emf/ecore/Ecore.ecore.yaml: f43a1e8705addf34743518a090f325d7514f59a71f3d543c833da65cc84ae823
+    import/eclipse/uml2/libraries/.import-manifest.json: 24ba3263585d241e103367e768910113051e1f20ab4d4d0d0336aca84b9c588f
+    import/eclipse/uml2/libraries/EcorePrimitiveTypes.library.uml.yaml: 7705184aca4f449c4ebae8e48169d070903155ace321625e88eaad9509aee795
+    import/eclipse/uml2/libraries/UMLPrimitiveTypes.library.uml.yaml: 2ee6c5250edd08928508270c405f837b40891cda67d0a76a98d61cb49632a3cb
+    import/eclipse/uml2/metamodels/.import-manifest.json: 7236da8a3edf5bf0207e19b16ae6f359ef0193b305e799e305aa4aa6defa2e38
+    import/eclipse/uml2/metamodels/Ecore.metamodel.uml.yaml: d5c1efd622bd10a55e9b1ae0b3ed483c42592c2420c8806f7242c7ec9d383875
+    import/eclipse/uml2/metamodels/UML.metamodel.uml.yaml: a332ec3a673e72dd684cd050899e0dbed4047c15eb2f7d540eda766fa7aac1e1
+    import/eclipse/uml2/model/.import-manifest.json: 699deb7d828e80693be04b299896f12d2b28ddb6c34b38fdbe3ce9b1114c8e3d
+    import/eclipse/uml2/model/Types.ecore.yaml: 3cb33f6a0eb3db88f30a26615b5848291a4f1194462a7e22af08e7ad19164625
+    import/eclipse/uml2/model/UML.ecore.yaml: dc7043700c4d59e79d815f9d72747a0e878b3e40a95d5400ffe08b8efba5e2fc
+    import/eclipse/uml2/model/standard/.import-manifest.json: e51407d8bc0b05818007b36a9a67b348807300540bcb58f8ba0420dfdf97f33e
+    import/eclipse/uml2/model/standard/Standard.ecore.yaml: 0aedbcc4c312f0d3863d8137ee5cdd91ceda96c438acf08d4bc0202b8b94e028
+    import/eclipse/uml2/profiles/.import-manifest.json: 35819fb28eeb114e60651dad124f4702fc2944499f63fa121f595ed5e0746b55
+    import/eclipse/uml2/profiles/Ecore.profile.uml.yaml: 087bfe750dbdfef3f294b696ecdce3360d2041635cc37dd456c447b4a6bcdf23
+    import/eclipse/uml2/profiles/Standard.profile.uml.yaml: 42d7bc1ac6a9b4e94c44d1d2c75243429137669c3e0b0a2d0293c9aa136cdcac
+    import/eclipse/uml2/profiles/UML2.profile.uml.yaml: a9fddaf10e41095665ce59a62c62261e3fbb35e64beb9af3ab9376b557b7d94a
+    import/omg/dd/1.1/metamodel/.import-manifest.json: 25e9a3d4a7d05489f939de98bdabbb86a5f96994cfa3dcb4afc141ff8826727c
+    import/omg/dd/1.1/metamodel/DC.yaml: 047c033a1e42bc07d1177fb2206f54e999e0d5b804d950d520e923ea44f1f5f6
+    import/omg/dd/1.1/metamodel/DG.yaml: 1764fb698399fa04596770bda2ad0e5cb449d19fb0847507d8dfd53e6083e0b6
+    import/omg/dd/1.1/metamodel/DI.yaml: 19e764bd7d6fa224912d1e734e6674f249cac9e99a58fc91e8cfa4fb0e5ac3cb
+    import/omg/uml/2.5.1/metamodel/.import-manifest.json: 8aa7fd1781f381de1d5819a8abc4b9231327ef23058133b2c130641cb0b36d46
+    import/omg/uml/2.5.1/metamodel/ptc-18-01-01.yaml: be2fd5f51043e33ae2cd79b98fd4fd1db6d289c05920e9da4e46b02b5a36d392
+    import/omg/uml/2.5.1/metamodel/ptc-18-01-02.yaml: 4f99c87b1e252316b4bb732398be7afffa23720bb9bf05fc19aa865f766bc450
+    import/omg/uml/2.5.1/metamodel/ptc-18-01-03.yaml: a82c73d9e80444a21ae16a1f452e73f06a39c05b26fb4457f5a4a921be4eaf55
+    import/omg/uml/2.5.1/metamodel/ptc-18-01-04.yaml: 620391f6978ce71160e55169649548463787969c1796af7c9799db996cb14b34
+    inventory/omg/uml/2.5.1/metamodel/attributes.yaml: adbb43e5e5e6ad953c22b471aae232740da11eacf38c42f7a990ed629b7b1f56
+    inventory/omg/uml/2.5.1/metamodel/constructs.yaml: 2ad2fec8ff7f4e4d2615ec8b4da2d87527406844a3a5f411585a486be20fb8ee
+    inventory/omg/uml/2.5.1/metamodel/containment.yaml: 5debf168cce8a13133eac5fdc4cd4f172e7f2b19571274d5483e4ce3b698520d
+    inventory/omg/uml/2.5.1/metamodel/examples.yaml: 5f8e0a4cf3bfaecb1e3c0653fe80df46b7c0727204b835035f57d5b4b6e11dbd
+    inventory/omg/uml/2.5.1/metamodel/relationships.yaml: 439455808492bd22bdf2ef66d0b7ad9380f74ec6474c5d70c88403ab8a748f9a
+    inventory/omg/uml/2.5.1/metamodel/statistics.yaml: c6f0799e633704c6733581c5f246f968c1bf90e1f5aa5ad78466ea760ed040d6
+    resolved/omg/uml/2.5.1/metamodel/references.yaml: a04d2a1c037be129b3808d45211e3e2e6c9a45d5657695c29528a04cf9846b8c
+  baseOutputs: 16
+  xml: 19
+  manifests: 9
+  graphDocuments: 7
+  references: 7590
+  goldens: 4
+  duplicateAnnotations: 16
+calls:
+  handoff: delivery.yaml
+  supply: supply.yaml
+  isolatedExtraction: clean-extraction.yaml
+  faults: extraction-checks.yaml
+  independentComparison: clean-comparison.yaml
+  rollback: restoration.yaml
+  liveSupply: adoption.yaml
+  liveExtraction: live-extraction.yaml
+  freshCheckout: fresh-checkout.yaml
+  gitIndexCheckout: index-check.yaml
+tests:
+  import_uml_metamodel: 30
+  resolve_uml_metamodel_references: 41
+  inventory_uml_metamodel_constructs: 23
+  sync_external: 18
+  extract_metamodels: 7
+consumerInputs:
+  resolve-ecore-metamodel-references:
+    sourceRoot: external
+    snapshot: 2c60afe9720365d1eb22be5f9e44b663793cd7724404ab37828fe1aed5d491e7
+    mapSha256: 559d19f05121cfa90e59365e92152390c5d251f125fff4931dd55ff4c3e7a2d0
+    verifiedReadable:
+      import/eclipse/emf/ecore/Ecore.ecore.yaml: f43a1e8705addf34743518a090f325d7514f59a71f3d543c833da65cc84ae823
+      import/eclipse/uml2/model/UML.ecore.yaml: dc7043700c4d59e79d815f9d72747a0e878b3e40a95d5400ffe08b8efba5e2fc
+      import/dmpe/OOAD-UML/profiles/ECB.profile.yaml: 13a5bcf5206743df8e39ae76d29a9a114fcf1899b7c896d456b5fd593f585f06
+      import/omg/uml/2.5.1/metamodel/ptc-18-01-01.yaml: be2fd5f51043e33ae2cd79b98fd4fd1db6d289c05920e9da4e46b02b5a36d392
+      external/sources.yaml: 559d19f05121cfa90e59365e92152390c5d251f125fff4931dd55ff4c3e7a2d0
+  resolve-eclipse-uml2-profile-references:
+    sourceRoot: external
+    snapshot: 2c60afe9720365d1eb22be5f9e44b663793cd7724404ab37828fe1aed5d491e7
+    mapSha256: 559d19f05121cfa90e59365e92152390c5d251f125fff4931dd55ff4c3e7a2d0
+    verifiedReadable:
+      import/eclipse/emf/ecore/Ecore.ecore.yaml: f43a1e8705addf34743518a090f325d7514f59a71f3d543c833da65cc84ae823
+      import/eclipse/uml2/model/UML.ecore.yaml: dc7043700c4d59e79d815f9d72747a0e878b3e40a95d5400ffe08b8efba5e2fc
+      import/dmpe/OOAD-UML/profiles/ECB.profile.yaml: 13a5bcf5206743df8e39ae76d29a9a114fcf1899b7c896d456b5fd593f585f06
+      import/omg/uml/2.5.1/metamodel/ptc-18-01-01.yaml: be2fd5f51043e33ae2cd79b98fd4fd1db6d289c05920e9da4e46b02b5a36d392
+      external/sources.yaml: 559d19f05121cfa90e59365e92152390c5d251f125fff4931dd55ff4c3e7a2d0
+recovery:
+  archive: previous.tar.gz
+  sha256: 56296de3f467d11400cab72408219e0558873a5b36da3d31c93c1ce1a8114c12
+  inventory: backup.yaml
+  instructions:
+  - Для отдельного запуска прежней версии сверьте SHA-256 previous.tar.gz с backup.yaml,
+    распакуйте в пустой каталог и проверьте все 80 путей и сумм. Четыре исходных вызова
+    с обменом JSON и результатами приведены в restoration.yaml.
+  - Для возврата корня проекта используйте transition.py --restore с --root, --stage
+    и --parked из adoption.yaml и --manifest run-01/transition.yaml. В режиме восстановления
+    --stage принимает текущую версию. Если припаркованная копия утрачена, распакуйте
+    проверенный previous.tar.gz в отдельный пустой --parked. При незавершённой попытке
+    используйте исходные каталоги журнала.
+  - Если ZIP 1.1 недоступен, восстановите его из копии выпуска AP-08 в отдельный каталог.
+    Передайте путь к этому ZIP явно. Проверьте archiveSha256 из inputs/ap08/verify.yaml,
+    toolSha256 для скрипта в ZIP и testsSha256 для отчёта fix-sync-external-recovery/tests.yaml.
+    При расхождении остановите подготовку.
+  trial: PASS
+  interruptedRecovery: blocked until verified
+  repeat: already adopted
+releaseActivation: not authorized
+releaseStages6to10: open

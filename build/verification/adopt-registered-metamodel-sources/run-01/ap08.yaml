@@ -1,0 +1,10 @@
+archive: /Users/steamtoad/dev/usecase-forge/tmp/UseCase-Forge-Sync-External-v1.1.zip
+archiveSha256: 57d47c787bae9682498bfa426425a7f185f6b7b779d16fb1b3e9a93511497a93
+toolSha256: 07da879c94c3802cd2d86f2c5c3ef0f1b8a2db9f10c3b5add0414e4409174ed2
+testReportSha256: cf9935a3c9fad92091d8eec3d5fbb2dc2fd4e112b466f5aeb6a52e48db9d10bc
+missing: '[Errno 2] No such file or directory: ''/Users/steamtoad/dev/usecase-forge/tmp/adopt/missing.zip'''
+changed: AP-08 ZIP /Users/steamtoad/dev/usecase-forge/tmp/adopt/changed.zip
+recovery: Restore the exact UseCase-Forge-Sync-External-v1.1.zip from the AP-08 release
+  or reproduce its verified packaging. Supply its explicit path, the stage 5 handoff
+  directory and the AP-08 tests.yaml. Verify all three hashes before extracting the
+  five utility files.

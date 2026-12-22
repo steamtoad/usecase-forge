@@ -14,7 +14,7 @@ inventory-uml-metamodel-constructs = "utils.inventory_uml_metamodel_constructs.i
 resolve-uml-metamodel-references = "utils.resolve_uml_metamodel_references.resolve_uml_metamodel_references:main"
 
 [tool.setuptools]
-packages = ["utils.inventory_uml_metamodel_constructs", "utils.resolve_uml_metamodel_references", "utils.import_uml_metamodel"]
+packages = ["utils.inventory_uml_metamodel_constructs", "utils.resolve_uml_metamodel_references", "utils.import_uml_metamodel", "utils.sync_external", "utils.extract_metamodels"]
 
 [tool.setuptools.package-data]
 "utils.import_uml_metamodel" = ["import-manifest.schema.json"]

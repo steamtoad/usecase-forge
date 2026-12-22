@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "importerVersion": "1.0.0",
+  "files": [
+    {
+      "xml": "Ecore.profile.uml.xml",
+      "yaml": "Ecore.profile.uml.yaml",
+      "xmlSha256": "327c2c73e07a1ddeff172e0ad167c2224accb46d5b16942a57e329ae8c171ac9",
+      "yamlSha256": "087bfe750dbdfef3f294b696ecdce3360d2041635cc37dd456c447b4a6bcdf23"
+    },
+    {
+      "xml": "Standard.profile.uml.xml",
+      "yaml": "Standard.profile.uml.yaml",
+      "xmlSha256": "85825e72ee2ff95c48ebb1eb6adbf2fb51b03521d69cac39c64a752acad234f7",
+      "yamlSha256": "42d7bc1ac6a9b4e94c44d1d2c75243429137669c3e0b0a2d0293c9aa136cdcac"
+    },
+    {
+      "xml": "UML2.profile.uml.xml",
+      "yaml": "UML2.profile.uml.yaml",
+      "xmlSha256": "e5a094dcb2e037099fb156f46ae80923bb6aa38f36ef8a4294fd8d4ebfd4704f",
+      "yamlSha256": "a9fddaf10e41095665ce59a62c62261e3fbb35e64beb9af3ab9376b557b7d94a"
+    }
+  ]
+}

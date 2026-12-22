@@ -9,8 +9,8 @@ import sys
 import uuid
 from pathlib import Path
 
-DEFAULT_INPUT = Path("external/uml_2.5.1/metamodel")
-DEFAULT_OUTPUT = Path("import/uml_2.5.1/metamodel")
+DEFAULT_INPUT = Path("external/omg/uml/2.5.1/metamodel")
+DEFAULT_OUTPUT = Path("import/omg/uml/2.5.1/metamodel")
 PROJECT = Path(__file__).resolve().parents[2]
 MANIFEST = ".import-manifest.json"
 WORK = ".import-work"

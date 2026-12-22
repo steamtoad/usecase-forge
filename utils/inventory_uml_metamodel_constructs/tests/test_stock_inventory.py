@@ -55,8 +55,8 @@ class StockInventory(unittest.TestCase):
             out = root / "inventory/version"
             accepted = accept(release.returncode, release.stdout, out, graph)
             supply = {
-                k: root / "import/uml_2.5.1" / d
-                for k, d in (("dd", "dd_1.1"), ("uml", "metamodel"))
+                "uml": root / "import/omg/uml/2.5.1/metamodel",
+                "dd": root / "import/omg/dd/1.1/metamodel",
             }
             self.assertEqual(
                 verify_stock(accepted, graph, supply),

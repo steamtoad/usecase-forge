@@ -1,0 +1,558 @@
+root: /private/tmp/forge-adopt-checkout-h68jkcxi/project
+installation:
+  argv:
+  - /private/tmp/forge-adopt-checkout-h68jkcxi/venv/bin/python
+  - -m
+  - pip
+  - install
+  - --no-build-isolation
+  - /private/tmp/forge-adopt-checkout-h68jkcxi/package
+  cwd: /private/tmp/forge-adopt-checkout-h68jkcxi
+  exitCode: 0
+  stdout: "Looking in links: /private/tmp/uml-resolve.Gg7nyfJp/wheels\nProcessing\
+    \ ./package\n  Preparing metadata (pyproject.toml): started\n  Preparing metadata\
+    \ (pyproject.toml): finished with status 'done'\nProcessing /private/tmp/uml-resolve.Gg7nyfJp/wheels/pyyaml-6.0.3-cp313-cp313-macosx_11_0_arm64.whl\
+    \ (from resolve-uml-metamodel-references==1.0.0)\nProcessing /private/tmp/uml-resolve.Gg7nyfJp/wheels/jsonschema-4.25.1-py3-none-any.whl\
+    \ (from resolve-uml-metamodel-references==1.0.0)\nProcessing /private/tmp/uml-resolve.Gg7nyfJp/wheels/attrs-26.1.0-py3-none-any.whl\
+    \ (from jsonschema==4.25.1->resolve-uml-metamodel-references==1.0.0)\nProcessing\
+    \ /private/tmp/uml-resolve.Gg7nyfJp/wheels/jsonschema_specifications-2025.9.1-py3-none-any.whl\
+    \ (from jsonschema==4.25.1->resolve-uml-metamodel-references==1.0.0)\nProcessing\
+    \ /private/tmp/uml-resolve.Gg7nyfJp/wheels/referencing-0.37.0-py3-none-any.whl\
+    \ (from jsonschema==4.25.1->resolve-uml-metamodel-references==1.0.0)\nProcessing\
+    \ /private/tmp/uml-resolve.Gg7nyfJp/wheels/rpds_py-2026.9.1-cp313-cp313-macosx_11_0_arm64.whl\
+    \ (from jsonschema==4.25.1->resolve-uml-metamodel-references==1.0.0)\nBuilding\
+    \ wheels for collected packages: resolve-uml-metamodel-references\n  Building\
+    \ wheel for resolve-uml-metamodel-references (pyproject.toml): started\n  Building\
+    \ wheel for resolve-uml-metamodel-references (pyproject.toml): finished with status\
+    \ 'done'\n  Created wheel for resolve-uml-metamodel-references: filename=resolve_uml_metamodel_references-1.0.0-py3-none-any.whl\
+    \ size=61251 sha256=242d1f00b84694a50cc02338131f8b6d7471ab7744e6150e8d48a2e5f2d16594\n\
+    \  Stored in directory: /private/var/folders/91/90vhktqs7gn68tzn9zjfm3q80000gn/T/pip-ephem-wheel-cache-glj1ic4t/wheels/9b/80/7b/b4255c24ae162681a45a889f727f78e4e78a980add90ec9e21\n\
+    Successfully built resolve-uml-metamodel-references\nInstalling collected packages:\
+    \ rpds-py, PyYAML, attrs, referencing, jsonschema-specifications, jsonschema,\
+    \ resolve-uml-metamodel-references\n\nSuccessfully installed PyYAML-6.0.3 attrs-26.1.0\
+    \ jsonschema-4.25.1 jsonschema-specifications-2025.9.1 referencing-0.37.0 resolve-uml-metamodel-references-1.0.0\
+    \ rpds-py-2026.9.1\n"
+  stderr: 'WARNING: The directory ''/Users/steamtoad/Library/Caches/pip'' or its parent
+    directory is not owned or is not writable by the current user. The cache has been
+    disabled. Check the permissions and owner of that directory. If executing pip
+    with sudo, you should use sudo''s -H flag.
+
+    '
+calls:
+- argv:
+  - /private/tmp/forge-adopt-checkout-h68jkcxi/venv/bin/python
+  - -B
+  - -m
+  - utils.extract_metamodels
+  cwd: /private/tmp/forge-adopt-checkout-h68jkcxi/project
+  exitCode: 0
+  attempt: 092626ccb66346009a2ec2f054ae4aa1
+  mode: publish
+- argv:
+  - /private/tmp/forge-adopt-checkout-h68jkcxi/venv/bin/python
+  - -B
+  - -m
+  - utils.extract_metamodels
+  - --check
+  cwd: /private/tmp/forge-adopt-checkout-h68jkcxi/project
+  exitCode: 0
+  attempt: 8f6e829c784d4c6cbe53f598c6aff992
+  mode: check
+- argv:
+  - /private/tmp/forge-adopt-checkout-h68jkcxi/venv/bin/python
+  - -B
+  - -m
+  - utils.extract_metamodels
+  - --root
+  - /private/tmp/forge-adopt-checkout-h68jkcxi/project
+  - --check
+  cwd: /private/tmp/forge-adopt-checkout-h68jkcxi
+  exitCode: 0
+  attempt: 937d793a2564476d93bafde9148c410d
+  mode: check
+live:
+  argv:
+  - /private/tmp/forge-adopt-checkout-h68jkcxi/venv/bin/python
+  - -B
+  - -m
+  - utils.extract_metamodels
+  - --check
+  cwd: /Users/steamtoad/dev/usecase-forge
+  exitCode: 0
+  attempt: 40a7b3283cda43d692630e1c94f9f3ba
+  mode: check
+suites:
+  import_uml_metamodel:
+    argv:
+    - /private/tmp/forge-adopt-checkout-h68jkcxi/venv/bin/python
+    - -B
+    - -m
+    - unittest
+    - discover
+    - -v
+    - -s
+    - utils/import_uml_metamodel/tests
+    cwd: /private/tmp/forge-adopt-checkout-h68jkcxi/project
+    exitCode: 0
+    stdout: ''
+    stderr: 'test_dd_11_input_only (test_dd_import.DiagramDefinitionImport.test_dd_11_input_only)
+      ... ok
+
+      test_duplicate_groups (test_document.Document.test_duplicate_groups) ... ok
+
+      test_independent_mutations (test_document.Document.test_independent_mutations)
+      ... ok
+
+      test_one_sided_warnings (test_document.Document.test_one_sided_warnings) ...
+      ok
+
+      test_representation (test_document.Document.test_representation) ... ok
+
+      test_unsupported_preserves_previous (test_document.Document.test_unsupported_preserves_previous)
+      ... ok
+
+      test_consumption (test_manifest.Manifest.test_consumption) ... ok
+
+      test_contract (test_manifest.Manifest.test_contract) ... ok
+
+      test_bad_paths_no_mutations (test_paths.Paths.test_bad_paths_no_mutations) ...
+      ok
+
+      test_concurrent_processes (test_paths.Paths.test_concurrent_processes) ... ok
+
+      test_discovery_and_empty (test_paths.Paths.test_discovery_and_empty) ... ok
+
+      test_examples (test_paths.Paths.test_examples) ... ok
+
+      test_mirrors (test_paths.Paths.test_mirrors) ... ok
+
+      test_missing_stock_input_with_legacy_copy (test_paths.Paths.test_missing_stock_input_with_legacy_copy)
+      ... ok
+
+      test_os_protected_areas (test_paths.Paths.test_os_protected_areas) ... ok
+
+      test_readonly_and_redirects (test_paths.Paths.test_readonly_and_redirects) ...
+      ok
+
+      test_relocated_entry_point (test_paths.Paths.test_relocated_entry_point) ...
+      ok
+
+      test_service_aliases (test_paths.Paths.test_service_aliases) ... ok
+
+      test_target_identity (test_paths.Paths.test_target_identity) ... ok
+
+      test_buffer_binding (test_publication.Publication.test_buffer_binding) ... ok
+
+      test_case_rename (test_publication.Publication.test_case_rename) ... ok
+
+      test_changed_population (test_publication.Publication.test_changed_population)
+      ... ok
+
+      test_hash_barriers (test_publication.Publication.test_hash_barriers) ... ok
+
+      test_input_integrity_on_failure (test_publication.Publication.test_input_integrity_on_failure)
+      ... ok
+
+      test_late_target_alias (test_publication.Publication.test_late_target_alias)
+      ... ok
+
+      test_parent_substitution (test_publication.Publication.test_parent_substitution)
+      ... ok
+
+      test_partial_publication_and_recovery (test_publication.Publication.test_partial_publication_and_recovery)
+      ... ok
+
+      test_preflight_obstacle (test_publication.Publication.test_preflight_obstacle)
+      ... ok
+
+      test_prepare_failures_and_report (test_publication.Publication.test_prepare_failures_and_report)
+      ... ok
+
+      test_remove_one_of_two (test_publication.Publication.test_remove_one_of_two)
+      ... ok
+
+
+      ----------------------------------------------------------------------
+
+      Ran 30 tests in 5.689s
+
+
+      OK
+
+      '
+  resolve_uml_metamodel_references:
+    argv:
+    - /private/tmp/forge-adopt-checkout-h68jkcxi/venv/bin/python
+    - -B
+    - -m
+    - unittest
+    - discover
+    - -v
+    - -s
+    - utils/resolve_uml_metamodel_references/tests
+    cwd: /private/tmp/forge-adopt-checkout-h68jkcxi/project
+    exitCode: 0
+    stdout: ''
+    stderr: 'test_original_directory_paths_checked_at_all_checkpoints (test_concurrency.ConcurrencyTests.test_original_directory_paths_checked_at_all_checkpoints)
+      ... ok
+
+      test_output_parent_preparation_and_temp_ownership (test_concurrency.ConcurrencyTests.test_output_parent_preparation_and_temp_ownership)
+      ... ok
+
+      test_same_destination_conflicts_before_preparing_graph (test_concurrency.ConcurrencyTests.test_same_destination_conflicts_before_preparing_graph)
+      ... ok
+
+      test_writer_and_readers_with_two_paths_and_interrupt (test_concurrency.ConcurrencyTests.test_writer_and_readers_with_two_paths_and_interrupt)
+      ... ok
+
+      test_multiple_documents_in_order_and_incomplete_resolution (test_failure_boundaries.FailureBoundaryTests.test_multiple_documents_in_order_and_incomplete_resolution)
+      ... ok
+
+      test_physical_config_base_replaced_at_same_path (test_failure_boundaries.FailureBoundaryTests.test_physical_config_base_replaced_at_same_path)
+      ... ok
+
+      test_protected_trees_observed_during_cleanup (test_failure_boundaries.FailureBoundaryTests.test_protected_trees_observed_during_cleanup)
+      ... ok
+
+      test_report_uses_same_physical_spelling (test_failure_boundaries.FailureBoundaryTests.test_report_uses_same_physical_spelling)
+      ... ok
+
+      test_xml_source_link_and_final_channel_alias (test_failure_boundaries.FailureBoundaryTests.test_xml_source_link_and_final_channel_alias)
+      ... ok
+
+      test_manifest_changed_while_reading_second (test_inputs.InputTests.test_manifest_changed_while_reading_second)
+      ... ok
+
+      test_manifest_validation_and_external_failures (test_inputs.InputTests.test_manifest_validation_and_external_failures)
+      ... ok
+
+      test_mirror_selection_and_independent_overrides (test_inputs.InputTests.test_mirror_selection_and_independent_overrides)
+      ... ok
+
+      test_output_confinement_and_readonly_inputs (test_inputs.InputTests.test_output_confinement_and_readonly_inputs)
+      ... ok
+
+      test_output_creation_and_cli_spelling (test_inputs.InputTests.test_output_creation_and_cli_spelling)
+      ... ok
+
+      test_pair_identity_before_first_read (test_inputs.InputTests.test_pair_identity_before_first_read)
+      ... ok
+
+      test_report_sinks_real_descriptors (test_inputs.InputTests.test_report_sinks_real_descriptors)
+      ... ok
+
+      test_strict_rules_and_bindings (test_inputs.InputTests.test_strict_rules_and_bindings)
+      ... ok
+
+      test_all_attribute_forms_and_order (test_profile.ProfileTests.test_all_attribute_forms_and_order)
+      ... ok
+
+      test_children_and_invalid_source (test_profile.ProfileTests.test_children_and_invalid_source)
+      ... ok
+
+      test_comments_affect_snapshot_only (test_profile.ProfileTests.test_comments_affect_snapshot_only)
+      ... ok
+
+      test_invalid_nodes (test_profile.ProfileTests.test_invalid_nodes) ... ok
+
+      test_invalid_positions_are_counted (test_profile.ProfileTests.test_invalid_positions_are_counted)
+      ... ok
+
+      test_namespace_rebinding_order_and_optional_names (test_profile.ProfileTests.test_namespace_rebinding_order_and_optional_names)
+      ... ok
+
+      test_physical_order_and_containment (test_profile.ProfileTests.test_physical_order_and_containment)
+      ... ok
+
+      test_profile_document_boundary (test_profile.ProfileTests.test_profile_document_boundary)
+      ... ok
+
+      test_immediate_and_saved_confirmation (test_publication_and_consumer.ConsumerTests.test_immediate_and_saved_confirmation)
+      ... ok
+
+      test_three_working_directories (test_publication_and_consumer.ConsumerTests.test_three_working_directories)
+      ... ok
+
+      test_changed_rules_and_identical_bytes_in_other_base (test_publication_and_consumer.PublicationTests.test_changed_rules_and_identical_bytes_in_other_base)
+      ... ok
+
+      test_channel_loss_and_partial_json (test_publication_and_consumer.PublicationTests.test_channel_loss_and_partial_json)
+      ... ok
+
+      test_graph_mutations_fail_with_same_old_result (test_publication_and_consumer.PublicationTests.test_graph_mutations_fail_with_same_old_result)
+      ... ok
+
+      test_interrupt_staging_and_after_replacement (test_publication_and_consumer.PublicationTests.test_interrupt_staging_and_after_replacement)
+      ... ok
+
+      test_addressed_mof_exception (test_resolution.ResolutionTests.test_addressed_mof_exception)
+      ... ok
+
+      test_href_precedence_and_exact_uri (test_resolution.ResolutionTests.test_href_precedence_and_exact_uri)
+      ... ok
+
+      test_local_forward_reciprocal_and_missing_in_other_doc (test_resolution.ResolutionTests.test_local_forward_reciprocal_and_missing_in_other_doc)
+      ... ok
+
+      test_role_ownership_after_selection (test_resolution.ResolutionTests.test_role_ownership_after_selection)
+      ... ok
+
+      test_scope_and_order_independent_of_registration (test_resolution.ResolutionTests.test_scope_and_order_independent_of_registration)
+      ... ok
+
+      test_type_rules_and_member_end_boundary (test_resolution.ResolutionTests.test_type_rules_and_member_end_boundary)
+      ... ok
+
+      test_every_xml_and_yaml_locator (test_stock.StockTests.test_every_xml_and_yaml_locator)
+      ... ok
+
+      test_negative_bindings_and_external_ambiguity (test_stock.StockTests.test_negative_bindings_and_external_ambiguity)
+      ... ok
+
+      test_temporal_change_with_reimport (test_stock.StockTests.test_temporal_change_with_reimport)
+      ... ok
+
+      test_uml_semantic_examples_and_order (test_stock.StockTests.test_uml_semantic_examples_and_order)
+      ... ok
+
+
+      ----------------------------------------------------------------------
+
+      Ran 41 tests in 20.314s
+
+
+      OK
+
+      '
+  inventory_uml_metamodel_constructs:
+    argv:
+    - /private/tmp/forge-adopt-checkout-h68jkcxi/venv/bin/python
+    - -B
+    - -m
+    - unittest
+    - discover
+    - -v
+    - -s
+    - utils/inventory_uml_metamodel_constructs/tests
+    cwd: /private/tmp/forge-adopt-checkout-h68jkcxi/project
+    exitCode: 0
+    stdout: ''
+    stderr: 'test_empty_xml_forms (test_catalogs.CatalogTests.test_empty_xml_forms)
+      ... ok
+
+      test_mixed_and_no_reference_documents (test_catalogs.CatalogTests.test_mixed_and_no_reference_documents)
+      ... ok
+
+      test_namespace_paths_and_literals (test_catalogs.CatalogTests.test_namespace_paths_and_literals)
+      ... ok
+
+      test_reject_compensated_assignment_and_reread (test_catalogs.CatalogTests.test_reject_compensated_assignment_and_reread)
+      ... ok
+
+      test_repeated_tokens_site_evidence_and_typed_child (test_catalogs.CatalogTests.test_repeated_tokens_site_evidence_and_typed_child)
+      ... ok
+
+      test_publishers_blocked_until_last_reader_finishes_reporting (test_concurrent_sources.Readers.test_publishers_blocked_until_last_reader_finishes_reporting)
+      ... ok
+
+      test_component_boundaries_and_exact_package_types (test_consumer.ConsumerTests.test_component_boundaries_and_exact_package_types)
+      ... ok
+
+      test_interdocument_sequence_and_query_reuse (test_consumer.ConsumerTests.test_interdocument_sequence_and_query_reuse)
+      ... ok
+
+      test_navigation_verifies_each_buffer (test_consumer.ConsumerTests.test_navigation_verifies_each_buffer)
+      ... ok
+
+      test_receipt_identity_and_statistic_race (test_consumer.ConsumerTests.test_receipt_identity_and_statistic_race)
+      ... ok
+
+      test_rehashed_wrong_versions_structures_and_mixed_generation (test_consumer.ConsumerTests.test_rehashed_wrong_versions_structures_and_mixed_generation)
+      ... ok
+
+      test_graph_header_summary_and_unused_mapping (test_inputs.InputTests.test_graph_header_summary_and_unused_mapping)
+      ... ok
+
+      test_manifest_sets_and_unlisted_junk (test_inputs.InputTests.test_manifest_sets_and_unlisted_junk)
+      ... ok
+
+      test_output_addresses (test_inputs.InputTests.test_output_addresses) ... ok
+
+      test_receipt_contract (test_inputs.InputTests.test_receipt_contract) ... ok
+
+      test_shared_readers_conflicts_and_alias_rechecking (test_inputs.InputTests.test_shared_readers_conflicts_and_alias_rechecking)
+      ... ok
+
+      test_broken_report_after_both_checks_and_stable_repeat (test_publication.PublicationTests.test_broken_report_after_both_checks_and_stable_repeat)
+      ... ok
+
+      test_destination_preflight (test_publication.PublicationTests.test_destination_preflight)
+      ... ok
+
+      test_pre_marker_failures_and_each_install_boundary (test_publication.PublicationTests.test_pre_marker_failures_and_each_install_boundary)
+      ... ok
+
+      test_real_channels_without_shell_truncation (test_publication.PublicationTests.test_real_channels_without_shell_truncation)
+      ... ok
+
+      test_staged_corruption (test_publication.PublicationTests.test_staged_corruption)
+      ... ok
+
+      test_verification_before_marker_and_after_install_or_repeat (test_publication.PublicationTests.test_verification_before_marker_and_after_install_or_repeat)
+      ... ok
+
+      test_complete_supply (test_stock_inventory.StockInventory.test_complete_supply)
+      ... ok
+
+
+      ----------------------------------------------------------------------
+
+      Ran 23 tests in 20.128s
+
+
+      OK
+
+      '
+  sync_external:
+    argv:
+    - /private/tmp/forge-adopt-checkout-h68jkcxi/venv/bin/python
+    - -B
+    - -m
+    - unittest
+    - discover
+    - -v
+    - -s
+    - utils/sync_external/tests
+    cwd: /private/tmp/forge-adopt-checkout-h68jkcxi/project
+    exitCode: 0
+    stdout: ''
+    stderr: 'test_actual_edges_checked (test_sync_external.SyncTest.test_actual_edges_checked)
+      ... ok
+
+      test_bad_map (test_sync_external.SyncTest.test_bad_map) ... ok
+
+      test_catalog_update_requires_new_revision_and_preserves_backup (test_sync_external.SyncTest.test_catalog_update_requires_new_revision_and_preserves_backup)
+      ... ok
+
+      test_exchange_record_failure_keeps_original (test_sync_external.SyncTest.test_exchange_record_failure_keeps_original)
+      ... ok
+
+      test_explicit_legacy_seed (test_sync_external.SyncTest.test_explicit_legacy_seed)
+      ... ok
+
+      test_failed_fetch_preserves_previous_directory (test_sync_external.SyncTest.test_failed_fetch_preserves_previous_directory)
+      ... ok
+
+      test_g12_1_sync (test_sync_external.SyncTest.test_g12_1_sync) ... ok
+
+      test_g12_1_update (test_sync_external.SyncTest.test_g12_1_update) ... ok
+
+      test_g12_2_sync_rejects_both_damaged_versions (test_sync_external.SyncTest.test_g12_2_sync_rejects_both_damaged_versions)
+      ... ok
+
+      test_g12_2_sync_restores_selection_but_blocks_full_transfer (test_sync_external.SyncTest.test_g12_2_sync_restores_selection_but_blocks_full_transfer)
+      ... ok
+
+      test_g12_2_update_rejects_both_damaged_versions (test_sync_external.SyncTest.test_g12_2_update_rejects_both_damaged_versions)
+      ... ok
+
+      test_g12_2_update_restores_verified_a (test_sync_external.SyncTest.test_g12_2_update_restores_verified_a)
+      ... ok
+
+      test_graph_cycle_and_readonly_plan (test_sync_external.SyncTest.test_graph_cycle_and_readonly_plan)
+      ... ok
+
+      test_https_transport_uses_pinned_files (test_sync_external.SyncTest.test_https_transport_uses_pinned_files)
+      ... ok
+
+      test_interrupted_publication (test_sync_external.SyncTest.test_interrupted_publication)
+      ... ok
+
+      test_local_drift_does_not_get_overwritten (test_sync_external.SyncTest.test_local_drift_does_not_get_overwritten)
+      ... ok
+
+      test_mirror_partial_full_and_noop (test_sync_external.SyncTest.test_mirror_partial_full_and_noop)
+      ... ok
+
+      test_refuse_symlink_and_unregistered_xml (test_sync_external.SyncTest.test_refuse_symlink_and_unregistered_xml)
+      ... ok
+
+
+      ----------------------------------------------------------------------
+
+      Ran 18 tests in 8.214s
+
+
+      OK
+
+      '
+  extract_metamodels:
+    argv:
+    - /private/tmp/forge-adopt-checkout-h68jkcxi/venv/bin/python
+    - -B
+    - -m
+    - unittest
+    - discover
+    - -v
+    - -s
+    - utils/extract_metamodels/tests
+    cwd: /private/tmp/forge-adopt-checkout-h68jkcxi/project
+    exitCode: 0
+    stdout: ''
+    stderr: 'test_incomplete_report_and_lost_nested_node (test_extraction.Extraction.test_incomplete_report_and_lost_nested_node)
+      ... ok
+
+      test_interrupted_publication_retries_without_overwriting (test_extraction.Extraction.test_interrupted_publication_retries_without_overwriting)
+      ... ok
+
+      test_other_resolver_receipt_and_retargeted_graph (test_extraction.Extraction.test_other_resolver_receipt_and_retargeted_graph)
+      ... ok
+
+      test_overlap_and_links (test_extraction.Extraction.test_overlap_and_links) ...
+      ok
+
+      test_restored_bytes_still_invalidate_read (test_extraction.Extraction.test_restored_bytes_still_invalidate_read)
+      ... ok
+
+      test_rewritten_resource_and_pin (test_extraction.Extraction.test_rewritten_resource_and_pin)
+      ... ok
+
+      test_unknown_dependency (test_extraction.Extraction.test_unknown_dependency)
+      ... ok
+
+
+      ----------------------------------------------------------------------
+
+      Ran 7 tests in 2.927s
+
+
+      OK
+
+      '
+strict:
+  argv:
+  - openspec
+  - validate
+  - --all
+  - --strict
+  - --no-interactive
+  cwd: /Users/steamtoad/dev/usecase-forge
+  exitCode: 0
+  stdout: '✓ change/adopt-registered-metamodel-sources
+
+    ✓ spec/external-metamodel-sources
+
+    ✓ spec/external-resource-recovery
+
+    ✓ spec/forge-metamodel
+
+    ✓ spec/uml-metamodel-construct-inventory
+
+    ✓ spec/uml-metamodel-import
+
+    ✓ spec/uml-metamodel-reference-resolution
+
+    Totals: 7 passed, 0 failed (7 items)
+
+    '
+  stderr: ''

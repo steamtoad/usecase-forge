@@ -1,0 +1,18 @@
+{
+  "formatVersion": 1,
+  "importerVersion": "1.0.0",
+  "files": [
+    {
+      "xml": "Types.ecore.xml",
+      "yaml": "Types.ecore.yaml",
+      "xmlSha256": "9be649cf32f3257d2373ce564d85a24924a6d1268da849b10bdb0e6461888ac8",
+      "yamlSha256": "3cb33f6a0eb3db88f30a26615b5848291a4f1194462a7e22af08e7ad19164625"
+    },
+    {
+      "xml": "UML.ecore.xml",
+      "yaml": "UML.ecore.yaml",
+      "xmlSha256": "828319314971aacb608a5cd0a276ebd19e5805d3bdfbaf75b7c20eaab44e76e2",
+      "yamlSha256": "dc7043700c4d59e79d815f9d72747a0e878b3e40a95d5400ffe08b8efba5e2fc"
+    }
+  ]
+}

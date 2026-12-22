@@ -1,0 +1,88 @@
+element: "ecore:EPackage"
+attributes:
+  "xmi:version": "2.0"
+  "xmlns:xmi": "http://www.omg.org/XMI"
+  "xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance"
+  "xmlns:ecore": "http://www.eclipse.org/emf/2002/Ecore"
+  "name": "types"
+  "nsURI": "http://www.eclipse.org/uml2/5.0.0/Types"
+  "nsPrefix": "types"
+children:
+  - element: "eAnnotations"
+    attributes:
+      "source": "http://www.eclipse.org/uml2/2.0.0/UML"
+    children:
+      - element: "details"
+        attributes:
+          "key": "originalName"
+          "value": "Types"
+  - element: "eClassifiers"
+    attributes:
+      "xsi:type": "ecore:EDataType"
+      "name": "Boolean"
+      "instanceClassName": "boolean"
+    children:
+      - element: "eAnnotations"
+        attributes:
+          "source": "http://www.eclipse.org/emf/2002/GenModel"
+        children:
+          - element: "details"
+            attributes:
+              "key": "documentation"
+              "value": "Boolean is used for logical expressions, consisting of the predefined values true and false."
+  - element: "eClassifiers"
+    attributes:
+      "xsi:type": "ecore:EDataType"
+      "name": "Integer"
+      "instanceClassName": "int"
+    children:
+      - element: "eAnnotations"
+        attributes:
+          "source": "http://www.eclipse.org/emf/2002/GenModel"
+        children:
+          - element: "details"
+            attributes:
+              "key": "documentation"
+              "value": "Integer is a primitive type representing integer values."
+  - element: "eClassifiers"
+    attributes:
+      "xsi:type": "ecore:EDataType"
+      "name": "Real"
+      "instanceClassName": "double"
+    children:
+      - element: "eAnnotations"
+        attributes:
+          "source": "http://www.eclipse.org/emf/2002/GenModel"
+        children:
+          - element: "details"
+            attributes:
+              "key": "documentation"
+              "value": "Real is a primitive type representing the mathematical concept of real."
+  - element: "eClassifiers"
+    attributes:
+      "xsi:type": "ecore:EDataType"
+      "name": "String"
+      "instanceClassName": "java.lang.String"
+    children:
+      - element: "eAnnotations"
+        attributes:
+          "source": "http://www.eclipse.org/emf/2002/GenModel"
+        children:
+          - element: "details"
+            attributes:
+              "key": "documentation"
+              "value": "String is a sequence of characters in some suitable character set used to display information about the model. Character sets may include non-Roman alphabets and characters."
+  - element: "eClassifiers"
+    attributes:
+      "xsi:type": "ecore:EDataType"
+      "name": "UnlimitedNatural"
+      "instanceClassName": "int"
+    children:
+      - element: "eAnnotations"
+        attributes:
+          "source": "http://www.eclipse.org/emf/2002/GenModel"
+        children:
+          - element: "details"
+            attributes:
+              "key": "documentation"
+              "value": "UnlimitedNatural is a primitive type representing unlimited natural values."

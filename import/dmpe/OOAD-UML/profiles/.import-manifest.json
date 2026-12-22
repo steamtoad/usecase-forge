@@ -1,0 +1,12 @@
+{
+  "formatVersion": 1,
+  "importerVersion": "1.0.0",
+  "files": [
+    {
+      "xml": "ECB.profile.xml",
+      "yaml": "ECB.profile.yaml",
+      "xmlSha256": "d70af5a0029d77ef6796766c3079c93848f914bc1f7c014cb5764a275ce0cf69",
+      "yamlSha256": "13a5bcf5206743df8e39ae76d29a9a114fcf1899b7c896d456b5fd593f585f06"
+    }
+  ]
+}

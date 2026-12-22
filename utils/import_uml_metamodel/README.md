@@ -11,12 +11,12 @@ python -m pip install -r utils/import_uml_metamodel/requirements.txt
 python3 utils/import_uml_metamodel/import_uml_metamodel.py
 ```
 
-Без аргументов скрипт выбирает `external/uml_2.5.1/metamodel` и `import/uml_2.5.1/metamodel` относительно своей копии проекта. Явные относительные пути отсчитываются от рабочей директории. Примеры:
+Без аргументов скрипт выбирает `external/omg/uml/2.5.1/metamodel` и `import/omg/uml/2.5.1/metamodel` относительно своей копии проекта. Явные относительные пути отсчитываются от рабочей директории. Примеры:
 
 ```sh
-python3 utils/import_uml_metamodel/import_uml_metamodel.py --input-dir external/uml_2.6/metamodel
-python3 utils/import_uml_metamodel/import_uml_metamodel.py --output-dir import/bpmn_2.0/schema
-python3 utils/import_uml_metamodel/import_uml_metamodel.py --input-dir external/uml_2.5.1/metamodel --output-dir /tmp/uml-test/import/uml_2.5.1/metamodel
+python3 utils/import_uml_metamodel/import_uml_metamodel.py --input-dir external/omg/dd/1.1/metamodel
+python3 utils/import_uml_metamodel/import_uml_metamodel.py --output-dir import/omg/dd/1.1/metamodel
+python3 utils/import_uml_metamodel/import_uml_metamodel.py --input-dir external/omg/uml/2.5.1/metamodel --output-dir /tmp/uml-test/import/omg/uml/2.5.1/metamodel
 ```
 
 Один аргумент заменяет первый целый компонент входного или выходного корня на парный. Для путей проекта поиск начинается внутри проекта. При двух аргументах предпочтительна единственная позиция замены корня. Иначе префиксы могут различаться, а все компоненты после соответствующих корней должны совпасть, включая регистр. Имена корней определяют первые компоненты штатной пары.

@@ -1,0 +1,152 @@
+element: "xmi:XMI"
+attributes:
+  "xmi:version": "20131001"
+  "xmlns:xmi": "http://www.omg.org/spec/XMI/20131001"
+  "xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance"
+  "xmlns:Ecore": "http://www.eclipse.org/uml2/schemas/Ecore/5"
+  "xmlns:ecore": "http://www.eclipse.org/emf/2002/Ecore"
+  "xmlns:standard": "http://www.eclipse.org/uml2/5.0.0/UML/Profile/Standard"
+  "xmlns:uml": "http://www.eclipse.org/uml2/5.0.0/UML"
+  "xsi:schemaLocation": "http://www.eclipse.org/uml2/schemas/Ecore/5 pathmap://UML_PROFILES/Ecore.profile.uml#_z1OFcHjqEdy8S4Cr8Rc_NA"
+children:
+  - element: "uml:Model"
+    attributes:
+      "xmi:id": "_0"
+      "name": "PrimitiveTypes"
+      "URI": "http://www.omg.org/spec/PrimitiveTypes/20131001"
+    children:
+      - element: "packagedElement"
+        attributes:
+          "xmi:type": "uml:PrimitiveType"
+          "xmi:id": "Boolean"
+          "name": "Boolean"
+        children:
+          - element: "ownedComment"
+            attributes:
+              "xmi:id": "Boolean-_ownedComment.0"
+              "annotatedElement": "Boolean"
+            children:
+              - element: "body"
+                text: "Boolean is used for logical expressions, consisting of the predefined values true and false."
+      - element: "packagedElement"
+        attributes:
+          "xmi:type": "uml:PrimitiveType"
+          "xmi:id": "Integer"
+          "name": "Integer"
+        children:
+          - element: "ownedComment"
+            attributes:
+              "xmi:id": "Integer-_ownedComment.0"
+              "annotatedElement": "Integer"
+            children:
+              - element: "body"
+                text: "Integer is a primitive type representing integer values."
+      - element: "packagedElement"
+        attributes:
+          "xmi:type": "uml:PrimitiveType"
+          "xmi:id": "Real"
+          "name": "Real"
+        children:
+          - element: "ownedComment"
+            attributes:
+              "xmi:id": "Real-_ownedComment.0"
+              "annotatedElement": "Real"
+            children:
+              - element: "body"
+                text: "Real is a primitive type representing the mathematical concept of real."
+      - element: "packagedElement"
+        attributes:
+          "xmi:type": "uml:PrimitiveType"
+          "xmi:id": "String"
+          "name": "String"
+        children:
+          - element: "ownedComment"
+            attributes:
+              "xmi:id": "String-_ownedComment.0"
+              "annotatedElement": "String"
+            children:
+              - element: "body"
+                text: "String is a sequence of characters in some suitable character set used to display information about the model. Character sets may include non-Roman alphabets and characters."
+      - element: "packagedElement"
+        attributes:
+          "xmi:type": "uml:PrimitiveType"
+          "xmi:id": "UnlimitedNatural"
+          "name": "UnlimitedNatural"
+        children:
+          - element: "ownedComment"
+            attributes:
+              "xmi:id": "UnlimitedNatural-_ownedComment.0"
+              "annotatedElement": "UnlimitedNatural"
+            children:
+              - element: "body"
+                text: "UnlimitedNatural is a primitive type representing unlimited natural values."
+      - element: "profileApplication"
+        attributes:
+          "xmi:id": "_profileApplication.0"
+        children:
+          - element: "eAnnotations"
+            attributes:
+              "xmi:id": "_profileApplication.0-_http2F2Fwww.eclipse.org2Fuml22F2.0.02FUML"
+              "source": "http://www.eclipse.org/uml2/2.0.0/UML"
+            children:
+              - element: "references"
+                attributes:
+                  "xmi:type": "ecore:EPackage"
+                  "href": "pathmap://UML_PROFILES/Ecore.profile.uml#_z1OFcHjqEdy8S4Cr8Rc_NA"
+          - element: "appliedProfile"
+            attributes:
+              "href": "pathmap://UML_PROFILES/Ecore.profile.uml#_0"
+      - element: "profileApplication"
+        attributes:
+          "xmi:id": "_profileApplication.1"
+        children:
+          - element: "eAnnotations"
+            attributes:
+              "xmi:id": "_profileApplication.1-_http2F2Fwww.eclipse.org2Fuml22F2.0.02FUML"
+              "source": "http://www.eclipse.org/uml2/2.0.0/UML"
+            children:
+              - element: "references"
+                attributes:
+                  "xmi:type": "ecore:EPackage"
+                  "href": "http://www.eclipse.org/uml2/5.0.0/UML/Profile/Standard#/"
+          - element: "appliedProfile"
+            attributes:
+              "href": "pathmap://UML_PROFILES/Standard.profile.uml#_0"
+  - element: "Ecore:EPackage"
+    attributes:
+      "xmi:id": "_eHAUgKzuEeC4yJrLbEUOVg"
+      "base_Package": "_0"
+      "packageName": "types"
+      "nsPrefix": "types"
+      "nsURI": "http://www.eclipse.org/uml2/5.0.0/Types"
+      "basePackage": "org.eclipse.uml2"
+      "prefix": "Types"
+  - element: "Ecore:EDataType"
+    attributes:
+      "xmi:id": "_unENgKzuEeC4yJrLbEUOVg"
+      "instanceClassName": "boolean"
+      "base_PrimitiveType": "Boolean"
+  - element: "Ecore:EDataType"
+    attributes:
+      "xmi:id": "_wSOHwKzuEeC4yJrLbEUOVg"
+      "instanceClassName": "int"
+      "base_PrimitiveType": "Integer"
+  - element: "Ecore:EDataType"
+    attributes:
+      "xmi:id": "_yCpjkKzuEeC4yJrLbEUOVg"
+      "instanceClassName": "double"
+      "base_PrimitiveType": "Real"
+  - element: "Ecore:EDataType"
+    attributes:
+      "xmi:id": "_z95IQKzuEeC4yJrLbEUOVg"
+      "instanceClassName": "java.lang.String"
+      "base_PrimitiveType": "String"
+  - element: "Ecore:EDataType"
+    attributes:
+      "xmi:id": "_2fJkEKzuEeC4yJrLbEUOVg"
+      "instanceClassName": "int"
+      "base_PrimitiveType": "UnlimitedNatural"
+  - element: "standard:ModelLibrary"
+    attributes:
+      "xmi:id": "_LSAUcIx7EeOumeDJYV0ScA"
+      "base_Package": "_0"

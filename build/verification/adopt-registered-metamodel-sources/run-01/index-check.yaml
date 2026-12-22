@@ -1,0 +1,8 @@
+method: git checkout-index --all
+root: /private/tmp/forge-adopt-index-je80_ecr
+mode: check
+attempt: 85a93d566458488f8df176fd7decad0f
+exitCode: 0
+status: PASS
+versionedManagedFiles: 131
+outputs: 35

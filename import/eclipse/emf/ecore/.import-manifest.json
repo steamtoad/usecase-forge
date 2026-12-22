@@ -1,0 +1,12 @@
+{
+  "formatVersion": 1,
+  "importerVersion": "1.0.0",
+  "files": [
+    {
+      "xml": "Ecore.ecore.xml",
+      "yaml": "Ecore.ecore.yaml",
+      "xmlSha256": "4ef00e244eda85b2da8670bb5582eb7c8d762d459e3e2c834b228384733c0aa6",
+      "yamlSha256": "f43a1e8705addf34743518a090f325d7514f59a71f3d543c833da65cc84ae823"
+    }
+  ]
+}

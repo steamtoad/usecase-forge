@@ -1,0 +1,12 @@
+root: /Users/steamtoad/dev/usecase-forge
+argv:
+- /private/tmp/uml-import-dhiLMvnJ/resume-venv/bin/python
+- -B
+- -m
+- utils.extract_metamodels
+exitCode: 0
+attempt: fd631df8708a4a8ebd5f7b4c5f2d51f5
+receipt: build/verification/metamodel-extraction/fd631df8708a4a8ebd5f7b4c5f2d51f5/receipt.yaml
+sha256: a5cbe388d260584a9fb1aa5d96cb01dda228d04021e7c7d93d4976b423a6ce09
+snapshot: build/verification/metamodel-extraction/snapshots/0d8a8d5dddf54a1efd5d53030b0fed6cb1f3312311bd65b074809302e7079f90.tar.gz
+snapshotSha256: bf306a78e37df420caf0a16e5876b0121e46e7325ea654b299c761f9df0be995

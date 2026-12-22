@@ -1,0 +1,1673 @@
+element: "ecore:EPackage"
+attributes:
+  "xmi:version": "2.0"
+  "xmlns:xmi": "http://www.omg.org/XMI"
+  "xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance"
+  "xmlns:ecore": "http://www.eclipse.org/emf/2002/Ecore"
+  "name": "ecore"
+  "nsURI": "http://www.eclipse.org/emf/2002/Ecore"
+  "nsPrefix": "ecore"
+children:
+  - element: "eClassifiers"
+    attributes:
+      "xsi:type": "ecore:EClass"
+      "name": "EAttribute"
+      "eSuperTypes": "#//EStructuralFeature"
+    children:
+      - element: "eAnnotations"
+        attributes:
+          "source": "http://www.eclipse.org/emf/2002/Ecore"
+        children:
+          - element: "details"
+            attributes:
+              "key": "constraints"
+              "value": "ConsistentTransient"
+      - element: "eStructuralFeatures"
+        attributes:
+          "xsi:type": "ecore:EAttribute"
+          "name": "iD"
+          "eType": "#//EBoolean"
+      - element: "eStructuralFeatures"
+        attributes:
+          "xsi:type": "ecore:EReference"
+          "name": "eAttributeType"
+          "lowerBound": "1"
+          "eType": "#//EDataType"
+          "changeable": "false"
+          "volatile": "true"
+          "transient": "true"
+          "derived": "true"
+  - element: "eClassifiers"
+    attributes:
+      "xsi:type": "ecore:EClass"
+      "name": "EAnnotation"
+      "eSuperTypes": "#//EModelElement"
+    children:
+      - element: "eAnnotations"
+        attributes:
+          "source": "http://www.eclipse.org/emf/2002/Ecore"
+        children:
+          - element: "details"
+            attributes:
+              "key": "constraints"
+              "value": "WellFormed WellFormedSourceURI"
+      - element: "eStructuralFeatures"
+        attributes:
+          "xsi:type": "ecore:EAttribute"
+          "name": "source"
+          "eType": "#//EString"
+      - element: "eStructuralFeatures"
+        attributes:
+          "xsi:type": "ecore:EReference"
+          "name": "details"
+          "upperBound": "-1"
+          "eType": "#//EStringToStringMapEntry"
+          "containment": "true"
+          "resolveProxies": "false"
+      - element: "eStructuralFeatures"
+        attributes:
+          "xsi:type": "ecore:EReference"
+          "name": "eModelElement"
+          "eType": "#//EModelElement"
+          "transient": "true"
+          "resolveProxies": "false"
+          "eOpposite": "#//EModelElement/eAnnotations"
+      - element: "eStructuralFeatures"
+        attributes:
+          "xsi:type": "ecore:EReference"
+          "name": "contents"
+          "upperBound": "-1"
+          "eType": "#//EObject"
+          "containment": "true"
+          "resolveProxies": "false"
+      - element: "eStructuralFeatures"
+        attributes:
+          "xsi:type": "ecore:EReference"
+          "name": "references"
+          "upperBound": "-1"
+          "eType": "#//EObject"
+  - element: "eClassifiers"
+    attributes:
+      "xsi:type": "ecore:EClass"
+      "name": "EClass"
+      "eSuperTypes": "#//EClassifier"
+    children:
+      - element: "eAnnotations"
+        attributes:
+          "source": "http://www.eclipse.org/emf/2002/Ecore"
+        children:
+          - element: "details"
+            attributes:
+              "key": "constraints"
+              "value": "InterfaceIsAbstract AtMostOneID UniqueFeatureNames UniqueOperationSignatures NoCircularSuperTypes WellFormedMapEntryClass ConsistentSuperTypes DisjointFeatureAndOperationSignatures"
+      - element: "eOperations"
+        attributes:
+          "name": "isSuperTypeOf"
+          "eType": "#//EBoolean"
+        children:
+          - element: "eParameters"
+            attributes:
+              "name": "someClass"
+              "eType": "#//EClass"
+      - element: "eOperations"
+        attributes:
+          "name": "getFeatureCount"
+          "eType": "#//EInt"
+      - element: "eOperations"
+        attributes:
+          "name": "getEStructuralFeature"
+          "eType": "#//EStructuralFeature"
+        children:
+          - element: "eParameters"
+            attributes:
+              "name": "featureID"
+              "eType": "#//EInt"
+      - element: "eOperations"
+        attributes:
+          "name": "getFeatureID"
+          "eType": "#//EInt"
+        children:
+          - element: "eParameters"
+            attributes:
+              "name": "feature"
+              "eType": "#//EStructuralFeature"
+      - element: "eOperations"
+        attributes:
+          "name": "getEStructuralFeature"
+          "eType": "#//EStructuralFeature"
+        children:
+          - element: "eParameters"
+            attributes:
+              "name": "featureName"
+              "eType": "#//EString"
+      - element: "eOperations"
+        attributes:
+          "name": "getOperationCount"
+          "eType": "#//EInt"
+      - element: "eOperations"
+        attributes:
+          "name": "getEOperation"
+          "eType": "#//EOperation"
+        children:
+          - element: "eParameters"
+            attributes:
+              "name": "operationID"
+              "eType": "#//EInt"
+      - element: "eOperations"
+        attributes:
+          "name": "getOperationID"
+          "eType": "#//EInt"
+        children:
+          - element: "eParameters"
+            attributes:
+              "name": "operation"
+              "eType": "#//EOperation"
+      - element: "eOperations"
+        attributes:
+          "name": "getOverride"
+          "eType": "#//EOperation"
+        children:
+          - element: "eParameters"
+            attributes:
+              "name": "operation"
+              "eType": "#//EOperation"
+      - element: "eOperations"
+        attributes:
+          "name": "getFeatureType"
+          "eType": "#//EGenericType"
+        children:
+          - element: "eParameters"
+            attributes:
+              "name": "feature"
+              "eType": "#//EStructuralFeature"
+      - element: "eStructuralFeatures"
+        attributes:
+          "xsi:type": "ecore:EAttribute"
+          "name": "abstract"
+          "eType": "#//EBoolean"
+      - element: "eStructuralFeatures"
+        attributes:
+          "xsi:type": "ecore:EAttribute"
+          "name": "interface"
+          "eType": "#//EBoolean"
+      - element: "eStructuralFeatures"
+        attributes:
+          "xsi:type": "ecore:EReference"
+          "name": "eSuperTypes"
+          "upperBound": "-1"
+          "eType": "#//EClass"
+          "unsettable": "true"
+        children:
+          - element: "eAnnotations"
+            attributes:
+              "source": "http://www.eclipse.org/emf/2002/GenModel"
+            children:
+              - element: "details"
+                attributes:
+                  "key": "suppressedIsSetVisibility"
+                  "value": "true"
+              - element: "details"
+                attributes:
+                  "key": "suppressedUnsetVisibility"
+                  "value": "true"
+      - element: "eStructuralFeatures"
+        attributes:
+          "xsi:type": "ecore:EReference"
+          "name": "eOperations"
+          "upperBound": "-1"
+          "eType": "#//EOperation"
+          "containment": "true"
+          "resolveProxies": "false"
+          "eOpposite": "#//EOperation/eContainingClass"
+      - element: "eStructuralFeatures"
+        attributes:
+          "xsi:type": "ecore:EReference"
+          "name": "eAllAttributes"
+          "upperBound": "-1"
+          "eType": "#//EAttribute"
+          "changeable": "false"
+          "volatile": "true"
+          "transient": "true"
+          "derived": "true"
+      - element: "eStructuralFeatures"
+        attributes:
+          "xsi:type": "ecore:EReference"
+          "name": "eAllReferences"
+          "upperBound": "-1"
+          "eType": "#//EReference"
+          "changeable": "false"
+          "volatile": "true"
+          "transient": "true"
+          "derived": "true"
+      - element: "eStructuralFeatures"
+        attributes:
+          "xsi:type": "ecore:EReference"
+          "name": "eReferences"
+          "upperBound": "-1"
+          "eType": "#//EReference"
+          "changeable": "false"
+          "volatile": "true"
+          "transient": "true"
+          "derived": "true"
+      - element: "eStructuralFeatures"
+        attributes:
+          "xsi:type": "ecore:EReference"
+          "name": "eAttributes"
+          "upperBound": "-1"
+          "eType": "#//EAttribute"
+          "changeable": "false"
+          "volatile": "true"
+          "transient": "true"
+          "derived": "true"
+      - element: "eStructuralFeatures"
+        attributes:
+          "xsi:type": "ecore:EReference"
+          "name": "eAllContainments"
+          "upperBound": "-1"
+          "eType": "#//EReference"
+          "changeable": "false"
+          "volatile": "true"
+          "transient": "true"
+          "derived": "true"
+      - element: "eStructuralFeatures"
+        attributes:
+          "xsi:type": "ecore:EReference"
+          "name": "eAllOperations"
+          "upperBound": "-1"
+          "eType": "#//EOperation"
+          "changeable": "false"
+          "volatile": "true"
+          "transient": "true"
+          "derived": "true"
+      - element: "eStructuralFeatures"
+        attributes:
+          "xsi:type": "ecore:EReference"
+          "name": "eAllStructuralFeatures"
+          "upperBound": "-1"
+          "eType": "#//EStructuralFeature"
+          "changeable": "false"
+          "volatile": "true"
+          "transient": "true"
+          "derived": "true"
+      - element: "eStructuralFeatures"
+        attributes:
+          "xsi:type": "ecore:EReference"
+          "name": "eAllSuperTypes"
+          "upperBound": "-1"
+          "eType": "#//EClass"
+          "changeable": "false"
+          "volatile": "true"
+          "transient": "true"
+          "derived": "true"
+      - element: "eStructuralFeatures"
+        attributes:
+          "xsi:type": "ecore:EReference"
+          "name": "eIDAttribute"
+          "eType": "#//EAttribute"
+          "changeable": "false"
+          "volatile": "true"
+          "transient": "true"
+          "derived": "true"
+          "resolveProxies": "false"
+      - element: "eStructuralFeatures"
+        attributes:
+          "xsi:type": "ecore:EReference"
+          "name": "eStructuralFeatures"
+          "upperBound": "-1"
+          "eType": "#//EStructuralFeature"
+          "containment": "true"
+          "resolveProxies": "false"
+          "eOpposite": "#//EStructuralFeature/eContainingClass"
+      - element: "eStructuralFeatures"
+        attributes:
+          "xsi:type": "ecore:EReference"
+          "name": "eGenericSuperTypes"
+          "upperBound": "-1"
+          "eType": "#//EGenericType"
+          "unsettable": "true"
+          "containment": "true"
+          "resolveProxies": "false"
+        children:
+          - element: "eAnnotations"
+            attributes:
+              "source": "http://www.eclipse.org/emf/2002/GenModel"
+            children:
+              - element: "details"
+                attributes:
+                  "key": "suppressedIsSetVisibility"
+                  "value": "true"
+              - element: "details"
+                attributes:
+                  "key": "suppressedUnsetVisibility"
+                  "value": "true"
+      - element: "eStructuralFeatures"
+        attributes:
+          "xsi:type": "ecore:EReference"
+          "name": "eAllGenericSuperTypes"
+          "upperBound": "-1"
+          "eType": "#//EGenericType"
+          "changeable": "false"
+          "volatile": "true"
+          "transient": "true"
+          "derived": "true"
+  - element: "eClassifiers"
+    attributes:
+      "xsi:type": "ecore:EClass"
+      "name": "EClassifier"
+      "abstract": "true"
+      "eSuperTypes": "#//ENamedElement"
+    children:
+      - element: "eAnnotations"
+        attributes:
+          "source": "http://www.eclipse.org/emf/2002/Ecore"
+        children:
+          - element: "details"
+            attributes:
+              "key": "constraints"
+              "value": "WellFormedInstanceTypeName UniqueTypeParameterNames"
+      - element: "eOperations"
+        attributes:
+          "name": "isInstance"
+          "eType": "#//EBoolean"
+        children:
+          - element: "eParameters"
+            attributes:
+              "name": "object"
+              "eType": "#//EJavaObject"
+      - element: "eOperations"
+        attributes:
+          "name": "getClassifierID"
+          "eType": "#//EInt"
+      - element: "eStructuralFeatures"
+        attributes:
+          "xsi:type": "ecore:EAttribute"
+          "name": "instanceClassName"
+          "eType": "#//EString"
+          "volatile": "true"
+          "unsettable": "true"
+        children:
+          - element: "eAnnotations"
+            attributes:
+              "source": "http://www.eclipse.org/emf/2002/GenModel"
+            children:
+              - element: "details"
+                attributes:
+                  "key": "suppressedIsSetVisibility"
+                  "value": "true"
+              - element: "details"
+                attributes:
+                  "key": "suppressedUnsetVisibility"
+                  "value": "true"
+      - element: "eStructuralFeatures"
+        attributes:
+          "xsi:type": "ecore:EAttribute"
+          "name": "instanceClass"
+          "changeable": "false"
+          "volatile": "true"
+          "transient": "true"
+          "derived": "true"
+        children:
+          - element: "eGenericType"
+            attributes:
+              "eClassifier": "#//EJavaClass"
+            children:
+              - element: "eTypeArguments"
+      - element: "eStructuralFeatures"
+        attributes:
+          "xsi:type": "ecore:EAttribute"
+          "name": "defaultValue"
+          "eType": "#//EJavaObject"
+          "changeable": "false"
+          "volatile": "true"
+          "transient": "true"
+          "derived": "true"
+      - element: "eStructuralFeatures"
+        attributes:
+          "xsi:type": "ecore:EAttribute"
+          "name": "instanceTypeName"
+          "eType": "#//EString"
+          "volatile": "true"
+          "unsettable": "true"
+        children:
+          - element: "eAnnotations"
+            attributes:
+              "source": "http://www.eclipse.org/emf/2002/GenModel"
+            children:
+              - element: "details"
+                attributes:
+                  "key": "suppressedIsSetVisibility"
+                  "value": "true"
+              - element: "details"
+                attributes:
+                  "key": "suppressedUnsetVisibility"
+                  "value": "true"
+      - element: "eStructuralFeatures"
+        attributes:
+          "xsi:type": "ecore:EReference"
+          "name": "ePackage"
+          "eType": "#//EPackage"
+          "changeable": "false"
+          "transient": "true"
+          "eOpposite": "#//EPackage/eClassifiers"
+      - element: "eStructuralFeatures"
+        attributes:
+          "xsi:type": "ecore:EReference"
+          "name": "eTypeParameters"
+          "upperBound": "-1"
+          "eType": "#//ETypeParameter"
+          "containment": "true"
+  - element: "eClassifiers"
+    attributes:
+      "xsi:type": "ecore:EClass"
+      "name": "EDataType"
+      "eSuperTypes": "#//EClassifier"
+    children:
+      - element: "eStructuralFeatures"
+        attributes:
+          "xsi:type": "ecore:EAttribute"
+          "name": "serializable"
+          "eType": "#//EBoolean"
+          "defaultValueLiteral": "true"
+  - element: "eClassifiers"
+    attributes:
+      "xsi:type": "ecore:EClass"
+      "name": "EEnum"
+      "eSuperTypes": "#//EDataType"
+    children:
+      - element: "eAnnotations"
+        attributes:
+          "source": "http://www.eclipse.org/emf/2002/Ecore"
+        children:
+          - element: "details"
+            attributes:
+              "key": "constraints"
+              "value": "UniqueEnumeratorNames UniqueEnumeratorLiterals"
+      - element: "eOperations"
+        attributes:
+          "name": "getEEnumLiteral"
+          "eType": "#//EEnumLiteral"
+        children:
+          - element: "eParameters"
+            attributes:
+              "name": "name"
+              "eType": "#//EString"
+      - element: "eOperations"
+        attributes:
+          "name": "getEEnumLiteral"
+          "eType": "#//EEnumLiteral"
+        children:
+          - element: "eParameters"
+            attributes:
+              "name": "value"
+              "eType": "#//EInt"
+      - element: "eOperations"
+        attributes:
+          "name": "getEEnumLiteralByLiteral"
+          "eType": "#//EEnumLiteral"
+        children:
+          - element: "eParameters"
+            attributes:
+              "name": "literal"
+              "eType": "#//EString"
+      - element: "eStructuralFeatures"
+        attributes:
+          "xsi:type": "ecore:EReference"
+          "name": "eLiterals"
+          "upperBound": "-1"
+          "eType": "#//EEnumLiteral"
+          "containment": "true"
+          "resolveProxies": "false"
+          "eOpposite": "#//EEnumLiteral/eEnum"
+  - element: "eClassifiers"
+    attributes:
+      "xsi:type": "ecore:EClass"
+      "name": "EEnumLiteral"
+      "eSuperTypes": "#//ENamedElement"
+    children:
+      - element: "eStructuralFeatures"
+        attributes:
+          "xsi:type": "ecore:EAttribute"
+          "name": "value"
+          "eType": "#//EInt"
+      - element: "eStructuralFeatures"
+        attributes:
+          "xsi:type": "ecore:EAttribute"
+          "name": "instance"
+          "eType": "#//EEnumerator"
+          "transient": "true"
+      - element: "eStructuralFeatures"
+        attributes:
+          "xsi:type": "ecore:EAttribute"
+          "name": "literal"
+          "eType": "#//EString"
+      - element: "eStructuralFeatures"
+        attributes:
+          "xsi:type": "ecore:EReference"
+          "name": "eEnum"
+          "eType": "#//EEnum"
+          "changeable": "false"
+          "transient": "true"
+          "resolveProxies": "false"
+          "eOpposite": "#//EEnum/eLiterals"
+  - element: "eClassifiers"
+    attributes:
+      "xsi:type": "ecore:EClass"
+      "name": "EFactory"
+      "eSuperTypes": "#//EModelElement"
+    children:
+      - element: "eOperations"
+        attributes:
+          "name": "create"
+          "eType": "#//EObject"
+        children:
+          - element: "eParameters"
+            attributes:
+              "name": "eClass"
+              "eType": "#//EClass"
+      - element: "eOperations"
+        attributes:
+          "name": "createFromString"
+          "eType": "#//EJavaObject"
+        children:
+          - element: "eParameters"
+            attributes:
+              "name": "eDataType"
+              "eType": "#//EDataType"
+          - element: "eParameters"
+            attributes:
+              "name": "literalValue"
+              "eType": "#//EString"
+      - element: "eOperations"
+        attributes:
+          "name": "convertToString"
+          "eType": "#//EString"
+        children:
+          - element: "eParameters"
+            attributes:
+              "name": "eDataType"
+              "eType": "#//EDataType"
+          - element: "eParameters"
+            attributes:
+              "name": "instanceValue"
+              "eType": "#//EJavaObject"
+      - element: "eStructuralFeatures"
+        attributes:
+          "xsi:type": "ecore:EReference"
+          "name": "ePackage"
+          "lowerBound": "1"
+          "eType": "#//EPackage"
+          "transient": "true"
+          "resolveProxies": "false"
+          "eOpposite": "#//EPackage/eFactoryInstance"
+  - element: "eClassifiers"
+    attributes:
+      "xsi:type": "ecore:EClass"
+      "name": "EModelElement"
+      "abstract": "true"
+    children:
+      - element: "eOperations"
+        attributes:
+          "name": "getEAnnotation"
+          "eType": "#//EAnnotation"
+        children:
+          - element: "eParameters"
+            attributes:
+              "name": "source"
+              "eType": "#//EString"
+      - element: "eStructuralFeatures"
+        attributes:
+          "xsi:type": "ecore:EReference"
+          "name": "eAnnotations"
+          "upperBound": "-1"
+          "eType": "#//EAnnotation"
+          "containment": "true"
+          "resolveProxies": "false"
+          "eOpposite": "#//EAnnotation/eModelElement"
+  - element: "eClassifiers"
+    attributes:
+      "xsi:type": "ecore:EClass"
+      "name": "ENamedElement"
+      "abstract": "true"
+      "eSuperTypes": "#//EModelElement"
+    children:
+      - element: "eAnnotations"
+        attributes:
+          "source": "http://www.eclipse.org/emf/2002/Ecore"
+        children:
+          - element: "details"
+            attributes:
+              "key": "constraints"
+              "value": "WellFormedName"
+      - element: "eStructuralFeatures"
+        attributes:
+          "xsi:type": "ecore:EAttribute"
+          "name": "name"
+          "eType": "#//EString"
+  - element: "eClassifiers"
+    attributes:
+      "xsi:type": "ecore:EClass"
+      "name": "EObject"
+    children:
+      - element: "eOperations"
+        attributes:
+          "name": "eClass"
+          "eType": "#//EClass"
+      - element: "eOperations"
+        attributes:
+          "name": "eIsProxy"
+          "eType": "#//EBoolean"
+      - element: "eOperations"
+        attributes:
+          "name": "eResource"
+          "eType": "#//EResource"
+      - element: "eOperations"
+        attributes:
+          "name": "eContainer"
+          "eType": "#//EObject"
+      - element: "eOperations"
+        attributes:
+          "name": "eContainingFeature"
+          "eType": "#//EStructuralFeature"
+      - element: "eOperations"
+        attributes:
+          "name": "eContainmentFeature"
+          "eType": "#//EReference"
+      - element: "eOperations"
+        attributes:
+          "name": "eContents"
+        children:
+          - element: "eGenericType"
+            attributes:
+              "eClassifier": "#//EEList"
+            children:
+              - element: "eTypeArguments"
+                attributes:
+                  "eClassifier": "#//EObject"
+      - element: "eOperations"
+        attributes:
+          "name": "eAllContents"
+        children:
+          - element: "eGenericType"
+            attributes:
+              "eClassifier": "#//ETreeIterator"
+            children:
+              - element: "eTypeArguments"
+                attributes:
+                  "eClassifier": "#//EObject"
+      - element: "eOperations"
+        attributes:
+          "name": "eCrossReferences"
+        children:
+          - element: "eGenericType"
+            attributes:
+              "eClassifier": "#//EEList"
+            children:
+              - element: "eTypeArguments"
+                attributes:
+                  "eClassifier": "#//EObject"
+      - element: "eOperations"
+        attributes:
+          "name": "eGet"
+          "eType": "#//EJavaObject"
+        children:
+          - element: "eParameters"
+            attributes:
+              "name": "feature"
+              "eType": "#//EStructuralFeature"
+      - element: "eOperations"
+        attributes:
+          "name": "eGet"
+          "eType": "#//EJavaObject"
+        children:
+          - element: "eParameters"
+            attributes:
+              "name": "feature"
+              "eType": "#//EStructuralFeature"
+          - element: "eParameters"
+            attributes:
+              "name": "resolve"
+              "eType": "#//EBoolean"
+      - element: "eOperations"
+        attributes:
+          "name": "eSet"
+        children:
+          - element: "eParameters"
+            attributes:
+              "name": "feature"
+              "eType": "#//EStructuralFeature"
+          - element: "eParameters"
+            attributes:
+              "name": "newValue"
+              "eType": "#//EJavaObject"
+      - element: "eOperations"
+        attributes:
+          "name": "eIsSet"
+          "eType": "#//EBoolean"
+        children:
+          - element: "eParameters"
+            attributes:
+              "name": "feature"
+              "eType": "#//EStructuralFeature"
+      - element: "eOperations"
+        attributes:
+          "name": "eUnset"
+        children:
+          - element: "eParameters"
+            attributes:
+              "name": "feature"
+              "eType": "#//EStructuralFeature"
+      - element: "eOperations"
+        attributes:
+          "name": "eInvoke"
+          "eType": "#//EJavaObject"
+          "eExceptions": "#//EInvocationTargetException"
+        children:
+          - element: "eParameters"
+            attributes:
+              "name": "operation"
+              "eType": "#//EOperation"
+          - element: "eParameters"
+            attributes:
+              "name": "arguments"
+            children:
+              - element: "eGenericType"
+                attributes:
+                  "eClassifier": "#//EEList"
+                children:
+                  - element: "eTypeArguments"
+  - element: "eClassifiers"
+    attributes:
+      "xsi:type": "ecore:EClass"
+      "name": "EOperation"
+      "eSuperTypes": "#//ETypedElement"
+    children:
+      - element: "eAnnotations"
+        attributes:
+          "source": "http://www.eclipse.org/emf/2002/Ecore"
+        children:
+          - element: "details"
+            attributes:
+              "key": "constraints"
+              "value": "UniqueParameterNames UniqueTypeParameterNames NoRepeatingVoid"
+      - element: "eOperations"
+        attributes:
+          "name": "getOperationID"
+          "eType": "#//EInt"
+      - element: "eOperations"
+        attributes:
+          "name": "isOverrideOf"
+          "eType": "#//EBoolean"
+        children:
+          - element: "eParameters"
+            attributes:
+              "name": "someOperation"
+              "eType": "#//EOperation"
+      - element: "eStructuralFeatures"
+        attributes:
+          "xsi:type": "ecore:EReference"
+          "name": "eContainingClass"
+          "eType": "#//EClass"
+          "changeable": "false"
+          "transient": "true"
+          "resolveProxies": "false"
+          "eOpposite": "#//EClass/eOperations"
+      - element: "eStructuralFeatures"
+        attributes:
+          "xsi:type": "ecore:EReference"
+          "name": "eTypeParameters"
+          "upperBound": "-1"
+          "eType": "#//ETypeParameter"
+          "containment": "true"
+      - element: "eStructuralFeatures"
+        attributes:
+          "xsi:type": "ecore:EReference"
+          "name": "eParameters"
+          "upperBound": "-1"
+          "eType": "#//EParameter"
+          "containment": "true"
+          "resolveProxies": "false"
+          "eOpposite": "#//EParameter/eOperation"
+      - element: "eStructuralFeatures"
+        attributes:
+          "xsi:type": "ecore:EReference"
+          "name": "eExceptions"
+          "upperBound": "-1"
+          "eType": "#//EClassifier"
+          "unsettable": "true"
+        children:
+          - element: "eAnnotations"
+            attributes:
+              "source": "http://www.eclipse.org/emf/2002/GenModel"
+            children:
+              - element: "details"
+                attributes:
+                  "key": "suppressedIsSetVisibility"
+                  "value": "true"
+              - element: "details"
+                attributes:
+                  "key": "suppressedUnsetVisibility"
+                  "value": "true"
+      - element: "eStructuralFeatures"
+        attributes:
+          "xsi:type": "ecore:EReference"
+          "name": "eGenericExceptions"
+          "upperBound": "-1"
+          "eType": "#//EGenericType"
+          "unsettable": "true"
+          "containment": "true"
+          "resolveProxies": "false"
+        children:
+          - element: "eAnnotations"
+            attributes:
+              "source": "http://www.eclipse.org/emf/2002/GenModel"
+            children:
+              - element: "details"
+                attributes:
+                  "key": "suppressedIsSetVisibility"
+                  "value": "true"
+              - element: "details"
+                attributes:
+                  "key": "suppressedUnsetVisibility"
+                  "value": "true"
+  - element: "eClassifiers"
+    attributes:
+      "xsi:type": "ecore:EClass"
+      "name": "EPackage"
+      "eSuperTypes": "#//ENamedElement"
+    children:
+      - element: "eAnnotations"
+        attributes:
+          "source": "http://www.eclipse.org/emf/2002/Ecore"
+        children:
+          - element: "details"
+            attributes:
+              "key": "constraints"
+              "value": "WellFormedNsURI WellFormedNsPrefix UniqueSubpackageNames UniqueClassifierNames UniqueNsURIs"
+      - element: "eOperations"
+        attributes:
+          "name": "getEClassifier"
+          "eType": "#//EClassifier"
+        children:
+          - element: "eParameters"
+            attributes:
+              "name": "name"
+              "eType": "#//EString"
+      - element: "eStructuralFeatures"
+        attributes:
+          "xsi:type": "ecore:EAttribute"
+          "name": "nsURI"
+          "eType": "#//EString"
+      - element: "eStructuralFeatures"
+        attributes:
+          "xsi:type": "ecore:EAttribute"
+          "name": "nsPrefix"
+          "eType": "#//EString"
+      - element: "eStructuralFeatures"
+        attributes:
+          "xsi:type": "ecore:EReference"
+          "name": "eFactoryInstance"
+          "lowerBound": "1"
+          "eType": "#//EFactory"
+          "transient": "true"
+          "resolveProxies": "false"
+          "eOpposite": "#//EFactory/ePackage"
+      - element: "eStructuralFeatures"
+        attributes:
+          "xsi:type": "ecore:EReference"
+          "name": "eClassifiers"
+          "upperBound": "-1"
+          "eType": "#//EClassifier"
+          "containment": "true"
+          "eOpposite": "#//EClassifier/ePackage"
+      - element: "eStructuralFeatures"
+        attributes:
+          "xsi:type": "ecore:EReference"
+          "name": "eSubpackages"
+          "upperBound": "-1"
+          "eType": "#//EPackage"
+          "containment": "true"
+          "eOpposite": "#//EPackage/eSuperPackage"
+      - element: "eStructuralFeatures"
+        attributes:
+          "xsi:type": "ecore:EReference"
+          "name": "eSuperPackage"
+          "eType": "#//EPackage"
+          "changeable": "false"
+          "transient": "true"
+          "eOpposite": "#//EPackage/eSubpackages"
+  - element: "eClassifiers"
+    attributes:
+      "xsi:type": "ecore:EClass"
+      "name": "EParameter"
+      "eSuperTypes": "#//ETypedElement"
+    children:
+      - element: "eStructuralFeatures"
+        attributes:
+          "xsi:type": "ecore:EReference"
+          "name": "eOperation"
+          "eType": "#//EOperation"
+          "changeable": "false"
+          "transient": "true"
+          "resolveProxies": "false"
+          "eOpposite": "#//EOperation/eParameters"
+  - element: "eClassifiers"
+    attributes:
+      "xsi:type": "ecore:EClass"
+      "name": "EReference"
+      "eSuperTypes": "#//EStructuralFeature"
+    children:
+      - element: "eAnnotations"
+        attributes:
+          "source": "http://www.eclipse.org/emf/2002/Ecore"
+        children:
+          - element: "details"
+            attributes:
+              "key": "constraints"
+              "value": "ConsistentOpposite SingleContainer ConsistentKeys ConsistentUnique ConsistentContainer"
+      - element: "eStructuralFeatures"
+        attributes:
+          "xsi:type": "ecore:EAttribute"
+          "name": "containment"
+          "eType": "#//EBoolean"
+      - element: "eStructuralFeatures"
+        attributes:
+          "xsi:type": "ecore:EAttribute"
+          "name": "container"
+          "eType": "#//EBoolean"
+          "changeable": "false"
+          "volatile": "true"
+          "transient": "true"
+          "derived": "true"
+      - element: "eStructuralFeatures"
+        attributes:
+          "xsi:type": "ecore:EAttribute"
+          "name": "resolveProxies"
+          "eType": "#//EBoolean"
+          "defaultValueLiteral": "true"
+      - element: "eStructuralFeatures"
+        attributes:
+          "xsi:type": "ecore:EReference"
+          "name": "eOpposite"
+          "eType": "#//EReference"
+      - element: "eStructuralFeatures"
+        attributes:
+          "xsi:type": "ecore:EReference"
+          "name": "eReferenceType"
+          "lowerBound": "1"
+          "eType": "#//EClass"
+          "changeable": "false"
+          "volatile": "true"
+          "transient": "true"
+          "derived": "true"
+      - element: "eStructuralFeatures"
+        attributes:
+          "xsi:type": "ecore:EReference"
+          "name": "eKeys"
+          "upperBound": "-1"
+          "eType": "#//EAttribute"
+  - element: "eClassifiers"
+    attributes:
+      "xsi:type": "ecore:EClass"
+      "name": "EStructuralFeature"
+      "abstract": "true"
+      "eSuperTypes": "#//ETypedElement"
+    children:
+      - element: "eAnnotations"
+        attributes:
+          "source": "http://www.eclipse.org/emf/2002/Ecore"
+        children:
+          - element: "details"
+            attributes:
+              "key": "constraints"
+              "value": "ValidDefaultValueLiteral"
+      - element: "eOperations"
+        attributes:
+          "name": "getFeatureID"
+          "eType": "#//EInt"
+      - element: "eOperations"
+        attributes:
+          "name": "getContainerClass"
+        children:
+          - element: "eGenericType"
+            attributes:
+              "eClassifier": "#//EJavaClass"
+            children:
+              - element: "eTypeArguments"
+      - element: "eStructuralFeatures"
+        attributes:
+          "xsi:type": "ecore:EAttribute"
+          "name": "changeable"
+          "eType": "#//EBoolean"
+          "defaultValueLiteral": "true"
+      - element: "eStructuralFeatures"
+        attributes:
+          "xsi:type": "ecore:EAttribute"
+          "name": "volatile"
+          "eType": "#//EBoolean"
+      - element: "eStructuralFeatures"
+        attributes:
+          "xsi:type": "ecore:EAttribute"
+          "name": "transient"
+          "eType": "#//EBoolean"
+      - element: "eStructuralFeatures"
+        attributes:
+          "xsi:type": "ecore:EAttribute"
+          "name": "defaultValueLiteral"
+          "eType": "#//EString"
+      - element: "eStructuralFeatures"
+        attributes:
+          "xsi:type": "ecore:EAttribute"
+          "name": "defaultValue"
+          "eType": "#//EJavaObject"
+          "changeable": "false"
+          "volatile": "true"
+          "transient": "true"
+          "derived": "true"
+      - element: "eStructuralFeatures"
+        attributes:
+          "xsi:type": "ecore:EAttribute"
+          "name": "unsettable"
+          "eType": "#//EBoolean"
+      - element: "eStructuralFeatures"
+        attributes:
+          "xsi:type": "ecore:EAttribute"
+          "name": "derived"
+          "eType": "#//EBoolean"
+      - element: "eStructuralFeatures"
+        attributes:
+          "xsi:type": "ecore:EReference"
+          "name": "eContainingClass"
+          "eType": "#//EClass"
+          "changeable": "false"
+          "transient": "true"
+          "resolveProxies": "false"
+          "eOpposite": "#//EClass/eStructuralFeatures"
+  - element: "eClassifiers"
+    attributes:
+      "xsi:type": "ecore:EClass"
+      "name": "ETypedElement"
+      "abstract": "true"
+      "eSuperTypes": "#//ENamedElement"
+    children:
+      - element: "eAnnotations"
+        attributes:
+          "source": "http://www.eclipse.org/emf/2002/Ecore"
+        children:
+          - element: "details"
+            attributes:
+              "key": "constraints"
+              "value": "ValidLowerBound ValidUpperBound ConsistentBounds ValidType"
+      - element: "eStructuralFeatures"
+        attributes:
+          "xsi:type": "ecore:EAttribute"
+          "name": "ordered"
+          "eType": "#//EBoolean"
+          "defaultValueLiteral": "true"
+      - element: "eStructuralFeatures"
+        attributes:
+          "xsi:type": "ecore:EAttribute"
+          "name": "unique"
+          "eType": "#//EBoolean"
+          "defaultValueLiteral": "true"
+      - element: "eStructuralFeatures"
+        attributes:
+          "xsi:type": "ecore:EAttribute"
+          "name": "lowerBound"
+          "eType": "#//EInt"
+      - element: "eStructuralFeatures"
+        attributes:
+          "xsi:type": "ecore:EAttribute"
+          "name": "upperBound"
+          "eType": "#//EInt"
+          "defaultValueLiteral": "1"
+      - element: "eStructuralFeatures"
+        attributes:
+          "xsi:type": "ecore:EAttribute"
+          "name": "many"
+          "eType": "#//EBoolean"
+          "changeable": "false"
+          "volatile": "true"
+          "transient": "true"
+          "derived": "true"
+      - element: "eStructuralFeatures"
+        attributes:
+          "xsi:type": "ecore:EAttribute"
+          "name": "required"
+          "eType": "#//EBoolean"
+          "changeable": "false"
+          "volatile": "true"
+          "transient": "true"
+          "derived": "true"
+      - element: "eStructuralFeatures"
+        attributes:
+          "xsi:type": "ecore:EReference"
+          "name": "eType"
+          "eType": "#//EClassifier"
+          "volatile": "true"
+          "unsettable": "true"
+        children:
+          - element: "eAnnotations"
+            attributes:
+              "source": "http://www.eclipse.org/emf/2002/GenModel"
+            children:
+              - element: "details"
+                attributes:
+                  "key": "suppressedIsSetVisibility"
+                  "value": "true"
+              - element: "details"
+                attributes:
+                  "key": "suppressedUnsetVisibility"
+                  "value": "true"
+      - element: "eStructuralFeatures"
+        attributes:
+          "xsi:type": "ecore:EReference"
+          "name": "eGenericType"
+          "eType": "#//EGenericType"
+          "volatile": "true"
+          "unsettable": "true"
+          "containment": "true"
+          "resolveProxies": "false"
+        children:
+          - element: "eAnnotations"
+            attributes:
+              "source": "http://www.eclipse.org/emf/2002/GenModel"
+            children:
+              - element: "details"
+                attributes:
+                  "key": "suppressedIsSetVisibility"
+                  "value": "true"
+              - element: "details"
+                attributes:
+                  "key": "suppressedUnsetVisibility"
+                  "value": "true"
+  - element: "eClassifiers"
+    attributes:
+      "xsi:type": "ecore:EDataType"
+      "name": "EBigDecimal"
+      "instanceClassName": "java.math.BigDecimal"
+    children:
+      - element: "eAnnotations"
+        attributes:
+          "source": "http:///org/eclipse/emf/ecore/util/ExtendedMetaData"
+        children:
+          - element: "details"
+            attributes:
+              "key": "baseType"
+              "value": "http://www.w3.org/2001/XMLSchema#decimal"
+  - element: "eClassifiers"
+    attributes:
+      "xsi:type": "ecore:EDataType"
+      "name": "EBigInteger"
+      "instanceClassName": "java.math.BigInteger"
+    children:
+      - element: "eAnnotations"
+        attributes:
+          "source": "http:///org/eclipse/emf/ecore/util/ExtendedMetaData"
+        children:
+          - element: "details"
+            attributes:
+              "key": "baseType"
+              "value": "http://www.w3.org/2001/XMLSchema#integer"
+  - element: "eClassifiers"
+    attributes:
+      "xsi:type": "ecore:EDataType"
+      "name": "EBoolean"
+      "instanceClassName": "boolean"
+    children:
+      - element: "eAnnotations"
+        attributes:
+          "source": "http:///org/eclipse/emf/ecore/util/ExtendedMetaData"
+        children:
+          - element: "details"
+            attributes:
+              "key": "baseType"
+              "value": "http://www.w3.org/2001/XMLSchema#boolean"
+  - element: "eClassifiers"
+    attributes:
+      "xsi:type": "ecore:EDataType"
+      "name": "EBooleanObject"
+      "instanceClassName": "java.lang.Boolean"
+    children:
+      - element: "eAnnotations"
+        attributes:
+          "source": "http:///org/eclipse/emf/ecore/util/ExtendedMetaData"
+        children:
+          - element: "details"
+            attributes:
+              "key": "baseType"
+              "value": "EBoolean"
+          - element: "details"
+            attributes:
+              "key": "name"
+              "value": "EBoolean:Object"
+  - element: "eClassifiers"
+    attributes:
+      "xsi:type": "ecore:EDataType"
+      "name": "EByte"
+      "instanceClassName": "byte"
+    children:
+      - element: "eAnnotations"
+        attributes:
+          "source": "http:///org/eclipse/emf/ecore/util/ExtendedMetaData"
+        children:
+          - element: "details"
+            attributes:
+              "key": "baseType"
+              "value": "http://www.w3.org/2001/XMLSchema#byte"
+  - element: "eClassifiers"
+    attributes:
+      "xsi:type": "ecore:EDataType"
+      "name": "EByteArray"
+      "instanceClassName": "byte[]"
+    children:
+      - element: "eAnnotations"
+        attributes:
+          "source": "http:///org/eclipse/emf/ecore/util/ExtendedMetaData"
+        children:
+          - element: "details"
+            attributes:
+              "key": "baseType"
+              "value": "http://www.w3.org/2001/XMLSchema#hexBinary"
+  - element: "eClassifiers"
+    attributes:
+      "xsi:type": "ecore:EDataType"
+      "name": "EByteObject"
+      "instanceClassName": "java.lang.Byte"
+    children:
+      - element: "eAnnotations"
+        attributes:
+          "source": "http:///org/eclipse/emf/ecore/util/ExtendedMetaData"
+        children:
+          - element: "details"
+            attributes:
+              "key": "baseType"
+              "value": "EByte"
+          - element: "details"
+            attributes:
+              "key": "name"
+              "value": "EByte:Object"
+  - element: "eClassifiers"
+    attributes:
+      "xsi:type": "ecore:EDataType"
+      "name": "EChar"
+      "instanceClassName": "char"
+  - element: "eClassifiers"
+    attributes:
+      "xsi:type": "ecore:EDataType"
+      "name": "ECharacterObject"
+      "instanceClassName": "java.lang.Character"
+    children:
+      - element: "eAnnotations"
+        attributes:
+          "source": "http:///org/eclipse/emf/ecore/util/ExtendedMetaData"
+        children:
+          - element: "details"
+            attributes:
+              "key": "baseType"
+              "value": "EChar"
+          - element: "details"
+            attributes:
+              "key": "name"
+              "value": "EChar:Object"
+  - element: "eClassifiers"
+    attributes:
+      "xsi:type": "ecore:EDataType"
+      "name": "EDate"
+      "instanceClassName": "java.util.Date"
+  - element: "eClassifiers"
+    attributes:
+      "xsi:type": "ecore:EDataType"
+      "name": "EDiagnosticChain"
+      "instanceClassName": "org.eclipse.emf.common.util.DiagnosticChain"
+      "serializable": "false"
+  - element: "eClassifiers"
+    attributes:
+      "xsi:type": "ecore:EDataType"
+      "name": "EDouble"
+      "instanceClassName": "double"
+    children:
+      - element: "eAnnotations"
+        attributes:
+          "source": "http:///org/eclipse/emf/ecore/util/ExtendedMetaData"
+        children:
+          - element: "details"
+            attributes:
+              "key": "baseType"
+              "value": "http://www.w3.org/2001/XMLSchema#double"
+  - element: "eClassifiers"
+    attributes:
+      "xsi:type": "ecore:EDataType"
+      "name": "EDoubleObject"
+      "instanceClassName": "java.lang.Double"
+    children:
+      - element: "eAnnotations"
+        attributes:
+          "source": "http:///org/eclipse/emf/ecore/util/ExtendedMetaData"
+        children:
+          - element: "details"
+            attributes:
+              "key": "baseType"
+              "value": "EDouble"
+          - element: "details"
+            attributes:
+              "key": "name"
+              "value": "EDouble:Object"
+  - element: "eClassifiers"
+    attributes:
+      "xsi:type": "ecore:EDataType"
+      "name": "EEList"
+      "instanceClassName": "org.eclipse.emf.common.util.EList"
+      "serializable": "false"
+    children:
+      - element: "eTypeParameters"
+        attributes:
+          "name": "E"
+  - element: "eClassifiers"
+    attributes:
+      "xsi:type": "ecore:EDataType"
+      "name": "EEnumerator"
+      "instanceClassName": "org.eclipse.emf.common.util.Enumerator"
+      "serializable": "false"
+  - element: "eClassifiers"
+    attributes:
+      "xsi:type": "ecore:EDataType"
+      "name": "EFeatureMap"
+      "instanceClassName": "org.eclipse.emf.ecore.util.FeatureMap"
+      "serializable": "false"
+  - element: "eClassifiers"
+    attributes:
+      "xsi:type": "ecore:EDataType"
+      "name": "EFeatureMapEntry"
+      "instanceClassName": "org.eclipse.emf.ecore.util.FeatureMap$Entry"
+      "serializable": "false"
+  - element: "eClassifiers"
+    attributes:
+      "xsi:type": "ecore:EDataType"
+      "name": "EFloat"
+      "instanceClassName": "float"
+    children:
+      - element: "eAnnotations"
+        attributes:
+          "source": "http:///org/eclipse/emf/ecore/util/ExtendedMetaData"
+        children:
+          - element: "details"
+            attributes:
+              "key": "baseType"
+              "value": "http://www.w3.org/2001/XMLSchema#float"
+  - element: "eClassifiers"
+    attributes:
+      "xsi:type": "ecore:EDataType"
+      "name": "EFloatObject"
+      "instanceClassName": "java.lang.Float"
+    children:
+      - element: "eAnnotations"
+        attributes:
+          "source": "http:///org/eclipse/emf/ecore/util/ExtendedMetaData"
+        children:
+          - element: "details"
+            attributes:
+              "key": "baseType"
+              "value": "EFloat"
+          - element: "details"
+            attributes:
+              "key": "name"
+              "value": "EFloat:Object"
+  - element: "eClassifiers"
+    attributes:
+      "xsi:type": "ecore:EDataType"
+      "name": "EInt"
+      "instanceClassName": "int"
+    children:
+      - element: "eAnnotations"
+        attributes:
+          "source": "http:///org/eclipse/emf/ecore/util/ExtendedMetaData"
+        children:
+          - element: "details"
+            attributes:
+              "key": "baseType"
+              "value": "http://www.w3.org/2001/XMLSchema#int"
+  - element: "eClassifiers"
+    attributes:
+      "xsi:type": "ecore:EDataType"
+      "name": "EIntegerObject"
+      "instanceClassName": "java.lang.Integer"
+    children:
+      - element: "eAnnotations"
+        attributes:
+          "source": "http:///org/eclipse/emf/ecore/util/ExtendedMetaData"
+        children:
+          - element: "details"
+            attributes:
+              "key": "baseType"
+              "value": "EInt"
+          - element: "details"
+            attributes:
+              "key": "name"
+              "value": "EInt:Object"
+  - element: "eClassifiers"
+    attributes:
+      "xsi:type": "ecore:EDataType"
+      "name": "EJavaClass"
+      "instanceClassName": "java.lang.Class"
+    children:
+      - element: "eTypeParameters"
+        attributes:
+          "name": "T"
+  - element: "eClassifiers"
+    attributes:
+      "xsi:type": "ecore:EDataType"
+      "name": "EJavaObject"
+      "instanceClassName": "java.lang.Object"
+  - element: "eClassifiers"
+    attributes:
+      "xsi:type": "ecore:EDataType"
+      "name": "ELong"
+      "instanceClassName": "long"
+    children:
+      - element: "eAnnotations"
+        attributes:
+          "source": "http:///org/eclipse/emf/ecore/util/ExtendedMetaData"
+        children:
+          - element: "details"
+            attributes:
+              "key": "baseType"
+              "value": "http://www.w3.org/2001/XMLSchema#long"
+  - element: "eClassifiers"
+    attributes:
+      "xsi:type": "ecore:EDataType"
+      "name": "ELongObject"
+      "instanceClassName": "java.lang.Long"
+    children:
+      - element: "eAnnotations"
+        attributes:
+          "source": "http:///org/eclipse/emf/ecore/util/ExtendedMetaData"
+        children:
+          - element: "details"
+            attributes:
+              "key": "baseType"
+              "value": "ELong"
+          - element: "details"
+            attributes:
+              "key": "name"
+              "value": "ELong:Object"
+  - element: "eClassifiers"
+    attributes:
+      "xsi:type": "ecore:EDataType"
+      "name": "EMap"
+      "instanceClassName": "java.util.Map"
+      "serializable": "false"
+    children:
+      - element: "eTypeParameters"
+        attributes:
+          "name": "K"
+      - element: "eTypeParameters"
+        attributes:
+          "name": "V"
+  - element: "eClassifiers"
+    attributes:
+      "xsi:type": "ecore:EDataType"
+      "name": "EResource"
+      "instanceClassName": "org.eclipse.emf.ecore.resource.Resource"
+      "serializable": "false"
+  - element: "eClassifiers"
+    attributes:
+      "xsi:type": "ecore:EDataType"
+      "name": "EResourceSet"
+      "instanceClassName": "org.eclipse.emf.ecore.resource.ResourceSet"
+      "serializable": "false"
+  - element: "eClassifiers"
+    attributes:
+      "xsi:type": "ecore:EDataType"
+      "name": "EShort"
+      "instanceClassName": "short"
+    children:
+      - element: "eAnnotations"
+        attributes:
+          "source": "http:///org/eclipse/emf/ecore/util/ExtendedMetaData"
+        children:
+          - element: "details"
+            attributes:
+              "key": "baseType"
+              "value": "http://www.w3.org/2001/XMLSchema#short"
+  - element: "eClassifiers"
+    attributes:
+      "xsi:type": "ecore:EDataType"
+      "name": "EShortObject"
+      "instanceClassName": "java.lang.Short"
+    children:
+      - element: "eAnnotations"
+        attributes:
+          "source": "http:///org/eclipse/emf/ecore/util/ExtendedMetaData"
+        children:
+          - element: "details"
+            attributes:
+              "key": "baseType"
+              "value": "EShort"
+          - element: "details"
+            attributes:
+              "key": "name"
+              "value": "EShort:Object"
+  - element: "eClassifiers"
+    attributes:
+      "xsi:type": "ecore:EDataType"
+      "name": "EString"
+      "instanceClassName": "java.lang.String"
+    children:
+      - element: "eAnnotations"
+        attributes:
+          "source": "http:///org/eclipse/emf/ecore/util/ExtendedMetaData"
+        children:
+          - element: "details"
+            attributes:
+              "key": "baseType"
+              "value": "http://www.w3.org/2001/XMLSchema#string"
+  - element: "eClassifiers"
+    attributes:
+      "xsi:type": "ecore:EClass"
+      "name": "EStringToStringMapEntry"
+      "instanceClassName": "java.util.Map$Entry"
+    children:
+      - element: "eStructuralFeatures"
+        attributes:
+          "xsi:type": "ecore:EAttribute"
+          "name": "key"
+          "eType": "#//EString"
+      - element: "eStructuralFeatures"
+        attributes:
+          "xsi:type": "ecore:EAttribute"
+          "name": "value"
+          "eType": "#//EString"
+  - element: "eClassifiers"
+    attributes:
+      "xsi:type": "ecore:EDataType"
+      "name": "ETreeIterator"
+      "instanceClassName": "org.eclipse.emf.common.util.TreeIterator"
+      "serializable": "false"
+    children:
+      - element: "eTypeParameters"
+        attributes:
+          "name": "E"
+  - element: "eClassifiers"
+    attributes:
+      "xsi:type": "ecore:EClass"
+      "name": "EGenericType"
+    children:
+      - element: "eAnnotations"
+        attributes:
+          "source": "http://www.eclipse.org/emf/2002/Ecore"
+        children:
+          - element: "details"
+            attributes:
+              "key": "constraints"
+              "value": "ConsistentType ConsistentBounds ConsistentArguments"
+      - element: "eOperations"
+        attributes:
+          "name": "isInstance"
+          "eType": "#//EBoolean"
+        children:
+          - element: "eParameters"
+            attributes:
+              "name": "object"
+              "eType": "#//EJavaObject"
+      - element: "eStructuralFeatures"
+        attributes:
+          "xsi:type": "ecore:EReference"
+          "name": "eUpperBound"
+          "eType": "#//EGenericType"
+          "containment": "true"
+          "resolveProxies": "false"
+      - element: "eStructuralFeatures"
+        attributes:
+          "xsi:type": "ecore:EReference"
+          "name": "eTypeArguments"
+          "upperBound": "-1"
+          "eType": "#//EGenericType"
+          "containment": "true"
+          "resolveProxies": "false"
+      - element: "eStructuralFeatures"
+        attributes:
+          "xsi:type": "ecore:EReference"
+          "name": "eRawType"
+          "lowerBound": "1"
+          "eType": "#//EClassifier"
+          "changeable": "false"
+          "transient": "true"
+          "derived": "true"
+      - element: "eStructuralFeatures"
+        attributes:
+          "xsi:type": "ecore:EReference"
+          "name": "eLowerBound"
+          "eType": "#//EGenericType"
+          "containment": "true"
+          "resolveProxies": "false"
+      - element: "eStructuralFeatures"
+        attributes:
+          "xsi:type": "ecore:EReference"
+          "name": "eTypeParameter"
+          "eType": "#//ETypeParameter"
+          "resolveProxies": "false"
+      - element: "eStructuralFeatures"
+        attributes:
+          "xsi:type": "ecore:EReference"
+          "name": "eClassifier"
+          "eType": "#//EClassifier"
+  - element: "eClassifiers"
+    attributes:
+      "xsi:type": "ecore:EClass"
+      "name": "ETypeParameter"
+      "eSuperTypes": "#//ENamedElement"
+    children:
+      - element: "eStructuralFeatures"
+        attributes:
+          "xsi:type": "ecore:EReference"
+          "name": "eBounds"
+          "upperBound": "-1"
+          "eType": "#//EGenericType"
+          "containment": "true"
+          "resolveProxies": "false"
+  - element: "eClassifiers"
+    attributes:
+      "xsi:type": "ecore:EDataType"
+      "name": "EInvocationTargetException"
+      "instanceClassName": "java.lang.reflect.InvocationTargetException"
+      "serializable": "false"

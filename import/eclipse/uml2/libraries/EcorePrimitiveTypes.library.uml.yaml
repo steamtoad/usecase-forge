@@ -1,0 +1,287 @@
+element: "xmi:XMI"
+attributes:
+  "xmi:version": "20131001"
+  "xmlns:xmi": "http://www.omg.org/spec/XMI/20131001"
+  "xmlns:ecore": "http://www.eclipse.org/emf/2002/Ecore"
+  "xmlns:standard": "http://www.eclipse.org/uml2/5.0.0/UML/Profile/Standard"
+  "xmlns:uml": "http://www.eclipse.org/uml2/5.0.0/UML"
+children:
+  - element: "uml:Model"
+    attributes:
+      "xmi:id": "_0"
+      "name": "EcorePrimitiveTypes"
+      "URI": "http://www.eclipse.org/uml2/4.2.0/EcorePrimitiveTypes"
+    children:
+      - element: "packagedElement"
+        attributes:
+          "xmi:type": "uml:PrimitiveType"
+          "xmi:id": "EBigDecimal"
+          "name": "EBigDecimal"
+      - element: "packagedElement"
+        attributes:
+          "xmi:type": "uml:PrimitiveType"
+          "xmi:id": "EBigInteger"
+          "name": "EBigInteger"
+      - element: "packagedElement"
+        attributes:
+          "xmi:type": "uml:PrimitiveType"
+          "xmi:id": "EBoolean"
+          "name": "EBoolean"
+      - element: "packagedElement"
+        attributes:
+          "xmi:type": "uml:PrimitiveType"
+          "xmi:id": "EBooleanObject"
+          "name": "EBooleanObject"
+      - element: "packagedElement"
+        attributes:
+          "xmi:type": "uml:PrimitiveType"
+          "xmi:id": "EByte"
+          "name": "EByte"
+      - element: "packagedElement"
+        attributes:
+          "xmi:type": "uml:PrimitiveType"
+          "xmi:id": "EByteArray"
+          "name": "EByteArray"
+      - element: "packagedElement"
+        attributes:
+          "xmi:type": "uml:PrimitiveType"
+          "xmi:id": "EByteObject"
+          "name": "EByteObject"
+      - element: "packagedElement"
+        attributes:
+          "xmi:type": "uml:PrimitiveType"
+          "xmi:id": "EChar"
+          "name": "EChar"
+      - element: "packagedElement"
+        attributes:
+          "xmi:type": "uml:PrimitiveType"
+          "xmi:id": "ECharacterObject"
+          "name": "ECharacterObject"
+      - element: "packagedElement"
+        attributes:
+          "xmi:type": "uml:PrimitiveType"
+          "xmi:id": "EDate"
+          "name": "EDate"
+      - element: "packagedElement"
+        attributes:
+          "xmi:type": "uml:PrimitiveType"
+          "xmi:id": "EDiagnosticChain"
+          "name": "EDiagnosticChain"
+      - element: "packagedElement"
+        attributes:
+          "xmi:type": "uml:PrimitiveType"
+          "xmi:id": "EDouble"
+          "name": "EDouble"
+      - element: "packagedElement"
+        attributes:
+          "xmi:type": "uml:PrimitiveType"
+          "xmi:id": "EDoubleObject"
+          "name": "EDoubleObject"
+      - element: "packagedElement"
+        attributes:
+          "xmi:type": "uml:PrimitiveType"
+          "xmi:id": "EEList"
+          "name": "EEList"
+        children:
+          - element: "ownedTemplateSignature"
+            attributes:
+              "xmi:type": "uml:RedefinableTemplateSignature"
+              "xmi:id": "EEList-_ownedElement.0"
+              "parameter": "EEList-_ownedElement.0-_ownedParameter.0"
+            children:
+              - element: "ownedParameter"
+                attributes:
+                  "xmi:type": "uml:ClassifierTemplateParameter"
+                  "xmi:id": "EEList-_ownedElement.0-_ownedParameter.0"
+                  "parameteredElement": "EEList-_ownedElement.0-_ownedParameter.0-_ownedParameteredElement"
+                children:
+                  - element: "ownedParameteredElement"
+                    attributes:
+                      "xmi:type": "uml:Class"
+                      "xmi:id": "EEList-_ownedElement.0-_ownedParameter.0-_ownedParameteredElement"
+                      "name": "E"
+                      "templateParameter": "EEList-_ownedElement.0-_ownedParameter.0"
+      - element: "packagedElement"
+        attributes:
+          "xmi:type": "uml:PrimitiveType"
+          "xmi:id": "EEnumerator"
+          "name": "EEnumerator"
+      - element: "packagedElement"
+        attributes:
+          "xmi:type": "uml:PrimitiveType"
+          "xmi:id": "EFeatureMap"
+          "name": "EFeatureMap"
+      - element: "packagedElement"
+        attributes:
+          "xmi:type": "uml:PrimitiveType"
+          "xmi:id": "EFeatureMapEntry"
+          "name": "EFeatureMapEntry"
+      - element: "packagedElement"
+        attributes:
+          "xmi:type": "uml:PrimitiveType"
+          "xmi:id": "EFloat"
+          "name": "EFloat"
+      - element: "packagedElement"
+        attributes:
+          "xmi:type": "uml:PrimitiveType"
+          "xmi:id": "EFloatObject"
+          "name": "EFloatObject"
+      - element: "packagedElement"
+        attributes:
+          "xmi:type": "uml:PrimitiveType"
+          "xmi:id": "EInt"
+          "name": "EInt"
+      - element: "packagedElement"
+        attributes:
+          "xmi:type": "uml:PrimitiveType"
+          "xmi:id": "EIntegerObject"
+          "name": "EIntegerObject"
+      - element: "packagedElement"
+        attributes:
+          "xmi:type": "uml:PrimitiveType"
+          "xmi:id": "EJavaClass"
+          "name": "EJavaClass"
+        children:
+          - element: "ownedTemplateSignature"
+            attributes:
+              "xmi:type": "uml:RedefinableTemplateSignature"
+              "xmi:id": "EJavaClass-_ownedElement.0"
+              "parameter": "EJavaClass-_ownedElement.0-_ownedParameter.0"
+            children:
+              - element: "ownedParameter"
+                attributes:
+                  "xmi:type": "uml:ClassifierTemplateParameter"
+                  "xmi:id": "EJavaClass-_ownedElement.0-_ownedParameter.0"
+                  "parameteredElement": "EJavaClass-_ownedElement.0-_ownedParameter.0-_ownedParameteredElement"
+                children:
+                  - element: "ownedParameteredElement"
+                    attributes:
+                      "xmi:type": "uml:Class"
+                      "xmi:id": "EJavaClass-_ownedElement.0-_ownedParameter.0-_ownedParameteredElement"
+                      "name": "T"
+                      "templateParameter": "EJavaClass-_ownedElement.0-_ownedParameter.0"
+      - element: "packagedElement"
+        attributes:
+          "xmi:type": "uml:PrimitiveType"
+          "xmi:id": "EJavaObject"
+          "name": "EJavaObject"
+      - element: "packagedElement"
+        attributes:
+          "xmi:type": "uml:PrimitiveType"
+          "xmi:id": "ELong"
+          "name": "ELong"
+      - element: "packagedElement"
+        attributes:
+          "xmi:type": "uml:PrimitiveType"
+          "xmi:id": "ELongObject"
+          "name": "ELongObject"
+      - element: "packagedElement"
+        attributes:
+          "xmi:type": "uml:PrimitiveType"
+          "xmi:id": "EMap"
+          "name": "EMap"
+        children:
+          - element: "ownedTemplateSignature"
+            attributes:
+              "xmi:type": "uml:RedefinableTemplateSignature"
+              "xmi:id": "EMap-_ownedElement.0"
+              "parameter": "EMap-_ownedElement.0-_ownedParameter.0 EMap-_ownedElement.0-_ownedParameter.1"
+            children:
+              - element: "ownedParameter"
+                attributes:
+                  "xmi:type": "uml:ClassifierTemplateParameter"
+                  "xmi:id": "EMap-_ownedElement.0-_ownedParameter.0"
+                  "parameteredElement": "EMap-_ownedElement.0-_ownedParameter.0-_ownedParameteredElement"
+                children:
+                  - element: "ownedParameteredElement"
+                    attributes:
+                      "xmi:type": "uml:Class"
+                      "xmi:id": "EMap-_ownedElement.0-_ownedParameter.0-_ownedParameteredElement"
+                      "name": "K"
+                      "templateParameter": "EMap-_ownedElement.0-_ownedParameter.0"
+              - element: "ownedParameter"
+                attributes:
+                  "xmi:type": "uml:ClassifierTemplateParameter"
+                  "xmi:id": "EMap-_ownedElement.0-_ownedParameter.1"
+                  "parameteredElement": "EMap-_ownedElement.0-_ownedParameter.1-_ownedParameteredElement"
+                children:
+                  - element: "ownedParameteredElement"
+                    attributes:
+                      "xmi:type": "uml:Class"
+                      "xmi:id": "EMap-_ownedElement.0-_ownedParameter.1-_ownedParameteredElement"
+                      "name": "V"
+                      "templateParameter": "EMap-_ownedElement.0-_ownedParameter.1"
+      - element: "packagedElement"
+        attributes:
+          "xmi:type": "uml:PrimitiveType"
+          "xmi:id": "EResource"
+          "name": "EResource"
+      - element: "packagedElement"
+        attributes:
+          "xmi:type": "uml:PrimitiveType"
+          "xmi:id": "EResourceSet"
+          "name": "EResourceSet"
+      - element: "packagedElement"
+        attributes:
+          "xmi:type": "uml:PrimitiveType"
+          "xmi:id": "EShort"
+          "name": "EShort"
+      - element: "packagedElement"
+        attributes:
+          "xmi:type": "uml:PrimitiveType"
+          "xmi:id": "EShortObject"
+          "name": "EShortObject"
+      - element: "packagedElement"
+        attributes:
+          "xmi:type": "uml:PrimitiveType"
+          "xmi:id": "EString"
+          "name": "EString"
+      - element: "packagedElement"
+        attributes:
+          "xmi:type": "uml:PrimitiveType"
+          "xmi:id": "ETreeIterator"
+          "name": "ETreeIterator"
+        children:
+          - element: "ownedTemplateSignature"
+            attributes:
+              "xmi:type": "uml:RedefinableTemplateSignature"
+              "xmi:id": "ETreeIterator-_ownedElement.0"
+              "parameter": "ETreeIterator-_ownedElement.0-_ownedParameter.0"
+            children:
+              - element: "ownedParameter"
+                attributes:
+                  "xmi:type": "uml:ClassifierTemplateParameter"
+                  "xmi:id": "ETreeIterator-_ownedElement.0-_ownedParameter.0"
+                  "parameteredElement": "ETreeIterator-_ownedElement.0-_ownedParameter.0-_ownedParameteredElement"
+                children:
+                  - element: "ownedParameteredElement"
+                    attributes:
+                      "xmi:type": "uml:Class"
+                      "xmi:id": "ETreeIterator-_ownedElement.0-_ownedParameter.0-_ownedParameteredElement"
+                      "name": "E"
+                      "templateParameter": "ETreeIterator-_ownedElement.0-_ownedParameter.0"
+      - element: "packagedElement"
+        attributes:
+          "xmi:type": "uml:PrimitiveType"
+          "xmi:id": "EInvocationTargetException"
+          "name": "EInvocationTargetException"
+      - element: "profileApplication"
+        attributes:
+          "xmi:id": "_profileApplication.0"
+        children:
+          - element: "eAnnotations"
+            attributes:
+              "xmi:id": "_profileApplication.0-_http2F2Fwww.eclipse.org2Fuml22F2.0.02FUML"
+              "source": "http://www.eclipse.org/uml2/2.0.0/UML"
+            children:
+              - element: "references"
+                attributes:
+                  "xmi:type": "ecore:EPackage"
+                  "href": "http://www.eclipse.org/uml2/5.0.0/UML/Profile/Standard#/"
+          - element: "appliedProfile"
+            attributes:
+              "href": "pathmap://UML_PROFILES/Standard.profile.uml#_0"
+  - element: "standard:ModelLibrary"
+    attributes:
+      "xmi:id": "_jVC18MMDEeCj2YHTjQqCqw"
+      "base_Package": "_0"

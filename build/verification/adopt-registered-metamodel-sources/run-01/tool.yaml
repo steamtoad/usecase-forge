@@ -1,0 +1,93 @@
+files:
+  DEPENDENCIES.md: cfb3bdcee9fbc6279a4e7423fe3d1c447c944dd7af89deaf245d00ccbc8b0438
+  README.md: c2242c2b49801ab84556f62fb5e2b15070395078038f533e15c47ebc2bc31c38
+  requirements.txt: 0969da99a0bc2a1b71ed50584560f4588a37567ac63af3ddbaf3c4617ca5621a
+  sync_external.py: 07da879c94c3802cd2d86f2c5c3ef0f1b8a2db9f10c3b5add0414e4409174ed2
+  tests/test_sync_external.py: e73a92ec112a21a761f521508a47b6aeab76f4c05c23ea664d90eb163fe79c54
+tests:
+  argv:
+  - /private/tmp/uml-import-dhiLMvnJ/resume-venv/bin/python
+  - -B
+  - -m
+  - unittest
+  - discover
+  - -v
+  - -s
+  - utils/sync_external/tests
+  cwd: /Users/steamtoad/dev/usecase-forge/tmp/adopt/candidate
+  exitCode: 0
+  stdout: ''
+  stderr: 'test_actual_edges_checked (test_sync_external.SyncTest.test_actual_edges_checked)
+    ... ok
+
+    test_bad_map (test_sync_external.SyncTest.test_bad_map) ... ok
+
+    test_catalog_update_requires_new_revision_and_preserves_backup (test_sync_external.SyncTest.test_catalog_update_requires_new_revision_and_preserves_backup)
+    ... ok
+
+    test_exchange_record_failure_keeps_original (test_sync_external.SyncTest.test_exchange_record_failure_keeps_original)
+    ... ok
+
+    test_explicit_legacy_seed (test_sync_external.SyncTest.test_explicit_legacy_seed)
+    ... ok
+
+    test_failed_fetch_preserves_previous_directory (test_sync_external.SyncTest.test_failed_fetch_preserves_previous_directory)
+    ... ok
+
+    test_g12_1_sync (test_sync_external.SyncTest.test_g12_1_sync) ... ok
+
+    test_g12_1_update (test_sync_external.SyncTest.test_g12_1_update) ... ok
+
+    test_g12_2_sync_rejects_both_damaged_versions (test_sync_external.SyncTest.test_g12_2_sync_rejects_both_damaged_versions)
+    ... ok
+
+    test_g12_2_sync_restores_selection_but_blocks_full_transfer (test_sync_external.SyncTest.test_g12_2_sync_restores_selection_but_blocks_full_transfer)
+    ... ok
+
+    test_g12_2_update_rejects_both_damaged_versions (test_sync_external.SyncTest.test_g12_2_update_rejects_both_damaged_versions)
+    ... ok
+
+    test_g12_2_update_restores_verified_a (test_sync_external.SyncTest.test_g12_2_update_restores_verified_a)
+    ... ok
+
+    test_graph_cycle_and_readonly_plan (test_sync_external.SyncTest.test_graph_cycle_and_readonly_plan)
+    ... ok
+
+    test_https_transport_uses_pinned_files (test_sync_external.SyncTest.test_https_transport_uses_pinned_files)
+    ... ok
+
+    test_interrupted_publication (test_sync_external.SyncTest.test_interrupted_publication)
+    ... ok
+
+    test_local_drift_does_not_get_overwritten (test_sync_external.SyncTest.test_local_drift_does_not_get_overwritten)
+    ... ok
+
+    test_mirror_partial_full_and_noop (test_sync_external.SyncTest.test_mirror_partial_full_and_noop)
+    ... ok
+
+    test_refuse_symlink_and_unregistered_xml (test_sync_external.SyncTest.test_refuse_symlink_and_unregistered_xml)
+    ... ok
+
+
+    ----------------------------------------------------------------------
+
+    Ran 18 tests in 6.996s
+
+
+    OK
+
+    '
+documentedVerify:
+  argv:
+  - /private/tmp/uml-import-dhiLMvnJ/resume-venv/bin/python
+  - -B
+  - /Users/steamtoad/dev/usecase-forge/tmp/adopt/candidate/utils/sync_external/sync_external.py
+  - verify
+  cwd: /Users/steamtoad/dev/usecase-forge/tmp/adopt/candidate
+  exitCode: 0
+  stdout: "status: PASS\ntool: '1.1'\nmode: verify\ndestination: /Users/steamtoad/dev/usecase-forge/tmp/adopt/candidate/external\n\
+    mapSha256: 559d19f05121cfa90e59365e92152390c5d251f125fff4931dd55ff4c3e7a2d0\n\
+    roots:\n- omg.standard\n- omg.umldi\n- omg.dg\n- ecb\n- profile.uml2\nresources:\
+    \ 29\nxml: 19\nsets: 9\ncompanions: 10\nedges: 41\npositions: 3890\nverified:\
+    \ true\nruntime:\n  python: 3.13.18\n  pyyaml: 6.0.3\n"
+  stderr: ''

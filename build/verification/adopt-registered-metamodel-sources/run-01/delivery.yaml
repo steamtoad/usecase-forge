@@ -1,0 +1,82 @@
+revision: 320fed7f1ff5195b79ffdc28c6bd69b753130530
+pins:
+  delivery-receipts.yaml: d8f6cb136680522abf6b2a914af7dbfc31b9c8dac595c9c04510b775c404d38b
+  handoff.yaml: 6dfe34d57d2f8b952c9c6aeca5b2463c11782cf6d02296728cea9b5b34b42242
+  verify_handoff.py: 48dc8ad6e2f49028fa98b4f7790d632a04aebd0fe0a5277ef43c6b7bd4af3019
+  candidate.tar.gz: 2c60afe9720365d1eb22be5f9e44b663793cd7724404ab37828fe1aed5d491e7
+  inputs/ap08/verify.yaml: f3c4bbe59f10b40136406484094788e35199fd8febd76258c80dbab9de9a1866
+files: 119
+evidence: 95
+predecessor:
+  file: inputs/stage4/handoff.yaml
+  path: build/verification/migrate-metamodel-source-layout/run-01/handoff.yaml
+  revision: 5e74f15029591060237b8a7fd6356ea444da440c
+  sha256: 09bbbdd4d55d805e5778dd71259e2faece9bd009643d8ccd7067a3e82c390b0b
+  snapshot: 4cbbac651d30fb357432eeae2b339a9a8e44849e16874cefbd23bee90d83f0af
+  checks:
+  - chains-verified.yaml
+  - semantic-comparison.yaml
+  - restoration.yaml
+  - byte-comparison.yaml
+calls:
+- argv:
+  - /private/tmp/uml-import-dhiLMvnJ/resume-venv/bin/python
+  - -B
+  - /Users/steamtoad/dev/usecase-forge/build/verification/register-external-metamodel-sources/run-01/verify_handoff.py
+  - /Users/steamtoad/dev/usecase-forge/build/verification/register-external-metamodel-sources/run-01
+  - resolve-ecore-metamodel-references
+  cwd: /Users/steamtoad/dev/usecase-forge
+  exitCode: 0
+  stdout: '{"status": "PASS", "recipient": "resolve-ecore-metamodel-references", "decision":
+    "PASS", "snapshot": "2c60afe9720365d1eb22be5f9e44b663793cd7724404ab37828fe1aed5d491e7",
+    "files": 119, "xmlYamlPairs": 19, "manifests": 9, "umlDdOutputs": 16}
+
+    '
+  stderr: ''
+- argv:
+  - /private/tmp/uml-import-dhiLMvnJ/resume-venv/bin/python
+  - -B
+  - /Users/steamtoad/dev/usecase-forge/build/verification/register-external-metamodel-sources/run-01/verify_handoff.py
+  - /Users/steamtoad/dev/usecase-forge/build/verification/register-external-metamodel-sources/run-01
+  - resolve-ecore-metamodel-references
+  - --tree
+  - /Users/steamtoad/dev/usecase-forge/tmp/adopt/snapshot
+  cwd: /Users/steamtoad/dev/usecase-forge
+  exitCode: 0
+  stdout: '{"status": "PASS", "recipient": "resolve-ecore-metamodel-references", "decision":
+    "PASS", "snapshot": "2c60afe9720365d1eb22be5f9e44b663793cd7724404ab37828fe1aed5d491e7",
+    "files": 119, "xmlYamlPairs": 19, "manifests": 9, "umlDdOutputs": 16}
+
+    '
+  stderr: ''
+- argv:
+  - /private/tmp/uml-import-dhiLMvnJ/resume-venv/bin/python
+  - -B
+  - /Users/steamtoad/dev/usecase-forge/build/verification/register-external-metamodel-sources/run-01/verify_handoff.py
+  - /Users/steamtoad/dev/usecase-forge/build/verification/register-external-metamodel-sources/run-01
+  - resolve-eclipse-uml2-profile-references
+  cwd: /Users/steamtoad/dev/usecase-forge
+  exitCode: 0
+  stdout: '{"status": "PASS", "recipient": "resolve-eclipse-uml2-profile-references",
+    "decision": "PASS", "snapshot": "2c60afe9720365d1eb22be5f9e44b663793cd7724404ab37828fe1aed5d491e7",
+    "files": 119, "xmlYamlPairs": 19, "manifests": 9, "umlDdOutputs": 16}
+
+    '
+  stderr: ''
+- argv:
+  - /private/tmp/uml-import-dhiLMvnJ/resume-venv/bin/python
+  - -B
+  - /Users/steamtoad/dev/usecase-forge/build/verification/register-external-metamodel-sources/run-01/verify_handoff.py
+  - /Users/steamtoad/dev/usecase-forge/build/verification/register-external-metamodel-sources/run-01
+  - resolve-eclipse-uml2-profile-references
+  - --tree
+  - /Users/steamtoad/dev/usecase-forge/tmp/adopt/snapshot
+  cwd: /Users/steamtoad/dev/usecase-forge
+  exitCode: 0
+  stdout: '{"status": "PASS", "recipient": "resolve-eclipse-uml2-profile-references",
+    "decision": "PASS", "snapshot": "2c60afe9720365d1eb22be5f9e44b663793cd7724404ab37828fe1aed5d491e7",
+    "files": 119, "xmlYamlPairs": 19, "manifests": 9, "umlDdOutputs": 16}
+
+    '
+  stderr: ''
+forgedRejected: handoff.yaml

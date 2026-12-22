@@ -1,0 +1,1976 @@
+element: "uml:Profile"
+attributes:
+  "xmi:version": "20131001"
+  "xmlns:xmi": "http://www.omg.org/spec/XMI/20131001"
+  "xmlns:ecore": "http://www.eclipse.org/emf/2002/Ecore"
+  "xmlns:uml": "http://www.eclipse.org/uml2/5.0.0/UML"
+  "xmi:id": "_0"
+  "name": "UML2"
+  "URI": "http://www.eclipse.org/uml2/schemas/UML2/2"
+  "metamodelReference": "_packageImport.0"
+children:
+  - element: "eAnnotations"
+    attributes:
+      "xmi:id": "__n5r8NSTEdqN9tnr0j3PAQ"
+      "source": "http://www.eclipse.org/uml2/2.0.0/UML"
+    children:
+      - element: "contents"
+        attributes:
+          "xmi:type": "ecore:EPackage"
+          "xmi:id": "_On7PcOmLEeC7Uf0JLQQJUg"
+          "name": "UML2"
+          "nsURI": "http://www.eclipse.org/uml2/schemas/UML2/2"
+          "nsPrefix": "UML2"
+        children:
+          - element: "eClassifiers"
+            attributes:
+              "xmi:type": "ecore:EClass"
+              "xmi:id": "_On7PcemLEeC7Uf0JLQQJUg"
+              "name": "Action"
+            children:
+              - element: "eAnnotations"
+                attributes:
+                  "xmi:id": "_On7PcumLEeC7Uf0JLQQJUg"
+                  "source": "http://www.eclipse.org/uml2/2.0.0/UML"
+                  "references": "Action"
+              - element: "eStructuralFeatures"
+                attributes:
+                  "xmi:type": "ecore:EReference"
+                  "xmi:id": "_On7Pc-mLEeC7Uf0JLQQJUg"
+                  "name": "base_Action"
+                  "ordered": "false"
+                  "lowerBound": "1"
+                children:
+                  - element: "eType"
+                    attributes:
+                      "xmi:type": "ecore:EClass"
+                      "href": "http://www.eclipse.org/uml2/5.0.0/UML#//Action"
+              - element: "eStructuralFeatures"
+                attributes:
+                  "xmi:type": "ecore:EAttribute"
+                  "xmi:id": "_On7PdemLEeC7Uf0JLQQJUg"
+                  "name": "effect"
+                  "ordered": "false"
+                children:
+                  - element: "eType"
+                    attributes:
+                      "xmi:type": "ecore:EDataType"
+                      "href": "http://www.eclipse.org/uml2/4.0.0/Types#//String"
+          - element: "eClassifiers"
+            attributes:
+              "xmi:type": "ecore:EClass"
+              "xmi:id": "_On7Pd-mLEeC7Uf0JLQQJUg"
+              "name": "Activity"
+            children:
+              - element: "eAnnotations"
+                attributes:
+                  "xmi:id": "_On7PeOmLEeC7Uf0JLQQJUg"
+                  "source": "http://www.eclipse.org/uml2/2.0.0/UML"
+                  "references": "Activity"
+              - element: "eStructuralFeatures"
+                attributes:
+                  "xmi:type": "ecore:EReference"
+                  "xmi:id": "_On7PeemLEeC7Uf0JLQQJUg"
+                  "name": "base_Activity"
+                  "ordered": "false"
+                  "lowerBound": "1"
+                children:
+                  - element: "eType"
+                    attributes:
+                      "xmi:type": "ecore:EClass"
+                      "href": "http://www.eclipse.org/uml2/5.0.0/UML#//Activity"
+              - element: "eStructuralFeatures"
+                attributes:
+                  "xmi:type": "ecore:EAttribute"
+                  "xmi:id": "_On7Pe-mLEeC7Uf0JLQQJUg"
+                  "name": "body"
+                  "ordered": "false"
+                children:
+                  - element: "eType"
+                    attributes:
+                      "xmi:type": "ecore:EDataType"
+                      "href": "http://www.eclipse.org/uml2/4.0.0/Types#//String"
+              - element: "eStructuralFeatures"
+                attributes:
+                  "xmi:type": "ecore:EAttribute"
+                  "xmi:id": "_On7PfemLEeC7Uf0JLQQJUg"
+                  "name": "language"
+                  "ordered": "false"
+                children:
+                  - element: "eType"
+                    attributes:
+                      "xmi:type": "ecore:EDataType"
+                      "href": "http://www.eclipse.org/uml2/4.0.0/Types#//String"
+          - element: "eClassifiers"
+            attributes:
+              "xmi:type": "ecore:EClass"
+              "xmi:id": "_On7Pf-mLEeC7Uf0JLQQJUg"
+              "name": "Comment"
+            children:
+              - element: "eAnnotations"
+                attributes:
+                  "xmi:id": "_On72gOmLEeC7Uf0JLQQJUg"
+                  "source": "http://www.eclipse.org/uml2/2.0.0/UML"
+                  "references": "Comment"
+              - element: "eStructuralFeatures"
+                attributes:
+                  "xmi:type": "ecore:EReference"
+                  "xmi:id": "_On72gemLEeC7Uf0JLQQJUg"
+                  "name": "base_Comment"
+                  "ordered": "false"
+                  "lowerBound": "1"
+                children:
+                  - element: "eType"
+                    attributes:
+                      "xmi:type": "ecore:EClass"
+                      "href": "http://www.eclipse.org/uml2/5.0.0/UML#//Comment"
+              - element: "eStructuralFeatures"
+                attributes:
+                  "xmi:type": "ecore:EReference"
+                  "xmi:id": "_On72g-mLEeC7Uf0JLQQJUg"
+                  "name": "bodyExpression"
+                  "ordered": "false"
+                  "containment": "true"
+                children:
+                  - element: "eType"
+                    attributes:
+                      "xmi:type": "ecore:EClass"
+                      "href": "http://www.eclipse.org/uml2/5.0.0/UML#//StringExpression"
+          - element: "eClassifiers"
+            attributes:
+              "xmi:type": "ecore:EClass"
+              "xmi:id": "_On72hemLEeC7Uf0JLQQJUg"
+              "name": "Message"
+            children:
+              - element: "eAnnotations"
+                attributes:
+                  "xmi:id": "_On72humLEeC7Uf0JLQQJUg"
+                  "source": "http://www.eclipse.org/uml2/2.0.0/UML"
+                  "references": "Message"
+              - element: "eStructuralFeatures"
+                attributes:
+                  "xmi:type": "ecore:EReference"
+                  "xmi:id": "_On72h-mLEeC7Uf0JLQQJUg"
+                  "name": "base_Message"
+                  "ordered": "false"
+                  "lowerBound": "1"
+                children:
+                  - element: "eType"
+                    attributes:
+                      "xmi:type": "ecore:EClass"
+                      "href": "http://www.eclipse.org/uml2/5.0.0/UML#//Message"
+              - element: "eStructuralFeatures"
+                attributes:
+                  "xmi:type": "ecore:EReference"
+                  "xmi:id": "_On72iemLEeC7Uf0JLQQJUg"
+                  "name": "signature"
+                  "ordered": "false"
+                children:
+                  - element: "eType"
+                    attributes:
+                      "xmi:type": "ecore:EClass"
+                      "href": "http://www.eclipse.org/uml2/5.0.0/UML#//NamedElement"
+          - element: "eClassifiers"
+            attributes:
+              "xmi:type": "ecore:EClass"
+              "xmi:id": "_On72i-mLEeC7Uf0JLQQJUg"
+              "name": "TemplateSignature"
+            children:
+              - element: "eAnnotations"
+                attributes:
+                  "xmi:id": "_On72jOmLEeC7Uf0JLQQJUg"
+                  "source": "http://www.eclipse.org/uml2/2.0.0/UML"
+                  "references": "TemplateSignature"
+              - element: "eStructuralFeatures"
+                attributes:
+                  "xmi:type": "ecore:EReference"
+                  "xmi:id": "_On72jemLEeC7Uf0JLQQJUg"
+                  "name": "base_TemplateSignature"
+                  "ordered": "false"
+                  "lowerBound": "1"
+                children:
+                  - element: "eType"
+                    attributes:
+                      "xmi:type": "ecore:EClass"
+                      "href": "http://www.eclipse.org/uml2/5.0.0/UML#//TemplateSignature"
+              - element: "eStructuralFeatures"
+                attributes:
+                  "xmi:type": "ecore:EReference"
+                  "xmi:id": "_On72j-mLEeC7Uf0JLQQJUg"
+                  "name": "nestedSignature"
+                  "ordered": "false"
+                  "upperBound": "-1"
+                children:
+                  - element: "eType"
+                    attributes:
+                      "xmi:type": "ecore:EClass"
+                      "href": "http://www.eclipse.org/uml2/5.0.0/UML#//TemplateSignature"
+              - element: "eStructuralFeatures"
+                attributes:
+                  "xmi:type": "ecore:EReference"
+                  "xmi:id": "_On72kemLEeC7Uf0JLQQJUg"
+                  "name": "nestingSignature"
+                  "ordered": "false"
+                children:
+                  - element: "eType"
+                    attributes:
+                      "xmi:type": "ecore:EClass"
+                      "href": "http://www.eclipse.org/uml2/5.0.0/UML#//TemplateSignature"
+          - element: "eClassifiers"
+            attributes:
+              "xmi:type": "ecore:EClass"
+              "xmi:id": "_On72k-mLEeC7Uf0JLQQJUg"
+              "name": "Expression"
+            children:
+              - element: "eAnnotations"
+                attributes:
+                  "xmi:id": "_On72lOmLEeC7Uf0JLQQJUg"
+                  "source": "http://www.eclipse.org/uml2/2.0.0/UML"
+                  "references": "Expression"
+              - element: "eStructuralFeatures"
+                attributes:
+                  "xmi:type": "ecore:EReference"
+                  "xmi:id": "_On72lemLEeC7Uf0JLQQJUg"
+                  "name": "base_OpaqueExpression"
+                  "ordered": "false"
+                  "lowerBound": "1"
+                children:
+                  - element: "eType"
+                    attributes:
+                      "xmi:type": "ecore:EClass"
+                      "href": "http://www.eclipse.org/uml2/5.0.0/UML#//OpaqueExpression"
+              - element: "eStructuralFeatures"
+                attributes:
+                  "xmi:type": "ecore:EReference"
+                  "xmi:id": "_On72l-mLEeC7Uf0JLQQJUg"
+                  "name": "operand"
+                  "ordered": "false"
+                  "upperBound": "-1"
+                  "containment": "true"
+                children:
+                  - element: "eType"
+                    attributes:
+                      "xmi:type": "ecore:EClass"
+                      "href": "http://www.eclipse.org/uml2/5.0.0/UML#//ValueSpecification"
+              - element: "eStructuralFeatures"
+                attributes:
+                  "xmi:type": "ecore:EAttribute"
+                  "xmi:id": "_On72memLEeC7Uf0JLQQJUg"
+                  "name": "symbol"
+                  "ordered": "false"
+                children:
+                  - element: "eType"
+                    attributes:
+                      "xmi:type": "ecore:EDataType"
+                      "href": "http://www.eclipse.org/uml2/4.0.0/Types#//String"
+          - element: "eClassifiers"
+            attributes:
+              "xmi:type": "ecore:EClass"
+              "xmi:id": "_On72m-mLEeC7Uf0JLQQJUg"
+              "name": "OpaqueExpression"
+            children:
+              - element: "eAnnotations"
+                attributes:
+                  "xmi:id": "_On72nOmLEeC7Uf0JLQQJUg"
+                  "source": "http://www.eclipse.org/uml2/2.0.0/UML"
+                  "references": "OpaqueExpression"
+              - element: "eStructuralFeatures"
+                attributes:
+                  "xmi:type": "ecore:EReference"
+                  "xmi:id": "_On72nemLEeC7Uf0JLQQJUg"
+                  "name": "base_Expression"
+                  "ordered": "false"
+                  "lowerBound": "1"
+                children:
+                  - element: "eType"
+                    attributes:
+                      "xmi:type": "ecore:EClass"
+                      "href": "http://www.eclipse.org/uml2/5.0.0/UML#//Expression"
+              - element: "eStructuralFeatures"
+                attributes:
+                  "xmi:type": "ecore:EReference"
+                  "xmi:id": "_On72n-mLEeC7Uf0JLQQJUg"
+                  "name": "behavior"
+                  "ordered": "false"
+                children:
+                  - element: "eType"
+                    attributes:
+                      "xmi:type": "ecore:EClass"
+                      "href": "http://www.eclipse.org/uml2/5.0.0/UML#//Behavior"
+              - element: "eStructuralFeatures"
+                attributes:
+                  "xmi:type": "ecore:EAttribute"
+                  "xmi:id": "_On72oemLEeC7Uf0JLQQJUg"
+                  "name": "body"
+                  "ordered": "false"
+                children:
+                  - element: "eType"
+                    attributes:
+                      "xmi:type": "ecore:EDataType"
+                      "href": "http://www.eclipse.org/uml2/4.0.0/Types#//String"
+              - element: "eStructuralFeatures"
+                attributes:
+                  "xmi:type": "ecore:EAttribute"
+                  "xmi:id": "_On72o-mLEeC7Uf0JLQQJUg"
+                  "name": "language"
+                  "ordered": "false"
+                children:
+                  - element: "eType"
+                    attributes:
+                      "xmi:type": "ecore:EDataType"
+                      "href": "http://www.eclipse.org/uml2/4.0.0/Types#//String"
+          - element: "eClassifiers"
+            attributes:
+              "xmi:type": "ecore:EClass"
+              "xmi:id": "_On72pemLEeC7Uf0JLQQJUg"
+              "name": "TimeEvent"
+            children:
+              - element: "eAnnotations"
+                attributes:
+                  "xmi:id": "_On72pumLEeC7Uf0JLQQJUg"
+                  "source": "http://www.eclipse.org/uml2/2.0.0/UML"
+                  "references": "_FOL3sH9rEd2eRolmHz12nw"
+              - element: "eStructuralFeatures"
+                attributes:
+                  "xmi:type": "ecore:EReference"
+                  "xmi:id": "_On72p-mLEeC7Uf0JLQQJUg"
+                  "name": "when"
+                  "ordered": "false"
+                  "containment": "true"
+                children:
+                  - element: "eType"
+                    attributes:
+                      "xmi:type": "ecore:EClass"
+                      "href": "http://www.eclipse.org/uml2/5.0.0/UML#//ValueSpecification"
+              - element: "eStructuralFeatures"
+                attributes:
+                  "xmi:type": "ecore:EReference"
+                  "xmi:id": "_On72qemLEeC7Uf0JLQQJUg"
+                  "name": "base_TimeEvent"
+                  "ordered": "false"
+                  "lowerBound": "1"
+                children:
+                  - element: "eType"
+                    attributes:
+                      "xmi:type": "ecore:EClass"
+                      "href": "http://www.eclipse.org/uml2/5.0.0/UML#//TimeEvent"
+          - element: "eClassifiers"
+            attributes:
+              "xmi:type": "ecore:EClass"
+              "xmi:id": "_On72q-mLEeC7Uf0JLQQJUg"
+              "name": "TemplateableElement"
+            children:
+              - element: "eAnnotations"
+                attributes:
+                  "xmi:id": "_On72rOmLEeC7Uf0JLQQJUg"
+                  "source": "http://www.eclipse.org/uml2/2.0.0/UML"
+                  "references": "_MA_BMH9rEd2eRolmHz12nw"
+              - element: "eStructuralFeatures"
+                attributes:
+                  "xmi:type": "ecore:EReference"
+                  "xmi:id": "_On72remLEeC7Uf0JLQQJUg"
+                  "name": "templateBinding"
+                  "ordered": "false"
+                  "upperBound": "-1"
+                  "containment": "true"
+                children:
+                  - element: "eType"
+                    attributes:
+                      "xmi:type": "ecore:EClass"
+                      "href": "http://www.eclipse.org/uml2/5.0.0/UML#//TemplateBinding"
+              - element: "eStructuralFeatures"
+                attributes:
+                  "xmi:type": "ecore:EReference"
+                  "xmi:id": "_On72r-mLEeC7Uf0JLQQJUg"
+                  "name": "ownedTemplateSignature"
+                  "ordered": "false"
+                  "containment": "true"
+                children:
+                  - element: "eType"
+                    attributes:
+                      "xmi:type": "ecore:EClass"
+                      "href": "http://www.eclipse.org/uml2/5.0.0/UML#//TemplateSignature"
+              - element: "eStructuralFeatures"
+                attributes:
+                  "xmi:type": "ecore:EReference"
+                  "xmi:id": "_On72semLEeC7Uf0JLQQJUg"
+                  "name": "base_Property"
+                  "ordered": "false"
+                  "lowerBound": "1"
+                children:
+                  - element: "eType"
+                    attributes:
+                      "xmi:type": "ecore:EClass"
+                      "href": "http://www.eclipse.org/uml2/5.0.0/UML#//Property"
+          - element: "eClassifiers"
+            attributes:
+              "xmi:type": "ecore:EClass"
+              "xmi:id": "_On72s-mLEeC7Uf0JLQQJUg"
+              "name": "ClassifierTemplateParameter"
+            children:
+              - element: "eAnnotations"
+                attributes:
+                  "xmi:id": "_On72tOmLEeC7Uf0JLQQJUg"
+                  "source": "http://www.eclipse.org/uml2/2.0.0/UML"
+                  "references": "_PKJKgH9rEd2eRolmHz12nw"
+              - element: "eStructuralFeatures"
+                attributes:
+                  "xmi:type": "ecore:EReference"
+                  "xmi:id": "_On72temLEeC7Uf0JLQQJUg"
+                  "name": "defaultClassifier"
+                  "ordered": "false"
+                children:
+                  - element: "eType"
+                    attributes:
+                      "xmi:type": "ecore:EClass"
+                      "href": "http://www.eclipse.org/uml2/5.0.0/UML#//Classifier"
+              - element: "eStructuralFeatures"
+                attributes:
+                  "xmi:type": "ecore:EReference"
+                  "xmi:id": "_On72t-mLEeC7Uf0JLQQJUg"
+                  "name": "base_ClassifierTemplateParameter"
+                  "ordered": "false"
+                  "lowerBound": "1"
+                children:
+                  - element: "eType"
+                    attributes:
+                      "xmi:type": "ecore:EClass"
+                      "href": "http://www.eclipse.org/uml2/5.0.0/UML#//ClassifierTemplateParameter"
+          - element: "eClassifiers"
+            attributes:
+              "xmi:type": "ecore:EClass"
+              "xmi:id": "_On72uemLEeC7Uf0JLQQJUg"
+              "name": "BehavioredClassifier"
+            children:
+              - element: "eAnnotations"
+                attributes:
+                  "xmi:id": "_On72uumLEeC7Uf0JLQQJUg"
+                  "source": "http://www.eclipse.org/uml2/2.0.0/UML"
+                  "references": "_RHxWgNwYEeCT5O2F6sGn5g"
+              - element: "eStructuralFeatures"
+                attributes:
+                  "xmi:type": "ecore:EReference"
+                  "xmi:id": "_On72u-mLEeC7Uf0JLQQJUg"
+                  "name": "ownedTrigger"
+                  "ordered": "false"
+                  "upperBound": "-1"
+                  "containment": "true"
+                children:
+                  - element: "eType"
+                    attributes:
+                      "xmi:type": "ecore:EClass"
+                      "href": "http://www.eclipse.org/uml2/5.0.0/UML#//Trigger"
+              - element: "eStructuralFeatures"
+                attributes:
+                  "xmi:type": "ecore:EReference"
+                  "xmi:id": "_On72vemLEeC7Uf0JLQQJUg"
+                  "name": "base_BehavioredClassifier"
+                  "ordered": "false"
+                  "lowerBound": "1"
+                children:
+                  - element: "eType"
+                    attributes:
+                      "xmi:type": "ecore:EClass"
+                      "href": "http://www.eclipse.org/uml2/5.0.0/UML#//BehavioredClassifier"
+          - element: "eClassifiers"
+            attributes:
+              "xmi:type": "ecore:EClass"
+              "xmi:id": "_On72v-mLEeC7Uf0JLQQJUg"
+              "name": "InteractionUse"
+            children:
+              - element: "eAnnotations"
+                attributes:
+                  "xmi:id": "_On72wOmLEeC7Uf0JLQQJUg"
+                  "source": "http://www.eclipse.org/uml2/2.0.0/UML"
+                  "references": "__GVU4NwYEeCT5O2F6sGn5g"
+              - element: "eStructuralFeatures"
+                attributes:
+                  "xmi:type": "ecore:EReference"
+                  "xmi:id": "_On72wemLEeC7Uf0JLQQJUg"
+                  "name": "argument"
+                  "ordered": "false"
+                  "upperBound": "-1"
+                  "containment": "true"
+                children:
+                  - element: "eType"
+                    attributes:
+                      "xmi:type": "ecore:EClass"
+                      "href": "http://www.eclipse.org/uml2/5.0.0/UML#//Action"
+              - element: "eStructuralFeatures"
+                attributes:
+                  "xmi:type": "ecore:EReference"
+                  "xmi:id": "_On72w-mLEeC7Uf0JLQQJUg"
+                  "name": "base_InteractionUse"
+                  "ordered": "false"
+                  "lowerBound": "1"
+                children:
+                  - element: "eType"
+                    attributes:
+                      "xmi:type": "ecore:EClass"
+                      "href": "http://www.eclipse.org/uml2/5.0.0/UML#//InteractionUse"
+      - element: "contents"
+        attributes:
+          "xmi:type": "ecore:EPackage"
+          "xmi:id": "_f9NXwJIyEd2ymsRPCrfQAQ"
+          "name": "UML2"
+          "nsURI": "http://www.eclipse.org/uml2/schemas/UML2/1"
+          "nsPrefix": "UML2"
+        children:
+          - element: "eClassifiers"
+            attributes:
+              "xmi:type": "ecore:EClass"
+              "xmi:id": "_f9NXwZIyEd2ymsRPCrfQAQ"
+              "name": "Action"
+            children:
+              - element: "eAnnotations"
+                attributes:
+                  "xmi:id": "_f9NXwpIyEd2ymsRPCrfQAQ"
+                  "source": "http://www.eclipse.org/uml2/2.0.0/UML"
+                  "references": "Action"
+              - element: "eStructuralFeatures"
+                attributes:
+                  "xmi:type": "ecore:EReference"
+                  "xmi:id": "_f9NXw5IyEd2ymsRPCrfQAQ"
+                  "name": "base_Action"
+                  "ordered": "false"
+                  "lowerBound": "1"
+                children:
+                  - element: "eType"
+                    attributes:
+                      "xmi:type": "ecore:EClass"
+                      "href": "http://www.eclipse.org/uml2/5.0.0/UML#//Action"
+              - element: "eStructuralFeatures"
+                attributes:
+                  "xmi:type": "ecore:EAttribute"
+                  "xmi:id": "_f9NXxZIyEd2ymsRPCrfQAQ"
+                  "name": "effect"
+                  "ordered": "false"
+                children:
+                  - element: "eType"
+                    attributes:
+                      "xmi:type": "ecore:EDataType"
+                      "href": "http://www.eclipse.org/emf/2002/Ecore#//EString"
+          - element: "eClassifiers"
+            attributes:
+              "xmi:type": "ecore:EClass"
+              "xmi:id": "_f9NXx5IyEd2ymsRPCrfQAQ"
+              "name": "Activity"
+            children:
+              - element: "eAnnotations"
+                attributes:
+                  "xmi:id": "_f9NXyJIyEd2ymsRPCrfQAQ"
+                  "source": "http://www.eclipse.org/uml2/2.0.0/UML"
+                  "references": "Activity"
+              - element: "eStructuralFeatures"
+                attributes:
+                  "xmi:type": "ecore:EReference"
+                  "xmi:id": "_f9NXyZIyEd2ymsRPCrfQAQ"
+                  "name": "base_Activity"
+                  "ordered": "false"
+                  "lowerBound": "1"
+                children:
+                  - element: "eType"
+                    attributes:
+                      "xmi:type": "ecore:EClass"
+                      "href": "http://www.eclipse.org/uml2/5.0.0/UML#//Activity"
+              - element: "eStructuralFeatures"
+                attributes:
+                  "xmi:type": "ecore:EAttribute"
+                  "xmi:id": "_f9NXy5IyEd2ymsRPCrfQAQ"
+                  "name": "body"
+                  "ordered": "false"
+                children:
+                  - element: "eType"
+                    attributes:
+                      "xmi:type": "ecore:EDataType"
+                      "href": "http://www.eclipse.org/emf/2002/Ecore#//EString"
+              - element: "eStructuralFeatures"
+                attributes:
+                  "xmi:type": "ecore:EAttribute"
+                  "xmi:id": "_f9NXzZIyEd2ymsRPCrfQAQ"
+                  "name": "language"
+                  "ordered": "false"
+                children:
+                  - element: "eType"
+                    attributes:
+                      "xmi:type": "ecore:EDataType"
+                      "href": "http://www.eclipse.org/emf/2002/Ecore#//EString"
+          - element: "eClassifiers"
+            attributes:
+              "xmi:type": "ecore:EClass"
+              "xmi:id": "_f9NXz5IyEd2ymsRPCrfQAQ"
+              "name": "Comment"
+            children:
+              - element: "eAnnotations"
+                attributes:
+                  "xmi:id": "_f9NX0JIyEd2ymsRPCrfQAQ"
+                  "source": "http://www.eclipse.org/uml2/2.0.0/UML"
+                  "references": "Comment"
+              - element: "eStructuralFeatures"
+                attributes:
+                  "xmi:type": "ecore:EReference"
+                  "xmi:id": "_f9NX0ZIyEd2ymsRPCrfQAQ"
+                  "name": "base_Comment"
+                  "ordered": "false"
+                  "lowerBound": "1"
+                children:
+                  - element: "eType"
+                    attributes:
+                      "xmi:type": "ecore:EClass"
+                      "href": "http://www.eclipse.org/uml2/5.0.0/UML#//Comment"
+              - element: "eStructuralFeatures"
+                attributes:
+                  "xmi:type": "ecore:EReference"
+                  "xmi:id": "_f9NX05IyEd2ymsRPCrfQAQ"
+                  "name": "bodyExpression"
+                  "ordered": "false"
+                  "containment": "true"
+                children:
+                  - element: "eType"
+                    attributes:
+                      "xmi:type": "ecore:EClass"
+                      "href": "http://www.eclipse.org/uml2/5.0.0/UML#//StringExpression"
+          - element: "eClassifiers"
+            attributes:
+              "xmi:type": "ecore:EClass"
+              "xmi:id": "_f9NX1ZIyEd2ymsRPCrfQAQ"
+              "name": "Message"
+            children:
+              - element: "eAnnotations"
+                attributes:
+                  "xmi:id": "_f9NX1pIyEd2ymsRPCrfQAQ"
+                  "source": "http://www.eclipse.org/uml2/2.0.0/UML"
+                  "references": "Message"
+              - element: "eStructuralFeatures"
+                attributes:
+                  "xmi:type": "ecore:EReference"
+                  "xmi:id": "_f9NX15IyEd2ymsRPCrfQAQ"
+                  "name": "base_Message"
+                  "ordered": "false"
+                  "lowerBound": "1"
+                children:
+                  - element: "eType"
+                    attributes:
+                      "xmi:type": "ecore:EClass"
+                      "href": "http://www.eclipse.org/uml2/5.0.0/UML#//Message"
+              - element: "eStructuralFeatures"
+                attributes:
+                  "xmi:type": "ecore:EReference"
+                  "xmi:id": "_f9NX2ZIyEd2ymsRPCrfQAQ"
+                  "name": "signature"
+                  "ordered": "false"
+                children:
+                  - element: "eType"
+                    attributes:
+                      "xmi:type": "ecore:EClass"
+                      "href": "http://www.eclipse.org/uml2/5.0.0/UML#//NamedElement"
+          - element: "eClassifiers"
+            attributes:
+              "xmi:type": "ecore:EClass"
+              "xmi:id": "_f9NX25IyEd2ymsRPCrfQAQ"
+              "name": "TemplateSignature"
+            children:
+              - element: "eAnnotations"
+                attributes:
+                  "xmi:id": "_f9NX3JIyEd2ymsRPCrfQAQ"
+                  "source": "http://www.eclipse.org/uml2/2.0.0/UML"
+                  "references": "TemplateSignature"
+              - element: "eStructuralFeatures"
+                attributes:
+                  "xmi:type": "ecore:EReference"
+                  "xmi:id": "_f9NX3ZIyEd2ymsRPCrfQAQ"
+                  "name": "base_TemplateSignature"
+                  "ordered": "false"
+                  "lowerBound": "1"
+                children:
+                  - element: "eType"
+                    attributes:
+                      "xmi:type": "ecore:EClass"
+                      "href": "http://www.eclipse.org/uml2/5.0.0/UML#//TemplateSignature"
+              - element: "eStructuralFeatures"
+                attributes:
+                  "xmi:type": "ecore:EReference"
+                  "xmi:id": "_f9NX35IyEd2ymsRPCrfQAQ"
+                  "name": "nestedSignature"
+                  "ordered": "false"
+                  "upperBound": "-1"
+                children:
+                  - element: "eType"
+                    attributes:
+                      "xmi:type": "ecore:EClass"
+                      "href": "http://www.eclipse.org/uml2/5.0.0/UML#//TemplateSignature"
+              - element: "eStructuralFeatures"
+                attributes:
+                  "xmi:type": "ecore:EReference"
+                  "xmi:id": "_f9NX4ZIyEd2ymsRPCrfQAQ"
+                  "name": "nestingSignature"
+                  "ordered": "false"
+                children:
+                  - element: "eType"
+                    attributes:
+                      "xmi:type": "ecore:EClass"
+                      "href": "http://www.eclipse.org/uml2/5.0.0/UML#//TemplateSignature"
+          - element: "eClassifiers"
+            attributes:
+              "xmi:type": "ecore:EClass"
+              "xmi:id": "_f9NX45IyEd2ymsRPCrfQAQ"
+              "name": "Expression"
+            children:
+              - element: "eAnnotations"
+                attributes:
+                  "xmi:id": "_f9NX5JIyEd2ymsRPCrfQAQ"
+                  "source": "http://www.eclipse.org/uml2/2.0.0/UML"
+                  "references": "Expression"
+              - element: "eStructuralFeatures"
+                attributes:
+                  "xmi:type": "ecore:EReference"
+                  "xmi:id": "_f9NX5ZIyEd2ymsRPCrfQAQ"
+                  "name": "base_OpaqueExpression"
+                  "ordered": "false"
+                  "lowerBound": "1"
+                children:
+                  - element: "eType"
+                    attributes:
+                      "xmi:type": "ecore:EClass"
+                      "href": "http://www.eclipse.org/uml2/5.0.0/UML#//OpaqueExpression"
+              - element: "eStructuralFeatures"
+                attributes:
+                  "xmi:type": "ecore:EReference"
+                  "xmi:id": "_f9NX55IyEd2ymsRPCrfQAQ"
+                  "name": "operand"
+                  "ordered": "false"
+                  "upperBound": "-1"
+                  "containment": "true"
+                children:
+                  - element: "eType"
+                    attributes:
+                      "xmi:type": "ecore:EClass"
+                      "href": "http://www.eclipse.org/uml2/5.0.0/UML#//ValueSpecification"
+              - element: "eStructuralFeatures"
+                attributes:
+                  "xmi:type": "ecore:EAttribute"
+                  "xmi:id": "_f9NX6ZIyEd2ymsRPCrfQAQ"
+                  "name": "symbol"
+                  "ordered": "false"
+                children:
+                  - element: "eType"
+                    attributes:
+                      "xmi:type": "ecore:EDataType"
+                      "href": "http://www.eclipse.org/emf/2002/Ecore#//EString"
+          - element: "eClassifiers"
+            attributes:
+              "xmi:type": "ecore:EClass"
+              "xmi:id": "_f9NX65IyEd2ymsRPCrfQAQ"
+              "name": "OpaqueExpression"
+            children:
+              - element: "eAnnotations"
+                attributes:
+                  "xmi:id": "_f9NX7JIyEd2ymsRPCrfQAQ"
+                  "source": "http://www.eclipse.org/uml2/2.0.0/UML"
+                  "references": "OpaqueExpression"
+              - element: "eStructuralFeatures"
+                attributes:
+                  "xmi:type": "ecore:EReference"
+                  "xmi:id": "_f9NX7ZIyEd2ymsRPCrfQAQ"
+                  "name": "base_Expression"
+                  "ordered": "false"
+                  "lowerBound": "1"
+                children:
+                  - element: "eType"
+                    attributes:
+                      "xmi:type": "ecore:EClass"
+                      "href": "http://www.eclipse.org/uml2/5.0.0/UML#//Expression"
+              - element: "eStructuralFeatures"
+                attributes:
+                  "xmi:type": "ecore:EReference"
+                  "xmi:id": "_f9NX75IyEd2ymsRPCrfQAQ"
+                  "name": "behavior"
+                  "ordered": "false"
+                children:
+                  - element: "eType"
+                    attributes:
+                      "xmi:type": "ecore:EClass"
+                      "href": "http://www.eclipse.org/uml2/5.0.0/UML#//Behavior"
+              - element: "eStructuralFeatures"
+                attributes:
+                  "xmi:type": "ecore:EAttribute"
+                  "xmi:id": "_f9NX8ZIyEd2ymsRPCrfQAQ"
+                  "name": "body"
+                  "ordered": "false"
+                children:
+                  - element: "eType"
+                    attributes:
+                      "xmi:type": "ecore:EDataType"
+                      "href": "http://www.eclipse.org/emf/2002/Ecore#//EString"
+              - element: "eStructuralFeatures"
+                attributes:
+                  "xmi:type": "ecore:EAttribute"
+                  "xmi:id": "_f9NX85IyEd2ymsRPCrfQAQ"
+                  "name": "language"
+                  "ordered": "false"
+                children:
+                  - element: "eType"
+                    attributes:
+                      "xmi:type": "ecore:EDataType"
+                      "href": "http://www.eclipse.org/emf/2002/Ecore#//EString"
+          - element: "eClassifiers"
+            attributes:
+              "xmi:type": "ecore:EClass"
+              "xmi:id": "_f9NX9ZIyEd2ymsRPCrfQAQ"
+              "name": "TimeEvent"
+            children:
+              - element: "eAnnotations"
+                attributes:
+                  "xmi:id": "_f9NX9pIyEd2ymsRPCrfQAQ"
+                  "source": "http://www.eclipse.org/uml2/2.0.0/UML"
+                  "references": "_FOL3sH9rEd2eRolmHz12nw"
+              - element: "eStructuralFeatures"
+                attributes:
+                  "xmi:type": "ecore:EReference"
+                  "xmi:id": "_f9NX95IyEd2ymsRPCrfQAQ"
+                  "name": "when"
+                  "ordered": "false"
+                  "containment": "true"
+                children:
+                  - element: "eType"
+                    attributes:
+                      "xmi:type": "ecore:EClass"
+                      "href": "http://www.eclipse.org/uml2/5.0.0/UML#//ValueSpecification"
+              - element: "eStructuralFeatures"
+                attributes:
+                  "xmi:type": "ecore:EReference"
+                  "xmi:id": "_f9NX-ZIyEd2ymsRPCrfQAQ"
+                  "name": "base_TimeEvent"
+                  "ordered": "false"
+                  "lowerBound": "1"
+                children:
+                  - element: "eType"
+                    attributes:
+                      "xmi:type": "ecore:EClass"
+                      "href": "http://www.eclipse.org/uml2/5.0.0/UML#//TimeEvent"
+          - element: "eClassifiers"
+            attributes:
+              "xmi:type": "ecore:EClass"
+              "xmi:id": "_f9NX-5IyEd2ymsRPCrfQAQ"
+              "name": "TemplateableElement"
+            children:
+              - element: "eAnnotations"
+                attributes:
+                  "xmi:id": "_f9NX_JIyEd2ymsRPCrfQAQ"
+                  "source": "http://www.eclipse.org/uml2/2.0.0/UML"
+                  "references": "_MA_BMH9rEd2eRolmHz12nw"
+              - element: "eStructuralFeatures"
+                attributes:
+                  "xmi:type": "ecore:EReference"
+                  "xmi:id": "_f9NX_ZIyEd2ymsRPCrfQAQ"
+                  "name": "templateBinding"
+                  "ordered": "false"
+                  "upperBound": "-1"
+                  "containment": "true"
+                children:
+                  - element: "eType"
+                    attributes:
+                      "xmi:type": "ecore:EClass"
+                      "href": "http://www.eclipse.org/uml2/5.0.0/UML#//TemplateBinding"
+              - element: "eStructuralFeatures"
+                attributes:
+                  "xmi:type": "ecore:EReference"
+                  "xmi:id": "_f9NX_5IyEd2ymsRPCrfQAQ"
+                  "name": "ownedTemplateSignature"
+                  "ordered": "false"
+                  "containment": "true"
+                children:
+                  - element: "eType"
+                    attributes:
+                      "xmi:type": "ecore:EClass"
+                      "href": "http://www.eclipse.org/uml2/5.0.0/UML#//TemplateSignature"
+              - element: "eStructuralFeatures"
+                attributes:
+                  "xmi:type": "ecore:EReference"
+                  "xmi:id": "_f9NYAZIyEd2ymsRPCrfQAQ"
+                  "name": "base_Property"
+                  "ordered": "false"
+                  "lowerBound": "1"
+                children:
+                  - element: "eType"
+                    attributes:
+                      "xmi:type": "ecore:EClass"
+                      "href": "http://www.eclipse.org/uml2/5.0.0/UML#//Property"
+          - element: "eClassifiers"
+            attributes:
+              "xmi:type": "ecore:EClass"
+              "xmi:id": "_f9NYA5IyEd2ymsRPCrfQAQ"
+              "name": "ClassifierTemplateParameter"
+            children:
+              - element: "eAnnotations"
+                attributes:
+                  "xmi:id": "_f9NYBJIyEd2ymsRPCrfQAQ"
+                  "source": "http://www.eclipse.org/uml2/2.0.0/UML"
+                  "references": "_PKJKgH9rEd2eRolmHz12nw"
+              - element: "eStructuralFeatures"
+                attributes:
+                  "xmi:type": "ecore:EReference"
+                  "xmi:id": "_f9NYBZIyEd2ymsRPCrfQAQ"
+                  "name": "defaultClassifier"
+                  "ordered": "false"
+                children:
+                  - element: "eType"
+                    attributes:
+                      "xmi:type": "ecore:EClass"
+                      "href": "http://www.eclipse.org/uml2/5.0.0/UML#//Classifier"
+              - element: "eStructuralFeatures"
+                attributes:
+                  "xmi:type": "ecore:EReference"
+                  "xmi:id": "_f9NYB5IyEd2ymsRPCrfQAQ"
+                  "name": "base_ClassifierTemplateParameter"
+                  "ordered": "false"
+                  "lowerBound": "1"
+                children:
+                  - element: "eType"
+                    attributes:
+                      "xmi:type": "ecore:EClass"
+                      "href": "http://www.eclipse.org/uml2/5.0.0/UML#//ClassifierTemplateParameter"
+      - element: "contents"
+        attributes:
+          "xmi:type": "ecore:EPackage"
+          "xmi:id": "_dhEUENSUEdqN9tnr0j3PAQ"
+          "name": "UML2"
+          "nsURI": "http://www.eclipse.org/uml2/schemas/UML2/0"
+          "nsPrefix": "UML2"
+        children:
+          - element: "eClassifiers"
+            attributes:
+              "xmi:type": "ecore:EClass"
+              "xmi:id": "_dhEUEdSUEdqN9tnr0j3PAQ"
+              "name": "Action"
+            children:
+              - element: "eAnnotations"
+                attributes:
+                  "xmi:id": "_dhEUEtSUEdqN9tnr0j3PAQ"
+                  "source": "http://www.eclipse.org/uml2/2.0.0/UML"
+                  "references": "Action"
+              - element: "eStructuralFeatures"
+                attributes:
+                  "xmi:type": "ecore:EReference"
+                  "xmi:id": "_dhEUE9SUEdqN9tnr0j3PAQ"
+                  "name": "base_Action"
+                  "ordered": "false"
+                  "lowerBound": "1"
+                children:
+                  - element: "eType"
+                    attributes:
+                      "xmi:type": "ecore:EClass"
+                      "href": "http://www.eclipse.org/uml2/5.0.0/UML#//Action"
+              - element: "eStructuralFeatures"
+                attributes:
+                  "xmi:type": "ecore:EAttribute"
+                  "xmi:id": "_dhEUFNSUEdqN9tnr0j3PAQ"
+                  "name": "effect"
+                  "ordered": "false"
+                children:
+                  - element: "eType"
+                    attributes:
+                      "xmi:type": "ecore:EDataType"
+                      "href": "http://www.eclipse.org/emf/2002/Ecore#//EString"
+          - element: "eClassifiers"
+            attributes:
+              "xmi:type": "ecore:EClass"
+              "xmi:id": "_dhEUFdSUEdqN9tnr0j3PAQ"
+              "name": "Activity"
+            children:
+              - element: "eAnnotations"
+                attributes:
+                  "xmi:id": "_dhEUFtSUEdqN9tnr0j3PAQ"
+                  "source": "http://www.eclipse.org/uml2/2.0.0/UML"
+                  "references": "Activity"
+              - element: "eStructuralFeatures"
+                attributes:
+                  "xmi:type": "ecore:EReference"
+                  "xmi:id": "_dhEUF9SUEdqN9tnr0j3PAQ"
+                  "name": "base_Activity"
+                  "ordered": "false"
+                  "lowerBound": "1"
+                children:
+                  - element: "eType"
+                    attributes:
+                      "xmi:type": "ecore:EClass"
+                      "href": "http://www.eclipse.org/uml2/5.0.0/UML#//Activity"
+              - element: "eStructuralFeatures"
+                attributes:
+                  "xmi:type": "ecore:EAttribute"
+                  "xmi:id": "_dhEUGNSUEdqN9tnr0j3PAQ"
+                  "name": "body"
+                  "ordered": "false"
+                children:
+                  - element: "eType"
+                    attributes:
+                      "xmi:type": "ecore:EDataType"
+                      "href": "http://www.eclipse.org/emf/2002/Ecore#//EString"
+              - element: "eStructuralFeatures"
+                attributes:
+                  "xmi:type": "ecore:EAttribute"
+                  "xmi:id": "_dhEUGdSUEdqN9tnr0j3PAQ"
+                  "name": "language"
+                  "ordered": "false"
+                children:
+                  - element: "eType"
+                    attributes:
+                      "xmi:type": "ecore:EDataType"
+                      "href": "http://www.eclipse.org/emf/2002/Ecore#//EString"
+          - element: "eClassifiers"
+            attributes:
+              "xmi:type": "ecore:EClass"
+              "xmi:id": "_dhEUGtSUEdqN9tnr0j3PAQ"
+              "name": "Comment"
+            children:
+              - element: "eAnnotations"
+                attributes:
+                  "xmi:id": "_dhEUG9SUEdqN9tnr0j3PAQ"
+                  "source": "http://www.eclipse.org/uml2/2.0.0/UML"
+                  "references": "Comment"
+              - element: "eStructuralFeatures"
+                attributes:
+                  "xmi:type": "ecore:EReference"
+                  "xmi:id": "_dhEUHNSUEdqN9tnr0j3PAQ"
+                  "name": "base_Comment"
+                  "ordered": "false"
+                  "lowerBound": "1"
+                children:
+                  - element: "eType"
+                    attributes:
+                      "xmi:type": "ecore:EClass"
+                      "href": "http://www.eclipse.org/uml2/5.0.0/UML#//Comment"
+              - element: "eStructuralFeatures"
+                attributes:
+                  "xmi:type": "ecore:EReference"
+                  "xmi:id": "_dhEUHdSUEdqN9tnr0j3PAQ"
+                  "name": "bodyExpression"
+                  "ordered": "false"
+                  "containment": "true"
+                children:
+                  - element: "eType"
+                    attributes:
+                      "xmi:type": "ecore:EClass"
+                      "href": "http://www.eclipse.org/uml2/5.0.0/UML#//StringExpression"
+          - element: "eClassifiers"
+            attributes:
+              "xmi:type": "ecore:EClass"
+              "xmi:id": "_dhEUHtSUEdqN9tnr0j3PAQ"
+              "name": "Message"
+            children:
+              - element: "eAnnotations"
+                attributes:
+                  "xmi:id": "_dhEUH9SUEdqN9tnr0j3PAQ"
+                  "source": "http://www.eclipse.org/uml2/2.0.0/UML"
+                  "references": "Message"
+              - element: "eStructuralFeatures"
+                attributes:
+                  "xmi:type": "ecore:EReference"
+                  "xmi:id": "_dhEUINSUEdqN9tnr0j3PAQ"
+                  "name": "base_Message"
+                  "ordered": "false"
+                  "lowerBound": "1"
+                children:
+                  - element: "eType"
+                    attributes:
+                      "xmi:type": "ecore:EClass"
+                      "href": "http://www.eclipse.org/uml2/5.0.0/UML#//Message"
+              - element: "eStructuralFeatures"
+                attributes:
+                  "xmi:type": "ecore:EReference"
+                  "xmi:id": "_dhEUIdSUEdqN9tnr0j3PAQ"
+                  "name": "signature"
+                  "ordered": "false"
+                children:
+                  - element: "eType"
+                    attributes:
+                      "xmi:type": "ecore:EClass"
+                      "href": "http://www.eclipse.org/uml2/5.0.0/UML#//NamedElement"
+          - element: "eClassifiers"
+            attributes:
+              "xmi:type": "ecore:EClass"
+              "xmi:id": "_dhEUItSUEdqN9tnr0j3PAQ"
+              "name": "TemplateSignature"
+            children:
+              - element: "eAnnotations"
+                attributes:
+                  "xmi:id": "_dhEUI9SUEdqN9tnr0j3PAQ"
+                  "source": "http://www.eclipse.org/uml2/2.0.0/UML"
+                  "references": "TemplateSignature"
+              - element: "eStructuralFeatures"
+                attributes:
+                  "xmi:type": "ecore:EReference"
+                  "xmi:id": "_dhEUJNSUEdqN9tnr0j3PAQ"
+                  "name": "base_TemplateSignature"
+                  "ordered": "false"
+                  "lowerBound": "1"
+                children:
+                  - element: "eType"
+                    attributes:
+                      "xmi:type": "ecore:EClass"
+                      "href": "http://www.eclipse.org/uml2/5.0.0/UML#//TemplateSignature"
+              - element: "eStructuralFeatures"
+                attributes:
+                  "xmi:type": "ecore:EReference"
+                  "xmi:id": "_dhEUJdSUEdqN9tnr0j3PAQ"
+                  "name": "nestedSignature"
+                  "ordered": "false"
+                  "upperBound": "-1"
+                children:
+                  - element: "eType"
+                    attributes:
+                      "xmi:type": "ecore:EClass"
+                      "href": "http://www.eclipse.org/uml2/5.0.0/UML#//TemplateSignature"
+              - element: "eStructuralFeatures"
+                attributes:
+                  "xmi:type": "ecore:EReference"
+                  "xmi:id": "_dhEUJtSUEdqN9tnr0j3PAQ"
+                  "name": "nestingSignature"
+                  "ordered": "false"
+                children:
+                  - element: "eType"
+                    attributes:
+                      "xmi:type": "ecore:EClass"
+                      "href": "http://www.eclipse.org/uml2/5.0.0/UML#//TemplateSignature"
+          - element: "eClassifiers"
+            attributes:
+              "xmi:type": "ecore:EClass"
+              "xmi:id": "_3Bb8Z-CPEdqoz4RYXIwjlw"
+              "name": "Expression"
+            children:
+              - element: "eAnnotations"
+                attributes:
+                  "xmi:id": "_3Bb8aOCPEdqoz4RYXIwjlw"
+                  "source": "http://www.eclipse.org/uml2/2.0.0/UML"
+                  "references": "Expression"
+              - element: "eStructuralFeatures"
+                attributes:
+                  "xmi:type": "ecore:EReference"
+                  "xmi:id": "_3Bb8aeCPEdqoz4RYXIwjlw"
+                  "name": "base_OpaqueExpression"
+                  "ordered": "false"
+                  "lowerBound": "1"
+                children:
+                  - element: "eType"
+                    attributes:
+                      "xmi:type": "ecore:EClass"
+                      "href": "http://www.eclipse.org/uml2/5.0.0/UML#//OpaqueExpression"
+              - element: "eStructuralFeatures"
+                attributes:
+                  "xmi:type": "ecore:EReference"
+                  "xmi:id": "_3Bb8auCPEdqoz4RYXIwjlw"
+                  "name": "operand"
+                  "ordered": "false"
+                  "upperBound": "-1"
+                  "containment": "true"
+                children:
+                  - element: "eType"
+                    attributes:
+                      "xmi:type": "ecore:EClass"
+                      "href": "http://www.eclipse.org/uml2/5.0.0/UML#//ValueSpecification"
+              - element: "eStructuralFeatures"
+                attributes:
+                  "xmi:type": "ecore:EAttribute"
+                  "xmi:id": "_3Bb8a-CPEdqoz4RYXIwjlw"
+                  "name": "symbol"
+                  "ordered": "false"
+                children:
+                  - element: "eType"
+                    attributes:
+                      "xmi:type": "ecore:EDataType"
+                      "href": "http://www.eclipse.org/emf/2002/Ecore#//EString"
+          - element: "eClassifiers"
+            attributes:
+              "xmi:type": "ecore:EClass"
+              "xmi:id": "_3Bb8bOCPEdqoz4RYXIwjlw"
+              "name": "OpaqueExpression"
+            children:
+              - element: "eAnnotations"
+                attributes:
+                  "xmi:id": "_3Bb8beCPEdqoz4RYXIwjlw"
+                  "source": "http://www.eclipse.org/uml2/2.0.0/UML"
+                  "references": "OpaqueExpression"
+              - element: "eStructuralFeatures"
+                attributes:
+                  "xmi:type": "ecore:EReference"
+                  "xmi:id": "_3Bb8buCPEdqoz4RYXIwjlw"
+                  "name": "base_Expression"
+                  "ordered": "false"
+                  "lowerBound": "1"
+                children:
+                  - element: "eType"
+                    attributes:
+                      "xmi:type": "ecore:EClass"
+                      "href": "http://www.eclipse.org/uml2/5.0.0/UML#//Expression"
+              - element: "eStructuralFeatures"
+                attributes:
+                  "xmi:type": "ecore:EReference"
+                  "xmi:id": "_3Bb8b-CPEdqoz4RYXIwjlw"
+                  "name": "behavior"
+                  "ordered": "false"
+                children:
+                  - element: "eType"
+                    attributes:
+                      "xmi:type": "ecore:EClass"
+                      "href": "http://www.eclipse.org/uml2/5.0.0/UML#//Behavior"
+              - element: "eStructuralFeatures"
+                attributes:
+                  "xmi:type": "ecore:EAttribute"
+                  "xmi:id": "_3Bb8cOCPEdqoz4RYXIwjlw"
+                  "name": "body"
+                  "ordered": "false"
+                children:
+                  - element: "eType"
+                    attributes:
+                      "xmi:type": "ecore:EDataType"
+                      "href": "http://www.eclipse.org/emf/2002/Ecore#//EString"
+              - element: "eStructuralFeatures"
+                attributes:
+                  "xmi:type": "ecore:EAttribute"
+                  "xmi:id": "_3Bb8ceCPEdqoz4RYXIwjlw"
+                  "name": "language"
+                  "ordered": "false"
+                children:
+                  - element: "eType"
+                    attributes:
+                      "xmi:type": "ecore:EDataType"
+                      "href": "http://www.eclipse.org/emf/2002/Ecore#//EString"
+  - element: "elementImport"
+    attributes:
+      "xmi:id": "_elementImport.0"
+    children:
+      - element: "importedElement"
+        attributes:
+          "xmi:type": "uml:PrimitiveType"
+          "href": "pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"
+  - element: "packageImport"
+    attributes:
+      "xmi:id": "_packageImport.0"
+    children:
+      - element: "importedPackage"
+        attributes:
+          "xmi:type": "uml:Model"
+          "href": "pathmap://UML_METAMODELS/UML.metamodel.uml#_0"
+  - element: "packagedElement"
+    attributes:
+      "xmi:type": "uml:Stereotype"
+      "xmi:id": "Action"
+      "name": "Action"
+    children:
+      - element: "ownedAttribute"
+        attributes:
+          "xmi:id": "Action-base_Action"
+          "name": "base_Action"
+          "association": "Action_Action"
+        children:
+          - element: "type"
+            attributes:
+              "xmi:type": "uml:Class"
+              "href": "pathmap://UML_METAMODELS/UML.metamodel.uml#Action"
+      - element: "ownedAttribute"
+        attributes:
+          "xmi:id": "Action-effect"
+          "name": "effect"
+        children:
+          - element: "type"
+            attributes:
+              "xmi:type": "uml:PrimitiveType"
+              "href": "pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"
+          - element: "lowerValue"
+            attributes:
+              "xmi:type": "uml:LiteralInteger"
+              "xmi:id": "Action-effect-_lowerValue"
+          - element: "upperValue"
+            attributes:
+              "xmi:type": "uml:LiteralUnlimitedNatural"
+              "xmi:id": "Action-effect-_upperValue"
+              "value": "1"
+  - element: "packagedElement"
+    attributes:
+      "xmi:type": "uml:Extension"
+      "xmi:id": "Action_Action"
+      "name": "Action_Action"
+      "memberEnd": "Action_Action-extension_Action Action-base_Action"
+    children:
+      - element: "ownedEnd"
+        attributes:
+          "xmi:type": "uml:ExtensionEnd"
+          "xmi:id": "Action_Action-extension_Action"
+          "name": "extension_Action"
+          "type": "Action"
+          "aggregation": "composite"
+          "association": "Action_Action"
+        children:
+          - element: "lowerValue"
+            attributes:
+              "xmi:type": "uml:LiteralInteger"
+              "xmi:id": "Action_Action-extension_Action-_lowerValue"
+  - element: "packagedElement"
+    attributes:
+      "xmi:type": "uml:Stereotype"
+      "xmi:id": "Activity"
+      "name": "Activity"
+    children:
+      - element: "ownedAttribute"
+        attributes:
+          "xmi:id": "Activity-base_Activity"
+          "name": "base_Activity"
+          "association": "Activity_Activity"
+        children:
+          - element: "type"
+            attributes:
+              "xmi:type": "uml:Class"
+              "href": "pathmap://UML_METAMODELS/UML.metamodel.uml#Activity"
+      - element: "ownedAttribute"
+        attributes:
+          "xmi:id": "Activity-body"
+          "name": "body"
+        children:
+          - element: "type"
+            attributes:
+              "xmi:type": "uml:PrimitiveType"
+              "href": "pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"
+          - element: "lowerValue"
+            attributes:
+              "xmi:type": "uml:LiteralInteger"
+              "xmi:id": "Activity-body-_lowerValue"
+          - element: "upperValue"
+            attributes:
+              "xmi:type": "uml:LiteralUnlimitedNatural"
+              "xmi:id": "Activity-body-_upperValue"
+              "value": "1"
+      - element: "ownedAttribute"
+        attributes:
+          "xmi:id": "Activity-language"
+          "name": "language"
+        children:
+          - element: "type"
+            attributes:
+              "xmi:type": "uml:PrimitiveType"
+              "href": "pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"
+          - element: "lowerValue"
+            attributes:
+              "xmi:type": "uml:LiteralInteger"
+              "xmi:id": "Activity-language-_lowerValue"
+          - element: "upperValue"
+            attributes:
+              "xmi:type": "uml:LiteralUnlimitedNatural"
+              "xmi:id": "Activity-language-_upperValue"
+              "value": "1"
+  - element: "packagedElement"
+    attributes:
+      "xmi:type": "uml:Extension"
+      "xmi:id": "Activity_Activity"
+      "name": "Activity_Activity"
+      "memberEnd": "Activity_Activity-extension_Activity Activity-base_Activity"
+    children:
+      - element: "ownedEnd"
+        attributes:
+          "xmi:type": "uml:ExtensionEnd"
+          "xmi:id": "Activity_Activity-extension_Activity"
+          "name": "extension_Activity"
+          "type": "Activity"
+          "aggregation": "composite"
+          "association": "Activity_Activity"
+        children:
+          - element: "lowerValue"
+            attributes:
+              "xmi:type": "uml:LiteralInteger"
+              "xmi:id": "Activity_Activity-extension_Activity-_lowerValue"
+  - element: "packagedElement"
+    attributes:
+      "xmi:type": "uml:Stereotype"
+      "xmi:id": "Comment"
+      "name": "Comment"
+    children:
+      - element: "ownedAttribute"
+        attributes:
+          "xmi:id": "Comment-base_Comment"
+          "name": "base_Comment"
+          "association": "Comment_Comment"
+        children:
+          - element: "type"
+            attributes:
+              "xmi:type": "uml:Class"
+              "href": "pathmap://UML_METAMODELS/UML.metamodel.uml#Comment"
+      - element: "ownedAttribute"
+        attributes:
+          "xmi:id": "Comment-bodyExpression"
+          "name": "bodyExpression"
+          "aggregation": "composite"
+        children:
+          - element: "type"
+            attributes:
+              "xmi:type": "uml:Class"
+              "href": "pathmap://UML_METAMODELS/UML.metamodel.uml#StringExpression"
+          - element: "lowerValue"
+            attributes:
+              "xmi:type": "uml:LiteralInteger"
+              "xmi:id": "Comment-bodyExpression-_lowerValue"
+          - element: "upperValue"
+            attributes:
+              "xmi:type": "uml:LiteralUnlimitedNatural"
+              "xmi:id": "Comment-bodyExpression-_upperValue"
+              "value": "1"
+  - element: "packagedElement"
+    attributes:
+      "xmi:type": "uml:Extension"
+      "xmi:id": "Comment_Comment"
+      "name": "Comment_Comment"
+      "memberEnd": "Comment_Comment-extension_Comment Comment-base_Comment"
+    children:
+      - element: "ownedEnd"
+        attributes:
+          "xmi:type": "uml:ExtensionEnd"
+          "xmi:id": "Comment_Comment-extension_Comment"
+          "name": "extension_Comment"
+          "type": "Comment"
+          "aggregation": "composite"
+          "association": "Comment_Comment"
+        children:
+          - element: "lowerValue"
+            attributes:
+              "xmi:type": "uml:LiteralInteger"
+              "xmi:id": "Comment_Comment-extension_Comment-_lowerValue"
+  - element: "packagedElement"
+    attributes:
+      "xmi:type": "uml:Stereotype"
+      "xmi:id": "Message"
+      "name": "Message"
+    children:
+      - element: "ownedAttribute"
+        attributes:
+          "xmi:id": "Message-base_Message"
+          "name": "base_Message"
+          "association": "Message_Message"
+        children:
+          - element: "type"
+            attributes:
+              "xmi:type": "uml:Class"
+              "href": "pathmap://UML_METAMODELS/UML.metamodel.uml#Message"
+      - element: "ownedAttribute"
+        attributes:
+          "xmi:id": "Message-signature"
+          "name": "signature"
+        children:
+          - element: "type"
+            attributes:
+              "xmi:type": "uml:Class"
+              "href": "pathmap://UML_METAMODELS/UML.metamodel.uml#NamedElement"
+          - element: "lowerValue"
+            attributes:
+              "xmi:type": "uml:LiteralInteger"
+              "xmi:id": "Message-signature-_lowerValue"
+          - element: "upperValue"
+            attributes:
+              "xmi:type": "uml:LiteralUnlimitedNatural"
+              "xmi:id": "Message-signature-_upperValue"
+              "value": "1"
+  - element: "packagedElement"
+    attributes:
+      "xmi:type": "uml:Extension"
+      "xmi:id": "Message_Message"
+      "name": "Message_Message"
+      "memberEnd": "Message_Message-extension_Message Message-base_Message"
+    children:
+      - element: "ownedEnd"
+        attributes:
+          "xmi:type": "uml:ExtensionEnd"
+          "xmi:id": "Message_Message-extension_Message"
+          "name": "extension_Message"
+          "type": "Message"
+          "aggregation": "composite"
+          "association": "Message_Message"
+        children:
+          - element: "lowerValue"
+            attributes:
+              "xmi:type": "uml:LiteralInteger"
+              "xmi:id": "Message_Message-extension_Message-_lowerValue"
+  - element: "packagedElement"
+    attributes:
+      "xmi:type": "uml:Stereotype"
+      "xmi:id": "TemplateSignature"
+      "name": "TemplateSignature"
+    children:
+      - element: "ownedAttribute"
+        attributes:
+          "xmi:id": "TemplateSignature-base_TemplateSignature"
+          "name": "base_TemplateSignature"
+          "association": "TemplateSignature_TemplateSignature"
+        children:
+          - element: "type"
+            attributes:
+              "xmi:type": "uml:Class"
+              "href": "pathmap://UML_METAMODELS/UML.metamodel.uml#TemplateSignature"
+      - element: "ownedAttribute"
+        attributes:
+          "xmi:id": "TemplateSignature-nestedSignature"
+          "name": "nestedSignature"
+        children:
+          - element: "type"
+            attributes:
+              "xmi:type": "uml:Class"
+              "href": "pathmap://UML_METAMODELS/UML.metamodel.uml#TemplateSignature"
+          - element: "lowerValue"
+            attributes:
+              "xmi:type": "uml:LiteralInteger"
+              "xmi:id": "TemplateSignature-nestedSignature-_lowerValue"
+          - element: "upperValue"
+            attributes:
+              "xmi:type": "uml:LiteralUnlimitedNatural"
+              "xmi:id": "TemplateSignature-nestedSignature-_upperValue"
+              "value": "*"
+      - element: "ownedAttribute"
+        attributes:
+          "xmi:id": "TemplateSignature-nestingSignature"
+          "name": "nestingSignature"
+        children:
+          - element: "type"
+            attributes:
+              "xmi:type": "uml:Class"
+              "href": "pathmap://UML_METAMODELS/UML.metamodel.uml#TemplateSignature"
+          - element: "lowerValue"
+            attributes:
+              "xmi:type": "uml:LiteralInteger"
+              "xmi:id": "TemplateSignature-nestingSignature-_lowerValue"
+          - element: "upperValue"
+            attributes:
+              "xmi:type": "uml:LiteralUnlimitedNatural"
+              "xmi:id": "TemplateSignature-nestingSignature-_upperValue"
+              "value": "1"
+  - element: "packagedElement"
+    attributes:
+      "xmi:type": "uml:Extension"
+      "xmi:id": "TemplateSignature_TemplateSignature"
+      "name": "TemplateSignature_TemplateSignature"
+      "memberEnd": "TemplateSignature_TemplateSignature-extension_TemplateSignature TemplateSignature-base_TemplateSignature"
+    children:
+      - element: "ownedEnd"
+        attributes:
+          "xmi:type": "uml:ExtensionEnd"
+          "xmi:id": "TemplateSignature_TemplateSignature-extension_TemplateSignature"
+          "name": "extension_TemplateSignature"
+          "type": "TemplateSignature"
+          "aggregation": "composite"
+          "association": "TemplateSignature_TemplateSignature"
+        children:
+          - element: "lowerValue"
+            attributes:
+              "xmi:type": "uml:LiteralInteger"
+              "xmi:id": "TemplateSignature_TemplateSignature-extension_TemplateSignature-_lowerValue"
+  - element: "packagedElement"
+    attributes:
+      "xmi:type": "uml:Stereotype"
+      "xmi:id": "Expression"
+      "name": "Expression"
+    children:
+      - element: "ownedAttribute"
+        attributes:
+          "xmi:id": "Expression-base_OpaqueExpression"
+          "name": "base_OpaqueExpression"
+          "association": "OpaqueExpression_Expression"
+        children:
+          - element: "type"
+            attributes:
+              "xmi:type": "uml:Class"
+              "href": "pathmap://UML_METAMODELS/UML.metamodel.uml#OpaqueExpression"
+      - element: "ownedAttribute"
+        attributes:
+          "xmi:id": "Expression-operand"
+          "name": "operand"
+          "aggregation": "composite"
+        children:
+          - element: "type"
+            attributes:
+              "xmi:type": "uml:Class"
+              "href": "pathmap://UML_METAMODELS/UML.metamodel.uml#ValueSpecification"
+          - element: "lowerValue"
+            attributes:
+              "xmi:type": "uml:LiteralInteger"
+              "xmi:id": "Expression-operand-_lowerValue"
+          - element: "upperValue"
+            attributes:
+              "xmi:type": "uml:LiteralUnlimitedNatural"
+              "xmi:id": "Expression-operand-_upperValue"
+              "value": "*"
+      - element: "ownedAttribute"
+        attributes:
+          "xmi:id": "Expression-symbol"
+          "name": "symbol"
+        children:
+          - element: "type"
+            attributes:
+              "xmi:type": "uml:PrimitiveType"
+              "href": "pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"
+          - element: "lowerValue"
+            attributes:
+              "xmi:type": "uml:LiteralInteger"
+              "xmi:id": "Expression-symbol-_lowerValue"
+          - element: "upperValue"
+            attributes:
+              "xmi:type": "uml:LiteralUnlimitedNatural"
+              "xmi:id": "Expression-symbol-_upperValue"
+              "value": "1"
+  - element: "packagedElement"
+    attributes:
+      "xmi:type": "uml:Extension"
+      "xmi:id": "OpaqueExpression_Expression"
+      "name": "OpaqueExpression_Expression"
+      "memberEnd": "OpaqueExpression_Expression-extension_Expression Expression-base_OpaqueExpression"
+    children:
+      - element: "ownedEnd"
+        attributes:
+          "xmi:type": "uml:ExtensionEnd"
+          "xmi:id": "OpaqueExpression_Expression-extension_Expression"
+          "name": "extension_Expression"
+          "type": "Expression"
+          "aggregation": "composite"
+          "association": "OpaqueExpression_Expression"
+        children:
+          - element: "lowerValue"
+            attributes:
+              "xmi:type": "uml:LiteralInteger"
+              "xmi:id": "OpaqueExpression_Expression-extension_Expression-_lowerValue"
+  - element: "packagedElement"
+    attributes:
+      "xmi:type": "uml:Stereotype"
+      "xmi:id": "OpaqueExpression"
+      "name": "OpaqueExpression"
+    children:
+      - element: "ownedAttribute"
+        attributes:
+          "xmi:id": "OpaqueExpression-base_Expression"
+          "name": "base_Expression"
+          "association": "Expression_OpaqueExpression"
+        children:
+          - element: "type"
+            attributes:
+              "xmi:type": "uml:Class"
+              "href": "pathmap://UML_METAMODELS/UML.metamodel.uml#Expression"
+      - element: "ownedAttribute"
+        attributes:
+          "xmi:id": "OpaqueExpression-behavior"
+          "name": "behavior"
+        children:
+          - element: "type"
+            attributes:
+              "xmi:type": "uml:Class"
+              "href": "pathmap://UML_METAMODELS/UML.metamodel.uml#Behavior"
+          - element: "lowerValue"
+            attributes:
+              "xmi:type": "uml:LiteralInteger"
+              "xmi:id": "OpaqueExpression-behavior-_lowerValue"
+          - element: "upperValue"
+            attributes:
+              "xmi:type": "uml:LiteralUnlimitedNatural"
+              "xmi:id": "OpaqueExpression-behavior-_upperValue"
+              "value": "1"
+      - element: "ownedAttribute"
+        attributes:
+          "xmi:id": "OpaqueExpression-body"
+          "name": "body"
+        children:
+          - element: "type"
+            attributes:
+              "xmi:type": "uml:PrimitiveType"
+              "href": "pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"
+          - element: "lowerValue"
+            attributes:
+              "xmi:type": "uml:LiteralInteger"
+              "xmi:id": "OpaqueExpression-body-_lowerValue"
+          - element: "upperValue"
+            attributes:
+              "xmi:type": "uml:LiteralUnlimitedNatural"
+              "xmi:id": "OpaqueExpression-body-_upperValue"
+              "value": "1"
+      - element: "ownedAttribute"
+        attributes:
+          "xmi:id": "OpaqueExpression-language"
+          "name": "language"
+        children:
+          - element: "type"
+            attributes:
+              "xmi:type": "uml:PrimitiveType"
+              "href": "pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"
+          - element: "lowerValue"
+            attributes:
+              "xmi:type": "uml:LiteralInteger"
+              "xmi:id": "OpaqueExpression-language-_lowerValue"
+          - element: "upperValue"
+            attributes:
+              "xmi:type": "uml:LiteralUnlimitedNatural"
+              "xmi:id": "OpaqueExpression-language-_upperValue"
+              "value": "1"
+  - element: "packagedElement"
+    attributes:
+      "xmi:type": "uml:Extension"
+      "xmi:id": "Expression_OpaqueExpression"
+      "name": "Expression_OpaqueExpression"
+      "memberEnd": "Expression_OpaqueExpression-extension_OpaqueExpression OpaqueExpression-base_Expression"
+    children:
+      - element: "ownedEnd"
+        attributes:
+          "xmi:type": "uml:ExtensionEnd"
+          "xmi:id": "Expression_OpaqueExpression-extension_OpaqueExpression"
+          "name": "extension_OpaqueExpression"
+          "type": "OpaqueExpression"
+          "aggregation": "composite"
+          "association": "Expression_OpaqueExpression"
+        children:
+          - element: "lowerValue"
+            attributes:
+              "xmi:type": "uml:LiteralInteger"
+              "xmi:id": "Expression_OpaqueExpression-extension_OpaqueExpression-_lowerValue"
+  - element: "packagedElement"
+    attributes:
+      "xmi:type": "uml:Stereotype"
+      "xmi:id": "_FOL3sH9rEd2eRolmHz12nw"
+      "name": "TimeEvent"
+    children:
+      - element: "ownedAttribute"
+        attributes:
+          "xmi:id": "_U4PVwH9rEd2eRolmHz12nw"
+          "name": "when"
+          "aggregation": "composite"
+        children:
+          - element: "type"
+            attributes:
+              "xmi:type": "uml:Class"
+              "href": "pathmap://UML_METAMODELS/UML.metamodel.uml#ValueSpecification"
+          - element: "lowerValue"
+            attributes:
+              "xmi:type": "uml:LiteralInteger"
+              "xmi:id": "_uEg5YIEKEd2QAs4f2l66gA"
+      - element: "ownedAttribute"
+        attributes:
+          "xmi:id": "_VESGYpIyEd2ymsRPCrfQAQ"
+          "name": "base_TimeEvent"
+          "association": "_VESGYJIyEd2ymsRPCrfQAQ"
+        children:
+          - element: "type"
+            attributes:
+              "xmi:type": "uml:Class"
+              "href": "pathmap://UML_METAMODELS/UML.metamodel.uml#TimeEvent"
+  - element: "packagedElement"
+    attributes:
+      "xmi:type": "uml:Stereotype"
+      "xmi:id": "_MA_BMH9rEd2eRolmHz12nw"
+      "name": "TemplateableElement"
+    children:
+      - element: "ownedAttribute"
+        attributes:
+          "xmi:id": "_js9HQH9rEd2eRolmHz12nw"
+          "name": "templateBinding"
+          "aggregation": "composite"
+        children:
+          - element: "type"
+            attributes:
+              "xmi:type": "uml:Class"
+              "href": "pathmap://UML_METAMODELS/UML.metamodel.uml#TemplateBinding"
+          - element: "lowerValue"
+            attributes:
+              "xmi:type": "uml:LiteralInteger"
+              "xmi:id": "_ijWjUIEKEd2QAs4f2l66gA"
+          - element: "upperValue"
+            attributes:
+              "xmi:type": "uml:LiteralUnlimitedNatural"
+              "xmi:id": "_gBEz0IEKEd2QAs4f2l66gA"
+              "value": "*"
+      - element: "ownedAttribute"
+        attributes:
+          "xmi:id": "_kT2IIH9rEd2eRolmHz12nw"
+          "name": "ownedTemplateSignature"
+          "aggregation": "composite"
+        children:
+          - element: "type"
+            attributes:
+              "xmi:type": "uml:Class"
+              "href": "pathmap://UML_METAMODELS/UML.metamodel.uml#TemplateSignature"
+          - element: "lowerValue"
+            attributes:
+              "xmi:type": "uml:LiteralInteger"
+              "xmi:id": "_xCMygIEKEd2QAs4f2l66gA"
+      - element: "ownedAttribute"
+        attributes:
+          "xmi:id": "_IYKZEZIyEd2ymsRPCrfQAQ"
+          "name": "base_Property"
+          "association": "_IX3eIJIyEd2ymsRPCrfQAQ"
+        children:
+          - element: "type"
+            attributes:
+              "xmi:type": "uml:Class"
+              "href": "pathmap://UML_METAMODELS/UML.metamodel.uml#Property"
+  - element: "packagedElement"
+    attributes:
+      "xmi:type": "uml:Stereotype"
+      "xmi:id": "_PKJKgH9rEd2eRolmHz12nw"
+      "name": "ClassifierTemplateParameter"
+    children:
+      - element: "ownedAttribute"
+        attributes:
+          "xmi:id": "_q5YRsH9rEd2eRolmHz12nw"
+          "name": "defaultClassifier"
+        children:
+          - element: "type"
+            attributes:
+              "xmi:type": "uml:Class"
+              "href": "pathmap://UML_METAMODELS/UML.metamodel.uml#Classifier"
+          - element: "lowerValue"
+            attributes:
+              "xmi:type": "uml:LiteralInteger"
+              "xmi:id": "_vxIzQIEKEd2QAs4f2l66gA"
+      - element: "ownedAttribute"
+        attributes:
+          "xmi:id": "_dFxQkpIyEd2ymsRPCrfQAQ"
+          "name": "base_ClassifierTemplateParameter"
+          "association": "_dFxQkJIyEd2ymsRPCrfQAQ"
+        children:
+          - element: "type"
+            attributes:
+              "xmi:type": "uml:Class"
+              "href": "pathmap://UML_METAMODELS/UML.metamodel.uml#ClassifierTemplateParameter"
+  - element: "packagedElement"
+    attributes:
+      "xmi:type": "uml:Extension"
+      "xmi:id": "_IX3eIJIyEd2ymsRPCrfQAQ"
+      "name": "Property_TemplateableElement"
+      "memberEnd": "_IYKZEJIyEd2ymsRPCrfQAQ _IYKZEZIyEd2ymsRPCrfQAQ"
+    children:
+      - element: "ownedEnd"
+        attributes:
+          "xmi:type": "uml:ExtensionEnd"
+          "xmi:id": "_IYKZEJIyEd2ymsRPCrfQAQ"
+          "name": "extension_TemplateableElement"
+          "type": "_MA_BMH9rEd2eRolmHz12nw"
+          "aggregation": "composite"
+          "association": "_IX3eIJIyEd2ymsRPCrfQAQ"
+  - element: "packagedElement"
+    attributes:
+      "xmi:type": "uml:Extension"
+      "xmi:id": "_VESGYJIyEd2ymsRPCrfQAQ"
+      "name": "TimeEvent_TimeEvent"
+      "memberEnd": "_VESGYZIyEd2ymsRPCrfQAQ _VESGYpIyEd2ymsRPCrfQAQ"
+    children:
+      - element: "ownedEnd"
+        attributes:
+          "xmi:type": "uml:ExtensionEnd"
+          "xmi:id": "_VESGYZIyEd2ymsRPCrfQAQ"
+          "name": "extension_TimeEvent"
+          "type": "_FOL3sH9rEd2eRolmHz12nw"
+          "aggregation": "composite"
+          "association": "_VESGYJIyEd2ymsRPCrfQAQ"
+  - element: "packagedElement"
+    attributes:
+      "xmi:type": "uml:Extension"
+      "xmi:id": "_dFxQkJIyEd2ymsRPCrfQAQ"
+      "name": "ClassifierTemplateParameter_ClassifierTemplateParameter"
+      "memberEnd": "_dFxQkZIyEd2ymsRPCrfQAQ _dFxQkpIyEd2ymsRPCrfQAQ"
+    children:
+      - element: "ownedEnd"
+        attributes:
+          "xmi:type": "uml:ExtensionEnd"
+          "xmi:id": "_dFxQkZIyEd2ymsRPCrfQAQ"
+          "name": "extension_ClassifierTemplateParameter"
+          "type": "_PKJKgH9rEd2eRolmHz12nw"
+          "aggregation": "composite"
+          "association": "_dFxQkJIyEd2ymsRPCrfQAQ"
+  - element: "packagedElement"
+    attributes:
+      "xmi:type": "uml:Stereotype"
+      "xmi:id": "_RHxWgNwYEeCT5O2F6sGn5g"
+      "name": "BehavioredClassifier"
+    children:
+      - element: "ownedAttribute"
+        attributes:
+          "xmi:id": "_X1xfkNwYEeCT5O2F6sGn5g"
+          "name": "ownedTrigger"
+          "aggregation": "composite"
+        children:
+          - element: "type"
+            attributes:
+              "xmi:type": "uml:Class"
+              "href": "pathmap://UML_METAMODELS/UML.metamodel.uml#Trigger"
+          - element: "lowerValue"
+            attributes:
+              "xmi:type": "uml:LiteralInteger"
+              "xmi:id": "_ZWhgoNwYEeCT5O2F6sGn5g"
+          - element: "upperValue"
+            attributes:
+              "xmi:type": "uml:LiteralUnlimitedNatural"
+              "xmi:id": "_Z_asoNwYEeCT5O2F6sGn5g"
+              "value": "*"
+      - element: "ownedAttribute"
+        attributes:
+          "xmi:id": "_hl0dUNwYEeCT5O2F6sGn5g"
+          "name": "base_BehavioredClassifier"
+          "association": "_hlnpANwYEeCT5O2F6sGn5g"
+        children:
+          - element: "type"
+            attributes:
+              "xmi:type": "uml:Class"
+              "href": "pathmap://UML_METAMODELS/UML.metamodel.uml#BehavioredClassifier"
+  - element: "packagedElement"
+    attributes:
+      "xmi:type": "uml:Extension"
+      "xmi:id": "_hlnpANwYEeCT5O2F6sGn5g"
+      "name": "BehavioredClassifier_BehavioredClassifier"
+      "memberEnd": "_hlz2QNwYEeCT5O2F6sGn5g _hl0dUNwYEeCT5O2F6sGn5g"
+    children:
+      - element: "ownedEnd"
+        attributes:
+          "xmi:type": "uml:ExtensionEnd"
+          "xmi:id": "_hlz2QNwYEeCT5O2F6sGn5g"
+          "name": "extension_BehavioredClassifier"
+          "type": "_RHxWgNwYEeCT5O2F6sGn5g"
+          "aggregation": "composite"
+          "association": "_hlnpANwYEeCT5O2F6sGn5g"
+  - element: "packagedElement"
+    attributes:
+      "xmi:type": "uml:Stereotype"
+      "xmi:id": "__GVU4NwYEeCT5O2F6sGn5g"
+      "name": "InteractionUse"
+    children:
+      - element: "ownedAttribute"
+        attributes:
+          "xmi:id": "_FMI1gNwZEeCT5O2F6sGn5g"
+          "name": "argument"
+          "aggregation": "composite"
+        children:
+          - element: "type"
+            attributes:
+              "xmi:type": "uml:Class"
+              "href": "pathmap://UML_METAMODELS/UML.metamodel.uml#Action"
+          - element: "lowerValue"
+            attributes:
+              "xmi:type": "uml:LiteralInteger"
+              "xmi:id": "_NvYB4NwZEeCT5O2F6sGn5g"
+          - element: "upperValue"
+            attributes:
+              "xmi:type": "uml:LiteralUnlimitedNatural"
+              "xmi:id": "_OevpUNwZEeCT5O2F6sGn5g"
+              "value": "*"
+      - element: "ownedAttribute"
+        attributes:
+          "xmi:id": "_VUDUQNwZEeCT5O2F6sGn5g"
+          "name": "base_InteractionUse"
+          "association": "_VUCtMNwZEeCT5O2F6sGn5g"
+        children:
+          - element: "type"
+            attributes:
+              "xmi:type": "uml:Class"
+              "href": "pathmap://UML_METAMODELS/UML.metamodel.uml#InteractionUse"
+  - element: "packagedElement"
+    attributes:
+      "xmi:type": "uml:Extension"
+      "xmi:id": "_VUCtMNwZEeCT5O2F6sGn5g"
+      "name": "InteractionUse_InteractionUse"
+      "memberEnd": "_VUCtMdwZEeCT5O2F6sGn5g _VUDUQNwZEeCT5O2F6sGn5g"
+    children:
+      - element: "ownedEnd"
+        attributes:
+          "xmi:type": "uml:ExtensionEnd"
+          "xmi:id": "_VUCtMdwZEeCT5O2F6sGn5g"
+          "name": "extension_InteractionUse"
+          "type": "__GVU4NwYEeCT5O2F6sGn5g"
+          "aggregation": "composite"
+          "association": "_VUCtMNwZEeCT5O2F6sGn5g"

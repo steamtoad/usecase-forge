@@ -1,0 +1,95 @@
+tests:
+  argv:
+  - /private/tmp/uml-import-dhiLMvnJ/resume-venv/bin/python
+  - -B
+  - -m
+  - unittest
+  - discover
+  - -v
+  - -s
+  - utils/extract_metamodels/tests
+  cwd: /Users/steamtoad/dev/usecase-forge/tmp/adopt/candidate
+  exitCode: 0
+  stdout: ''
+  stderr: 'test_incomplete_report_and_lost_nested_node (test_extraction.Extraction.test_incomplete_report_and_lost_nested_node)
+    ... ok
+
+    test_interrupted_publication_retries_without_overwriting (test_extraction.Extraction.test_interrupted_publication_retries_without_overwriting)
+    ... ok
+
+    test_other_resolver_receipt_and_retargeted_graph (test_extraction.Extraction.test_other_resolver_receipt_and_retargeted_graph)
+    ... ok
+
+    test_overlap_and_links (test_extraction.Extraction.test_overlap_and_links) ...
+    ok
+
+    test_restored_bytes_still_invalidate_read (test_extraction.Extraction.test_restored_bytes_still_invalidate_read)
+    ... ok
+
+    test_rewritten_resource_and_pin (test_extraction.Extraction.test_rewritten_resource_and_pin)
+    ... ok
+
+    test_unknown_dependency (test_extraction.Extraction.test_unknown_dependency) ...
+    ok
+
+
+    ----------------------------------------------------------------------
+
+    Ran 7 tests in 2.589s
+
+
+    OK
+
+    '
+modes:
+  check:
+    attempt: 5fcbdb8fadbe4408ab81baf3dd016edd
+    status: PASS
+    root: /private/tmp/forge-adopt-jt0u39np/project
+    dest: /private/tmp/forge-adopt-jt0u39np/project
+    mode: check
+  separate:
+    attempt: aee2309dbe4c4228a2bd6fc7a4402e57
+    status: PASS
+    root: /private/tmp/forge-adopt-jt0u39np/project
+    dest: /private/tmp/forge-adopt-jt0u39np/project/tmp/rebuild
+    mode: publish
+  elsewhere:
+    attempt: 0acf5b6c7fd34c33bf84cb8ce2db1ffe
+    status: PASS
+    root: /private/tmp/forge-adopt-jt0u39np/project
+    dest: /private/tmp/forge-adopt-jt0u39np/project/tmp/rebuild
+    mode: check
+  check-mismatch:
+    attempt: 0988b38dd4ef4440bbf798201f0d4a2a
+    status: FAIL
+    root: /private/tmp/forge-adopt-jt0u39np/project
+    dest: /private/tmp/forge-adopt-jt0u39np/project
+    mode: check
+    diagnostic: 'output differs: inventory/omg/uml/2.5.1/metamodel/attributes.yaml'
+checkPreservedTree: true
+policy: '(version 1)
+
+  (allow default)
+
+  (deny network*)
+
+  (deny process-exec (literal "/usr/bin/git") (literal "/opt/homebrew/bin/git"))
+
+  (deny file-read* file-write* (subpath "/Users/steamtoad") (subpath "/private/tmp"))
+
+  (allow file-read* (subpath "/private/tmp/uml-import-dhiLMvnJ/resume-venv"))
+
+  (allow file-read* file-write* (subpath "/private/tmp/forge-adopt-jt0u39np"))
+
+  (deny file-read* file-write* (subpath "/private/tmp/forge-adopt-jt0u39np/project/.git")
+  (subpath "/private/tmp/forge-adopt-jt0u39np/project/test"))
+
+  (deny file-write* (subpath "/private/tmp/forge-adopt-jt0u39np/project/external")
+  (subpath "/private/tmp/forge-adopt-jt0u39np/project/utils"))
+
+  (allow file-read-metadata (literal "/private/tmp") (literal "/private/tmp/uml-import-dhiLMvnJ"))
+
+  (allow file-read* (literal "/private/tmp"))
+
+  '

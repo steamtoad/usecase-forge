@@ -1,0 +1,24 @@
+project: /Users/steamtoad/dev/usecase-forge
+staged: /Users/steamtoad/dev/usecase-forge/tmp/adopt/incoming
+parked: /Users/steamtoad/dev/usecase-forge/tmp/adopt/parked
+oldDigestMap: backup.yaml
+newDigestMap: transition.yaml
+liveVerify:
+  argv:
+  - /private/tmp/uml-import-dhiLMvnJ/resume-venv/bin/python
+  - -B
+  - /Users/steamtoad/dev/usecase-forge/utils/sync_external/sync_external.py
+  - verify
+  - --map
+  - /Users/steamtoad/dev/usecase-forge/tmp/adopt/snapshot/external/sources.yaml
+  - --dest
+  - /Users/steamtoad/dev/usecase-forge/external
+  cwd: /Users/steamtoad/dev/usecase-forge
+  exitCode: 0
+  stdout: "status: PASS\ntool: '1.1'\nmode: verify\ndestination: /Users/steamtoad/dev/usecase-forge/external\n\
+    mapSha256: 559d19f05121cfa90e59365e92152390c5d251f125fff4931dd55ff4c3e7a2d0\n\
+    roots:\n- omg.standard\n- omg.umldi\n- omg.dg\n- ecb\n- profile.uml2\nresources:\
+    \ 29\nxml: 19\nsets: 9\ncompanions: 10\nedges: 41\npositions: 3890\nverified:\
+    \ true\nruntime:\n  python: 3.13.18\n  pyyaml: 6.0.3\n"
+  stderr: ''
+repeat: already adopted

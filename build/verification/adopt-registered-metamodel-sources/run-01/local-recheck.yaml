@@ -1,0 +1,17 @@
+retainedAfterAdoption:
+  external/.DS_Store: 740c19341fa39a11e5efbb8e8a982f4bf464294f66de6790048a2d151d8ef6a7
+  import/.DS_Store: 354a89e98ac726832f7d4652f9374d13ae1e8475d26dc7bbfd498b552c05b9e6
+  utils/.DS_Store: 3bfb87285ff57669ff0af68cb4913051b17571a84860edce11bec5eaef6b9a87
+preservedAt: /Users/steamtoad/dev/usecase-forge/tmp/adopt/post-adoption-local
+verifiedExternalFiles: 33
+workingCopyMode: regular XML inputs use the accepted unpacked file modes; extraction
+  protects its private copy
+resolverTestsToRepeat:
+- test_temporal_change_with_reimport
+- ambiguous target trial
+retainedAgain:
+  external/.DS_Store:
+    sha256: 4cb9a9ab72e131378e75982767ff5191c00f58ba6b7ebe946ea9ae2922d164db
+    path: /Users/steamtoad/dev/usecase-forge/tmp/adopt/post-adoption-local-repeat/external/.DS_Store
+supplyDirectoryMode: 0555 on the local external directory to prevent Finder from recreating
+  unregistered files; replace the entire directory for a new approved supply

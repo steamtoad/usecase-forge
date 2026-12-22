@@ -1,0 +1,18 @@
+{
+  "formatVersion": 1,
+  "importerVersion": "1.0.0",
+  "files": [
+    {
+      "xml": "EcorePrimitiveTypes.library.uml.xml",
+      "yaml": "EcorePrimitiveTypes.library.uml.yaml",
+      "xmlSha256": "788b295e17c7609431280dff321fb4aa215480be476df15ee8e3440c2540b88d",
+      "yamlSha256": "7705184aca4f449c4ebae8e48169d070903155ace321625e88eaad9509aee795"
+    },
+    {
+      "xml": "UMLPrimitiveTypes.library.uml.xml",
+      "yaml": "UMLPrimitiveTypes.library.uml.yaml",
+      "xmlSha256": "b0ef5a2c04e118a25120e7f64fc9a0efe25754de10f702f3cb91e873154509d0",
+      "yamlSha256": "2ee6c5250edd08928508270c405f837b40891cda67d0a76a98d61cb49632a3cb"
+    }
+  ]
+}

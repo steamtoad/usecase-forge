@@ -1,0 +1,703 @@
+attempt: fd631df8708a4a8ebd5f7b4c5f2d51f5
+mode: publish
+status: PASS
+calls:
+- id: 9d9c7dc2517546758cd2a2df87557a87
+  pid: 92569
+  cwd: /private/var/folders/91/90vhktqs7gn68tzn9zjfm3q80000gn/T/forge-extract-ny1ekb9v
+  argv:
+  - /private/tmp/uml-import-dhiLMvnJ/resume-venv/bin/python
+  - -I
+  - -B
+  - /Users/steamtoad/dev/usecase-forge/utils/extract_metamodels/import_call.py
+  - /private/var/folders/91/90vhktqs7gn68tzn9zjfm3q80000gn/T/forge-extract-ny1ekb9v/publication-order.json
+  - /Users/steamtoad/dev/usecase-forge/utils/import_uml_metamodel/import_uml_metamodel.py
+  - /private/var/folders/91/90vhktqs7gn68tzn9zjfm3q80000gn/T/forge-extract-ny1ekb9v/external/dmpe/OOAD-UML/profiles
+  - /private/var/folders/91/90vhktqs7gn68tzn9zjfm3q80000gn/T/forge-extract-ny1ekb9v/import/dmpe/OOAD-UML/profiles
+  exitCode: 0
+  stdin: null
+  stderr: ''
+  report:
+    input: /private/var/folders/91/90vhktqs7gn68tzn9zjfm3q80000gn/T/forge-extract-ny1ekb9v/external/dmpe/OOAD-UML/profiles
+    output: /private/var/folders/91/90vhktqs7gn68tzn9zjfm3q80000gn/T/forge-extract-ny1ekb9v/import/dmpe/OOAD-UML/profiles
+    stage: complete
+    files:
+    - xml: ECB.profile.xml
+      yaml: ECB.profile.yaml
+      verify: PASS
+      publish: CREATED
+      warnings: []
+      warningCount: 0
+    errors: []
+    manifest: PUBLISHED
+    documents: 1
+    warnings: 0
+    errorCount: 0
+    status: PASS
+- id: 050ea86aa75e46439609d14450214f36
+  pid: 92570
+  cwd: /private/var/folders/91/90vhktqs7gn68tzn9zjfm3q80000gn/T/forge-extract-ny1ekb9v
+  argv:
+  - /private/tmp/uml-import-dhiLMvnJ/resume-venv/bin/python
+  - -I
+  - -B
+  - /Users/steamtoad/dev/usecase-forge/utils/extract_metamodels/import_call.py
+  - /private/var/folders/91/90vhktqs7gn68tzn9zjfm3q80000gn/T/forge-extract-ny1ekb9v/publication-order.json
+  - /Users/steamtoad/dev/usecase-forge/utils/import_uml_metamodel/import_uml_metamodel.py
+  - /private/var/folders/91/90vhktqs7gn68tzn9zjfm3q80000gn/T/forge-extract-ny1ekb9v/external/eclipse/emf/ecore
+  - /private/var/folders/91/90vhktqs7gn68tzn9zjfm3q80000gn/T/forge-extract-ny1ekb9v/import/eclipse/emf/ecore
+  exitCode: 0
+  stdin: null
+  stderr: ''
+  report:
+    input: /private/var/folders/91/90vhktqs7gn68tzn9zjfm3q80000gn/T/forge-extract-ny1ekb9v/external/eclipse/emf/ecore
+    output: /private/var/folders/91/90vhktqs7gn68tzn9zjfm3q80000gn/T/forge-extract-ny1ekb9v/import/eclipse/emf/ecore
+    stage: complete
+    files:
+    - xml: Ecore.ecore.xml
+      yaml: Ecore.ecore.yaml
+      verify: PASS
+      publish: CREATED
+      warnings: []
+      warningCount: 0
+    errors: []
+    manifest: PUBLISHED
+    documents: 1
+    warnings: 0
+    errorCount: 0
+    status: PASS
+- id: 86fe7730a3394273a144b56b60ca2940
+  pid: 92571
+  cwd: /private/var/folders/91/90vhktqs7gn68tzn9zjfm3q80000gn/T/forge-extract-ny1ekb9v
+  argv:
+  - /private/tmp/uml-import-dhiLMvnJ/resume-venv/bin/python
+  - -I
+  - -B
+  - /Users/steamtoad/dev/usecase-forge/utils/extract_metamodels/import_call.py
+  - /private/var/folders/91/90vhktqs7gn68tzn9zjfm3q80000gn/T/forge-extract-ny1ekb9v/publication-order.json
+  - /Users/steamtoad/dev/usecase-forge/utils/import_uml_metamodel/import_uml_metamodel.py
+  - /private/var/folders/91/90vhktqs7gn68tzn9zjfm3q80000gn/T/forge-extract-ny1ekb9v/external/eclipse/uml2/libraries
+  - /private/var/folders/91/90vhktqs7gn68tzn9zjfm3q80000gn/T/forge-extract-ny1ekb9v/import/eclipse/uml2/libraries
+  exitCode: 0
+  stdin: null
+  stderr: ''
+  report:
+    input: /private/var/folders/91/90vhktqs7gn68tzn9zjfm3q80000gn/T/forge-extract-ny1ekb9v/external/eclipse/uml2/libraries
+    output: /private/var/folders/91/90vhktqs7gn68tzn9zjfm3q80000gn/T/forge-extract-ny1ekb9v/import/eclipse/uml2/libraries
+    stage: complete
+    files:
+    - xml: EcorePrimitiveTypes.library.uml.xml
+      yaml: EcorePrimitiveTypes.library.uml.yaml
+      verify: PASS
+      publish: CREATED
+      warnings: []
+      warningCount: 0
+    - xml: UMLPrimitiveTypes.library.uml.xml
+      yaml: UMLPrimitiveTypes.library.uml.yaml
+      verify: PASS
+      publish: CREATED
+      warnings: []
+      warningCount: 0
+    errors: []
+    manifest: PUBLISHED
+    documents: 2
+    warnings: 0
+    errorCount: 0
+    status: PASS
+- id: a6ccec9ce3a4484cbd062ac93b1e907f
+  pid: 92572
+  cwd: /private/var/folders/91/90vhktqs7gn68tzn9zjfm3q80000gn/T/forge-extract-ny1ekb9v
+  argv:
+  - /private/tmp/uml-import-dhiLMvnJ/resume-venv/bin/python
+  - -I
+  - -B
+  - /Users/steamtoad/dev/usecase-forge/utils/extract_metamodels/import_call.py
+  - /private/var/folders/91/90vhktqs7gn68tzn9zjfm3q80000gn/T/forge-extract-ny1ekb9v/publication-order.json
+  - /Users/steamtoad/dev/usecase-forge/utils/import_uml_metamodel/import_uml_metamodel.py
+  - /private/var/folders/91/90vhktqs7gn68tzn9zjfm3q80000gn/T/forge-extract-ny1ekb9v/external/eclipse/uml2/metamodels
+  - /private/var/folders/91/90vhktqs7gn68tzn9zjfm3q80000gn/T/forge-extract-ny1ekb9v/import/eclipse/uml2/metamodels
+  exitCode: 0
+  stdin: null
+  stderr: ''
+  report:
+    input: /private/var/folders/91/90vhktqs7gn68tzn9zjfm3q80000gn/T/forge-extract-ny1ekb9v/external/eclipse/uml2/metamodels
+    output: /private/var/folders/91/90vhktqs7gn68tzn9zjfm3q80000gn/T/forge-extract-ny1ekb9v/import/eclipse/uml2/metamodels
+    stage: complete
+    files:
+    - xml: Ecore.metamodel.uml.xml
+      yaml: Ecore.metamodel.uml.yaml
+      verify: PASS
+      publish: CREATED
+      warnings: []
+      warningCount: 0
+    - xml: UML.metamodel.uml.xml
+      yaml: UML.metamodel.uml.yaml
+      verify: PASS
+      publish: CREATED
+      warnings: []
+      warningCount: 0
+    errors: []
+    manifest: PUBLISHED
+    documents: 2
+    warnings: 0
+    errorCount: 0
+    status: PASS
+- id: 3c22153db87d4880a8d3f3989c5590d9
+  pid: 92578
+  cwd: /private/var/folders/91/90vhktqs7gn68tzn9zjfm3q80000gn/T/forge-extract-ny1ekb9v
+  argv:
+  - /private/tmp/uml-import-dhiLMvnJ/resume-venv/bin/python
+  - -I
+  - -B
+  - /Users/steamtoad/dev/usecase-forge/utils/extract_metamodels/import_call.py
+  - /private/var/folders/91/90vhktqs7gn68tzn9zjfm3q80000gn/T/forge-extract-ny1ekb9v/publication-order.json
+  - /Users/steamtoad/dev/usecase-forge/utils/import_uml_metamodel/import_uml_metamodel.py
+  - /private/var/folders/91/90vhktqs7gn68tzn9zjfm3q80000gn/T/forge-extract-ny1ekb9v/external/eclipse/uml2/model
+  - /private/var/folders/91/90vhktqs7gn68tzn9zjfm3q80000gn/T/forge-extract-ny1ekb9v/import/eclipse/uml2/model
+  exitCode: 0
+  stdin: null
+  stderr: ''
+  report:
+    input: /private/var/folders/91/90vhktqs7gn68tzn9zjfm3q80000gn/T/forge-extract-ny1ekb9v/external/eclipse/uml2/model
+    output: /private/var/folders/91/90vhktqs7gn68tzn9zjfm3q80000gn/T/forge-extract-ny1ekb9v/import/eclipse/uml2/model
+    stage: complete
+    files:
+    - xml: Types.ecore.xml
+      yaml: Types.ecore.yaml
+      verify: PASS
+      publish: CREATED
+      warnings: []
+      warningCount: 0
+    - xml: UML.ecore.xml
+      yaml: UML.ecore.yaml
+      verify: PASS
+      publish: CREATED
+      warnings: []
+      warningCount: 0
+    errors: []
+    manifest: PUBLISHED
+    documents: 2
+    warnings: 0
+    errorCount: 0
+    status: PASS
+- id: 0c519d8e34f14f86bde911abe07bda70
+  pid: 92579
+  cwd: /private/var/folders/91/90vhktqs7gn68tzn9zjfm3q80000gn/T/forge-extract-ny1ekb9v
+  argv:
+  - /private/tmp/uml-import-dhiLMvnJ/resume-venv/bin/python
+  - -I
+  - -B
+  - /Users/steamtoad/dev/usecase-forge/utils/extract_metamodels/import_call.py
+  - /private/var/folders/91/90vhktqs7gn68tzn9zjfm3q80000gn/T/forge-extract-ny1ekb9v/publication-order.json
+  - /Users/steamtoad/dev/usecase-forge/utils/import_uml_metamodel/import_uml_metamodel.py
+  - /private/var/folders/91/90vhktqs7gn68tzn9zjfm3q80000gn/T/forge-extract-ny1ekb9v/external/eclipse/uml2/model/standard
+  - /private/var/folders/91/90vhktqs7gn68tzn9zjfm3q80000gn/T/forge-extract-ny1ekb9v/import/eclipse/uml2/model/standard
+  exitCode: 0
+  stdin: null
+  stderr: ''
+  report:
+    input: /private/var/folders/91/90vhktqs7gn68tzn9zjfm3q80000gn/T/forge-extract-ny1ekb9v/external/eclipse/uml2/model/standard
+    output: /private/var/folders/91/90vhktqs7gn68tzn9zjfm3q80000gn/T/forge-extract-ny1ekb9v/import/eclipse/uml2/model/standard
+    stage: complete
+    files:
+    - xml: Standard.ecore.xml
+      yaml: Standard.ecore.yaml
+      verify: PASS
+      publish: CREATED
+      warnings: []
+      warningCount: 0
+    errors: []
+    manifest: PUBLISHED
+    documents: 1
+    warnings: 0
+    errorCount: 0
+    status: PASS
+- id: d8f614080515473093b6cea8d795ca68
+  pid: 92580
+  cwd: /private/var/folders/91/90vhktqs7gn68tzn9zjfm3q80000gn/T/forge-extract-ny1ekb9v
+  argv:
+  - /private/tmp/uml-import-dhiLMvnJ/resume-venv/bin/python
+  - -I
+  - -B
+  - /Users/steamtoad/dev/usecase-forge/utils/extract_metamodels/import_call.py
+  - /private/var/folders/91/90vhktqs7gn68tzn9zjfm3q80000gn/T/forge-extract-ny1ekb9v/publication-order.json
+  - /Users/steamtoad/dev/usecase-forge/utils/import_uml_metamodel/import_uml_metamodel.py
+  - /private/var/folders/91/90vhktqs7gn68tzn9zjfm3q80000gn/T/forge-extract-ny1ekb9v/external/eclipse/uml2/profiles
+  - /private/var/folders/91/90vhktqs7gn68tzn9zjfm3q80000gn/T/forge-extract-ny1ekb9v/import/eclipse/uml2/profiles
+  exitCode: 0
+  stdin: null
+  stderr: ''
+  report:
+    input: /private/var/folders/91/90vhktqs7gn68tzn9zjfm3q80000gn/T/forge-extract-ny1ekb9v/external/eclipse/uml2/profiles
+    output: /private/var/folders/91/90vhktqs7gn68tzn9zjfm3q80000gn/T/forge-extract-ny1ekb9v/import/eclipse/uml2/profiles
+    stage: complete
+    files:
+    - xml: Ecore.profile.uml.xml
+      yaml: Ecore.profile.uml.yaml
+      verify: PASS
+      publish: CREATED
+      warnings: []
+      warningCount: 0
+    - xml: Standard.profile.uml.xml
+      yaml: Standard.profile.uml.yaml
+      verify: PASS
+      publish: CREATED
+      warnings: []
+      warningCount: 0
+    - xml: UML2.profile.uml.xml
+      yaml: UML2.profile.uml.yaml
+      verify: PASS
+      publish: CREATED
+      warnings: []
+      warningCount: 0
+    errors: []
+    manifest: PUBLISHED
+    documents: 3
+    warnings: 0
+    errorCount: 0
+    status: PASS
+- id: f2057ebde7f0438ead5eec622ddc65b8
+  pid: 92581
+  cwd: /private/var/folders/91/90vhktqs7gn68tzn9zjfm3q80000gn/T/forge-extract-ny1ekb9v
+  argv:
+  - /private/tmp/uml-import-dhiLMvnJ/resume-venv/bin/python
+  - -I
+  - -B
+  - /Users/steamtoad/dev/usecase-forge/utils/extract_metamodels/import_call.py
+  - /private/var/folders/91/90vhktqs7gn68tzn9zjfm3q80000gn/T/forge-extract-ny1ekb9v/publication-order.json
+  - /Users/steamtoad/dev/usecase-forge/utils/import_uml_metamodel/import_uml_metamodel.py
+  - /private/var/folders/91/90vhktqs7gn68tzn9zjfm3q80000gn/T/forge-extract-ny1ekb9v/external/omg/dd/1.1/metamodel
+  - /private/var/folders/91/90vhktqs7gn68tzn9zjfm3q80000gn/T/forge-extract-ny1ekb9v/import/omg/dd/1.1/metamodel
+  exitCode: 0
+  stdin: null
+  stderr: ''
+  report:
+    input: /private/var/folders/91/90vhktqs7gn68tzn9zjfm3q80000gn/T/forge-extract-ny1ekb9v/external/omg/dd/1.1/metamodel
+    output: /private/var/folders/91/90vhktqs7gn68tzn9zjfm3q80000gn/T/forge-extract-ny1ekb9v/import/omg/dd/1.1/metamodel
+    stage: complete
+    files:
+    - xml: DC.xml
+      yaml: DC.yaml
+      verify: PASS
+      publish: CREATED
+      warnings: []
+      warningCount: 0
+    - xml: DG.xml
+      yaml: DG.yaml
+      verify: PASS
+      publish: CREATED
+      warnings: []
+      warningCount: 0
+    - xml: DI.xml
+      yaml: DI.yaml
+      verify: PASS
+      publish: CREATED
+      warnings: []
+      warningCount: 0
+    errors: []
+    manifest: PUBLISHED
+    documents: 3
+    warnings: 0
+    errorCount: 0
+    status: PASS
+- id: 4e321d63293d4d02b92280a248313ff9
+  pid: 92582
+  cwd: /private/var/folders/91/90vhktqs7gn68tzn9zjfm3q80000gn/T/forge-extract-ny1ekb9v
+  argv:
+  - /private/tmp/uml-import-dhiLMvnJ/resume-venv/bin/python
+  - -I
+  - -B
+  - /Users/steamtoad/dev/usecase-forge/utils/extract_metamodels/import_call.py
+  - /private/var/folders/91/90vhktqs7gn68tzn9zjfm3q80000gn/T/forge-extract-ny1ekb9v/publication-order.json
+  - /Users/steamtoad/dev/usecase-forge/utils/import_uml_metamodel/import_uml_metamodel.py
+  - /private/var/folders/91/90vhktqs7gn68tzn9zjfm3q80000gn/T/forge-extract-ny1ekb9v/external/omg/uml/2.5.1/metamodel
+  - /private/var/folders/91/90vhktqs7gn68tzn9zjfm3q80000gn/T/forge-extract-ny1ekb9v/import/omg/uml/2.5.1/metamodel
+  exitCode: 0
+  stdin: null
+  stderr: ''
+  report:
+    input: /private/var/folders/91/90vhktqs7gn68tzn9zjfm3q80000gn/T/forge-extract-ny1ekb9v/external/omg/uml/2.5.1/metamodel
+    output: /private/var/folders/91/90vhktqs7gn68tzn9zjfm3q80000gn/T/forge-extract-ny1ekb9v/import/omg/uml/2.5.1/metamodel
+    stage: complete
+    files:
+    - xml: ptc-18-01-01.xml
+      yaml: ptc-18-01-01.yaml
+      verify: PASS
+      publish: CREATED
+      warnings:
+      - id: State-isConsistentWith
+        xmlCount: 2
+        xml:
+        - - /1/2/20/11/24
+          - xmi:id
+          - UML/StateMachines/State/isConsistentWith
+        - - /1/2/20/14/15
+          - xmi:id
+          - UML/StateMachines/Vertex/isConsistentWith
+        yamlCount: 2
+        yaml:
+        - - /1/2/20/11/24
+          - xmi:id
+          - UML/StateMachines/State/isConsistentWith
+        - - /1/2/20/14/15
+          - xmi:id
+          - UML/StateMachines/Vertex/isConsistentWith
+      - id: State-isConsistentWith-_ownedComment.0
+        xmlCount: 2
+        xml:
+        - - /1/2/20/11/24/3
+          - xmi:id
+          - UML/StateMachines/State/isConsistentWith
+        - - /1/2/20/14/15/3
+          - xmi:id
+          - UML/StateMachines/Vertex/isConsistentWith
+        yamlCount: 2
+        yaml:
+        - - /1/2/20/11/24/3
+          - xmi:id
+          - UML/StateMachines/State/isConsistentWith
+        - - /1/2/20/14/15/3
+          - xmi:id
+          - UML/StateMachines/Vertex/isConsistentWith
+      - id: State-isConsistentWith-spec
+        xmlCount: 2
+        xml:
+        - - /1/2/20/11/24/4
+          - xmi:id
+          - UML/StateMachines/State/isConsistentWith/spec
+        - - /1/2/20/14/15/5
+          - xmi:id
+          - UML/StateMachines/Vertex/isConsistentWith/spec
+        yamlCount: 2
+        yaml:
+        - - /1/2/20/11/24/4
+          - xmi:id
+          - UML/StateMachines/State/isConsistentWith/spec
+        - - /1/2/20/14/15/5
+          - xmi:id
+          - UML/StateMachines/Vertex/isConsistentWith/spec
+      - id: State-isConsistentWith-spec-_specification
+        xmlCount: 2
+        xml:
+        - - /1/2/20/11/24/4/2
+          - xmi:id
+          - UML/StateMachines/State/isConsistentWith/spec
+        - - /1/2/20/14/15/5/2
+          - xmi:id
+          - UML/StateMachines/Vertex/isConsistentWith/spec
+        yamlCount: 2
+        yaml:
+        - - /1/2/20/11/24/4/2
+          - xmi:id
+          - UML/StateMachines/State/isConsistentWith/spec
+        - - /1/2/20/14/15/5/2
+          - xmi:id
+          - UML/StateMachines/Vertex/isConsistentWith/spec
+      - id: State-isConsistentWith-pre
+        xmlCount: 2
+        xml:
+        - - /1/2/20/11/24/5
+          - xmi:id
+          - UML/StateMachines/State/isConsistentWith/pre
+        - - /1/2/20/14/15/4
+          - xmi:id
+          - UML/StateMachines/Vertex/isConsistentWith/pre
+        yamlCount: 2
+        yaml:
+        - - /1/2/20/11/24/5
+          - xmi:id
+          - UML/StateMachines/State/isConsistentWith/pre
+        - - /1/2/20/14/15/4
+          - xmi:id
+          - UML/StateMachines/Vertex/isConsistentWith/pre
+      - id: State-isConsistentWith-pre-_specification
+        xmlCount: 2
+        xml:
+        - - /1/2/20/11/24/5/2
+          - xmi:id
+          - UML/StateMachines/State/isConsistentWith/pre
+        - - /1/2/20/14/15/4/2
+          - xmi:id
+          - UML/StateMachines/Vertex/isConsistentWith/pre
+        yamlCount: 2
+        yaml:
+        - - /1/2/20/11/24/5/2
+          - xmi:id
+          - UML/StateMachines/State/isConsistentWith/pre
+        - - /1/2/20/14/15/4/2
+          - xmi:id
+          - UML/StateMachines/Vertex/isConsistentWith/pre
+      - id: State-isConsistentWith-result
+        xmlCount: 2
+        xml:
+        - - /1/2/20/11/24/6
+          - xmi:id
+          - UML/StateMachines/State/isConsistentWith/result
+        - - /1/2/20/14/15/6
+          - xmi:id
+          - UML/StateMachines/Vertex/isConsistentWith/result
+        yamlCount: 2
+        yaml:
+        - - /1/2/20/11/24/6
+          - xmi:id
+          - UML/StateMachines/State/isConsistentWith/result
+        - - /1/2/20/14/15/6
+          - xmi:id
+          - UML/StateMachines/Vertex/isConsistentWith/result
+      - id: State-isConsistentWith-redefiningElement
+        xmlCount: 2
+        xml:
+        - - /1/2/20/11/24/7
+          - xmi:id
+          - UML/StateMachines/State/isConsistentWith/redefiningElement
+        - - /1/2/20/14/15/7
+          - xmi:id
+          - UML/StateMachines/Vertex/isConsistentWith/redefiningElement
+        yamlCount: 2
+        yaml:
+        - - /1/2/20/11/24/7
+          - xmi:id
+          - UML/StateMachines/State/isConsistentWith/redefiningElement
+        - - /1/2/20/14/15/7
+          - xmi:id
+          - UML/StateMachines/Vertex/isConsistentWith/redefiningElement
+      warningCount: 8
+    - xml: ptc-18-01-02.xml
+      yaml: ptc-18-01-02.yaml
+      verify: PASS
+      publish: CREATED
+      warnings: []
+      warningCount: 0
+    - xml: ptc-18-01-03.xml
+      yaml: ptc-18-01-03.yaml
+      verify: PASS
+      publish: CREATED
+      warnings: []
+      warningCount: 0
+    - xml: ptc-18-01-04.xml
+      yaml: ptc-18-01-04.yaml
+      verify: PASS
+      publish: CREATED
+      warnings: []
+      warningCount: 0
+    errors: []
+    manifest: PUBLISHED
+    documents: 4
+    warnings: 8
+    errorCount: 0
+    status: PASS
+- id: 818d27d1237e4c388bc01ff3eb3ffa92
+  pid: 92583
+  cwd: /private/var/folders/91/90vhktqs7gn68tzn9zjfm3q80000gn/T/forge-extract-ny1ekb9v
+  argv:
+  - /private/tmp/uml-import-dhiLMvnJ/resume-venv/bin/python
+  - -I
+  - -B
+  - /Users/steamtoad/dev/usecase-forge/utils/resolve_uml_metamodel_references/resolve_uml_metamodel_references.py
+  - --config
+  - /private/var/folders/91/90vhktqs7gn68tzn9zjfm3q80000gn/T/forge-extract-ny1ekb9v/utils/resolve_uml_metamodel_references/uml-2.5.1.yaml
+  - --output-dir
+  - /private/var/folders/91/90vhktqs7gn68tzn9zjfm3q80000gn/T/forge-extract-ny1ekb9v/resolved/omg/uml/2.5.1/metamodel
+  exitCode: 0
+  stdin: null
+  stderr: ''
+  report: &id001
+    status: PASS
+    stage: complete
+    output: /private/var/folders/91/90vhktqs7gn68tzn9zjfm3q80000gn/T/forge-extract-ny1ekb9v/resolved/omg/uml/2.5.1/metamodel/references.yaml
+    outputSha256: a04d2a1c037be129b3808d45211e3e2e6c9a45d5657695c29528a04cf9846b8c
+    summary:
+      documents: 7
+      elements: 7997
+      references: 7590
+      duplicateGroups: 8
+      byMethod:
+        LOCAL: 7176
+        OPERATION_SCOPE: 10
+        URI_MAP: 403
+        EXPLICIT_RULE: 1
+    typeRuleCounts:
+      profile-class-to-uml: 34
+      primitive-type-to-local: 94
+    warnings:
+    - code: DUPLICATE_ID
+      document: uml/ptc-18-01-01.yaml
+      xmiId: State-isConsistentWith
+      candidateKeys:
+      - uml/ptc-18-01-01.yaml#/1/2/20/11/24
+      - uml/ptc-18-01-01.yaml#/1/2/20/14/15
+    - code: DUPLICATE_ID
+      document: uml/ptc-18-01-01.yaml
+      xmiId: State-isConsistentWith-_ownedComment.0
+      candidateKeys:
+      - uml/ptc-18-01-01.yaml#/1/2/20/11/24/3
+      - uml/ptc-18-01-01.yaml#/1/2/20/14/15/3
+    - code: DUPLICATE_ID
+      document: uml/ptc-18-01-01.yaml
+      xmiId: State-isConsistentWith-spec
+      candidateKeys:
+      - uml/ptc-18-01-01.yaml#/1/2/20/11/24/4
+      - uml/ptc-18-01-01.yaml#/1/2/20/14/15/5
+    - code: DUPLICATE_ID
+      document: uml/ptc-18-01-01.yaml
+      xmiId: State-isConsistentWith-spec-_specification
+      candidateKeys:
+      - uml/ptc-18-01-01.yaml#/1/2/20/11/24/4/2
+      - uml/ptc-18-01-01.yaml#/1/2/20/14/15/5/2
+    - code: DUPLICATE_ID
+      document: uml/ptc-18-01-01.yaml
+      xmiId: State-isConsistentWith-pre
+      candidateKeys:
+      - uml/ptc-18-01-01.yaml#/1/2/20/11/24/5
+      - uml/ptc-18-01-01.yaml#/1/2/20/14/15/4
+    - code: DUPLICATE_ID
+      document: uml/ptc-18-01-01.yaml
+      xmiId: State-isConsistentWith-pre-_specification
+      candidateKeys:
+      - uml/ptc-18-01-01.yaml#/1/2/20/11/24/5/2
+      - uml/ptc-18-01-01.yaml#/1/2/20/14/15/4/2
+    - code: DUPLICATE_ID
+      document: uml/ptc-18-01-01.yaml
+      xmiId: State-isConsistentWith-result
+      candidateKeys:
+      - uml/ptc-18-01-01.yaml#/1/2/20/11/24/6
+      - uml/ptc-18-01-01.yaml#/1/2/20/14/15/6
+    - code: DUPLICATE_ID
+      document: uml/ptc-18-01-01.yaml
+      xmiId: State-isConsistentWith-redefiningElement
+      candidateKeys:
+      - uml/ptc-18-01-01.yaml#/1/2/20/11/24/7
+      - uml/ptc-18-01-01.yaml#/1/2/20/14/15/7
+    - code: EXPLICIT_RULE
+      ruleId: uml-root-nsprefix
+      sourceKey: uml/ptc-18-01-01.yaml#/1/3
+      targetKey: uml/ptc-18-01-01.yaml#/1/2
+    errors: []
+- id: f061128a1ab044898616985028875bc4
+  pid: 92685
+  cwd: /private/var/folders/91/90vhktqs7gn68tzn9zjfm3q80000gn/T/forge-extract-ny1ekb9v
+  argv:
+  - /private/tmp/uml-import-dhiLMvnJ/resume-venv/bin/python
+  - -I
+  - -B
+  - /Users/steamtoad/dev/usecase-forge/utils/inventory_uml_metamodel_constructs/inventory_uml_metamodel_constructs.py
+  - --output-dir
+  - /private/var/folders/91/90vhktqs7gn68tzn9zjfm3q80000gn/T/forge-extract-ny1ekb9v/inventory/omg/uml/2.5.1/metamodel
+  exitCode: 0
+  stdin:
+    exitCode: 0
+    report: *id001
+    graphDir: /private/var/folders/91/90vhktqs7gn68tzn9zjfm3q80000gn/T/forge-extract-ny1ekb9v/resolved/omg/uml/2.5.1/metamodel
+    configPath: /private/var/folders/91/90vhktqs7gn68tzn9zjfm3q80000gn/T/forge-extract-ny1ekb9v/utils/resolve_uml_metamodel_references/uml-2.5.1.yaml
+    configBase: /private/var/folders/91/90vhktqs7gn68tzn9zjfm3q80000gn/T/forge-extract-ny1ekb9v/utils/resolve_uml_metamodel_references
+  stderr: ''
+  report:
+    status: PASS
+    stage: complete
+    outputDir: /private/var/folders/91/90vhktqs7gn68tzn9zjfm3q80000gn/T/forge-extract-ny1ekb9v/inventory/omg/uml/2.5.1/metamodel
+    graphSha256: a04d2a1c037be129b3808d45211e3e2e6c9a45d5657695c29528a04cf9846b8c
+    statisticsSha256: c6f0799e633704c6733581c5f246f968c1bf90e1f5aa5ad78466ea760ed040d6
+    errors: []
+    totals:
+      nodes: 14004
+      attributes: 30367
+      texts: 1709
+      containments: 13997
+      elements: 7997
+      references: 7590
+root: /Users/steamtoad/dev/usecase-forge
+dest: /Users/steamtoad/dev/usecase-forge
+ruleFiles:
+  __main__.py: ef6277d703d77a7e29d09a740cf8a6bbf31b921323bc2144677d581e72619972
+  import_call.py: 608cfa5f4877f779a83e4a526cb5cd3f66966c3484dc3e37b169278fea6464e3
+  inputs.py: da069f8743fa1ade4dc8780e6326ad2f149e5f8247d57b744823e605c1ce1d2a
+  process.py: 688056e9295e2542180888e453bf758c83696fe16b2616fa35f1ddc9c6a5c21a
+  publication.py: dce7cdb8a78e314f4975d2a80dab006e11dd0528673e59ee4559496342a1d5ce
+ruleVersion: 1
+mapSha256: 559d19f05121cfa90e59365e92152390c5d251f125fff4931dd55ff4c3e7a2d0
+inputs:
+  external/omg/uml/2.5.1/metamodel/ptc-18-01-02.xml: 62d12217fcd26037fc917709e2a896600af574efd6412c110e2a711395a69849
+  external/omg/uml/2.5.1/metamodel/ptc-18-01-03.xml: b505ebdee791f857da838b5be3394ebd9a857fd044a89625cb71f56badb867bc
+  external/omg/uml/2.5.1/metamodel/ptc-18-01-01.xml: e8166c91f51b8a0c015a90101b83d2249d03252e9f9a500a6511654347804f21
+  external/omg/uml/2.5.1/metamodel/ptc-18-01-04.xml: 5ac8d9414ccfdbca156fc33aeb45b5a36502c33fea391a0fa8bf7b8b1529124c
+  external/omg/dd/1.1/metamodel/DI.xml: f421d673d13fcde22781b2f12a8887af98cf5970b9b910aca13d8b20f27812d4
+  external/omg/dd/1.1/metamodel/DC.xml: e6fc3b4aed32e8a9b07a4188c14f693fa3e52b01e25619d7741d3fcda7459066
+  external/omg/dd/1.1/metamodel/DG.xml: 4468bb4e733dd2d184cffbf9dc88b1779535291492abb447d6f1b6c1bc547551
+  external/sources.yaml: 559d19f05121cfa90e59365e92152390c5d251f125fff4931dd55ff4c3e7a2d0
+  external/eclipse/emf/LICENSE: 721c2da257578bace3332b14d8ea06643d7d26753e7ef25a837b4e904edc0bf5
+  external/eclipse/emf/notices/org.eclipse.emf.ecore/about.html: 1479f2c849ea0205bf70cf21939337b98f3b0478b97ebfaed1979ee0a010e1a1
+  external/eclipse/emf/ecore/Ecore.ecore.xml: 4ef00e244eda85b2da8670bb5582eb7c8d762d459e3e2c834b228384733c0aa6
+  external/eclipse/emf/NOTICE.md: 61da5534f81a07d766d8479d51368ea98d4763e5b10ff70d946470588d887195
+  external/eclipse/uml2/LICENSE: 0becf16567beb77fa252b7664631dd177c8f9a1889e48995b45379c7130e5303
+  external/eclipse/uml2/metamodels/UML.metamodel.uml.xml: b6bdb65bc091e48b62c65eb582d80e09919beaf6184390d0beeaaead8ccbf790
+  external/eclipse/uml2/metamodels/Ecore.metamodel.uml.xml: a303c8833c716948202a35fda0ca5f1135e10f7f81fcb23013ba1941620f6ac4
+  external/eclipse/uml2/libraries/EcorePrimitiveTypes.library.uml.xml: 788b295e17c7609431280dff321fb4aa215480be476df15ee8e3440c2540b88d
+  external/eclipse/uml2/libraries/UMLPrimitiveTypes.library.uml.xml: b0ef5a2c04e118a25120e7f64fc9a0efe25754de10f702f3cb91e873154509d0
+  external/eclipse/uml2/notices/org.eclipse.uml2.uml/about.html: 46b9d15a60724e54d90a3dcec2b2b01b22cd31d935d3081db7a644269eef31df
+  external/eclipse/uml2/notices/org.eclipse.uml2.uml.profile.standard/about.html: 46b9d15a60724e54d90a3dcec2b2b01b22cd31d935d3081db7a644269eef31df
+  external/eclipse/uml2/notices/org.eclipse.uml2.uml.resources/about.html: 46b9d15a60724e54d90a3dcec2b2b01b22cd31d935d3081db7a644269eef31df
+  external/eclipse/uml2/notices/org.eclipse.uml2.types/about.html: 46b9d15a60724e54d90a3dcec2b2b01b22cd31d935d3081db7a644269eef31df
+  external/eclipse/uml2/model/UML.ecore.xml: 828319314971aacb608a5cd0a276ebd19e5805d3bdfbaf75b7c20eaab44e76e2
+  external/eclipse/uml2/model/standard/Standard.ecore.xml: e77a3d0d161137cd590797875c05f95f5a0a40d1ea80a9f03275d53fb99b49de
+  external/eclipse/uml2/model/Types.ecore.xml: 9be649cf32f3257d2373ce564d85a24924a6d1268da849b10bdb0e6461888ac8
+  external/eclipse/uml2/profiles/UML2.profile.uml.xml: e5a094dcb2e037099fb156f46ae80923bb6aa38f36ef8a4294fd8d4ebfd4704f
+  external/eclipse/uml2/profiles/Standard.profile.uml.xml: 85825e72ee2ff95c48ebb1eb6adbf2fb51b03521d69cac39c64a752acad234f7
+  external/eclipse/uml2/profiles/Ecore.profile.uml.xml: 327c2c73e07a1ddeff172e0ad167c2224accb46d5b16942a57e329ae8c171ac9
+  external/eclipse/uml2/NOTICE.md: 11a77f92febd1900da79af6c3d0a3b27ca4ab7f78ca2da7da5e2e123342b8458
+  external/LICENSES.md: f28701f8915e374df4e94ae1100f5199c3b35f8996be4e4607534d0afdfed05e
+  external/README.md: fd38fd0eb4f8fc22ffa1ada4294ea9b338ae1d0744f5066dad181ecd2e2d3804
+  external/dmpe/OOAD-UML/LICENSE: d9510f7b34ade5435cc13a059c49854887e587e645d05078c33a9918c3a475fb
+  external/dmpe/OOAD-UML/README.md: 26a9a986d598dc8ac17ce27627f2012ee92d9b3ff4fc1a1ff31c10b36c35d0aa
+  external/dmpe/OOAD-UML/profiles/ECB.profile.xml: d70af5a0029d77ef6796766c3079c93848f914bc1f7c014cb5764a275ce0cf69
+  utils/resolve_uml_metamodel_references/uml-2.5.1.yaml: 4a00963345ee5d87ae97dac12412a395e27bc83074216cabdca5b27749033ece
+supply:
+  xml: 19
+  sets: 9
+  companions: 10
+  edges: 41
+  positions: 3890
+versions:
+  python: 3.13.18
+  PyYAML: 6.0.3
+  jsonschema: 4.25.1
+  syncExternal: '1.1'
+  import_uml_metamodel: 1.0.0
+  resolve_uml_metamodel_references: 1.0.0
+  inventory_uml_metamodel_constructs: 1.0.0
+outputs:
+  import/dmpe/OOAD-UML/profiles/ECB.profile.yaml: 13a5bcf5206743df8e39ae76d29a9a114fcf1899b7c896d456b5fd593f585f06
+  import/dmpe/OOAD-UML/profiles/.import-manifest.json: 9ff435e0ee7a91a4cf3f86d1b0e0f879aabaedfe1bb58174ce52525132bc04ff
+  import/eclipse/emf/ecore/Ecore.ecore.yaml: f43a1e8705addf34743518a090f325d7514f59a71f3d543c833da65cc84ae823
+  import/eclipse/emf/ecore/.import-manifest.json: 72945d236e872b2a752f5f64015b24330a4bb4c0cdae0f03c68ddaeab2102fcb
+  import/eclipse/uml2/libraries/EcorePrimitiveTypes.library.uml.yaml: 7705184aca4f449c4ebae8e48169d070903155ace321625e88eaad9509aee795
+  import/eclipse/uml2/libraries/UMLPrimitiveTypes.library.uml.yaml: 2ee6c5250edd08928508270c405f837b40891cda67d0a76a98d61cb49632a3cb
+  import/eclipse/uml2/libraries/.import-manifest.json: 24ba3263585d241e103367e768910113051e1f20ab4d4d0d0336aca84b9c588f
+  import/eclipse/uml2/metamodels/Ecore.metamodel.uml.yaml: d5c1efd622bd10a55e9b1ae0b3ed483c42592c2420c8806f7242c7ec9d383875
+  import/eclipse/uml2/metamodels/UML.metamodel.uml.yaml: a332ec3a673e72dd684cd050899e0dbed4047c15eb2f7d540eda766fa7aac1e1
+  import/eclipse/uml2/metamodels/.import-manifest.json: 7236da8a3edf5bf0207e19b16ae6f359ef0193b305e799e305aa4aa6defa2e38
+  import/eclipse/uml2/model/Types.ecore.yaml: 3cb33f6a0eb3db88f30a26615b5848291a4f1194462a7e22af08e7ad19164625
+  import/eclipse/uml2/model/UML.ecore.yaml: dc7043700c4d59e79d815f9d72747a0e878b3e40a95d5400ffe08b8efba5e2fc
+  import/eclipse/uml2/model/.import-manifest.json: 699deb7d828e80693be04b299896f12d2b28ddb6c34b38fdbe3ce9b1114c8e3d
+  import/eclipse/uml2/model/standard/Standard.ecore.yaml: 0aedbcc4c312f0d3863d8137ee5cdd91ceda96c438acf08d4bc0202b8b94e028
+  import/eclipse/uml2/model/standard/.import-manifest.json: e51407d8bc0b05818007b36a9a67b348807300540bcb58f8ba0420dfdf97f33e
+  import/eclipse/uml2/profiles/Ecore.profile.uml.yaml: 087bfe750dbdfef3f294b696ecdce3360d2041635cc37dd456c447b4a6bcdf23
+  import/eclipse/uml2/profiles/Standard.profile.uml.yaml: 42d7bc1ac6a9b4e94c44d1d2c75243429137669c3e0b0a2d0293c9aa136cdcac
+  import/eclipse/uml2/profiles/UML2.profile.uml.yaml: a9fddaf10e41095665ce59a62c62261e3fbb35e64beb9af3ab9376b557b7d94a
+  import/eclipse/uml2/profiles/.import-manifest.json: 35819fb28eeb114e60651dad124f4702fc2944499f63fa121f595ed5e0746b55
+  import/omg/dd/1.1/metamodel/DC.yaml: 047c033a1e42bc07d1177fb2206f54e999e0d5b804d950d520e923ea44f1f5f6
+  import/omg/dd/1.1/metamodel/DG.yaml: 1764fb698399fa04596770bda2ad0e5cb449d19fb0847507d8dfd53e6083e0b6
+  import/omg/dd/1.1/metamodel/DI.yaml: 19e764bd7d6fa224912d1e734e6674f249cac9e99a58fc91e8cfa4fb0e5ac3cb
+  import/omg/dd/1.1/metamodel/.import-manifest.json: 25e9a3d4a7d05489f939de98bdabbb86a5f96994cfa3dcb4afc141ff8826727c
+  import/omg/uml/2.5.1/metamodel/ptc-18-01-01.yaml: be2fd5f51043e33ae2cd79b98fd4fd1db6d289c05920e9da4e46b02b5a36d392
+  import/omg/uml/2.5.1/metamodel/ptc-18-01-02.yaml: 4f99c87b1e252316b4bb732398be7afffa23720bb9bf05fc19aa865f766bc450
+  import/omg/uml/2.5.1/metamodel/ptc-18-01-03.yaml: a82c73d9e80444a21ae16a1f452e73f06a39c05b26fb4457f5a4a921be4eaf55
+  import/omg/uml/2.5.1/metamodel/ptc-18-01-04.yaml: 620391f6978ce71160e55169649548463787969c1796af7c9799db996cb14b34
+  import/omg/uml/2.5.1/metamodel/.import-manifest.json: 8aa7fd1781f381de1d5819a8abc4b9231327ef23058133b2c130641cb0b36d46
+  resolved/omg/uml/2.5.1/metamodel/references.yaml: a04d2a1c037be129b3808d45211e3e2e6c9a45d5657695c29528a04cf9846b8c
+  inventory/omg/uml/2.5.1/metamodel/statistics.yaml: c6f0799e633704c6733581c5f246f968c1bf90e1f5aa5ad78466ea760ed040d6
+  inventory/omg/uml/2.5.1/metamodel/constructs.yaml: 2ad2fec8ff7f4e4d2615ec8b4da2d87527406844a3a5f411585a486be20fb8ee
+  inventory/omg/uml/2.5.1/metamodel/attributes.yaml: adbb43e5e5e6ad953c22b471aae232740da11eacf38c42f7a990ed629b7b1f56
+  inventory/omg/uml/2.5.1/metamodel/containment.yaml: 5debf168cce8a13133eac5fdc4cd4f172e7f2b19571274d5483e4ce3b698520d
+  inventory/omg/uml/2.5.1/metamodel/relationships.yaml: 439455808492bd22bdf2ef66d0b7ad9380f74ec6474c5d70c88403ab8a748f9a
+  inventory/omg/uml/2.5.1/metamodel/examples.yaml: 5f8e0a4cf3bfaecb1e3c0653fe80df46b7c0727204b835035f57d5b4b6e11dbd
+snapshot: build/verification/metamodel-extraction/snapshots/0d8a8d5dddf54a1efd5d53030b0fed6cb1f3312311bd65b074809302e7079f90.tar.gz

@@ -58,7 +58,7 @@ class StockTests(unittest.TestCase):
         cls.config = cls.root / "utils/resolve_uml_metamodel_references" / STOCK.name
         cls.config.parent.mkdir(parents=True)
         shutil.copyfile(STOCK, cls.config)
-        cls.out = cls.root / "resolved/uml_2.5.1/metamodel/references.yaml"
+        cls.out = cls.root / "resolved/omg/uml/2.5.1/metamodel/references.yaml"
         cls.run_a = subprocess.run(
             [PUBLIC, "--config", cls.config], capture_output=True, check=True
         )
@@ -598,13 +598,13 @@ class StockTests(unittest.TestCase):
         run_a = subprocess.run(
             [PUBLIC, "--config", cfg], capture_output=True, check=True
         )
-        p = base / "resolved/uml_2.5.1/metamodel/references.yaml"
+        p = base / "resolved/omg/uml/2.5.1/metamodel/references.yaml"
         self.assertEqual(p.read_bytes(), self.data)
         saved = base / "saved.json"
         saved.write_bytes(run_a.stdout)
         for data in (run_a.stdout, saved.read_bytes()):
             accept(run_a.returncode, data, p, cfg, cfg.parent)
-        x = base / "external/uml_2.5.1/metamodel/ptc-18-01-01.xml"
+        x = base / "external/omg/uml/2.5.1/metamodel/ptc-18-01-01.xml"
         changed, n = re.subn(
             rb'(xmi:id="Extend-extensionLocation-_upperValue"\s+value=")\*(")',
             rb"\g<1>2\2",
@@ -626,7 +626,7 @@ class StockTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 accept(0, data, p, cfg, cfg.parent)
         run = subprocess.run([PUBLIC, "--config", cfg], capture_output=True, check=True)
-        p = base / "resolved/uml_2.5.1/metamodel/references.yaml"
+        p = base / "resolved/omg/uml/2.5.1/metamodel/references.yaml"
         actual, _, streams = accept(run.returncode, run.stdout, p, cfg, cfg.parent)
         g = load(actual)
         self.assertEqual(

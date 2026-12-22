@@ -2,11 +2,11 @@ formatVersion: 1
 profile: uml-dd-v1
 sets:
   uml:
-    xmlDir: ../../external/uml_2.5.1/metamodel
-    yamlDir: ../../import/uml_2.5.1/metamodel
+    xmlDir: ../../external/omg/uml/2.5.1/metamodel
+    yamlDir: ../../import/omg/uml/2.5.1/metamodel
   dd:
-    xmlDir: ../../external/uml_2.5.1/dd_1.1
-    yamlDir: ../../import/uml_2.5.1/dd_1.1
+    xmlDir: ../../external/omg/dd/1.1/metamodel
+    yamlDir: ../../import/omg/dd/1.1/metamodel
 bindings:
   - uri: http://www.omg.org/spec/UML/20161101/UML.xmi
     document: uml/ptc-18-01-01.yaml

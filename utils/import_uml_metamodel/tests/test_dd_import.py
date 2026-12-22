@@ -11,9 +11,9 @@ from jsonschema import Draft202012Validator
 from test_paths import Isolated, UTILS, snapshot
 
 
-DD_INPUT = Path("external/uml_2.5.1/dd_1.1")
-DD_OUTPUT = Path("import/uml_2.5.1/dd_1.1")
-UML_OUTPUT = Path("import/uml_2.5.1/metamodel")
+DD_INPUT = Path("external/omg/dd/1.1/metamodel")
+DD_OUTPUT = Path("import/omg/dd/1.1/metamodel")
+UML_OUTPUT = Path("import/omg/uml/2.5.1/metamodel")
 MANIFEST = ".import-manifest.json"
 # Per source document: number of XMI IDs and href attributes.
 COUNTS = {"DC.xml": (91, 12), "DG.xml": (423, 79), "DI.xml": (77, 10)}

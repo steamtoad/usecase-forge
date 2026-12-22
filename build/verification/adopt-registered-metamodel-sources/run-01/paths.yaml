@@ -1,0 +1,139 @@
+changed:
+  utils/import_uml_metamodel/README.md: db171d78d9cd1c20d0fab431ca88ed997a7637980f732df3f1ef26ce460f93a4
+  utils/import_uml_metamodel/tests/test_dd_import.py: bca8384c9cbfcab7b37495a5e44279384041cdf5b57022cb4277b8edd0b325fa
+  utils/import_uml_metamodel/tests/test_paths.py: eb303ab3498f887cccd29dd05b2377599120f09918f7070f3f6b479c9ce51249
+  utils/import_uml_metamodel/uml_paths.py: 788177ae19aada8b1eba54364d297d6e1c3934a7f899e291e54a19d37dcb26cc
+  utils/inventory_uml_metamodel_constructs/README.md: 5b2547d7f9de11990a30031139fc531594e5bf04ab8909e0c8f564ee58a351da
+  utils/inventory_uml_metamodel_constructs/tests/test_stock_inventory.py: 0fb385f69ce47fdc9ae532fe75282636b402bb33fe14d4907cc865175f9050ca
+  utils/resolve_uml_metamodel_references/README.md: 8d5829bcf782ff1ed4ae9b3bb2fbabf1dd7990b7462f9babdf662078f474f1f4
+  utils/resolve_uml_metamodel_references/tests/test_stock.py: a1c5f9d57e31e432ad29e0649f9dac3f74d1f4702a8e280544f8956880f670a5
+  utils/resolve_uml_metamodel_references/uml-2.5.1.yaml: 4a00963345ee5d87ae97dac12412a395e27bc83074216cabdca5b27749033ece
+dd:
+  argv:
+  - /private/tmp/uml-import-dhiLMvnJ/resume-venv/bin/python
+  - -B
+  - /Users/steamtoad/dev/usecase-forge/tmp/adopt/candidate/utils/import_uml_metamodel/import_uml_metamodel.py
+  - --input-dir
+  - /Users/steamtoad/dev/usecase-forge/tmp/adopt/candidate/external/omg/dd/1.1/metamodel
+  - --output-dir
+  - /Users/steamtoad/dev/usecase-forge/tmp/adopt/candidate/import/omg/dd/1.1/metamodel
+  cwd: /Users/steamtoad/dev/usecase-forge/tmp/adopt
+  exitCode: 0
+  stdout: '{"input": "/Users/steamtoad/dev/usecase-forge/tmp/adopt/candidate/external/omg/dd/1.1/metamodel",
+    "output": "/Users/steamtoad/dev/usecase-forge/tmp/adopt/candidate/import/omg/dd/1.1/metamodel",
+    "stage": "complete", "files": [{"xml": "DC.xml", "yaml": "DC.yaml", "verify":
+    "PASS", "publish": "CREATED", "warnings": [], "warningCount": 0}, {"xml": "DG.xml",
+    "yaml": "DG.yaml", "verify": "PASS", "publish": "CREATED", "warnings": [], "warningCount":
+    0}, {"xml": "DI.xml", "yaml": "DI.yaml", "verify": "PASS", "publish": "CREATED",
+    "warnings": [], "warningCount": 0}], "errors": [], "manifest": "PUBLISHED", "documents":
+    3, "warnings": 0, "errorCount": 0, "status": "PASS"}
+
+    '
+  stderr: ''
+legacyOnly:
+  argv:
+  - /private/tmp/uml-import-dhiLMvnJ/resume-venv/bin/python
+  - -B
+  - /Users/steamtoad/dev/usecase-forge/tmp/adopt/old-only/utils/import_uml_metamodel/import_uml_metamodel.py
+  cwd: /Users/steamtoad/dev/usecase-forge/tmp/adopt
+  exitCode: 1
+  stdout: '{"input": "/Users/steamtoad/dev/usecase-forge/tmp/adopt/old-only/external/omg/uml/2.5.1/metamodel",
+    "output": "/Users/steamtoad/dev/usecase-forge/tmp/adopt/old-only/import/omg/uml/2.5.1/metamodel",
+    "stage": "paths", "files": [], "errors": ["ValueError: /Users/steamtoad/dev/usecase-forge/tmp/adopt/old-only/external/omg/uml/2.5.1/metamodel:
+    input directory missing"], "manifest": "NOT_PUBLISHED", "documents": 0, "warnings":
+    0, "errorCount": 1, "status": "FAIL"}
+
+    '
+  stderr: ''
+installedDefault:
+- argv:
+  - /Users/steamtoad/dev/usecase-forge/tmp/adopt/venv/bin/resolve-uml-metamodel-references
+  cwd: /Users/steamtoad/dev/usecase-forge/tmp/adopt
+  exitCode: 0
+  stdout: '{"status": "PASS", "stage": "complete", "output": "/Users/steamtoad/dev/usecase-forge/tmp/adopt/venv/resolved/omg/uml/2.5.1/metamodel/references.yaml",
+    "outputSha256": "a04d2a1c037be129b3808d45211e3e2e6c9a45d5657695c29528a04cf9846b8c",
+    "summary": {"documents": 7, "elements": 7997, "references": 7590, "duplicateGroups":
+    8, "byMethod": {"LOCAL": 7176, "OPERATION_SCOPE": 10, "URI_MAP": 403, "EXPLICIT_RULE":
+    1}}, "typeRuleCounts": {"profile-class-to-uml": 34, "primitive-type-to-local":
+    94}, "warnings": [{"code": "DUPLICATE_ID", "document": "uml/ptc-18-01-01.yaml",
+    "xmiId": "State-isConsistentWith", "candidateKeys": ["uml/ptc-18-01-01.yaml#/1/2/20/11/24",
+    "uml/ptc-18-01-01.yaml#/1/2/20/14/15"]}, {"code": "DUPLICATE_ID", "document":
+    "uml/ptc-18-01-01.yaml", "xmiId": "State-isConsistentWith-_ownedComment.0", "candidateKeys":
+    ["uml/ptc-18-01-01.yaml#/1/2/20/11/24/3", "uml/ptc-18-01-01.yaml#/1/2/20/14/15/3"]},
+    {"code": "DUPLICATE_ID", "document": "uml/ptc-18-01-01.yaml", "xmiId": "State-isConsistentWith-spec",
+    "candidateKeys": ["uml/ptc-18-01-01.yaml#/1/2/20/11/24/4", "uml/ptc-18-01-01.yaml#/1/2/20/14/15/5"]},
+    {"code": "DUPLICATE_ID", "document": "uml/ptc-18-01-01.yaml", "xmiId": "State-isConsistentWith-spec-_specification",
+    "candidateKeys": ["uml/ptc-18-01-01.yaml#/1/2/20/11/24/4/2", "uml/ptc-18-01-01.yaml#/1/2/20/14/15/5/2"]},
+    {"code": "DUPLICATE_ID", "document": "uml/ptc-18-01-01.yaml", "xmiId": "State-isConsistentWith-pre",
+    "candidateKeys": ["uml/ptc-18-01-01.yaml#/1/2/20/11/24/5", "uml/ptc-18-01-01.yaml#/1/2/20/14/15/4"]},
+    {"code": "DUPLICATE_ID", "document": "uml/ptc-18-01-01.yaml", "xmiId": "State-isConsistentWith-pre-_specification",
+    "candidateKeys": ["uml/ptc-18-01-01.yaml#/1/2/20/11/24/5/2", "uml/ptc-18-01-01.yaml#/1/2/20/14/15/4/2"]},
+    {"code": "DUPLICATE_ID", "document": "uml/ptc-18-01-01.yaml", "xmiId": "State-isConsistentWith-result",
+    "candidateKeys": ["uml/ptc-18-01-01.yaml#/1/2/20/11/24/6", "uml/ptc-18-01-01.yaml#/1/2/20/14/15/6"]},
+    {"code": "DUPLICATE_ID", "document": "uml/ptc-18-01-01.yaml", "xmiId": "State-isConsistentWith-redefiningElement",
+    "candidateKeys": ["uml/ptc-18-01-01.yaml#/1/2/20/11/24/7", "uml/ptc-18-01-01.yaml#/1/2/20/14/15/7"]},
+    {"code": "EXPLICIT_RULE", "ruleId": "uml-root-nsprefix", "sourceKey": "uml/ptc-18-01-01.yaml#/1/3",
+    "targetKey": "uml/ptc-18-01-01.yaml#/1/2"}], "errors": []}
+
+    '
+  stderr: ''
+- argv:
+  - /Users/steamtoad/dev/usecase-forge/tmp/adopt/venv/bin/inventory-uml-metamodel-constructs
+  cwd: /Users/steamtoad/dev/usecase-forge/tmp/adopt
+  exitCode: 0
+  stdout: '{"status": "PASS", "stage": "complete", "outputDir": "/Users/steamtoad/dev/usecase-forge/tmp/adopt/venv/inventory/omg/uml/2.5.1/metamodel",
+    "graphSha256": "a04d2a1c037be129b3808d45211e3e2e6c9a45d5657695c29528a04cf9846b8c",
+    "statisticsSha256": "c6f0799e633704c6733581c5f246f968c1bf90e1f5aa5ad78466ea760ed040d6",
+    "errors": [], "totals": {"nodes": 14004, "attributes": 30367, "texts": 1709, "containments":
+    13997, "elements": 7997, "references": 7590}}
+
+    '
+  stderr: ''
+installedExplicit:
+- argv:
+  - /Users/steamtoad/dev/usecase-forge/tmp/adopt/venv/bin/resolve-uml-metamodel-references
+  - --config
+  - /Users/steamtoad/dev/usecase-forge/tmp/adopt/candidate/utils/resolve_uml_metamodel_references/uml-2.5.1.yaml
+  - --output-dir
+  - /Users/steamtoad/dev/usecase-forge/tmp/adopt/candidate/resolved/omg/uml/2.5.1/metamodel
+  cwd: /Users/steamtoad/dev/usecase-forge/tmp/adopt
+  exitCode: 0
+  stdout: '{"status": "PASS", "stage": "complete", "output": "/Users/steamtoad/dev/usecase-forge/tmp/adopt/candidate/resolved/omg/uml/2.5.1/metamodel/references.yaml",
+    "outputSha256": "a04d2a1c037be129b3808d45211e3e2e6c9a45d5657695c29528a04cf9846b8c",
+    "summary": {"documents": 7, "elements": 7997, "references": 7590, "duplicateGroups":
+    8, "byMethod": {"LOCAL": 7176, "OPERATION_SCOPE": 10, "URI_MAP": 403, "EXPLICIT_RULE":
+    1}}, "typeRuleCounts": {"profile-class-to-uml": 34, "primitive-type-to-local":
+    94}, "warnings": [{"code": "DUPLICATE_ID", "document": "uml/ptc-18-01-01.yaml",
+    "xmiId": "State-isConsistentWith", "candidateKeys": ["uml/ptc-18-01-01.yaml#/1/2/20/11/24",
+    "uml/ptc-18-01-01.yaml#/1/2/20/14/15"]}, {"code": "DUPLICATE_ID", "document":
+    "uml/ptc-18-01-01.yaml", "xmiId": "State-isConsistentWith-_ownedComment.0", "candidateKeys":
+    ["uml/ptc-18-01-01.yaml#/1/2/20/11/24/3", "uml/ptc-18-01-01.yaml#/1/2/20/14/15/3"]},
+    {"code": "DUPLICATE_ID", "document": "uml/ptc-18-01-01.yaml", "xmiId": "State-isConsistentWith-spec",
+    "candidateKeys": ["uml/ptc-18-01-01.yaml#/1/2/20/11/24/4", "uml/ptc-18-01-01.yaml#/1/2/20/14/15/5"]},
+    {"code": "DUPLICATE_ID", "document": "uml/ptc-18-01-01.yaml", "xmiId": "State-isConsistentWith-spec-_specification",
+    "candidateKeys": ["uml/ptc-18-01-01.yaml#/1/2/20/11/24/4/2", "uml/ptc-18-01-01.yaml#/1/2/20/14/15/5/2"]},
+    {"code": "DUPLICATE_ID", "document": "uml/ptc-18-01-01.yaml", "xmiId": "State-isConsistentWith-pre",
+    "candidateKeys": ["uml/ptc-18-01-01.yaml#/1/2/20/11/24/5", "uml/ptc-18-01-01.yaml#/1/2/20/14/15/4"]},
+    {"code": "DUPLICATE_ID", "document": "uml/ptc-18-01-01.yaml", "xmiId": "State-isConsistentWith-pre-_specification",
+    "candidateKeys": ["uml/ptc-18-01-01.yaml#/1/2/20/11/24/5/2", "uml/ptc-18-01-01.yaml#/1/2/20/14/15/4/2"]},
+    {"code": "DUPLICATE_ID", "document": "uml/ptc-18-01-01.yaml", "xmiId": "State-isConsistentWith-result",
+    "candidateKeys": ["uml/ptc-18-01-01.yaml#/1/2/20/11/24/6", "uml/ptc-18-01-01.yaml#/1/2/20/14/15/6"]},
+    {"code": "DUPLICATE_ID", "document": "uml/ptc-18-01-01.yaml", "xmiId": "State-isConsistentWith-redefiningElement",
+    "candidateKeys": ["uml/ptc-18-01-01.yaml#/1/2/20/11/24/7", "uml/ptc-18-01-01.yaml#/1/2/20/14/15/7"]},
+    {"code": "EXPLICIT_RULE", "ruleId": "uml-root-nsprefix", "sourceKey": "uml/ptc-18-01-01.yaml#/1/3",
+    "targetKey": "uml/ptc-18-01-01.yaml#/1/2"}], "errors": []}
+
+    '
+  stderr: ''
+- argv:
+  - /Users/steamtoad/dev/usecase-forge/tmp/adopt/venv/bin/inventory-uml-metamodel-constructs
+  cwd: /Users/steamtoad/dev/usecase-forge/tmp/adopt
+  exitCode: 0
+  stdout: '{"status": "PASS", "stage": "complete", "outputDir": "/Users/steamtoad/dev/usecase-forge/tmp/adopt/candidate/inventory/omg/uml/2.5.1/metamodel",
+    "graphSha256": "a04d2a1c037be129b3808d45211e3e2e6c9a45d5657695c29528a04cf9846b8c",
+    "statisticsSha256": "c6f0799e633704c6733581c5f246f968c1bf90e1f5aa5ad78466ea760ed040d6",
+    "errors": [], "totals": {"nodes": 14004, "attributes": 30367, "texts": 1709, "containments":
+    13997, "elements": 7997, "references": 7590}}
+
+    '
+  stderr: ''
