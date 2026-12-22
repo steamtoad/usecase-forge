@@ -1,0 +1,169 @@
+--- a/utils/import_uml_metamodel/README.md
++++ b/utils/import_uml_metamodel/README.md
+@@ -11,12 +11,12 @@
+ python3 utils/import_uml_metamodel/import_uml_metamodel.py
+ ```
+ 
+-Без аргументов скрипт выбирает `external/uml_2.5.1/metamodel` и `import/uml_2.5.1/metamodel` относительно своей копии проекта. Явные относительные пути отсчитываются от рабочей директории. Примеры:
++Без аргументов скрипт выбирает `external/omg/uml/2.5.1/metamodel` и `import/omg/uml/2.5.1/metamodel` относительно своей копии проекта. Явные относительные пути отсчитываются от рабочей директории. Примеры:
+ 
+ ```sh
+-python3 utils/import_uml_metamodel/import_uml_metamodel.py --input-dir external/uml_2.6/metamodel
+-python3 utils/import_uml_metamodel/import_uml_metamodel.py --output-dir import/bpmn_2.0/schema
+-python3 utils/import_uml_metamodel/import_uml_metamodel.py --input-dir external/uml_2.5.1/metamodel --output-dir /tmp/uml-test/import/uml_2.5.1/metamodel
++python3 utils/import_uml_metamodel/import_uml_metamodel.py --input-dir external/omg/dd/1.1/metamodel
++python3 utils/import_uml_metamodel/import_uml_metamodel.py --output-dir import/omg/dd/1.1/metamodel
++python3 utils/import_uml_metamodel/import_uml_metamodel.py --input-dir external/omg/uml/2.5.1/metamodel --output-dir /tmp/uml-test/import/omg/uml/2.5.1/metamodel
+ ```
+ 
+ Один аргумент заменяет первый целый компонент входного или выходного корня на парный. Для путей проекта поиск начинается внутри проекта. При двух аргументах предпочтительна единственная позиция замены корня. Иначе префиксы могут различаться, а все компоненты после соответствующих корней должны совпасть, включая регистр. Имена корней определяют первые компоненты штатной пары.
+--- a/utils/import_uml_metamodel/tests/test_dd_import.py
++++ b/utils/import_uml_metamodel/tests/test_dd_import.py
+@@ -11,9 +11,9 @@
+ from test_paths import Isolated, UTILS, snapshot
+ 
+ 
+-DD_INPUT = Path("external/uml_2.5.1/dd_1.1")
+-DD_OUTPUT = Path("import/uml_2.5.1/dd_1.1")
+-UML_OUTPUT = Path("import/uml_2.5.1/metamodel")
++DD_INPUT = Path("external/omg/dd/1.1/metamodel")
++DD_OUTPUT = Path("import/omg/dd/1.1/metamodel")
++UML_OUTPUT = Path("import/omg/uml/2.5.1/metamodel")
+ MANIFEST = ".import-manifest.json"
+ # Per source document: number of XMI IDs and href attributes.
+ COUNTS = {"DC.xml": (91, 12), "DG.xml": (423, 79), "DI.xml": (77, 10)}
+--- a/utils/import_uml_metamodel/tests/test_paths.py
++++ b/utils/import_uml_metamodel/tests/test_paths.py
+@@ -50,6 +50,19 @@
+ 
+ 
+ class Paths(Isolated):
++    def test_missing_stock_input_with_legacy_copy(self):
++        script = self.copied_tool()
++        project = script.parents[2]
++        legacy = project / "external/uml_2.5.1/metamodel"
++        legacy.mkdir(parents=True)
++        (legacy / "model.xml").write_text("<model/>")
++
++        report = self.cli(script=script, good=False)
++
++        self.assertEqual(report["input"], str(project / "external/omg/uml/2.5.1/metamodel"))
++        self.assertEqual(report["status"], "FAIL")
++        self.assertFalse((project / "import").exists())
++
+     def test_relocated_entry_point(self):
+         from hashlib import sha256
+         from jsonschema import Draft202012Validator
+@@ -59,8 +72,8 @@
+         script = self.copied_tool()
+         entry = Path("utils/import_uml_metamodel/import_uml_metamodel.py")
+         self.assertEqual(script, project / entry)
+-        src = project / "external/uml_2.5.1/metamodel"
+-        out = project / "import/uml_2.5.1/metamodel"
++        src = project / "external/omg/uml/2.5.1/metamodel"
++        out = project / "import/omg/uml/2.5.1/metamodel"
+         src.mkdir(parents=True)
+         xml = src / "model.xml"
+         xml.write_bytes(b'<model name="example"><leaf>text</leaf></model>')
+--- a/utils/import_uml_metamodel/uml_paths.py
++++ b/utils/import_uml_metamodel/uml_paths.py
+@@ -9,8 +9,8 @@
+ import uuid
+ from pathlib import Path
+ 
+-DEFAULT_INPUT = Path("external/uml_2.5.1/metamodel")
+-DEFAULT_OUTPUT = Path("import/uml_2.5.1/metamodel")
++DEFAULT_INPUT = Path("external/omg/uml/2.5.1/metamodel")
++DEFAULT_OUTPUT = Path("import/omg/uml/2.5.1/metamodel")
+ PROJECT = Path(__file__).resolve().parents[2]
+ MANIFEST = ".import-manifest.json"
+ WORK = ".import-work"
+--- a/utils/inventory_uml_metamodel_constructs/README.md
++++ b/utils/inventory_uml_metamodel_constructs/README.md
+@@ -1,6 +1,8 @@
+ # Инвентаризация метамодели UML
+ 
+ В среде Python 3.10+ установите проект командой `python -m pip install .`. Wheel устанавливает команду `inventory-uml-metamodel-constructs`, валидатор манифеста и профиль UML/DD. Установленная команда работает из любой папки с локальными входами, в том числе без сети.
++
++Штатный граф объединяет `import/omg/uml/2.5.1/metamodel` и `import/omg/dd/1.1/metamodel`. Для `resolved/omg/uml/2.5.1/metamodel/references.yaml` результат публикуется в `inventory/omg/uml/2.5.1/metamodel/`.
+ 
+ ## Запуск
+ 
+--- a/utils/inventory_uml_metamodel_constructs/tests/test_stock_inventory.py
++++ b/utils/inventory_uml_metamodel_constructs/tests/test_stock_inventory.py
+@@ -55,8 +55,8 @@
+             out = root / "inventory/version"
+             accepted = accept(release.returncode, release.stdout, out, graph)
+             supply = {
+-                k: root / "import/uml_2.5.1" / d
+-                for k, d in (("dd", "dd_1.1"), ("uml", "metamodel"))
++                "uml": root / "import/omg/uml/2.5.1/metamodel",
++                "dd": root / "import/omg/dd/1.1/metamodel",
+             }
+             self.assertEqual(
+                 verify_stock(accepted, graph, supply),
+--- a/utils/resolve_uml_metamodel_references/README.md
++++ b/utils/resolve_uml_metamodel_references/README.md
+@@ -11,7 +11,7 @@
+ 
+ Относительные аргументы командной строки отсчитываются от рабочей папки процесса. Пути внутри правил отсчитываются от физического каталога файла правил, в том числе при открытии через символическую ссылку. При переносе правил перенесите входы с тем же относительным расположением или обновите пути. Каждая запись `sets` задаёт независимую пару `xmlDir` и `yamlDir`. Повтор пары физических каталогов запрещён. Один общий каталог у разных пар допустим. URI документов задаются через `bindings`. Загрузка из сети отсутствует.
+ 
+-Явный каталог CLI имеет приоритет над `outputDir`. Для вычисления зеркала используется `yamlDir` комплекта `uml`, а при единственном комплекте — его собственный `yamlDir`. Первый целый компонент `import` заменяется на `resolved` до привязки пути к папке правил. Штатный общий результат UML и DD находится в `resolved/uml_2.5.1/metamodel/references.yaml`. Команда создаёт недостающие каталоги.
++Явный каталог CLI имеет приоритет над `outputDir`. Для вычисления зеркала используется `yamlDir` комплекта `uml`, а при единственном комплекте — его собственный `yamlDir`. Первый целый компонент `import` заменяется на `resolved` до привязки пути к папке правил. Штатный общий результат UML и DD находится в `resolved/omg/uml/2.5.1/metamodel/references.yaml`. Команда создаёт недостающие каталоги.
+ 
+ ## Что содержится в графе версии 1
+ 
+--- a/utils/resolve_uml_metamodel_references/tests/test_stock.py
++++ b/utils/resolve_uml_metamodel_references/tests/test_stock.py
+@@ -58,7 +58,7 @@
+         cls.config = cls.root / "utils/resolve_uml_metamodel_references" / STOCK.name
+         cls.config.parent.mkdir(parents=True)
+         shutil.copyfile(STOCK, cls.config)
+-        cls.out = cls.root / "resolved/uml_2.5.1/metamodel/references.yaml"
++        cls.out = cls.root / "resolved/omg/uml/2.5.1/metamodel/references.yaml"
+         cls.run_a = subprocess.run(
+             [PUBLIC, "--config", cls.config], capture_output=True, check=True
+         )
+@@ -598,13 +598,13 @@
+         run_a = subprocess.run(
+             [PUBLIC, "--config", cfg], capture_output=True, check=True
+         )
+-        p = base / "resolved/uml_2.5.1/metamodel/references.yaml"
++        p = base / "resolved/omg/uml/2.5.1/metamodel/references.yaml"
+         self.assertEqual(p.read_bytes(), self.data)
+         saved = base / "saved.json"
+         saved.write_bytes(run_a.stdout)
+         for data in (run_a.stdout, saved.read_bytes()):
+             accept(run_a.returncode, data, p, cfg, cfg.parent)
+-        x = base / "external/uml_2.5.1/metamodel/ptc-18-01-01.xml"
++        x = base / "external/omg/uml/2.5.1/metamodel/ptc-18-01-01.xml"
+         changed, n = re.subn(
+             rb'(xmi:id="Extend-extensionLocation-_upperValue"\s+value=")\*(")',
+             rb"\g<1>2\2",
+@@ -626,7 +626,7 @@
+             with self.assertRaises(ValueError):
+                 accept(0, data, p, cfg, cfg.parent)
+         run = subprocess.run([PUBLIC, "--config", cfg], capture_output=True, check=True)
+-        p = base / "resolved/uml_2.5.1/metamodel/references.yaml"
++        p = base / "resolved/omg/uml/2.5.1/metamodel/references.yaml"
+         actual, _, streams = accept(run.returncode, run.stdout, p, cfg, cfg.parent)
+         g = load(actual)
+         self.assertEqual(
+--- a/utils/resolve_uml_metamodel_references/uml-2.5.1.yaml
++++ b/utils/resolve_uml_metamodel_references/uml-2.5.1.yaml
+@@ -2,11 +2,11 @@
+ profile: uml-dd-v1
+ sets:
+   uml:
+-    xmlDir: ../../external/uml_2.5.1/metamodel
+-    yamlDir: ../../import/uml_2.5.1/metamodel
++    xmlDir: ../../external/omg/uml/2.5.1/metamodel
++    yamlDir: ../../import/omg/uml/2.5.1/metamodel
+   dd:
+-    xmlDir: ../../external/uml_2.5.1/dd_1.1
+-    yamlDir: ../../import/uml_2.5.1/dd_1.1
++    xmlDir: ../../external/omg/dd/1.1/metamodel
++    yamlDir: ../../import/omg/dd/1.1/metamodel
+ bindings:
+   - uri: http://www.omg.org/spec/UML/20161101/UML.xmi
+     document: uml/ptc-18-01-01.yaml

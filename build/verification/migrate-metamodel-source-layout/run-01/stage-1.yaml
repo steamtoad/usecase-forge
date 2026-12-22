@@ -1,0 +1,7 @@
+candidate: /Users/steamtoad/dev/usecase-forge/tmp/layout-check/candidate
+predecessor: stage-0.yaml
+mapSha256: dcc8a5d5df8a9b34b92a6f67b50dd88eea27a6861a4e5936b77420faf3c4e647
+caseCollision: /Users/steamtoad/dev/usecase-forge/tmp/layout-check/path-probe/file
+redirect: /Users/steamtoad/dev/usecase-forge/tmp/layout-check/path-probe/redirect/data
+sourceVerified: true
+decision: PASS

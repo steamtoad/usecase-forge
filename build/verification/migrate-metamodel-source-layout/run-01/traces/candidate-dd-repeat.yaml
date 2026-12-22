@@ -1,0 +1,14 @@
+call: 8c6f595b0c8d4f6ea2058e33211c90cf
+events:
+- - os.rename
+  - .import-manifest.json
+  - previous.json
+  - 4
+  - 6
+- - os.rename
+  - .import-manifest.json
+  - .import-manifest.json
+  - 6
+  - 4
+referenceAccesses: []
+guardSha256: 284a8d8b0f614f4bb57755a1cc92340139c57d7e18f426fb6b45147287a1c763

@@ -1,0 +1,229 @@
+attempt: run-01
+label: readme-literal-pair
+call: 45216febd5b546508aceb31cdae24c49
+pid: 45258
+argv:
+- python3
+- utils/import_uml_metamodel/import_uml_metamodel.py
+- --input-dir
+- external/omg/uml/2.5.1/metamodel
+- --output-dir
+- /tmp/uml-test/import/omg/uml/2.5.1/metamodel
+cwd: /Users/steamtoad/dev/usecase-forge/tmp/layout-check/suite-project
+environment:
+  PATH: /Users/steamtoad/dev/usecase-forge/tmp/layout-check/source-venv/bin:/usr/bin:/bin
+  PYTHONDONTWRITEBYTECODE: '1'
+  LANG: en_US.UTF-8
+  TMPDIR: /Users/steamtoad/dev/usecase-forge/tmp/layout-check/scratch
+python: 3.13.18 (main, Oct 25 2026, 18:31:23) [Clang 21.0.0 (clang-2100.3.34.2)]
+versions:
+  jsonschema: 4.25.1
+  PyYAML: 6.0.3
+stdin: null
+exitCode: 0
+stdout: '{"input": "/Users/steamtoad/dev/usecase-forge/tmp/layout-check/suite-project/external/omg/uml/2.5.1/metamodel", "output":
+  "/private/tmp/uml-test/import/omg/uml/2.5.1/metamodel", "stage": "complete", "files": [{"xml": "ptc-18-01-01.xml", "yaml":
+  "ptc-18-01-01.yaml", "verify": "PASS", "publish": "CREATED", "warnings": [{"id": "State-isConsistentWith", "xmlCount": 2,
+  "xml": [["/1/2/20/11/24", "xmi:id", "UML/StateMachines/State/isConsistentWith"], ["/1/2/20/14/15", "xmi:id", "UML/StateMachines/Vertex/isConsistentWith"]],
+  "yamlCount": 2, "yaml": [["/1/2/20/11/24", "xmi:id", "UML/StateMachines/State/isConsistentWith"], ["/1/2/20/14/15", "xmi:id",
+  "UML/StateMachines/Vertex/isConsistentWith"]]}, {"id": "State-isConsistentWith-_ownedComment.0", "xmlCount": 2, "xml": [["/1/2/20/11/24/3",
+  "xmi:id", "UML/StateMachines/State/isConsistentWith"], ["/1/2/20/14/15/3", "xmi:id", "UML/StateMachines/Vertex/isConsistentWith"]],
+  "yamlCount": 2, "yaml": [["/1/2/20/11/24/3", "xmi:id", "UML/StateMachines/State/isConsistentWith"], ["/1/2/20/14/15/3",
+  "xmi:id", "UML/StateMachines/Vertex/isConsistentWith"]]}, {"id": "State-isConsistentWith-spec", "xmlCount": 2, "xml": [["/1/2/20/11/24/4",
+  "xmi:id", "UML/StateMachines/State/isConsistentWith/spec"], ["/1/2/20/14/15/5", "xmi:id", "UML/StateMachines/Vertex/isConsistentWith/spec"]],
+  "yamlCount": 2, "yaml": [["/1/2/20/11/24/4", "xmi:id", "UML/StateMachines/State/isConsistentWith/spec"], ["/1/2/20/14/15/5",
+  "xmi:id", "UML/StateMachines/Vertex/isConsistentWith/spec"]]}, {"id": "State-isConsistentWith-spec-_specification", "xmlCount":
+  2, "xml": [["/1/2/20/11/24/4/2", "xmi:id", "UML/StateMachines/State/isConsistentWith/spec"], ["/1/2/20/14/15/5/2", "xmi:id",
+  "UML/StateMachines/Vertex/isConsistentWith/spec"]], "yamlCount": 2, "yaml": [["/1/2/20/11/24/4/2", "xmi:id", "UML/StateMachines/State/isConsistentWith/spec"],
+  ["/1/2/20/14/15/5/2", "xmi:id", "UML/StateMachines/Vertex/isConsistentWith/spec"]]}, {"id": "State-isConsistentWith-pre",
+  "xmlCount": 2, "xml": [["/1/2/20/11/24/5", "xmi:id", "UML/StateMachines/State/isConsistentWith/pre"], ["/1/2/20/14/15/4",
+  "xmi:id", "UML/StateMachines/Vertex/isConsistentWith/pre"]], "yamlCount": 2, "yaml": [["/1/2/20/11/24/5", "xmi:id", "UML/StateMachines/State/isConsistentWith/pre"],
+  ["/1/2/20/14/15/4", "xmi:id", "UML/StateMachines/Vertex/isConsistentWith/pre"]]}, {"id": "State-isConsistentWith-pre-_specification",
+  "xmlCount": 2, "xml": [["/1/2/20/11/24/5/2", "xmi:id", "UML/StateMachines/State/isConsistentWith/pre"], ["/1/2/20/14/15/4/2",
+  "xmi:id", "UML/StateMachines/Vertex/isConsistentWith/pre"]], "yamlCount": 2, "yaml": [["/1/2/20/11/24/5/2", "xmi:id", "UML/StateMachines/State/isConsistentWith/pre"],
+  ["/1/2/20/14/15/4/2", "xmi:id", "UML/StateMachines/Vertex/isConsistentWith/pre"]]}, {"id": "State-isConsistentWith-result",
+  "xmlCount": 2, "xml": [["/1/2/20/11/24/6", "xmi:id", "UML/StateMachines/State/isConsistentWith/result"], ["/1/2/20/14/15/6",
+  "xmi:id", "UML/StateMachines/Vertex/isConsistentWith/result"]], "yamlCount": 2, "yaml": [["/1/2/20/11/24/6", "xmi:id", "UML/StateMachines/State/isConsistentWith/result"],
+  ["/1/2/20/14/15/6", "xmi:id", "UML/StateMachines/Vertex/isConsistentWith/result"]]}, {"id": "State-isConsistentWith-redefiningElement",
+  "xmlCount": 2, "xml": [["/1/2/20/11/24/7", "xmi:id", "UML/StateMachines/State/isConsistentWith/redefiningElement"], ["/1/2/20/14/15/7",
+  "xmi:id", "UML/StateMachines/Vertex/isConsistentWith/redefiningElement"]], "yamlCount": 2, "yaml": [["/1/2/20/11/24/7",
+  "xmi:id", "UML/StateMachines/State/isConsistentWith/redefiningElement"], ["/1/2/20/14/15/7", "xmi:id", "UML/StateMachines/Vertex/isConsistentWith/redefiningElement"]]}],
+  "warningCount": 8}, {"xml": "ptc-18-01-02.xml", "yaml": "ptc-18-01-02.yaml", "verify": "PASS", "publish": "CREATED", "warnings":
+  [], "warningCount": 0}, {"xml": "ptc-18-01-03.xml", "yaml": "ptc-18-01-03.yaml", "verify": "PASS", "publish": "CREATED",
+  "warnings": [], "warningCount": 0}, {"xml": "ptc-18-01-04.xml", "yaml": "ptc-18-01-04.yaml", "verify": "PASS", "publish":
+  "CREATED", "warnings": [], "warningCount": 0}], "errors": [], "manifest": "PUBLISHED", "documents": 4, "warnings": 8, "errorCount":
+  0, "status": "PASS"}
+
+  '
+report:
+  input: /Users/steamtoad/dev/usecase-forge/tmp/layout-check/suite-project/external/omg/uml/2.5.1/metamodel
+  output: /private/tmp/uml-test/import/omg/uml/2.5.1/metamodel
+  stage: complete
+  files:
+  - xml: ptc-18-01-01.xml
+    yaml: ptc-18-01-01.yaml
+    verify: PASS
+    publish: CREATED
+    warnings:
+    - id: State-isConsistentWith
+      xmlCount: 2
+      xml:
+      - - /1/2/20/11/24
+        - xmi:id
+        - UML/StateMachines/State/isConsistentWith
+      - - /1/2/20/14/15
+        - xmi:id
+        - UML/StateMachines/Vertex/isConsistentWith
+      yamlCount: 2
+      yaml:
+      - - /1/2/20/11/24
+        - xmi:id
+        - UML/StateMachines/State/isConsistentWith
+      - - /1/2/20/14/15
+        - xmi:id
+        - UML/StateMachines/Vertex/isConsistentWith
+    - id: State-isConsistentWith-_ownedComment.0
+      xmlCount: 2
+      xml:
+      - - /1/2/20/11/24/3
+        - xmi:id
+        - UML/StateMachines/State/isConsistentWith
+      - - /1/2/20/14/15/3
+        - xmi:id
+        - UML/StateMachines/Vertex/isConsistentWith
+      yamlCount: 2
+      yaml:
+      - - /1/2/20/11/24/3
+        - xmi:id
+        - UML/StateMachines/State/isConsistentWith
+      - - /1/2/20/14/15/3
+        - xmi:id
+        - UML/StateMachines/Vertex/isConsistentWith
+    - id: State-isConsistentWith-spec
+      xmlCount: 2
+      xml:
+      - - /1/2/20/11/24/4
+        - xmi:id
+        - UML/StateMachines/State/isConsistentWith/spec
+      - - /1/2/20/14/15/5
+        - xmi:id
+        - UML/StateMachines/Vertex/isConsistentWith/spec
+      yamlCount: 2
+      yaml:
+      - - /1/2/20/11/24/4
+        - xmi:id
+        - UML/StateMachines/State/isConsistentWith/spec
+      - - /1/2/20/14/15/5
+        - xmi:id
+        - UML/StateMachines/Vertex/isConsistentWith/spec
+    - id: State-isConsistentWith-spec-_specification
+      xmlCount: 2
+      xml:
+      - - /1/2/20/11/24/4/2
+        - xmi:id
+        - UML/StateMachines/State/isConsistentWith/spec
+      - - /1/2/20/14/15/5/2
+        - xmi:id
+        - UML/StateMachines/Vertex/isConsistentWith/spec
+      yamlCount: 2
+      yaml:
+      - - /1/2/20/11/24/4/2
+        - xmi:id
+        - UML/StateMachines/State/isConsistentWith/spec
+      - - /1/2/20/14/15/5/2
+        - xmi:id
+        - UML/StateMachines/Vertex/isConsistentWith/spec
+    - id: State-isConsistentWith-pre
+      xmlCount: 2
+      xml:
+      - - /1/2/20/11/24/5
+        - xmi:id
+        - UML/StateMachines/State/isConsistentWith/pre
+      - - /1/2/20/14/15/4
+        - xmi:id
+        - UML/StateMachines/Vertex/isConsistentWith/pre
+      yamlCount: 2
+      yaml:
+      - - /1/2/20/11/24/5
+        - xmi:id
+        - UML/StateMachines/State/isConsistentWith/pre
+      - - /1/2/20/14/15/4
+        - xmi:id
+        - UML/StateMachines/Vertex/isConsistentWith/pre
+    - id: State-isConsistentWith-pre-_specification
+      xmlCount: 2
+      xml:
+      - - /1/2/20/11/24/5/2
+        - xmi:id
+        - UML/StateMachines/State/isConsistentWith/pre
+      - - /1/2/20/14/15/4/2
+        - xmi:id
+        - UML/StateMachines/Vertex/isConsistentWith/pre
+      yamlCount: 2
+      yaml:
+      - - /1/2/20/11/24/5/2
+        - xmi:id
+        - UML/StateMachines/State/isConsistentWith/pre
+      - - /1/2/20/14/15/4/2
+        - xmi:id
+        - UML/StateMachines/Vertex/isConsistentWith/pre
+    - id: State-isConsistentWith-result
+      xmlCount: 2
+      xml:
+      - - /1/2/20/11/24/6
+        - xmi:id
+        - UML/StateMachines/State/isConsistentWith/result
+      - - /1/2/20/14/15/6
+        - xmi:id
+        - UML/StateMachines/Vertex/isConsistentWith/result
+      yamlCount: 2
+      yaml:
+      - - /1/2/20/11/24/6
+        - xmi:id
+        - UML/StateMachines/State/isConsistentWith/result
+      - - /1/2/20/14/15/6
+        - xmi:id
+        - UML/StateMachines/Vertex/isConsistentWith/result
+    - id: State-isConsistentWith-redefiningElement
+      xmlCount: 2
+      xml:
+      - - /1/2/20/11/24/7
+        - xmi:id
+        - UML/StateMachines/State/isConsistentWith/redefiningElement
+      - - /1/2/20/14/15/7
+        - xmi:id
+        - UML/StateMachines/Vertex/isConsistentWith/redefiningElement
+      yamlCount: 2
+      yaml:
+      - - /1/2/20/11/24/7
+        - xmi:id
+        - UML/StateMachines/State/isConsistentWith/redefiningElement
+      - - /1/2/20/14/15/7
+        - xmi:id
+        - UML/StateMachines/Vertex/isConsistentWith/redefiningElement
+    warningCount: 8
+  - xml: ptc-18-01-02.xml
+    yaml: ptc-18-01-02.yaml
+    verify: PASS
+    publish: CREATED
+    warnings: []
+    warningCount: 0
+  - xml: ptc-18-01-03.xml
+    yaml: ptc-18-01-03.yaml
+    verify: PASS
+    publish: CREATED
+    warnings: []
+    warningCount: 0
+  - xml: ptc-18-01-04.xml
+    yaml: ptc-18-01-04.yaml
+    verify: PASS
+    publish: CREATED
+    warnings: []
+    warningCount: 0
+  errors: []
+  manifest: PUBLISHED
+  documents: 4
+  warnings: 8
+  errorCount: 0
+  status: PASS
+stderr: ''

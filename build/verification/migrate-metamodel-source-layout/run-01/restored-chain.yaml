@@ -1,0 +1,100 @@
+root: /Users/steamtoad/dev/usecase-forge/tmp/layout-check/restored-replay
+imports:
+- 2f792db8bc8148aa85a0a671de1a57b5
+- 05a098c367354a4c81093b294ddbbda6
+graph: 197a833d6c1346ea9b4d427037674d0a
+inventory: 3de27f31961c4be882fe989c0664260c
+inputs:
+- set: dd
+  manifestSha256: 25e9a3d4a7d05489f939de98bdabbb86a5f96994cfa3dcb4afc141ff8826727c
+- set: uml
+  manifestSha256: 8aa7fd1781f381de1d5819a8abc4b9231327ef23058133b2c130641cb0b36d46
+documents:
+- document: dd/DC.yaml
+  xml: DC.xml
+  yaml: DC.yaml
+  xmlSha256: e6fc3b4aed32e8a9b07a4188c14f693fa3e52b01e25619d7741d3fcda7459066
+  yamlSha256: 047c033a1e42bc07d1177fb2206f54e999e0d5b804d950d520e923ea44f1f5f6
+- document: dd/DG.yaml
+  xml: DG.xml
+  yaml: DG.yaml
+  xmlSha256: 4468bb4e733dd2d184cffbf9dc88b1779535291492abb447d6f1b6c1bc547551
+  yamlSha256: 1764fb698399fa04596770bda2ad0e5cb449d19fb0847507d8dfd53e6083e0b6
+- document: dd/DI.yaml
+  xml: DI.xml
+  yaml: DI.yaml
+  xmlSha256: f421d673d13fcde22781b2f12a8887af98cf5970b9b910aca13d8b20f27812d4
+  yamlSha256: 19e764bd7d6fa224912d1e734e6674f249cac9e99a58fc91e8cfa4fb0e5ac3cb
+- document: uml/ptc-18-01-01.yaml
+  xml: ptc-18-01-01.xml
+  yaml: ptc-18-01-01.yaml
+  xmlSha256: e8166c91f51b8a0c015a90101b83d2249d03252e9f9a500a6511654347804f21
+  yamlSha256: be2fd5f51043e33ae2cd79b98fd4fd1db6d289c05920e9da4e46b02b5a36d392
+- document: uml/ptc-18-01-02.yaml
+  xml: ptc-18-01-02.xml
+  yaml: ptc-18-01-02.yaml
+  xmlSha256: 62d12217fcd26037fc917709e2a896600af574efd6412c110e2a711395a69849
+  yamlSha256: 4f99c87b1e252316b4bb732398be7afffa23720bb9bf05fc19aa865f766bc450
+- document: uml/ptc-18-01-03.yaml
+  xml: ptc-18-01-03.xml
+  yaml: ptc-18-01-03.yaml
+  xmlSha256: b505ebdee791f857da838b5be3394ebd9a857fd044a89625cb71f56badb867bc
+  yamlSha256: a82c73d9e80444a21ae16a1f452e73f06a39c05b26fb4457f5a4a921be4eaf55
+- document: uml/ptc-18-01-04.yaml
+  xml: ptc-18-01-04.xml
+  yaml: ptc-18-01-04.yaml
+  xmlSha256: 5ac8d9414ccfdbca156fc33aeb45b5a36502c33fea391a0fa8bf7b8b1529124c
+  yamlSha256: 620391f6978ce71160e55169649548463787969c1796af7c9799db996cb14b34
+configSha256: 74c3087a5641044dfa3446842dd1bcb514922344e15eb33df219809274077ae3
+graphSha256: 27ebf97693241730f787b2b6d613b6fe0fafa1233c73c9fe54827d7239c5dc97
+files:
+  constructs.yaml: a0fd861647d5c5da5f317fdbf1c414cfa7481e81e794c9a5f0b2d63f25ec9efa
+  attributes.yaml: d97b144cf181d4bddff6d00f5750799d437991a4859c3f010c5ad02ad7686d43
+  containment.yaml: 5c7b3a70e82f613f15c7a53f497426d528793e0e69ded7efcc8609081f3d5ad3
+  relationships.yaml: 69981d38dbc9a3c94aa8cbd977322ba732bf21b52f4b723cfc5ca340dacf9bdd
+  examples.yaml: 5a00b797c6e4e80cd2aad964d5f7a75b631db3890d0e90c0a1f683575fb82f5a
+statisticsSha256: 766da4038d544b84539106dc7568959eb57feb2905b066f06532e751785ff15a
+totals:
+  nodes: 14004
+  attributes: 30367
+  texts: 1709
+  containments: 13997
+  elements: 7997
+  references: 7590
+coverage:
+  nodes:
+    expected: 14004
+    accounted: 14004
+    missing: 0
+    extra: 0
+    duplicates: 0
+  attributes:
+    expected: 30367
+    accounted: 30367
+    missing: 0
+    extra: 0
+    duplicates: 0
+  texts:
+    expected: 1709
+    accounted: 1709
+    missing: 0
+    extra: 0
+    duplicates: 0
+  containments:
+    expected: 13997
+    accounted: 13997
+    missing: 0
+    extra: 0
+    duplicates: 0
+  elements:
+    expected: 7997
+    accounted: 7997
+    missing: 0
+    extra: 0
+    duplicates: 0
+  references:
+    expected: 7590
+    accounted: 7590
+    missing: 0
+    extra: 0
+    duplicates: 0

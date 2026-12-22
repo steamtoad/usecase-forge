@@ -1,0 +1,113 @@
+attempt: run-01
+mode: explicit
+call: 20dbff1b7c2e4212a1d47a450e758c14
+pid: 44539
+producer: null
+argv:
+- /private/tmp/forge-layout-wheel-r7xgydsc/env/bin/resolve-uml-metamodel-references
+- --config
+- /private/tmp/forge-layout-wheel-r7xgydsc/explicit/utils/resolve_uml_metamodel_references/uml-2.5.1.yaml
+- --output-dir
+- /private/tmp/forge-layout-wheel-r7xgydsc/chosen-graph
+cwd: /private/tmp/forge-layout-wheel-r7xgydsc/work
+environment:
+  LANG: en_US.UTF-8
+  PATH: /private/tmp/forge-layout-wheel-r7xgydsc/env/bin:/usr/bin:/bin
+  PYTHONDONTWRITEBYTECODE: '1'
+python: 3.13.18 (main, Oct 25 2026, 18:31:23) [Clang 21.0.0 (clang-2100.3.34.2)]
+versions: wheel-install.yaml
+stdin: null
+stdout: '{"status": "PASS", "stage": "complete", "output": "/private/tmp/forge-layout-wheel-r7xgydsc/chosen-graph/references.yaml",
+  "outputSha256": "a04d2a1c037be129b3808d45211e3e2e6c9a45d5657695c29528a04cf9846b8c", "summary": {"documents": 7, "elements":
+  7997, "references": 7590, "duplicateGroups": 8, "byMethod": {"LOCAL": 7176, "OPERATION_SCOPE": 10, "URI_MAP": 403, "EXPLICIT_RULE":
+  1}}, "typeRuleCounts": {"profile-class-to-uml": 34, "primitive-type-to-local": 94}, "warnings": [{"code": "DUPLICATE_ID",
+  "document": "uml/ptc-18-01-01.yaml", "xmiId": "State-isConsistentWith", "candidateKeys": ["uml/ptc-18-01-01.yaml#/1/2/20/11/24",
+  "uml/ptc-18-01-01.yaml#/1/2/20/14/15"]}, {"code": "DUPLICATE_ID", "document": "uml/ptc-18-01-01.yaml", "xmiId": "State-isConsistentWith-_ownedComment.0",
+  "candidateKeys": ["uml/ptc-18-01-01.yaml#/1/2/20/11/24/3", "uml/ptc-18-01-01.yaml#/1/2/20/14/15/3"]}, {"code": "DUPLICATE_ID",
+  "document": "uml/ptc-18-01-01.yaml", "xmiId": "State-isConsistentWith-spec", "candidateKeys": ["uml/ptc-18-01-01.yaml#/1/2/20/11/24/4",
+  "uml/ptc-18-01-01.yaml#/1/2/20/14/15/5"]}, {"code": "DUPLICATE_ID", "document": "uml/ptc-18-01-01.yaml", "xmiId": "State-isConsistentWith-spec-_specification",
+  "candidateKeys": ["uml/ptc-18-01-01.yaml#/1/2/20/11/24/4/2", "uml/ptc-18-01-01.yaml#/1/2/20/14/15/5/2"]}, {"code": "DUPLICATE_ID",
+  "document": "uml/ptc-18-01-01.yaml", "xmiId": "State-isConsistentWith-pre", "candidateKeys": ["uml/ptc-18-01-01.yaml#/1/2/20/11/24/5",
+  "uml/ptc-18-01-01.yaml#/1/2/20/14/15/4"]}, {"code": "DUPLICATE_ID", "document": "uml/ptc-18-01-01.yaml", "xmiId": "State-isConsistentWith-pre-_specification",
+  "candidateKeys": ["uml/ptc-18-01-01.yaml#/1/2/20/11/24/5/2", "uml/ptc-18-01-01.yaml#/1/2/20/14/15/4/2"]}, {"code": "DUPLICATE_ID",
+  "document": "uml/ptc-18-01-01.yaml", "xmiId": "State-isConsistentWith-result", "candidateKeys": ["uml/ptc-18-01-01.yaml#/1/2/20/11/24/6",
+  "uml/ptc-18-01-01.yaml#/1/2/20/14/15/6"]}, {"code": "DUPLICATE_ID", "document": "uml/ptc-18-01-01.yaml", "xmiId": "State-isConsistentWith-redefiningElement",
+  "candidateKeys": ["uml/ptc-18-01-01.yaml#/1/2/20/11/24/7", "uml/ptc-18-01-01.yaml#/1/2/20/14/15/7"]}, {"code": "EXPLICIT_RULE",
+  "ruleId": "uml-root-nsprefix", "sourceKey": "uml/ptc-18-01-01.yaml#/1/3", "targetKey": "uml/ptc-18-01-01.yaml#/1/2"}], "errors":
+  []}
+
+  '
+stderr: ''
+report:
+  status: PASS
+  stage: complete
+  output: /private/tmp/forge-layout-wheel-r7xgydsc/chosen-graph/references.yaml
+  outputSha256: a04d2a1c037be129b3808d45211e3e2e6c9a45d5657695c29528a04cf9846b8c
+  summary:
+    documents: 7
+    elements: 7997
+    references: 7590
+    duplicateGroups: 8
+    byMethod:
+      LOCAL: 7176
+      OPERATION_SCOPE: 10
+      URI_MAP: 403
+      EXPLICIT_RULE: 1
+  typeRuleCounts:
+    profile-class-to-uml: 34
+    primitive-type-to-local: 94
+  warnings:
+  - code: DUPLICATE_ID
+    document: uml/ptc-18-01-01.yaml
+    xmiId: State-isConsistentWith
+    candidateKeys:
+    - uml/ptc-18-01-01.yaml#/1/2/20/11/24
+    - uml/ptc-18-01-01.yaml#/1/2/20/14/15
+  - code: DUPLICATE_ID
+    document: uml/ptc-18-01-01.yaml
+    xmiId: State-isConsistentWith-_ownedComment.0
+    candidateKeys:
+    - uml/ptc-18-01-01.yaml#/1/2/20/11/24/3
+    - uml/ptc-18-01-01.yaml#/1/2/20/14/15/3
+  - code: DUPLICATE_ID
+    document: uml/ptc-18-01-01.yaml
+    xmiId: State-isConsistentWith-spec
+    candidateKeys:
+    - uml/ptc-18-01-01.yaml#/1/2/20/11/24/4
+    - uml/ptc-18-01-01.yaml#/1/2/20/14/15/5
+  - code: DUPLICATE_ID
+    document: uml/ptc-18-01-01.yaml
+    xmiId: State-isConsistentWith-spec-_specification
+    candidateKeys:
+    - uml/ptc-18-01-01.yaml#/1/2/20/11/24/4/2
+    - uml/ptc-18-01-01.yaml#/1/2/20/14/15/5/2
+  - code: DUPLICATE_ID
+    document: uml/ptc-18-01-01.yaml
+    xmiId: State-isConsistentWith-pre
+    candidateKeys:
+    - uml/ptc-18-01-01.yaml#/1/2/20/11/24/5
+    - uml/ptc-18-01-01.yaml#/1/2/20/14/15/4
+  - code: DUPLICATE_ID
+    document: uml/ptc-18-01-01.yaml
+    xmiId: State-isConsistentWith-pre-_specification
+    candidateKeys:
+    - uml/ptc-18-01-01.yaml#/1/2/20/11/24/5/2
+    - uml/ptc-18-01-01.yaml#/1/2/20/14/15/4/2
+  - code: DUPLICATE_ID
+    document: uml/ptc-18-01-01.yaml
+    xmiId: State-isConsistentWith-result
+    candidateKeys:
+    - uml/ptc-18-01-01.yaml#/1/2/20/11/24/6
+    - uml/ptc-18-01-01.yaml#/1/2/20/14/15/6
+  - code: DUPLICATE_ID
+    document: uml/ptc-18-01-01.yaml
+    xmiId: State-isConsistentWith-redefiningElement
+    candidateKeys:
+    - uml/ptc-18-01-01.yaml#/1/2/20/11/24/7
+    - uml/ptc-18-01-01.yaml#/1/2/20/14/15/7
+  - code: EXPLICIT_RULE
+    ruleId: uml-root-nsprefix
+    sourceKey: uml/ptc-18-01-01.yaml#/1/3
+    targetKey: uml/ptc-18-01-01.yaml#/1/2
+  errors: []
+exitCode: 0

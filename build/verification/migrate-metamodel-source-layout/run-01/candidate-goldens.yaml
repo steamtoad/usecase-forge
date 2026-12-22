@@ -1,0 +1,98 @@
+marks:
+- document: ptc-18-01-01.yaml
+  path: /1/2/20/11/24
+  id: State-isConsistentWith
+  ordinal: 1
+  line: 15121
+- document: ptc-18-01-01.yaml
+  path: /1/2/20/11/24/3
+  id: State-isConsistentWith-_ownedComment.0
+  ordinal: 1
+  line: 15135
+- document: ptc-18-01-01.yaml
+  path: /1/2/20/11/24/4
+  id: State-isConsistentWith-spec
+  ordinal: 1
+  line: 15144
+- document: ptc-18-01-01.yaml
+  path: /1/2/20/11/24/4/2
+  id: State-isConsistentWith-spec-_specification
+  ordinal: 1
+  line: 15153
+- document: ptc-18-01-01.yaml
+  path: /1/2/20/11/24/5
+  id: State-isConsistentWith-pre
+  ordinal: 1
+  line: 15162
+- document: ptc-18-01-01.yaml
+  path: /1/2/20/11/24/5/2
+  id: State-isConsistentWith-pre-_specification
+  ordinal: 1
+  line: 15171
+- document: ptc-18-01-01.yaml
+  path: /1/2/20/11/24/6
+  id: State-isConsistentWith-result
+  ordinal: 1
+  line: 15180
+- document: ptc-18-01-01.yaml
+  path: /1/2/20/11/24/7
+  id: State-isConsistentWith-redefiningElement
+  ordinal: 1
+  line: 15190
+- document: ptc-18-01-01.yaml
+  path: /1/2/20/14/15
+  id: State-isConsistentWith
+  ordinal: 2
+  line: 16962
+- document: ptc-18-01-01.yaml
+  path: /1/2/20/14/15/3
+  id: State-isConsistentWith-_ownedComment.0
+  ordinal: 2
+  line: 16976
+- document: ptc-18-01-01.yaml
+  path: /1/2/20/14/15/4
+  id: State-isConsistentWith-pre
+  ordinal: 2
+  line: 16985
+- document: ptc-18-01-01.yaml
+  path: /1/2/20/14/15/4/2
+  id: State-isConsistentWith-pre-_specification
+  ordinal: 2
+  line: 16994
+- document: ptc-18-01-01.yaml
+  path: /1/2/20/14/15/5
+  id: State-isConsistentWith-spec
+  ordinal: 2
+  line: 17003
+- document: ptc-18-01-01.yaml
+  path: /1/2/20/14/15/5/2
+  id: State-isConsistentWith-spec-_specification
+  ordinal: 2
+  line: 17012
+- document: ptc-18-01-01.yaml
+  path: /1/2/20/14/15/6
+  id: State-isConsistentWith-result
+  ordinal: 2
+  line: 17021
+- document: ptc-18-01-01.yaml
+  path: /1/2/20/14/15/7
+  id: State-isConsistentWith-redefiningElement
+  ordinal: 2
+  line: 17031
+original:
+  test/import/uml_2.5.1/metamodel/ptc-18-01-01.yaml: 428aee00e2d2636ab5d20f960b4a3bb0f2e3b0595720e6ed779b13ba2c88a257
+  test/import/uml_2.5.1/metamodel/ptc-18-01-02.yaml: 4f99c87b1e252316b4bb732398be7afffa23720bb9bf05fc19aa865f766bc450
+  test/import/uml_2.5.1/metamodel/ptc-18-01-03.yaml: a82c73d9e80444a21ae16a1f452e73f06a39c05b26fb4457f5a4a921be4eaf55
+  test/import/uml_2.5.1/metamodel/ptc-18-01-04.yaml: 620391f6978ce71160e55169649548463787969c1796af7c9799db996cb14b34
+candidate:
+  test/import/omg/uml/2.5.1/metamodel/ptc-18-01-01.yaml: 428aee00e2d2636ab5d20f960b4a3bb0f2e3b0595720e6ed779b13ba2c88a257
+  test/import/omg/uml/2.5.1/metamodel/ptc-18-01-02.yaml: 4f99c87b1e252316b4bb732398be7afffa23720bb9bf05fc19aa865f766bc450
+  test/import/omg/uml/2.5.1/metamodel/ptc-18-01-03.yaml: a82c73d9e80444a21ae16a1f452e73f06a39c05b26fb4457f5a4a921be4eaf55
+  test/import/omg/uml/2.5.1/metamodel/ptc-18-01-04.yaml: 620391f6978ce71160e55169649548463787969c1796af7c9799db996cb14b34
+successCalls:
+- c6bbf57fdff94a6fb0091e427e9866d8
+- ca811c6190d54817b3b5f386a71bb2c2
+- 8c6f595b0c8d4f6ea2058e33211c90cf
+- 3a11e754ed9b41eda2a5a09497f4185a
+- aa5daab89b0a4ffcaaee29804c285203
+errorCall: b842c9ca34674118add713e34ab88862

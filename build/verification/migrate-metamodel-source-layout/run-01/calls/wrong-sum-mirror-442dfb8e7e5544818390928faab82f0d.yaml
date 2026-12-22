@@ -1,0 +1,111 @@
+attempt: run-01
+label: wrong-sum-mirror
+call: 442dfb8e7e5544818390928faab82f0d
+pid: 43721
+argv:
+- /private/tmp/uml-import-dhiLMvnJ/resume-venv/bin/python
+- -B
+- /Users/steamtoad/dev/usecase-forge/tmp/layout-check/candidate/utils/inventory_uml_metamodel_constructs/inventory_uml_metamodel_constructs.py
+cwd: /Users/steamtoad/dev/usecase-forge/tmp/layout-check
+environment:
+  PATH: /private/tmp/uml-import-dhiLMvnJ/resume-venv/bin:/usr/bin:/bin
+  PYTHONDONTWRITEBYTECODE: '1'
+  LANG: en_US.UTF-8
+  TMPDIR: /Users/steamtoad/dev/usecase-forge/tmp/layout-check/scratch
+python: 3.13.18 (main, Oct 25 2026, 18:31:23) [Clang 21.0.0 (clang-2100.3.34.2)]
+versions:
+  jsonschema: 4.25.1
+  PyYAML: 6.0.3
+stdin:
+  exitCode: 0
+  report:
+    status: PASS
+    stage: complete
+    output: /Users/steamtoad/dev/usecase-forge/tmp/layout-check/candidate/resolved/omg/uml/2.5.1/metamodel/references.yaml
+    outputSha256: '0000000000000000000000000000000000000000000000000000000000000000'
+    summary:
+      documents: 7
+      elements: 7997
+      references: 7590
+      duplicateGroups: 8
+      byMethod:
+        LOCAL: 7176
+        OPERATION_SCOPE: 10
+        URI_MAP: 403
+        EXPLICIT_RULE: 1
+    typeRuleCounts:
+      profile-class-to-uml: 34
+      primitive-type-to-local: 94
+    warnings:
+    - code: DUPLICATE_ID
+      document: uml/ptc-18-01-01.yaml
+      xmiId: State-isConsistentWith
+      candidateKeys:
+      - uml/ptc-18-01-01.yaml#/1/2/20/11/24
+      - uml/ptc-18-01-01.yaml#/1/2/20/14/15
+    - code: DUPLICATE_ID
+      document: uml/ptc-18-01-01.yaml
+      xmiId: State-isConsistentWith-_ownedComment.0
+      candidateKeys:
+      - uml/ptc-18-01-01.yaml#/1/2/20/11/24/3
+      - uml/ptc-18-01-01.yaml#/1/2/20/14/15/3
+    - code: DUPLICATE_ID
+      document: uml/ptc-18-01-01.yaml
+      xmiId: State-isConsistentWith-spec
+      candidateKeys:
+      - uml/ptc-18-01-01.yaml#/1/2/20/11/24/4
+      - uml/ptc-18-01-01.yaml#/1/2/20/14/15/5
+    - code: DUPLICATE_ID
+      document: uml/ptc-18-01-01.yaml
+      xmiId: State-isConsistentWith-spec-_specification
+      candidateKeys:
+      - uml/ptc-18-01-01.yaml#/1/2/20/11/24/4/2
+      - uml/ptc-18-01-01.yaml#/1/2/20/14/15/5/2
+    - code: DUPLICATE_ID
+      document: uml/ptc-18-01-01.yaml
+      xmiId: State-isConsistentWith-pre
+      candidateKeys:
+      - uml/ptc-18-01-01.yaml#/1/2/20/11/24/5
+      - uml/ptc-18-01-01.yaml#/1/2/20/14/15/4
+    - code: DUPLICATE_ID
+      document: uml/ptc-18-01-01.yaml
+      xmiId: State-isConsistentWith-pre-_specification
+      candidateKeys:
+      - uml/ptc-18-01-01.yaml#/1/2/20/11/24/5/2
+      - uml/ptc-18-01-01.yaml#/1/2/20/14/15/4/2
+    - code: DUPLICATE_ID
+      document: uml/ptc-18-01-01.yaml
+      xmiId: State-isConsistentWith-result
+      candidateKeys:
+      - uml/ptc-18-01-01.yaml#/1/2/20/11/24/6
+      - uml/ptc-18-01-01.yaml#/1/2/20/14/15/6
+    - code: DUPLICATE_ID
+      document: uml/ptc-18-01-01.yaml
+      xmiId: State-isConsistentWith-redefiningElement
+      candidateKeys:
+      - uml/ptc-18-01-01.yaml#/1/2/20/11/24/7
+      - uml/ptc-18-01-01.yaml#/1/2/20/14/15/7
+    - code: EXPLICIT_RULE
+      ruleId: uml-root-nsprefix
+      sourceKey: uml/ptc-18-01-01.yaml#/1/3
+      targetKey: uml/ptc-18-01-01.yaml#/1/2
+    errors: []
+  configPath: /Users/steamtoad/dev/usecase-forge/tmp/layout-check/candidate/utils/resolve_uml_metamodel_references/uml-2.5.1.yaml
+  configBase: /Users/steamtoad/dev/usecase-forge/tmp/layout-check/candidate/utils/resolve_uml_metamodel_references
+  graphDir: /Users/steamtoad/dev/usecase-forge/tmp/layout-check/candidate/resolved/omg/uml/2.5.1/metamodel
+exitCode: 1
+stdout: '{"status": "FAIL", "stage": "inputs", "outputDir": null, "graphSha256": null, "statisticsSha256": null, "errors":
+  [{"code": "INVALID_INPUT", "message": "resolver output address or digest differs", "path": "/Users/steamtoad/dev/usecase-forge/tmp/layout-check/candidate/resolved/omg/uml/2.5.1/metamodel/references.yaml"}]}
+
+  '
+report:
+  status: FAIL
+  stage: inputs
+  outputDir: null
+  graphSha256: null
+  statisticsSha256: null
+  errors:
+  - code: INVALID_INPUT
+    message: resolver output address or digest differs
+    path: /Users/steamtoad/dev/usecase-forge/tmp/layout-check/candidate/resolved/omg/uml/2.5.1/metamodel/references.yaml
+stderr: ''

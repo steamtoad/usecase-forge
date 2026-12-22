@@ -1,0 +1,38 @@
+attempt: run-01
+label: build-wheel
+call: c298058890a8436288b83e6828c87974
+pid: 44154
+argv:
+- /Users/steamtoad/dev/usecase-forge/tmp/layout-check/source-venv/bin/python
+- -m
+- pip
+- wheel
+- --no-build-isolation
+- --no-deps
+- --wheel-dir
+- /Users/steamtoad/dev/usecase-forge/build/verification/migrate-metamodel-source-layout/run-01/wheel
+- /Users/steamtoad/dev/usecase-forge/tmp/layout-check/wheel-source
+cwd: /Users/steamtoad/dev/usecase-forge/tmp/layout-check
+environment:
+  PATH: /private/tmp/uml-import-dhiLMvnJ/resume-venv/bin:/usr/bin:/bin
+  PYTHONDONTWRITEBYTECODE: '1'
+  LANG: en_US.UTF-8
+  TMPDIR: /Users/steamtoad/dev/usecase-forge/tmp/layout-check/scratch
+  PIP_NO_INDEX: '1'
+  PIP_NO_CACHE_DIR: '1'
+  PIP_FIND_LINKS: /private/tmp/uml-resolve.Gg7nyfJp/wheels
+  PIP_DISABLE_PIP_VERSION_CHECK: '1'
+python: 3.13.18 (main, Oct 25 2026, 18:31:23) [Clang 21.0.0 (clang-2100.3.34.2)]
+versions:
+  jsonschema: 4.25.1
+  PyYAML: 6.0.3
+stdin: null
+exitCode: 0
+stdout: "Looking in links: /private/tmp/uml-resolve.Gg7nyfJp/wheels\nProcessing ./wheel-source\n  Preparing metadata (pyproject.toml):\
+  \ started\n  Preparing metadata (pyproject.toml): finished with status 'done'\nBuilding wheels for collected packages: resolve-uml-metamodel-references\n\
+  \  Building wheel for resolve-uml-metamodel-references (pyproject.toml): started\n  Building wheel for resolve-uml-metamodel-references\
+  \ (pyproject.toml): finished with status 'done'\n  Created wheel for resolve-uml-metamodel-references: filename=resolve_uml_metamodel_references-1.0.0-py3-none-any.whl\
+  \ size=45225 sha256=dc31f4e0ee45a4a4a83db4f9070198e2a1538dd52669ca841f72b3d658077b8b\n  Stored in directory: /Users/steamtoad/dev/usecase-forge/tmp/layout-check/scratch/pip-ephem-wheel-cache-1_88es1e/wheels/42/8d/53/17dc4c1d39398a9107b667b36a9ebb9efc2da30c7f3c44f17c\n\
+  Successfully built resolve-uml-metamodel-references\n"
+report: null
+stderr: ''

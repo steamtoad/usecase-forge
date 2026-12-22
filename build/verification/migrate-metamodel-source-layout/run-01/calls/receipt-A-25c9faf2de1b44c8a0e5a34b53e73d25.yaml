@@ -1,0 +1,60 @@
+attempt: run-01
+label: receipt-A
+call: 25c9faf2de1b44c8a0e5a34b53e73d25
+pid: 43438
+argv:
+- /private/tmp/uml-import-dhiLMvnJ/resume-venv/bin/python
+- -B
+- /Users/steamtoad/dev/usecase-forge/tmp/layout-check/receipt-probe/utils/import_uml_metamodel/import_uml_metamodel.py
+- --input-dir
+- /Users/steamtoad/dev/usecase-forge/tmp/layout-check/receipt-probe/external/uml_2.5.1/dd_1.1
+cwd: /Users/steamtoad/dev/usecase-forge/tmp/layout-check
+environment:
+  PATH: /private/tmp/uml-import-dhiLMvnJ/resume-venv/bin:/usr/bin:/bin
+  PYTHONDONTWRITEBYTECODE: '1'
+  LANG: en_US.UTF-8
+  TMPDIR: /Users/steamtoad/dev/usecase-forge/tmp/layout-check/scratch
+python: 3.13.18 (main, Oct 25 2026, 18:31:23) [Clang 21.0.0 (clang-2100.3.34.2)]
+versions:
+  jsonschema: 4.25.1
+  PyYAML: 6.0.3
+stdin: null
+exitCode: 0
+stdout: '{"input": "/Users/steamtoad/dev/usecase-forge/tmp/layout-check/receipt-probe/external/uml_2.5.1/dd_1.1", "output":
+  "/Users/steamtoad/dev/usecase-forge/tmp/layout-check/receipt-probe/import/uml_2.5.1/dd_1.1", "stage": "complete", "files":
+  [{"xml": "DC.xml", "yaml": "DC.yaml", "verify": "PASS", "publish": "CREATED", "warnings": [], "warningCount": 0}, {"xml":
+  "DG.xml", "yaml": "DG.yaml", "verify": "PASS", "publish": "CREATED", "warnings": [], "warningCount": 0}, {"xml": "DI.xml",
+  "yaml": "DI.yaml", "verify": "PASS", "publish": "CREATED", "warnings": [], "warningCount": 0}], "errors": [], "manifest":
+  "PUBLISHED", "documents": 3, "warnings": 0, "errorCount": 0, "status": "PASS"}
+
+  '
+report:
+  input: /Users/steamtoad/dev/usecase-forge/tmp/layout-check/receipt-probe/external/uml_2.5.1/dd_1.1
+  output: /Users/steamtoad/dev/usecase-forge/tmp/layout-check/receipt-probe/import/uml_2.5.1/dd_1.1
+  stage: complete
+  files:
+  - xml: DC.xml
+    yaml: DC.yaml
+    verify: PASS
+    publish: CREATED
+    warnings: []
+    warningCount: 0
+  - xml: DG.xml
+    yaml: DG.yaml
+    verify: PASS
+    publish: CREATED
+    warnings: []
+    warningCount: 0
+  - xml: DI.xml
+    yaml: DI.yaml
+    verify: PASS
+    publish: CREATED
+    warnings: []
+    warningCount: 0
+  errors: []
+  manifest: PUBLISHED
+  documents: 3
+  warnings: 0
+  errorCount: 0
+  status: PASS
+stderr: ''

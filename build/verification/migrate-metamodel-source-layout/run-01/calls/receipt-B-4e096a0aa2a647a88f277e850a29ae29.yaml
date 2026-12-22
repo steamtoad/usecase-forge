@@ -1,0 +1,25 @@
+attempt: run-01
+label: receipt-B
+call: 4e096a0aa2a647a88f277e850a29ae29
+pid: 43442
+argv:
+- /private/tmp/uml-import-dhiLMvnJ/resume-venv/bin/python
+- -B
+- /Users/steamtoad/dev/usecase-forge/tmp/layout-check/receipt-probe/utils/import_uml_metamodel/import_uml_metamodel.py
+- --input-dir
+- /Users/steamtoad/dev/usecase-forge/tmp/layout-check/receipt-probe/external/uml_2.5.1/dd_1.1
+cwd: /Users/steamtoad/dev/usecase-forge/tmp/layout-check
+environment:
+  PATH: /private/tmp/uml-import-dhiLMvnJ/resume-venv/bin:/usr/bin:/bin
+  PYTHONDONTWRITEBYTECODE: '1'
+  LANG: en_US.UTF-8
+  TMPDIR: /Users/steamtoad/dev/usecase-forge/tmp/layout-check/scratch
+python: 3.13.18 (main, Oct 25 2026, 18:31:23) [Clang 21.0.0 (clang-2100.3.34.2)]
+versions:
+  jsonschema: 4.25.1
+  PyYAML: 6.0.3
+stdin: null
+exitCode: 0
+stdout: null
+report: null
+stderr: ''

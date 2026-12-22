@@ -1,0 +1,35 @@
+attempt: run-01
+label: suite-graph
+call: b8850997abe54493badd9f965bdc9166
+pid: 43918
+argv:
+- /Users/steamtoad/dev/usecase-forge/tmp/layout-check/source-venv/bin/python
+- -m
+- unittest
+- discover
+- -s
+- utils/resolve_uml_metamodel_references/tests
+cwd: /Users/steamtoad/dev/usecase-forge/tmp/layout-check/suite-project
+environment:
+  PATH: /Users/steamtoad/dev/usecase-forge/tmp/layout-check/source-venv/bin:/usr/bin:/bin
+  PYTHONDONTWRITEBYTECODE: '1'
+  LANG: en_US.UTF-8
+  TMPDIR: /Users/steamtoad/dev/usecase-forge/tmp/layout-check/scratch
+python: 3.13.18 (main, Oct 25 2026, 18:31:23) [Clang 21.0.0 (clang-2100.3.34.2)]
+versions:
+  jsonschema: 4.25.1
+  PyYAML: 6.0.3
+stdin: null
+exitCode: 0
+stdout: null
+report: null
+stderr: '.........................................
+
+  ----------------------------------------------------------------------
+
+  Ran 41 tests in 17.250s
+
+
+  OK
+
+  '

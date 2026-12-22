@@ -1,0 +1,20 @@
+validation: Change 'migrate-metamodel-source-layout' is valid
+scope:
+  uml-metamodel-reference-resolution:
+    requirements:
+    - '### Requirement: Запуск с конфигурацией'
+    - '### Requirement: Зеркальный путь для общего графа'
+    baseSha256: c02e3c7896bec9a303de3eb09f12acce77c1d407799d7b10dcff43b33e680204
+    deltaSha256: 03635384f43d4a3dfbbee8661ae51e5b52d0caaf74519c564d0c518d4292a284
+  uml-metamodel-import:
+    requirements:
+    - '### Requirement: Параметризация директорий импорта'
+    baseSha256: c30d1c008ec5a5ffdd1938f2210146455d962c2e5274635b82fcbb055fbe861b
+    deltaSha256: 5d7f6c98858fe6ce05671b4c3bd90783db76ae0236b08cca7aeff55bdab1515f
+  uml-metamodel-construct-inventory:
+    requirements:
+    - '### Requirement: Выбор каталога и защита данных'
+    baseSha256: 43b642932332a919c9bddda6e4964d6f9cd6186e198058ebda41995c3d76d0bb
+    deltaSha256: 7f0a2a5a5d513a7eb79c1a5193b33f83ddd4829ce6be68dc41aa68eb7751eadf
+review: Stock paths, independent sets, mirror destinations and resolver confirmation. Formats, explicit parameter semantics
+  and publication contracts preserved.

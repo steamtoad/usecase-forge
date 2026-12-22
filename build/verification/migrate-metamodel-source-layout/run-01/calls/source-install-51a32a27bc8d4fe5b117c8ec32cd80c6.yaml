@@ -1,0 +1,46 @@
+attempt: run-01
+label: source-install
+call: 51a32a27bc8d4fe5b117c8ec32cd80c6
+pid: 43791
+argv:
+- /Users/steamtoad/dev/usecase-forge/tmp/layout-check/source-venv/bin/python
+- -m
+- pip
+- install
+- --no-build-isolation
+- -e
+- /Users/steamtoad/dev/usecase-forge/tmp/layout-check/suite-project
+cwd: /Users/steamtoad/dev/usecase-forge/tmp/layout-check
+environment:
+  PATH: /private/tmp/uml-import-dhiLMvnJ/resume-venv/bin:/usr/bin:/bin
+  PYTHONDONTWRITEBYTECODE: '1'
+  LANG: en_US.UTF-8
+  TMPDIR: /Users/steamtoad/dev/usecase-forge/tmp/layout-check/scratch
+  PIP_NO_INDEX: '1'
+  PIP_FIND_LINKS: /private/tmp/uml-resolve.Gg7nyfJp/wheels
+  PIP_DISABLE_PIP_VERSION_CHECK: '1'
+  PIP_NO_CACHE_DIR: '1'
+python: 3.13.18 (main, Oct 25 2026, 18:31:23) [Clang 21.0.0 (clang-2100.3.34.2)]
+versions:
+  jsonschema: 4.25.1
+  PyYAML: 6.0.3
+stdin: null
+exitCode: 0
+stdout: "Looking in links: /private/tmp/uml-resolve.Gg7nyfJp/wheels\nObtaining file:///Users/steamtoad/dev/usecase-forge/tmp/layout-check/suite-project\n\
+  \  Checking if build backend supports build_editable: started\n  Checking if build backend supports build_editable: finished\
+  \ with status 'done'\n  Preparing editable metadata (pyproject.toml): started\n  Preparing editable metadata (pyproject.toml):\
+  \ finished with status 'done'\nProcessing /private/tmp/uml-resolve.Gg7nyfJp/wheels/pyyaml-6.0.3-cp313-cp313-macosx_11_0_arm64.whl\
+  \ (from resolve-uml-metamodel-references==1.0.0)\nProcessing /private/tmp/uml-resolve.Gg7nyfJp/wheels/jsonschema-4.25.1-py3-none-any.whl\
+  \ (from resolve-uml-metamodel-references==1.0.0)\nProcessing /private/tmp/uml-resolve.Gg7nyfJp/wheels/attrs-26.1.0-py3-none-any.whl\
+  \ (from jsonschema==4.25.1->resolve-uml-metamodel-references==1.0.0)\nProcessing /private/tmp/uml-resolve.Gg7nyfJp/wheels/jsonschema_specifications-2025.9.1-py3-none-any.whl\
+  \ (from jsonschema==4.25.1->resolve-uml-metamodel-references==1.0.0)\nProcessing /private/tmp/uml-resolve.Gg7nyfJp/wheels/referencing-0.37.0-py3-none-any.whl\
+  \ (from jsonschema==4.25.1->resolve-uml-metamodel-references==1.0.0)\nProcessing /private/tmp/uml-resolve.Gg7nyfJp/wheels/rpds_py-2026.9.1-cp313-cp313-macosx_11_0_arm64.whl\
+  \ (from jsonschema==4.25.1->resolve-uml-metamodel-references==1.0.0)\nBuilding wheels for collected packages: resolve-uml-metamodel-references\n\
+  \  Building editable for resolve-uml-metamodel-references (pyproject.toml): started\n  Building editable for resolve-uml-metamodel-references\
+  \ (pyproject.toml): finished with status 'done'\n  Created wheel for resolve-uml-metamodel-references: filename=resolve_uml_metamodel_references-1.0.0-0.editable-py3-none-any.whl\
+  \ size=3553 sha256=8ca12379e970eb1506287bc4e6f6d69c866403e3597b6f274eb91c533f5ccb1b\n  Stored in directory: /Users/steamtoad/dev/usecase-forge/tmp/layout-check/scratch/pip-ephem-wheel-cache-0vq797j9/wheels/bf/13/24/67e4ad55d70295d27990575cf385c311c1522c9485cdcb0924\n\
+  Successfully built resolve-uml-metamodel-references\nInstalling collected packages: rpds-py, PyYAML, attrs, referencing,\
+  \ jsonschema-specifications, jsonschema, resolve-uml-metamodel-references\n\nSuccessfully installed PyYAML-6.0.3 attrs-26.1.0\
+  \ jsonschema-4.25.1 jsonschema-specifications-2025.9.1 referencing-0.37.0 resolve-uml-metamodel-references-1.0.0 rpds-py-2026.9.1\n"
+report: null
+stderr: ''

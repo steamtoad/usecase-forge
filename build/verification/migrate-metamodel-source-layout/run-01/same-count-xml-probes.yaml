@@ -1,0 +1,11 @@
+rowCount: 8
+substitutedBytes:
+  old: eclipse/papyrus/uml_2/ECB.profile.xml
+  expected: d70af5a0029d77ef6796766c3079c93848f914bc1f7c014cb5764a275ce0cf69
+  observed: e6fc3b4aed32e8a9b07a4188c14f693fa3e52b01e25619d7741d3fcda7459066
+substitutedPath:
+  missing:
+  - eclipse/papyrus/uml_2/ECB.profile.xml
+  extra:
+  - unknown.xml
+decision: REJECT both

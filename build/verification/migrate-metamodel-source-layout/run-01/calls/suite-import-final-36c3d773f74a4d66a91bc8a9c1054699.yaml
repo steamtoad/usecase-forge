@@ -1,0 +1,35 @@
+attempt: run-01
+label: suite-import-final
+call: 36c3d773f74a4d66a91bc8a9c1054699
+pid: 44103
+argv:
+- /Users/steamtoad/dev/usecase-forge/tmp/layout-check/source-venv/bin/python
+- -m
+- unittest
+- discover
+- -s
+- utils/import_uml_metamodel/tests
+cwd: /Users/steamtoad/dev/usecase-forge/tmp/layout-check/suite-project
+environment:
+  PATH: /private/tmp/uml-import-dhiLMvnJ/resume-venv/bin:/usr/bin:/bin
+  PYTHONDONTWRITEBYTECODE: '1'
+  LANG: en_US.UTF-8
+  TMPDIR: /Users/steamtoad/dev/usecase-forge/tmp/layout-check/scratch
+python: 3.13.18 (main, Oct 25 2026, 18:31:23) [Clang 21.0.0 (clang-2100.3.34.2)]
+versions:
+  jsonschema: 4.25.1
+  PyYAML: 6.0.3
+stdin: null
+exitCode: 0
+stdout: null
+report: null
+stderr: '..............................
+
+  ----------------------------------------------------------------------
+
+  Ran 30 tests in 4.899s
+
+
+  OK
+
+  '

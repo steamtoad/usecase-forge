@@ -1,0 +1,50 @@
+attempt: run-01
+label: candidate-broken
+call: b842c9ca34674118add713e34ab88862
+pid: 43680
+argv:
+- /private/tmp/uml-import-dhiLMvnJ/resume-venv/bin/python
+- -B
+- /Users/steamtoad/dev/usecase-forge/tmp/layout-check/candidate/utils/import_uml_metamodel/import_uml_metamodel.py
+- --input-dir
+- /Users/steamtoad/dev/usecase-forge/tmp/layout-check/broken/external/sample
+cwd: /Users/steamtoad/dev/usecase-forge/tmp/layout-check
+environment:
+  PATH: /private/tmp/uml-import-dhiLMvnJ/resume-venv/bin:/usr/bin:/bin
+  PYTHONDONTWRITEBYTECODE: '1'
+  LANG: en_US.UTF-8
+  TMPDIR: /Users/steamtoad/dev/usecase-forge/tmp/layout-check/scratch
+  PYTHONPATH: /Users/steamtoad/dev/usecase-forge/tmp/layout-check/audit
+  LAYOUT_TRACE: /Users/steamtoad/dev/usecase-forge/tmp/layout-check/candidate-broken.jsonl
+python: 3.13.18 (main, Oct 25 2026, 18:31:23) [Clang 21.0.0 (clang-2100.3.34.2)]
+versions:
+  jsonschema: 4.25.1
+  PyYAML: 6.0.3
+stdin: null
+exitCode: 1
+stdout: '{"input": "/Users/steamtoad/dev/usecase-forge/tmp/layout-check/broken/external/sample", "output": "/Users/steamtoad/dev/usecase-forge/tmp/layout-check/broken/import/sample",
+  "stage": "prepare /Users/steamtoad/dev/usecase-forge/tmp/layout-check/broken/external/sample/bad.xml", "files": [{"xml":
+  "bad.xml", "yaml": "bad.yaml", "verify": "SKIPPED", "publish": "SKIPPED", "warnings": [], "warningCount": 0}], "errors":
+  ["ExpatError: unclosed token: line 1, column 0"], "manifest": "ABSENT", "documents": 1, "warnings": 0, "errorCount": 1,
+  "status": "FAIL"}
+
+  '
+report:
+  input: /Users/steamtoad/dev/usecase-forge/tmp/layout-check/broken/external/sample
+  output: /Users/steamtoad/dev/usecase-forge/tmp/layout-check/broken/import/sample
+  stage: prepare /Users/steamtoad/dev/usecase-forge/tmp/layout-check/broken/external/sample/bad.xml
+  files:
+  - xml: bad.xml
+    yaml: bad.yaml
+    verify: SKIPPED
+    publish: SKIPPED
+    warnings: []
+    warningCount: 0
+  errors:
+  - 'ExpatError: unclosed token: line 1, column 0'
+  manifest: ABSENT
+  documents: 1
+  warnings: 0
+  errorCount: 1
+  status: FAIL
+stderr: ''

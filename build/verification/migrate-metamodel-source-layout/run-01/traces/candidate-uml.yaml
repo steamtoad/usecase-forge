@@ -1,0 +1,29 @@
+call: c6bbf57fdff94a6fb0091e427e9866d8
+events:
+- - os.rename
+  - ptc-18-01-01.yaml
+  - ptc-18-01-01.yaml
+  - 6
+  - 4
+- - os.rename
+  - ptc-18-01-02.yaml
+  - ptc-18-01-02.yaml
+  - 6
+  - 4
+- - os.rename
+  - ptc-18-01-03.yaml
+  - ptc-18-01-03.yaml
+  - 6
+  - 4
+- - os.rename
+  - ptc-18-01-04.yaml
+  - ptc-18-01-04.yaml
+  - 6
+  - 4
+- - os.rename
+  - .import-manifest.json
+  - .import-manifest.json
+  - 6
+  - 4
+referenceAccesses: []
+guardSha256: 284a8d8b0f614f4bb57755a1cc92340139c57d7e18f426fb6b45147287a1c763

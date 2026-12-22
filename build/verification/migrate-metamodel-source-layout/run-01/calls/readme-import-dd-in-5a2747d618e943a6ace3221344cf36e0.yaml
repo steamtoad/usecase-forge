@@ -1,0 +1,59 @@
+attempt: run-01
+label: readme-import-dd-in
+call: 5a2747d618e943a6ace3221344cf36e0
+pid: 44047
+argv:
+- /Users/steamtoad/dev/usecase-forge/tmp/layout-check/source-venv/bin/python
+- utils/import_uml_metamodel/import_uml_metamodel.py
+- --input-dir
+- external/omg/dd/1.1/metamodel
+cwd: /Users/steamtoad/dev/usecase-forge/tmp/layout-check/suite-project
+environment:
+  PATH: /Users/steamtoad/dev/usecase-forge/tmp/layout-check/source-venv/bin:/usr/bin:/bin
+  PYTHONDONTWRITEBYTECODE: '1'
+  LANG: en_US.UTF-8
+  TMPDIR: /Users/steamtoad/dev/usecase-forge/tmp/layout-check/scratch
+python: 3.13.18 (main, Oct 25 2026, 18:31:23) [Clang 21.0.0 (clang-2100.3.34.2)]
+versions:
+  jsonschema: 4.25.1
+  PyYAML: 6.0.3
+stdin: null
+exitCode: 0
+stdout: '{"input": "/Users/steamtoad/dev/usecase-forge/tmp/layout-check/suite-project/external/omg/dd/1.1/metamodel", "output":
+  "/Users/steamtoad/dev/usecase-forge/tmp/layout-check/suite-project/import/omg/dd/1.1/metamodel", "stage": "complete", "files":
+  [{"xml": "DC.xml", "yaml": "DC.yaml", "verify": "PASS", "publish": "UNCHANGED", "warnings": [], "warningCount": 0}, {"xml":
+  "DG.xml", "yaml": "DG.yaml", "verify": "PASS", "publish": "UNCHANGED", "warnings": [], "warningCount": 0}, {"xml": "DI.xml",
+  "yaml": "DI.yaml", "verify": "PASS", "publish": "UNCHANGED", "warnings": [], "warningCount": 0}], "errors": [], "manifest":
+  "PUBLISHED", "documents": 3, "warnings": 0, "errorCount": 0, "status": "PASS"}
+
+  '
+report:
+  input: /Users/steamtoad/dev/usecase-forge/tmp/layout-check/suite-project/external/omg/dd/1.1/metamodel
+  output: /Users/steamtoad/dev/usecase-forge/tmp/layout-check/suite-project/import/omg/dd/1.1/metamodel
+  stage: complete
+  files:
+  - xml: DC.xml
+    yaml: DC.yaml
+    verify: PASS
+    publish: UNCHANGED
+    warnings: []
+    warningCount: 0
+  - xml: DG.xml
+    yaml: DG.yaml
+    verify: PASS
+    publish: UNCHANGED
+    warnings: []
+    warningCount: 0
+  - xml: DI.xml
+    yaml: DI.yaml
+    verify: PASS
+    publish: UNCHANGED
+    warnings: []
+    warningCount: 0
+  errors: []
+  manifest: PUBLISHED
+  documents: 3
+  warnings: 0
+  errorCount: 0
+  status: PASS
+stderr: ''

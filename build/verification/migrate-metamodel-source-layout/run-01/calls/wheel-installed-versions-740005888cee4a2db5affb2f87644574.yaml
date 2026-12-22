@@ -1,0 +1,50 @@
+attempt: run-01
+label: wheel-installed-versions
+call: 740005888cee4a2db5affb2f87644574
+pid: 44169
+argv:
+- /private/tmp/forge-layout-wheel-r7xgydsc/env/bin/python
+- -m
+- pip
+- list
+- --format
+- json
+cwd: /Users/steamtoad/dev/usecase-forge/tmp/layout-check
+environment:
+  PATH: /private/tmp/uml-import-dhiLMvnJ/resume-venv/bin:/usr/bin:/bin
+  PYTHONDONTWRITEBYTECODE: '1'
+  LANG: en_US.UTF-8
+  TMPDIR: /Users/steamtoad/dev/usecase-forge/tmp/layout-check/scratch
+  PIP_NO_INDEX: '1'
+  PIP_NO_CACHE_DIR: '1'
+  PIP_FIND_LINKS: /private/tmp/uml-resolve.Gg7nyfJp/wheels
+  PIP_DISABLE_PIP_VERSION_CHECK: '1'
+python: 3.13.18 (main, Oct 25 2026, 18:31:23) [Clang 21.0.0 (clang-2100.3.34.2)]
+versions:
+  jsonschema: 4.25.1
+  PyYAML: 6.0.3
+stdin: null
+exitCode: 0
+stdout: '[{"name": "attrs", "version": "26.1.0"}, {"name": "jsonschema", "version": "4.25.1"}, {"name": "jsonschema-specifications",
+  "version": "2025.9.1"}, {"name": "pip", "version": "26.2.2"}, {"name": "PyYAML", "version": "6.0.3"}, {"name": "referencing",
+  "version": "0.37.0"}, {"name": "resolve-uml-metamodel-references", "version": "1.0.0"}, {"name": "rpds-py", "version": "2026.9.1"}]
+
+  '
+report:
+- name: attrs
+  version: 26.1.0
+- name: jsonschema
+  version: 4.25.1
+- name: jsonschema-specifications
+  version: 2025.9.1
+- name: pip
+  version: 26.2.2
+- name: PyYAML
+  version: 6.0.3
+- name: referencing
+  version: 0.37.0
+- name: resolve-uml-metamodel-references
+  version: 1.0.0
+- name: rpds-py
+  version: 2026.9.1
+stderr: ''

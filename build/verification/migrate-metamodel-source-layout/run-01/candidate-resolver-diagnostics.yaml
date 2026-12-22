@@ -1,0 +1,57 @@
+typeRuleCounts:
+  primitive-type-to-local: 94
+  profile-class-to-uml: 34
+duplicateGroups:
+- code: DUPLICATE_ID
+  document: uml/ptc-18-01-01.yaml
+  xmiId: State-isConsistentWith
+  candidateKeys:
+  - uml/ptc-18-01-01.yaml#/1/2/20/11/24
+  - uml/ptc-18-01-01.yaml#/1/2/20/14/15
+- code: DUPLICATE_ID
+  document: uml/ptc-18-01-01.yaml
+  xmiId: State-isConsistentWith-_ownedComment.0
+  candidateKeys:
+  - uml/ptc-18-01-01.yaml#/1/2/20/11/24/3
+  - uml/ptc-18-01-01.yaml#/1/2/20/14/15/3
+- code: DUPLICATE_ID
+  document: uml/ptc-18-01-01.yaml
+  xmiId: State-isConsistentWith-spec
+  candidateKeys:
+  - uml/ptc-18-01-01.yaml#/1/2/20/11/24/4
+  - uml/ptc-18-01-01.yaml#/1/2/20/14/15/5
+- code: DUPLICATE_ID
+  document: uml/ptc-18-01-01.yaml
+  xmiId: State-isConsistentWith-spec-_specification
+  candidateKeys:
+  - uml/ptc-18-01-01.yaml#/1/2/20/11/24/4/2
+  - uml/ptc-18-01-01.yaml#/1/2/20/14/15/5/2
+- code: DUPLICATE_ID
+  document: uml/ptc-18-01-01.yaml
+  xmiId: State-isConsistentWith-pre
+  candidateKeys:
+  - uml/ptc-18-01-01.yaml#/1/2/20/11/24/5
+  - uml/ptc-18-01-01.yaml#/1/2/20/14/15/4
+- code: DUPLICATE_ID
+  document: uml/ptc-18-01-01.yaml
+  xmiId: State-isConsistentWith-pre-_specification
+  candidateKeys:
+  - uml/ptc-18-01-01.yaml#/1/2/20/11/24/5/2
+  - uml/ptc-18-01-01.yaml#/1/2/20/14/15/4/2
+- code: DUPLICATE_ID
+  document: uml/ptc-18-01-01.yaml
+  xmiId: State-isConsistentWith-result
+  candidateKeys:
+  - uml/ptc-18-01-01.yaml#/1/2/20/11/24/6
+  - uml/ptc-18-01-01.yaml#/1/2/20/14/15/6
+- code: DUPLICATE_ID
+  document: uml/ptc-18-01-01.yaml
+  xmiId: State-isConsistentWith-redefiningElement
+  candidateKeys:
+  - uml/ptc-18-01-01.yaml#/1/2/20/11/24/7
+  - uml/ptc-18-01-01.yaml#/1/2/20/14/15/7
+explicitException:
+  code: EXPLICIT_RULE
+  ruleId: uml-root-nsprefix
+  sourceKey: uml/ptc-18-01-01.yaml#/1/3
+  targetKey: uml/ptc-18-01-01.yaml#/1/2

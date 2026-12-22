@@ -1,0 +1,95 @@
+revision: dfcc265c52e1866cd34b3e2b6c9b1bf835eb5fb5
+base: 533a7f363ed3c8d48bbfb075c09257b7eb1539d3
+scope:
+- external
+- import
+- test
+- resolved
+- inventory
+- utils
+- pyproject.toml
+differences: []
+initialWorktree: clean
+platform: macOS-27.3-arm64-arm-64bit-Mach-O
+python: 3.13.18 (main, Oct 25 2026, 18:31:23) [Clang 21.0.0 (clang-2100.3.34.2)]
+interpreter: /private/tmp/uml-import-dhiLMvnJ/resume-venv/bin/python
+versions:
+  PyYAML: 6.0.3
+  jsonschema: 4.25.1
+openspec: 2.0.0
+files:
+  external/eclipse/papyrus/uml_2/ECB.profile.xml: d70af5a0029d77ef6796766c3079c93848f914bc1f7c014cb5764a275ce0cf69
+  external/uml_2.5.1/dd_1.1/DC.xml: e6fc3b4aed32e8a9b07a4188c14f693fa3e52b01e25619d7741d3fcda7459066
+  external/uml_2.5.1/dd_1.1/DG.xml: 4468bb4e733dd2d184cffbf9dc88b1779535291492abb447d6f1b6c1bc547551
+  external/uml_2.5.1/dd_1.1/DI.xml: f421d673d13fcde22781b2f12a8887af98cf5970b9b910aca13d8b20f27812d4
+  external/uml_2.5.1/metamodel/ptc-18-01-01.xml: e8166c91f51b8a0c015a90101b83d2249d03252e9f9a500a6511654347804f21
+  external/uml_2.5.1/metamodel/ptc-18-01-02.xml: 62d12217fcd26037fc917709e2a896600af574efd6412c110e2a711395a69849
+  external/uml_2.5.1/metamodel/ptc-18-01-03.xml: b505ebdee791f857da838b5be3394ebd9a857fd044a89625cb71f56badb867bc
+  external/uml_2.5.1/metamodel/ptc-18-01-04.xml: 5ac8d9414ccfdbca156fc33aeb45b5a36502c33fea391a0fa8bf7b8b1529124c
+  import/uml_2.5.1/dd_1.1/.import-manifest.json: 25e9a3d4a7d05489f939de98bdabbb86a5f96994cfa3dcb4afc141ff8826727c
+  import/uml_2.5.1/dd_1.1/DC.yaml: 047c033a1e42bc07d1177fb2206f54e999e0d5b804d950d520e923ea44f1f5f6
+  import/uml_2.5.1/dd_1.1/DG.yaml: 1764fb698399fa04596770bda2ad0e5cb449d19fb0847507d8dfd53e6083e0b6
+  import/uml_2.5.1/dd_1.1/DI.yaml: 19e764bd7d6fa224912d1e734e6674f249cac9e99a58fc91e8cfa4fb0e5ac3cb
+  import/uml_2.5.1/metamodel/.import-manifest.json: 8aa7fd1781f381de1d5819a8abc4b9231327ef23058133b2c130641cb0b36d46
+  import/uml_2.5.1/metamodel/ptc-18-01-01.yaml: be2fd5f51043e33ae2cd79b98fd4fd1db6d289c05920e9da4e46b02b5a36d392
+  import/uml_2.5.1/metamodel/ptc-18-01-02.yaml: 4f99c87b1e252316b4bb732398be7afffa23720bb9bf05fc19aa865f766bc450
+  import/uml_2.5.1/metamodel/ptc-18-01-03.yaml: a82c73d9e80444a21ae16a1f452e73f06a39c05b26fb4457f5a4a921be4eaf55
+  import/uml_2.5.1/metamodel/ptc-18-01-04.yaml: 620391f6978ce71160e55169649548463787969c1796af7c9799db996cb14b34
+  test/import/uml_2.5.1/metamodel/ptc-18-01-01.yaml: 428aee00e2d2636ab5d20f960b4a3bb0f2e3b0595720e6ed779b13ba2c88a257
+  test/import/uml_2.5.1/metamodel/ptc-18-01-02.yaml: 4f99c87b1e252316b4bb732398be7afffa23720bb9bf05fc19aa865f766bc450
+  test/import/uml_2.5.1/metamodel/ptc-18-01-03.yaml: a82c73d9e80444a21ae16a1f452e73f06a39c05b26fb4457f5a4a921be4eaf55
+  test/import/uml_2.5.1/metamodel/ptc-18-01-04.yaml: 620391f6978ce71160e55169649548463787969c1796af7c9799db996cb14b34
+  resolved/uml_2.5.1/metamodel/references.yaml: 27ebf97693241730f787b2b6d613b6fe0fafa1233c73c9fe54827d7239c5dc97
+  inventory/uml_2.5.1/metamodel/attributes.yaml: d97b144cf181d4bddff6d00f5750799d437991a4859c3f010c5ad02ad7686d43
+  inventory/uml_2.5.1/metamodel/constructs.yaml: a0fd861647d5c5da5f317fdbf1c414cfa7481e81e794c9a5f0b2d63f25ec9efa
+  inventory/uml_2.5.1/metamodel/containment.yaml: 5c7b3a70e82f613f15c7a53f497426d528793e0e69ded7efcc8609081f3d5ad3
+  inventory/uml_2.5.1/metamodel/examples.yaml: 5a00b797c6e4e80cd2aad964d5f7a75b631db3890d0e90c0a1f683575fb82f5a
+  inventory/uml_2.5.1/metamodel/relationships.yaml: 69981d38dbc9a3c94aa8cbd977322ba732bf21b52f4b723cfc5ca340dacf9bdd
+  inventory/uml_2.5.1/metamodel/statistics.yaml: 766da4038d544b84539106dc7568959eb57feb2905b066f06532e751785ff15a
+  utils/import_uml_metamodel/README.md: 32ba9a11c28f9f8ba5029d065211864378244a56a225dad69e5c56ce4828fdc0
+  utils/import_uml_metamodel/import-manifest.schema.json: 95452f566f9275050a961fe1811c3a1894b0424050969c82fa49bdcfee880515
+  utils/import_uml_metamodel/import_uml_metamodel.py: b9fd94fd2e10d886804e5f452d9d1c2fe80fb83423414e004cf9863aeaf7ab09
+  utils/import_uml_metamodel/requirements.txt: a25155d17c235bf2cb3eaf9394b2aeef3e888cd47b542ee66f42a8e53b45a336
+  utils/import_uml_metamodel/tests/test_dd_import.py: 77c07adf78d765e1e41727791f79ee9b3030ae0ff7c8b9720fd3877beb38b383
+  utils/import_uml_metamodel/tests/test_document.py: b0295516b6da9230c652c0e2377983c0fc6bcf853fd30d52356492eb7e2e82d5
+  utils/import_uml_metamodel/tests/test_manifest.py: 96b89c43951408af5cd89b6f93f75c271c481bae119324e86fdb2cf4ef98b65c
+  utils/import_uml_metamodel/tests/test_paths.py: 78956f0a7dcaddc7274afea9a0f2e63ba19680360f051b76298f16f8a2e31cff
+  utils/import_uml_metamodel/tests/test_publication.py: 59fdb33e0a2ac8c24d7b64ad95f467403a10f3785466393a79fc971f86efdd7a
+  utils/import_uml_metamodel/uml_document.py: 420878383ce01ccd5b4b46dde0e250377a9fb13b5534085560ac86ff9d4fea00
+  utils/import_uml_metamodel/uml_manifest.py: 44d66dd31352dd4bb38758a63ab3b4ca3a3af1643a369686d1b76a84e932120b
+  utils/import_uml_metamodel/uml_paths.py: 981c8278f2031b26fb107ec9f43b4ed442621ac3e66781602031e427bb95382a
+  utils/inventory_uml_metamodel_constructs/README.md: 3561c7de2b35242654d1223291a32f907c21015d3069ab464cd126ef4871cadd
+  utils/inventory_uml_metamodel_constructs/catalogs.py: d01ab3bd80d33f01dc1f5318461b09af9c5ef2e80207d8e185ae9b3c7ee8ada3
+  utils/inventory_uml_metamodel_constructs/inputs.py: 58fe570e80096785155ec8d761e0d42462dc31d694e1f33c0ac91b3b33a55078
+  utils/inventory_uml_metamodel_constructs/inventory_uml_metamodel_constructs.py: 11975b4fc5f39f2086f25bb48157d29a3d7196970de4cccb4dc73fe68cdb6194
+  utils/inventory_uml_metamodel_constructs/publication.py: bb1d9a0dfdd9cddbbe2b217bf6516d1b8d48b2c6afae42898ec44240728cb09b
+  utils/inventory_uml_metamodel_constructs/tests/consumer.py: eee26c7e789bdc8d29deaf859365f15f70f4826d6f2f7d9e0057fd0843c4f3a1
+  utils/inventory_uml_metamodel_constructs/tests/stock_audit.py: 1abb1e9ad7c041407c4ca67d7bdb4825df56701af62439a596a10d5bb4fe1739
+  utils/inventory_uml_metamodel_constructs/tests/support.py: 9f2dfb7a59195d6e24a2a4570539deeb60d182213f558d26b6b2e2900ebf63d3
+  utils/inventory_uml_metamodel_constructs/tests/test_catalogs.py: ff6135773b4432cdcc8854fb1bc60e808df6e3153c877eb5b00a0e7f36f3bba0
+  utils/inventory_uml_metamodel_constructs/tests/test_concurrent_sources.py: 3d3590d94f56f50538c08c9ea21e37fa0119a366a462a32ce128cf8a760a7433
+  utils/inventory_uml_metamodel_constructs/tests/test_consumer.py: 0ecfcc6ca9305914950d5680474a44ca47dd509324284d6b9108af95caa614e9
+  utils/inventory_uml_metamodel_constructs/tests/test_inputs.py: b4b3844fcfd22cce8ce1d1111aa62200882cb713bccd4c8d238f4ec2e35e67de
+  utils/inventory_uml_metamodel_constructs/tests/test_publication.py: 0f6bf2b2421a53b5e915222843387f81e97d66a5e2db280c7ba7913b7db9afd1
+  utils/inventory_uml_metamodel_constructs/tests/test_stock_inventory.py: 0181b2c9348c8af3fbd445b17d1c57fba066da225ab3b3dda20119fccf17d3cb
+  utils/inventory_uml_metamodel_constructs/verification.py: 5b671bccc078ba8d2341349e085f62575f8e0bf1d58a0e2b0710619ccb5211e3
+  utils/resolve_uml_metamodel_references/README.md: 11451cd7517b8a5963ac43b9bc63944b429eec8757281307cdeeedd96510ddcb
+  utils/resolve_uml_metamodel_references/common.py: 1139194f689cd5be1780aa8264c113926981ca77a3a500f815d7fe17ca2948ca
+  utils/resolve_uml_metamodel_references/profile.py: 19943e01768b4da46a2f95c38e469cc7b1dd93c73a49ecf489425a852b50451f
+  utils/resolve_uml_metamodel_references/publication.py: dc25d3717b20e6b961140f3c5244db525daffdd219241799c9e8ec917ef4b52b
+  utils/resolve_uml_metamodel_references/resolution.py: 16b6f1edcb0fb561b0b38d6d23c939f63ee78101aebde4a40f8971609252a6ba
+  utils/resolve_uml_metamodel_references/resolve_uml_metamodel_references.py: 9144689707851a5eb8345dfe4779afe9b58fc55e110dcb5c3945d9c76345a080
+  utils/resolve_uml_metamodel_references/rules.py: 81435e9b202711b28e29054ad95124156fd2f68dff67ab175b8daa6d47cb0011
+  utils/resolve_uml_metamodel_references/snapshot.py: 58d77f1ece4f2ac4397abc6072149f3227812b7d39f0f1815ad7cfc1d2331465
+  utils/resolve_uml_metamodel_references/tests/consumer.py: 0934f11c1f79a9bf3b4104734cb02f4a856043b4a925d1414349c6732b81d6b8
+  utils/resolve_uml_metamodel_references/tests/fixtures.py: 94693c25a2ae785a04b825de132580337e422b656975db4e6df50bae63deef4e
+  utils/resolve_uml_metamodel_references/tests/test_concurrency.py: 91c1b901f01499d3cb2abb5454ff3156a7b1672e24ec871f2c6659d5074ce128
+  utils/resolve_uml_metamodel_references/tests/test_failure_boundaries.py: 0768e1de6f6a5cfa6f103fa5fe1570e35e99696a85d03aa04252b45990b6bd11
+  utils/resolve_uml_metamodel_references/tests/test_inputs.py: a8e63a89af0644997678eb8aefe4f18841985fa00f643101b7c6d21c0b8e137d
+  utils/resolve_uml_metamodel_references/tests/test_profile.py: 52917686066851b2fdea2e4d43e774efbf8245855b26d9cc9345a6223c3b2410
+  utils/resolve_uml_metamodel_references/tests/test_publication_and_consumer.py: 167381033ad5249897369f900e08233656404c5d6ed726241b71191ba9552dea
+  utils/resolve_uml_metamodel_references/tests/test_resolution.py: be2fb857703d70f9c9fb11405e57997bcd95d06563df90fb6ebcd8704bece536
+  utils/resolve_uml_metamodel_references/tests/test_stock.py: 21340a53e738fc478b4e5d6f5f8b5367d4ff3e9826eeb842301fb374c4231ad1
+  utils/resolve_uml_metamodel_references/uml-2.5.1.yaml: 74c3087a5641044dfa3446842dd1bcb514922344e15eb33df219809274077ae3
+  utils/resolve_uml_metamodel_references/verification.py: 670bca6af9b4b1d83146c6da7089d37e1ddc08704b36ebeea1d2a87ed222c3a9
+  pyproject.toml: daf5dc46dc4c06ed59870b61d60f943bd00b1d0c048a2aa1d06c3ef68145bc29

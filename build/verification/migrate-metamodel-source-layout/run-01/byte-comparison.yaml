@@ -1,0 +1,85 @@
+differences:
+- oldFile: resolved/uml_2.5.1/metamodel/references.yaml
+  newFile: resolved/omg/uml/2.5.1/metamodel/references.yaml
+  field: /configSha256
+  old: 74c3087a5641044dfa3446842dd1bcb514922344e15eb33df219809274077ae3
+  new: 4a00963345ee5d87ae97dac12412a395e27bc83074216cabdca5b27749033ece
+  reason: four stock directory values
+- oldFile: inventory/uml_2.5.1/metamodel/attributes.yaml
+  newFile: inventory/omg/uml/2.5.1/metamodel/attributes.yaml
+  field: /graphSha256
+  old: 27ebf97693241730f787b2b6d613b6fe0fafa1233c73c9fe54827d7239c5dc97
+  new: a04d2a1c037be129b3808d45211e3e2e6c9a45d5657695c29528a04cf9846b8c
+  reason: verified graph digest
+- oldFile: inventory/uml_2.5.1/metamodel/constructs.yaml
+  newFile: inventory/omg/uml/2.5.1/metamodel/constructs.yaml
+  field: /graphSha256
+  old: 27ebf97693241730f787b2b6d613b6fe0fafa1233c73c9fe54827d7239c5dc97
+  new: a04d2a1c037be129b3808d45211e3e2e6c9a45d5657695c29528a04cf9846b8c
+  reason: verified graph digest
+- oldFile: inventory/uml_2.5.1/metamodel/containment.yaml
+  newFile: inventory/omg/uml/2.5.1/metamodel/containment.yaml
+  field: /graphSha256
+  old: 27ebf97693241730f787b2b6d613b6fe0fafa1233c73c9fe54827d7239c5dc97
+  new: a04d2a1c037be129b3808d45211e3e2e6c9a45d5657695c29528a04cf9846b8c
+  reason: verified graph digest
+- oldFile: inventory/uml_2.5.1/metamodel/examples.yaml
+  newFile: inventory/omg/uml/2.5.1/metamodel/examples.yaml
+  field: /graphSha256
+  old: 27ebf97693241730f787b2b6d613b6fe0fafa1233c73c9fe54827d7239c5dc97
+  new: a04d2a1c037be129b3808d45211e3e2e6c9a45d5657695c29528a04cf9846b8c
+  reason: verified graph digest
+- oldFile: inventory/uml_2.5.1/metamodel/relationships.yaml
+  newFile: inventory/omg/uml/2.5.1/metamodel/relationships.yaml
+  field: /graphSha256
+  old: 27ebf97693241730f787b2b6d613b6fe0fafa1233c73c9fe54827d7239c5dc97
+  new: a04d2a1c037be129b3808d45211e3e2e6c9a45d5657695c29528a04cf9846b8c
+  reason: verified graph digest
+- oldFile: inventory/uml_2.5.1/metamodel/statistics.yaml
+  newFile: inventory/omg/uml/2.5.1/metamodel/statistics.yaml
+  field: /graphSha256
+  old: 27ebf97693241730f787b2b6d613b6fe0fafa1233c73c9fe54827d7239c5dc97
+  new: a04d2a1c037be129b3808d45211e3e2e6c9a45d5657695c29528a04cf9846b8c
+  reason: verified graph digest
+- oldFile: inventory/uml_2.5.1/metamodel/statistics.yaml
+  newFile: inventory/omg/uml/2.5.1/metamodel/statistics.yaml
+  field: /configSha256
+  old: 74c3087a5641044dfa3446842dd1bcb514922344e15eb33df219809274077ae3
+  new: 4a00963345ee5d87ae97dac12412a395e27bc83074216cabdca5b27749033ece
+  reason: four stock directory values
+- oldFile: inventory/uml_2.5.1/metamodel/statistics.yaml
+  newFile: inventory/omg/uml/2.5.1/metamodel/statistics.yaml
+  field: /files/attributes.yaml
+  old: d97b144cf181d4bddff6d00f5750799d437991a4859c3f010c5ad02ad7686d43
+  new: adbb43e5e5e6ad953c22b471aae232740da11eacf38c42f7a990ed629b7b1f56
+  reason: verified catalog digest
+- oldFile: inventory/uml_2.5.1/metamodel/statistics.yaml
+  newFile: inventory/omg/uml/2.5.1/metamodel/statistics.yaml
+  field: /files/constructs.yaml
+  old: a0fd861647d5c5da5f317fdbf1c414cfa7481e81e794c9a5f0b2d63f25ec9efa
+  new: 2ad2fec8ff7f4e4d2615ec8b4da2d87527406844a3a5f411585a486be20fb8ee
+  reason: verified catalog digest
+- oldFile: inventory/uml_2.5.1/metamodel/statistics.yaml
+  newFile: inventory/omg/uml/2.5.1/metamodel/statistics.yaml
+  field: /files/containment.yaml
+  old: 5c7b3a70e82f613f15c7a53f497426d528793e0e69ded7efcc8609081f3d5ad3
+  new: 5debf168cce8a13133eac5fdc4cd4f172e7f2b19571274d5483e4ce3b698520d
+  reason: verified catalog digest
+- oldFile: inventory/uml_2.5.1/metamodel/statistics.yaml
+  newFile: inventory/omg/uml/2.5.1/metamodel/statistics.yaml
+  field: /files/relationships.yaml
+  old: 69981d38dbc9a3c94aa8cbd977322ba732bf21b52f4b723cfc5ca340dacf9bdd
+  new: 439455808492bd22bdf2ef66d0b7ad9380f74ec6474c5d70c88403ab8a748f9a
+  reason: verified catalog digest
+- oldFile: inventory/uml_2.5.1/metamodel/statistics.yaml
+  newFile: inventory/omg/uml/2.5.1/metamodel/statistics.yaml
+  field: /files/examples.yaml
+  old: 5a00b797c6e4e80cd2aad964d5f7a75b631db3890d0e90c0a1f683575fb82f5a
+  new: 5f8e0a4cf3bfaecb1e3c0653fe80df46b7c0727204b835035f57d5b4b6e11dbd
+  reason: verified catalog digest
+manifestProbe:
+  file: import/omg/dd/1.1/metamodel/.import-manifest.json
+  field: /importerVersion
+  old: 1.0.0
+  new: 1.0.1
+importsAndManifests: nine byte-identical files

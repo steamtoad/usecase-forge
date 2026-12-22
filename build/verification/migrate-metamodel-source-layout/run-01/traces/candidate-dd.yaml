@@ -1,0 +1,24 @@
+call: ca811c6190d54817b3b5f386a71bb2c2
+events:
+- - os.rename
+  - DC.yaml
+  - DC.yaml
+  - 6
+  - 4
+- - os.rename
+  - DG.yaml
+  - DG.yaml
+  - 6
+  - 4
+- - os.rename
+  - DI.yaml
+  - DI.yaml
+  - 6
+  - 4
+- - os.rename
+  - .import-manifest.json
+  - .import-manifest.json
+  - 6
+  - 4
+referenceAccesses: []
+guardSha256: 284a8d8b0f614f4bb57755a1cc92340139c57d7e18f426fb6b45147287a1c763

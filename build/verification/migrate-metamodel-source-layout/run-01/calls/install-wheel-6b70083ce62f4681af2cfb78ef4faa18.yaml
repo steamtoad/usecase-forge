@@ -1,0 +1,51 @@
+attempt: run-01
+label: install-wheel
+call: 6b70083ce62f4681af2cfb78ef4faa18
+pid: 44168
+argv:
+- /private/tmp/forge-layout-wheel-r7xgydsc/env/bin/python
+- -m
+- pip
+- install
+- /Users/steamtoad/dev/usecase-forge/build/verification/migrate-metamodel-source-layout/run-01/wheel/resolve_uml_metamodel_references-1.0.0-py3-none-any.whl
+cwd: /Users/steamtoad/dev/usecase-forge/tmp/layout-check
+environment:
+  PATH: /private/tmp/uml-import-dhiLMvnJ/resume-venv/bin:/usr/bin:/bin
+  PYTHONDONTWRITEBYTECODE: '1'
+  LANG: en_US.UTF-8
+  TMPDIR: /Users/steamtoad/dev/usecase-forge/tmp/layout-check/scratch
+  PIP_NO_INDEX: '1'
+  PIP_NO_CACHE_DIR: '1'
+  PIP_FIND_LINKS: /private/tmp/uml-resolve.Gg7nyfJp/wheels
+  PIP_DISABLE_PIP_VERSION_CHECK: '1'
+python: 3.13.18 (main, Oct 25 2026, 18:31:23) [Clang 21.0.0 (clang-2100.3.34.2)]
+versions:
+  jsonschema: 4.25.1
+  PyYAML: 6.0.3
+stdin: null
+exitCode: 0
+stdout: 'Looking in links: /private/tmp/uml-resolve.Gg7nyfJp/wheels
+
+  Processing /Users/steamtoad/dev/usecase-forge/build/verification/migrate-metamodel-source-layout/run-01/wheel/resolve_uml_metamodel_references-1.0.0-py3-none-any.whl
+
+  Processing /private/tmp/uml-resolve.Gg7nyfJp/wheels/pyyaml-6.0.3-cp313-cp313-macosx_11_0_arm64.whl (from resolve-uml-metamodel-references==1.0.0)
+
+  Processing /private/tmp/uml-resolve.Gg7nyfJp/wheels/jsonschema-4.25.1-py3-none-any.whl (from resolve-uml-metamodel-references==1.0.0)
+
+  Processing /private/tmp/uml-resolve.Gg7nyfJp/wheels/attrs-26.1.0-py3-none-any.whl (from jsonschema==4.25.1->resolve-uml-metamodel-references==1.0.0)
+
+  Processing /private/tmp/uml-resolve.Gg7nyfJp/wheels/jsonschema_specifications-2025.9.1-py3-none-any.whl (from jsonschema==4.25.1->resolve-uml-metamodel-references==1.0.0)
+
+  Processing /private/tmp/uml-resolve.Gg7nyfJp/wheels/referencing-0.37.0-py3-none-any.whl (from jsonschema==4.25.1->resolve-uml-metamodel-references==1.0.0)
+
+  Processing /private/tmp/uml-resolve.Gg7nyfJp/wheels/rpds_py-2026.9.1-cp313-cp313-macosx_11_0_arm64.whl (from jsonschema==4.25.1->resolve-uml-metamodel-references==1.0.0)
+
+  Installing collected packages: rpds-py, PyYAML, attrs, referencing, jsonschema-specifications, jsonschema, resolve-uml-metamodel-references
+
+
+  Successfully installed PyYAML-6.0.3 attrs-26.1.0 jsonschema-4.25.1 jsonschema-specifications-2025.9.1 referencing-0.37.0
+  resolve-uml-metamodel-references-1.0.0 rpds-py-2026.9.1
+
+  '
+report: null
+stderr: ''

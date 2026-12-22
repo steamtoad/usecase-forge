@@ -1,0 +1,40 @@
+attempt: run-01
+label: strict-validation
+call: 02189fcd5b9147d3b59126ef1345a015
+pid: 45320
+argv:
+- /usr/bin/env
+- openspec
+- validate
+- --all
+- --strict
+- --no-interactive
+cwd: /Users/steamtoad/dev/usecase-forge
+environment:
+  PATH: /Users/steamtoad/.local/bin:/opt/homebrew/bin:/opt/homebrew/sbin:/usr/local/bin:/System/Cryptexes/App/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin:/pkg/env/global/bin:/usr/local/share/dotnet:~/.dotnet/tools:/Library/Frameworks/Mono.framework/Versions/Current/Commands:/Users/steamtoad/.codex/packages/app-server-daemon/releases/0.179.0-aarch64-apple-darwin/codex-path:/Users/steamtoad/.codex/tmp/arg0-macos/codex-arg0V7YNb2:/Users/steamtoad/.codex/tmp/arg0-macos/codex-arg0BkbYO4:/Users/steamtoad/.codex/packages/app-server-daemon/releases/0.175.0-aarch64-apple-darwin/codex-path:/Users/steamtoad/.codex/tmp/arg0-macos/codex-arg0nehJVr:/Users/steamtoad/.local/lib/node_modules/@openai/codex/node_modules/@openai/codex-darwin-arm64/vendor/aarch64-apple-darwin/codex-path:/Users/steamtoad/.local/bin:/opt/homebrew/opt/mysql@8.4/bin:/Users/steamtoad/Library/pnpm/bin:/opt/homebrew/opt/curl/bin:/opt/homebrew/opt/openjdk/bin:/opt/homebrew/bin:/opt/homebrew/sbin:/Applications/iTerm.app/Contents/Resources/utilities:/Users/steamtoad/.dotnet:/Users/steamtoad/.dotnet/tools
+  PYTHONDONTWRITEBYTECODE: '1'
+  LANG: en_US.UTF-8
+  TMPDIR: /Users/steamtoad/dev/usecase-forge/tmp/layout-check/scratch
+python: 3.13.18 (main, Oct 25 2026, 18:31:23) [Clang 21.0.0 (clang-2100.3.34.2)]
+versions:
+  jsonschema: 4.25.1
+  PyYAML: 6.0.3
+stdin: null
+exitCode: 0
+stdout: '✓ change/define-forge-m2-architecture
+
+  ✓ change/fix-sync-external-recovery
+
+  ✓ change/migrate-metamodel-source-layout
+
+  ✓ spec/uml-metamodel-construct-inventory
+
+  ✓ spec/uml-metamodel-import
+
+  ✓ spec/uml-metamodel-reference-resolution
+
+  Totals: 6 passed, 0 failed (6 items)
+
+  '
+report: null
+stderr: ''

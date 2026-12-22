@@ -1,0 +1,12 @@
+results:
+- call: 25c9faf2de1b44c8a0e5a34b53e73d25
+  accepted: true
+- call: 4e096a0aa2a647a88f277e850a29ae29
+  accepted: false
+- call: 0fa455fab415416f92b2f7607af95afa
+  accepted: true
+files:
+  import/uml_2.5.1/dd_1.1/.import-manifest.json: 25e9a3d4a7d05489f939de98bdabbb86a5f96994cfa3dcb4afc141ff8826727c
+  import/uml_2.5.1/dd_1.1/DC.yaml: 047c033a1e42bc07d1177fb2206f54e999e0d5b804d950d520e923ea44f1f5f6
+  import/uml_2.5.1/dd_1.1/DG.yaml: 1764fb698399fa04596770bda2ad0e5cb449d19fb0847507d8dfd53e6083e0b6
+  import/uml_2.5.1/dd_1.1/DI.yaml: 19e764bd7d6fa224912d1e734e6674f249cac9e99a58fc91e8cfa4fb0e5ac3cb

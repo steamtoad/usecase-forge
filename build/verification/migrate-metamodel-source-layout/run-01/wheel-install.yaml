@@ -1,0 +1,47 @@
+root: /private/tmp/forge-layout-wheel-r7xgydsc
+wheel: resolve_uml_metamodel_references-1.0.0-py3-none-any.whl
+sha256: dc31f4e0ee45a4a4a83db4f9070198e2a1538dd52669ca841f72b3d658077b8b
+directUrl:
+  archive_info:
+    hash: sha256=dc31f4e0ee45a4a4a83db4f9070198e2a1538dd52669ca841f72b3d658077b8b
+    hashes:
+      sha256: dc31f4e0ee45a4a4a83db4f9070198e2a1538dd52669ca841f72b3d658077b8b
+  url: file:///Users/steamtoad/dev/usecase-forge/build/verification/migrate-metamodel-source-layout/run-01/wheel/resolve_uml_metamodel_references-1.0.0-py3-none-any.whl
+versions:
+- name: attrs
+  version: 26.1.0
+- name: jsonschema
+  version: 4.25.1
+- name: jsonschema-specifications
+  version: 2025.9.1
+- name: pip
+  version: 26.2.2
+- name: PyYAML
+  version: 6.0.3
+- name: referencing
+  version: 0.37.0
+- name: resolve-uml-metamodel-references
+  version: 1.0.0
+- name: rpds-py
+  version: 2026.9.1
+configSha256: 4a00963345ee5d87ae97dac12412a395e27bc83074216cabdca5b27749033ece
+installedSources:
+  utils/import_uml_metamodel/import-manifest.schema.json: 95452f566f9275050a961fe1811c3a1894b0424050969c82fa49bdcfee880515
+  utils/import_uml_metamodel/import_uml_metamodel.py: b9fd94fd2e10d886804e5f452d9d1c2fe80fb83423414e004cf9863aeaf7ab09
+  utils/import_uml_metamodel/uml_document.py: 420878383ce01ccd5b4b46dde0e250377a9fb13b5534085560ac86ff9d4fea00
+  utils/import_uml_metamodel/uml_manifest.py: 44d66dd31352dd4bb38758a63ab3b4ca3a3af1643a369686d1b76a84e932120b
+  utils/import_uml_metamodel/uml_paths.py: 788177ae19aada8b1eba54364d297d6e1c3934a7f899e291e54a19d37dcb26cc
+  utils/inventory_uml_metamodel_constructs/catalogs.py: d01ab3bd80d33f01dc1f5318461b09af9c5ef2e80207d8e185ae9b3c7ee8ada3
+  utils/inventory_uml_metamodel_constructs/inputs.py: 58fe570e80096785155ec8d761e0d42462dc31d694e1f33c0ac91b3b33a55078
+  utils/inventory_uml_metamodel_constructs/inventory_uml_metamodel_constructs.py: 11975b4fc5f39f2086f25bb48157d29a3d7196970de4cccb4dc73fe68cdb6194
+  utils/inventory_uml_metamodel_constructs/publication.py: bb1d9a0dfdd9cddbbe2b217bf6516d1b8d48b2c6afae42898ec44240728cb09b
+  utils/inventory_uml_metamodel_constructs/verification.py: 5b671bccc078ba8d2341349e085f62575f8e0bf1d58a0e2b0710619ccb5211e3
+  utils/resolve_uml_metamodel_references/common.py: 1139194f689cd5be1780aa8264c113926981ca77a3a500f815d7fe17ca2948ca
+  utils/resolve_uml_metamodel_references/profile.py: 19943e01768b4da46a2f95c38e469cc7b1dd93c73a49ecf489425a852b50451f
+  utils/resolve_uml_metamodel_references/publication.py: dc25d3717b20e6b961140f3c5244db525daffdd219241799c9e8ec917ef4b52b
+  utils/resolve_uml_metamodel_references/resolution.py: 16b6f1edcb0fb561b0b38d6d23c939f63ee78101aebde4a40f8971609252a6ba
+  utils/resolve_uml_metamodel_references/resolve_uml_metamodel_references.py: 9144689707851a5eb8345dfe4779afe9b58fc55e110dcb5c3945d9c76345a080
+  utils/resolve_uml_metamodel_references/rules.py: 81435e9b202711b28e29054ad95124156fd2f68dff67ab175b8daa6d47cb0011
+  utils/resolve_uml_metamodel_references/snapshot.py: 58d77f1ece4f2ac4397abc6072149f3227812b7d39f0f1815ad7cfc1d2331465
+  utils/resolve_uml_metamodel_references/uml-2.5.1.yaml: 4a00963345ee5d87ae97dac12412a395e27bc83074216cabdca5b27749033ece
+  utils/resolve_uml_metamodel_references/verification.py: 670bca6af9b4b1d83146c6da7089d37e1ddc08704b36ebeea1d2a87ed222c3a9
